@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": 1795857801,
+  "generated": 1795944197,
   "repositories": {
     "cabiamdos/my-mmrl-repository": {
       "kind": "mmrl",
@@ -1277,6 +1277,97 @@
       "repository": "winterballs/TempRoot-KSU-repo",
       "last_error": "HTTPError",
       "checked": 1795771477
+    },
+    "cutecatgyh/samsung-preload-allowlist": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "CuteCatGYH/samsung-preload-allowlist",
+      "last_error": "HTTPError",
+      "checked": 1795944197
+    },
+    "cool-chill/myadb": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "cool-chill/myadb",
+      "last_error": "HTTPError",
+      "checked": 1795944197
+    },
+    "lyrnoxfan/hidefolder-module": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "lyrnoxfan/HideFolder-Module",
+      "last_error": "HTTPError",
+      "checked": 1795944197
+    },
+    "shuos118/adb-disabler": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "Shuos118/ADB-Disabler",
+      "last_error": "HTTPError",
+      "checked": 1795944197
+    },
+    "froldikk/optix_omni": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "Froldikk/Optix_Omni",
+      "last_error": "HTTPError",
+      "checked": 1795944197
+    },
+    "haicu256/originos5-hidden-features": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "Haicu256/originos5-hidden-features",
+      "last_error": "HTTPError",
+      "checked": 1795944197
+    },
+    "shuos118/auto-usb": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "Shuos118/Auto-USB",
+      "last_error": "HTTPError",
+      "checked": 1795944197
+    },
+    "mystivara-creator/coresurface": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "mystivara-creator/CoreSurface",
+      "last_error": "HTTPError",
+      "checked": 1795944197
+    },
+    "velbin67/xinlaev": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "veLbin67/XINLAev",
+      "last_error": "HTTPError",
+      "checked": 1795944197
+    },
+    "vd171/vdliveupdate": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "VD171/VDLiveUpdate",
+      "last_error": "HTTPError",
+      "checked": 1795944197
+    },
+    "vd171/vd-dropbear": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "VD171/VD-dropbear",
+      "last_error": "HTTPError",
+      "checked": 1795944197
+    },
+    "vd171/vd-google": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "VD171/VD-Google",
+      "last_error": "HTTPError",
+      "checked": 1795944197
+    },
+    "y-softbreeze/openp2p-magisk": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "Y-SOFTBREEZE/openp2p-magisk",
+      "last_error": "HTTPError",
+      "checked": 1795944197
     }
   }
 }

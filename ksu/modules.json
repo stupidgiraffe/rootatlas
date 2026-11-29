@@ -690,6 +690,13 @@
     "visibility": 1
   },
   {
+    "name": "Drop shell->su transition",
+    "description": "Removes allow shell su:process transition from the live policy to clear the DirtySepolicy \"shell -> su\" su detection. Disables adb root; KernelSU su (ksu domain) is unaffected.",
+    "author": "kaixenberg",
+    "repoUrl": "https://github.com/kaixenberg/noadbroot",
+    "visibility": 1
+  },
+  {
     "name": "Dropbear SSH & SFTP Server",
     "description": "Statically-linked Dropbear SSH and SFTP server for Android with public key and password authentication. Features an interactive KsuWebUI management dashboard, static mkpasswd hasher, and CLI. Android 10-15+ compatible.",
     "author": "Ayoubvvch",
@@ -903,6 +910,13 @@
     "visibility": 1
   },
   {
+    "name": "Galaxy A57 Safe High-End Animations",
+    "description": "Animazioni High-End e transizione AOD sicure con validazione XML.",
+    "author": "CustomMod",
+    "repoUrl": "https://github.com/poliipietro-cmd/galaxy-a57-highend-animations",
+    "visibility": 1
+  },
+  {
     "name": "Galaxy multiuser enabler",
     "description": "KernelSU module for enabling Android multi-user properties on Samsung Galaxy devices.",
     "author": "Elvex10",
@@ -928,6 +942,13 @@
     "description": "Forces 120Hz, 96Hz, 60Hz (or hidden panel HS modes) on Samsung Galaxy S20 series (x1s) and other Samsung panel_drv devices on AOSP ROMs such as Evolution X. Resolves panel modes at runtime from the device mode table, supports FHD+/WQHD+ resolution switching with auto-scaled density, disables SurfaceFlinger idle timers (anti-flicker) and ships a Mag",
     "author": "cameleonnbss",
     "repoUrl": "https://github.com/cameleonnbss/galaxyhz",
+    "visibility": 1
+  },
+  {
+    "name": "GallerySrgbFix",
+    "description": "Clamp MIUI Gallery DISPLAY_P3 UI to sRGB while keeping HDR video",
+    "author": "WA2000",
+    "repoUrl": "https://github.com/lan13443/google-photo-on-xringo1",
     "visibility": 1
   },
   {
@@ -1271,6 +1292,13 @@
     "visibility": 1
   },
   {
+    "name": "KernelSU SSH",
+    "description": "Native OpenSSH server and Rsync with root shell, SFTP, and WebUI",
+    "author": "chisewaguri, D4rCM4rC and Contributors",
+    "repoUrl": "https://github.com/chisewaguri/ksu-ssh",
+    "visibility": 1
+  },
+  {
     "name": "KernelSU Toolkit",
     "description": "Small extensions on top of KernelSU v3. Mostly for debugging purposes",
     "author": "xx, KOWX712",
@@ -1383,6 +1411,13 @@
     "description": "Warmer, darker, calmer screens. Candlelight to 1700K, dimming below the panel minimum, flicker-safe mode for PWM eye strain, and Quiet Field to stop apps waking you. Companion to SonoLune.",
     "author": "uraniam9",
     "repoUrl": "https://github.com/uraniam9/lune-bridge",
+    "visibility": 1
+  },
+  {
+    "name": "Lysis",
+    "description": "MuMu Android 15 双架构 DEX/ELF 无痕采集模块，内置独立管理器，默认关闭无目标。",
+    "author": "inverx",
+    "repoUrl": "https://github.com/inverx/lysis",
     "visibility": 1
   },
   {
@@ -1631,6 +1666,13 @@
     "visibility": 1
   },
   {
+    "name": "NidhiKernel Wakelock Blocker",
+    "description": "Writes the wakelock names in \"list\" to the kernel's Boeffla wakelock blocker on every boot. Disable and reboot to block nothing.",
+    "author": "kaixenberg",
+    "repoUrl": "https://github.com/kaixenberg/nidhiwakelockblocker",
+    "visibility": 1
+  },
+  {
     "name": "NLSound",
     "description": "This module globally improves audio quality when recording video/audio and listening to audio on your device. Support: @nlsound_support | Channel: @nlsound_updates",
     "author": "NLSound Team",
@@ -1749,6 +1791,13 @@
     "description": "Unlocks features like 48MP RAW10 support, auxiliary lenses (in custom ROMs only), Zero Shutter Lag (ZSL), etc. on the OnePlus 8, 8 Pro, 8T, and 9R.",
     "author": "shadowstep @ XDA",
     "repoUrl": "https://github.com/Magisk-Modules-Alt-Repo/oneplus-8series-9r-camera-unlocker",
+    "visibility": 1
+  },
+  {
+    "name": "OnePlus 8T Dual-Band Bridged Hotspot (Lunaris)",
+    "description": "Enables 2.4 GHz + 5 GHz concurrent Dual-Band Bridged SoftAP (ap_br_wlan2) on OnePlus 8T (kebab) Lunaris AOSP with SELinux bridge ioctl fix and KernelSU fallback.",
+    "author": "Rahul",
+    "repoUrl": "https://github.com/rahulhingve/oneplus8t-dualband-hotspot-wifi",
     "visibility": 1
   },
   {
@@ -2241,6 +2290,13 @@
     "visibility": 1
   },
   {
+    "name": "Storage Isolation Rebuild",
+    "description": "Storage isolation for Magisk 31+ or KernelSU with NyaZygisk v2.5 (364)+; configure applications in the manager",
+    "author": "Storage Isolation Rebuild",
+    "repoUrl": "https://github.com/wannenqingnian/storage-isolation",
+    "visibility": 1
+  },
+  {
     "name": "StrongBox Op-Limit Unlocker",
     "description": "Lifts the per-UID StrongBox concurrent-operation limit (hardcoded 4) enforced by TEESimulator-RS / tricky_store v6.0.1-307. That limit makes StrongBox-backed apps crash on launch with KeyStoreException TOO_MANY_OPERATIONS (e.g. androidx EncryptedSharedPreferences / MasterKey users). Hash-gated: only patches the known original dex; safely skips any ",
     "author": "Jason",
@@ -2716,20 +2772,6 @@
     "repoUrl": "https://github.com/Enginex0/zeromount",
     "visibility": 1,
     "license": "GPL-3.0"
-  },
-  {
-    "name": "ZNNext",
-    "description": "Standalone Zygisk Next module loader.",
-    "author": "VeryBaaad",
-    "repoUrl": "https://github.com/verybaaad/znnext",
-    "visibility": 1
-  },
-  {
-    "name": "ZNNext",
-    "description": "Standalone Zygisk Next module loader.",
-    "author": "VeryBaaad",
-    "repoUrl": "https://github.com/verybaaad/zygisknextnext",
-    "visibility": 1
   },
   {
     "name": "ZRAM 16GB (Genişletilmiş RAM)",

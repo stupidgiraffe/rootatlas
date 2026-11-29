@@ -6,7 +6,7 @@
   "description": "RootAtlas unifies independent Android module repositories with transparent provenance and daily sync.",
   "metadata": {
     "version": 1,
-    "timestamp": 1795857801.0
+    "timestamp": 1795944197.0
   },
   "modules": [
     {
@@ -497,35 +497,6 @@
       "size": 19491
     },
     {
-      "id": "A-STEPS",
-      "name": "A-智能步数管理［HyperOS］",
-      "author": "xiaoji0308",
-      "version": "1110",
-      "versionCode": 20261110,
-      "track": {
-        "type": "ONLINE_JSON",
-        "added": 1794280035.0,
-        "source": "https://github.com/xiaoji0308/Steps"
-      },
-      "versions": [
-        {
-          "versionCode": 20261110,
-          "version": "1110",
-          "timestamp": 1794280035.0,
-          "zipUrl": "https://github.com/xiaoji0308/Steps/releases/download/1110/26.1110.zip",
-          "size": 61224,
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/A-STEPS/changelogs/1110.md"
-        }
-      ],
-      "verified": false,
-      "description": "自动增加步数",
-      "support": "https://github.com/xiaoji0308/Steps",
-      "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/A-STEPS/README.md",
-      "permissions": [],
-      "size": 61224,
-      "stars": 18
-    },
-    {
       "id": "Hc_memory",
       "name": "A1-内存管理 [Richard]",
       "author": "HChai",
@@ -657,7 +628,7 @@
       ],
       "permissions": [],
       "size": 828351,
-      "stars": 7
+      "stars": 8
     },
     {
       "id": "adawayadblocker",
@@ -803,7 +774,7 @@
       "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/adbdisabler/README.md",
       "permissions": [],
       "size": 171514,
-      "stars": 2
+      "stars": 3
     },
     {
       "id": "adb_enable",
@@ -2053,7 +2024,7 @@
         {
           "versionCode": 8,
           "version": "v1.3.4",
-          "timestamp": 1795795357.0,
+          "timestamp": 1795907868.0,
           "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/abootloop/releases/download/v1.3.4/abootloop.zip",
           "size": 5011,
           "changelog": "https://raw.githubusercontent.com/Magisk-Modules-Alt-Repo/abootloop/main/changelog.md"
@@ -3050,7 +3021,7 @@
       ],
       "permissions": [],
       "size": 4027697,
-      "stars": 42
+      "stars": 43
     },
     {
       "id": "Aurora",
@@ -3552,7 +3523,7 @@
         {
           "versionCode": 199680,
           "version": "3.12",
-          "timestamp": 1795795357.0,
+          "timestamp": 1795907868.0,
           "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v3.12/BCR-3.12-release.zip",
           "size": 2714803,
           "changelog": "https://github.com/chenxiaolong/BCR/raw/v3.12/app/magisk/updates/release/changelog.txt"
@@ -3725,7 +3696,7 @@
         "magisk.permission.POST_FS_DATA"
       ],
       "size": 3022006,
-      "stars": 598
+      "stars": 597
     },
     {
       "id": "bfr_webui_go",
@@ -4170,7 +4141,7 @@
         "Tools"
       ],
       "size": 9918926,
-      "stars": 1177
+      "stars": 1178
     },
     {
       "id": "Bye-Blur",
@@ -4442,25 +4413,25 @@
     {
       "id": "camx_fullsize",
       "name": "CamX Full-Size QCFA",
-      "version": "v0.4",
-      "versionCode": 4,
+      "version": "v0.5",
+      "versionCode": 5,
       "author": "kailashrs",
       "description": "50 MP on the main, ultrawide and HP9 for third-party apps (exposeFullSizeForQCFA + sensor-mode rules) and hidden-camera access for PhotonCamera and Open Camera. Pair with OriTweaks \"Full resolution in camera apps\". App mountinfo stays stock: the patched config is bound in a private /vendor subtree visible only to the camera stack.",
       "homepage": "https://github.com/kailashrs/camx-fullsize",
-      "size": 18575,
+      "size": 19868,
       "verified": false,
       "track": {
         "type": "GIT",
-        "added": 1795262342.0,
+        "added": 1795893282.0,
         "source": "https://github.com/kailashrs/camx-fullsize"
       },
       "versions": [
         {
-          "version": "v0.4",
-          "versionCode": 4,
-          "zipUrl": "https://github.com/kailashrs/camx-fullsize/releases/download/v0.4/camx_fullsize-v0.4.zip",
-          "timestamp": 1795262342.0,
-          "size": 18575
+          "version": "v0.5",
+          "versionCode": 5,
+          "zipUrl": "https://github.com/kailashrs/camx-fullsize/releases/download/v0.5/camx_fullsize-v0.5.zip",
+          "timestamp": 1795893282.0,
+          "size": 19868
         }
       ]
     },
@@ -5393,7 +5364,7 @@
       ],
       "permissions": [],
       "size": 141595,
-      "stars": 15
+      "stars": 16
     },
     {
       "id": "oplus-cloud-block",
@@ -5453,7 +5424,7 @@
       ],
       "permissions": [],
       "size": 168486,
-      "stars": 6
+      "stars": 7
     },
     {
       "id": "Logd_Disabler_ColorOS16",
@@ -6597,7 +6568,7 @@
       ],
       "permissions": [],
       "size": 928204,
-      "stars": 930
+      "stars": 932
     },
     {
       "id": "deviceidchanger",
@@ -7423,6 +7394,31 @@
       "size": 19209
     },
     {
+      "id": "noadbroot",
+      "name": "Drop shell->su transition",
+      "version": "v1",
+      "versionCode": 1,
+      "author": "kaixenberg",
+      "description": "Removes allow shell su:process transition from the live policy to clear the DirtySepolicy \"shell -> su\" su detection. Disables adb root; KernelSU su (ksu domain) is unaffected.",
+      "homepage": "https://github.com/kaixenberg/noadbroot",
+      "size": 2010,
+      "verified": false,
+      "track": {
+        "type": "GIT",
+        "added": 1795870307.0,
+        "source": "https://github.com/kaixenberg/noadbroot"
+      },
+      "versions": [
+        {
+          "version": "v1",
+          "versionCode": 1,
+          "zipUrl": "https://github.com/kaixenberg/NoAdbRoot/releases/download/v1/NoAdbRoot-v1.zip",
+          "timestamp": 1795870307.0,
+          "size": 2010
+        }
+      ]
+    },
+    {
       "id": "sshserverpwd",
       "name": "Dropbear SSH & SFTP Server",
       "version": "v1.4.1",
@@ -7587,7 +7583,7 @@
         "system"
       ],
       "permissions": [],
-      "stars": 94
+      "stars": 96
     },
     {
       "id": "duckmock",
@@ -7940,7 +7936,7 @@
       ],
       "permissions": [],
       "size": 2208,
-      "stars": 129
+      "stars": 130
     },
     {
       "id": "font_collection_encodesanscondensed",
@@ -9317,7 +9313,7 @@
       ],
       "permissions": [],
       "size": 101044,
-      "stars": 0
+      "stars": 1
     },
     {
       "id": "Frosty",
@@ -9493,6 +9489,31 @@
       ]
     },
     {
+      "id": "a57_safe_highend",
+      "name": "Galaxy A57 Safe High-End Animations",
+      "version": "v3.0",
+      "versionCode": 3,
+      "author": "CustomMod",
+      "description": "Animazioni High-End e transizione AOD sicure con validazione XML.",
+      "homepage": "https://github.com/poliipietro-cmd/galaxy-a57-highend-animations",
+      "size": 1688,
+      "verified": false,
+      "track": {
+        "type": "GIT",
+        "added": 1795876824.0,
+        "source": "https://github.com/poliipietro-cmd/galaxy-a57-highend-animations"
+      },
+      "versions": [
+        {
+          "version": "v3.0",
+          "versionCode": 3,
+          "zipUrl": "https://github.com/poliipietro-cmd/Galaxy-A57-HighEnd-Animations/releases/download/v3.0/A57_Safe_HighEnd_v3.0.zip",
+          "timestamp": 1795876824.0,
+          "size": 1688
+        }
+      ]
+    },
+    {
       "id": "galaxy-multiuser",
       "name": "Galaxy multiuser enabler",
       "version": "1.0",
@@ -9625,6 +9646,31 @@
           "zipUrl": "https://github.com/cameleonnbss/GalaxyHz/releases/download/v2.3/force_120hz_x1s.zip",
           "timestamp": 1789408132.0,
           "size": 10365
+        }
+      ]
+    },
+    {
+      "id": "gallery_srgb_fix",
+      "name": "GallerySrgbFix",
+      "version": "v1.0.0",
+      "versionCode": 1,
+      "author": "WA2000",
+      "description": "Clamp MIUI Gallery DISPLAY_P3 UI to sRGB while keeping HDR video",
+      "homepage": "https://github.com/lan13443/google-photo-on-xringo1",
+      "size": 6668,
+      "verified": false,
+      "track": {
+        "type": "GIT",
+        "added": 1795781474.0,
+        "source": "https://github.com/lan13443/google-photo-on-xringo1"
+      },
+      "versions": [
+        {
+          "version": "v1.0.0",
+          "versionCode": 1,
+          "zipUrl": "https://github.com/Lan13443/Google-Photo-on-XringO1/releases/download/v2.4.2/GallerySrgbFix-1.0.0-zn.zip",
+          "timestamp": 1795781474.0,
+          "size": 6668
         }
       ]
     },
@@ -10477,25 +10523,25 @@
     {
       "id": "HDAudio",
       "name": "HD Audio",
-      "version": "v24.1",
-      "versionCode": 241,
+      "version": "v25.2",
+      "versionCode": 252,
       "author": "Michael C Swartout",
       "description": "SoundMod of goodies.",
       "homepage": "https://github.com/mikary29/hdaudio-magisk-module",
-      "size": 1672374,
+      "size": 1673234,
       "verified": false,
       "track": {
         "type": "GIT",
-        "added": 1795557152.0,
+        "added": 1795900019.0,
         "source": "https://github.com/mikary29/hdaudio-magisk-module"
       },
       "versions": [
         {
-          "version": "v24.1",
-          "versionCode": 241,
-          "zipUrl": "https://github.com/Mikary29/HDAudio-Magisk-Module/releases/download/v5.0.0/HDAudio.zip",
-          "timestamp": 1795557152.0,
-          "size": 1672374
+          "version": "v25.2",
+          "versionCode": 252,
+          "zipUrl": "https://github.com/Mikary29/HDAudio-Magisk-Module/releases/download/v6.0.0/HDAudio.zip",
+          "timestamp": 1795900019.0,
+          "size": 1673234
         }
       ]
     },
@@ -11051,7 +11097,7 @@
         "system"
       ],
       "permissions": [],
-      "stars": 504
+      "stars": 507
     },
     {
       "id": "hybrid_mount",
@@ -12655,7 +12701,7 @@
         "system"
       ],
       "permissions": [],
-      "stars": 394
+      "stars": 395
     },
     {
       "id": "adrianmmiller.KSUdebloat",
@@ -12709,6 +12755,31 @@
           "zipUrl": "https://github.com/NativeStar/KernelSUGrantToast/releases/download/2.5/KernelSUGrantToast.zip",
           "timestamp": 1795264668.0,
           "size": 642554
+        }
+      ]
+    },
+    {
+      "id": "ksu-ssh",
+      "name": "KernelSU SSH",
+      "version": "v0.30",
+      "versionCode": 30,
+      "author": "chisewaguri, D4rCM4rC and Contributors",
+      "description": "Native OpenSSH server and Rsync with root shell, SFTP, and WebUI",
+      "homepage": "https://github.com/chisewaguri/ksu-ssh",
+      "size": 22170271,
+      "verified": false,
+      "track": {
+        "type": "GIT",
+        "added": 1795927642.0,
+        "source": "https://github.com/chisewaguri/ksu-ssh"
+      },
+      "versions": [
+        {
+          "version": "v0.30",
+          "versionCode": 30,
+          "zipUrl": "https://github.com/chisewaguri/ksu-ssh/releases/download/v0.30/ksu_ssh_v0.30.zip",
+          "timestamp": 1795927642.0,
+          "size": 22170271
         }
       ]
     },
@@ -13511,14 +13582,22 @@
       "id": "zygisk_lsposed",
       "name": "LSPosed",
       "author": "LSPosed Developers",
-      "version": "v2.2.1 (7912)",
-      "versionCode": 7912,
+      "version": "v2.2.2 (7954)",
+      "versionCode": 7954,
       "track": {
         "type": "ONLINE_JSON",
         "added": 0.0,
         "source": "https://lsposed.org/"
       },
       "versions": [
+        {
+          "versionCode": 7954,
+          "version": "v2.2.2 (7954)",
+          "timestamp": 1795887663.0,
+          "zipUrl": "https://yukari0201.github.io/mmrl-repo/modules/zygisk_lsposed/v2.2.2_7954.zip",
+          "size": 5942906,
+          "changelog": "https://yukari0201.github.io/mmrl-repo/modules/zygisk_lsposed/v2.2.2_7954.md"
+        },
         {
           "versionCode": 7912,
           "version": "v2.2.1 (7912)",
@@ -13550,14 +13629,6 @@
           "zipUrl": "https://yukari0201.github.io/mmrl-repo/modules/zygisk_lsposed/v2.0.0_7316.zip",
           "size": 2651008,
           "changelog": ""
-        },
-        {
-          "versionCode": 7300,
-          "version": "v1.9.2 (7300)",
-          "timestamp": 1778599240.0,
-          "zipUrl": "https://yukari0201.github.io/mmrl-repo/modules/zygisk_lsposed/v1.9.2_7300.zip",
-          "size": 2741320,
-          "changelog": ""
         }
       ],
       "verified": false,
@@ -13569,20 +13640,28 @@
         "mmrl.permission.APKS",
         "mmrl.permission.DEXS"
       ],
-      "size": 6431714
+      "size": 5942906
     },
     {
       "id": "zygisklsposed",
       "name": "LSPosed",
       "author": "LSPosed Developers",
-      "version": "v2.2.1 (7912)",
-      "versionCode": 7912,
+      "version": "v2.2.2 (7954)",
+      "versionCode": 7954,
       "track": {
         "type": "ONLINE_JSON",
         "added": 0.0,
         "source": "https://github.com/lsposed/lsposed"
       },
       "versions": [
+        {
+          "versionCode": 7954,
+          "version": "v2.2.2 (7954)",
+          "timestamp": 1795887663.0,
+          "zipUrl": "https://littlemagehero.github.io/littlemagehero-s-modules-repo/modules/zygisklsposed/v2.2.2_7954.zip",
+          "size": 5942906,
+          "changelog": "https://littlemagehero.github.io/littlemagehero-s-modules-repo/modules/zygisklsposed/v2.2.2_7954.md"
+        },
         {
           "versionCode": 7912,
           "version": "v2.2.1 (7912)",
@@ -13601,7 +13680,7 @@
         "mmrl.permission.APKS",
         "mmrl.permission.DEXS"
       ],
-      "size": 6431714
+      "size": 5942906
     },
     {
       "id": "lune_bridge",
@@ -13700,6 +13779,31 @@
       ],
       "size": 18854,
       "stars": 2
+    },
+    {
+      "id": "zygisk_fart15_mumu",
+      "name": "Lysis",
+      "version": "1.4.0-mumu-a15-api35-lysis-host",
+      "versionCode": 350140,
+      "author": "inverx",
+      "description": "MuMu Android 15 双架构 DEX/ELF 无痕采集模块，内置独立管理器，默认关闭无目标。",
+      "homepage": "https://github.com/inverx/lysis",
+      "size": 374700,
+      "verified": false,
+      "track": {
+        "type": "GIT",
+        "added": 1795923696.0,
+        "source": "https://github.com/inverx/lysis"
+      },
+      "versions": [
+        {
+          "version": "1.4.0-mumu-a15-api35-lysis-host",
+          "versionCode": 350140,
+          "zipUrl": "https://github.com/Inverx/Lysis/releases/download/v1.4/Lysis-1.4.0-mumu-a15-api35-lysis-host.zip",
+          "timestamp": 1795923696.0,
+          "size": 374700
+        }
+      ]
     },
     {
       "id": "Lynx",
@@ -13829,14 +13933,22 @@
       "id": "magic_mount_rs",
       "name": "Magic Mount-rs",
       "author": "mmrs developers",
-      "version": "v4.1.12-959",
-      "versionCode": 401012,
+      "version": "v4.2.0-980",
+      "versionCode": 402000,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792146836.0,
         "source": "https://github.com/Tools-cx-app/meta-magic_mount-rs"
       },
       "versions": [
+        {
+          "versionCode": 402000,
+          "version": "v4.2.0-980",
+          "timestamp": 1795855752.0,
+          "zipUrl": "https://github.com/Tools-cx-app/meta-magic_mount-rs/releases/download/v4.2.0/magic_mount_rs-4.2.0-980-universal.zip",
+          "size": 5854640,
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magic_mount_rs/changelogs/v4.2.0-980.md"
+        },
         {
           "versionCode": 401012,
           "version": "v4.1.12-959",
@@ -13864,21 +13976,45 @@
         "metamodule"
       ],
       "permissions": [],
-      "size": 5755243,
-      "stars": 640
+      "size": 5854640,
+      "stars": 643
     },
     {
       "id": "magic_v2ray",
       "name": "Magic V2Ray",
       "author": "HuskyDG, vincentng295",
-      "version": "v4.0",
-      "versionCode": 213,
+      "version": "v5.1",
+      "versionCode": 219,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1795337241.0,
         "source": "https://github.com/vincentng295/Magic_V2Ray"
       },
       "versions": [
+        {
+          "versionCode": 219,
+          "version": "v5.1",
+          "timestamp": 1795920976.0,
+          "zipUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v5.1/magic_v2ray-v5.1-stub.zip",
+          "size": 3447,
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magic_v2ray/changelogs/v5.1.md"
+        },
+        {
+          "versionCode": 217,
+          "version": "v5.0.1",
+          "timestamp": 1795878524.0,
+          "zipUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v5.0.1/magic_v2ray-v5.0.1-stub.zip",
+          "size": 3456,
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magic_v2ray/changelogs/v5.0.1.md"
+        },
+        {
+          "versionCode": 215,
+          "version": "v5.0",
+          "timestamp": 1795873930.0,
+          "zipUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v5.0/magic_v2ray-v5.0-stub.zip",
+          "size": 3444,
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magic_v2ray/changelogs/v5.0.md"
+        },
         {
           "versionCode": 213,
           "version": "v4.0",
@@ -13910,8 +14046,8 @@
         "tproxy"
       ],
       "permissions": [],
-      "size": 3292,
-      "stars": 73
+      "size": 3447,
+      "stars": 74
     },
     {
       "id": "magisk_overlayfs",
@@ -14497,8 +14633,8 @@
       "id": "magisk-frida",
       "name": "MagiskFrida",
       "author": "ViRb3 & enovella",
-      "version": "17.28.0-1",
-      "versionCode": 17280001,
+      "version": "17.28.1-1",
+      "versionCode": 17280101,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1775213261.0,
@@ -14506,11 +14642,11 @@
       },
       "versions": [
         {
-          "versionCode": 17280001,
-          "version": "17.28.0-1",
-          "timestamp": 1795795357.0,
-          "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.28.0-1/MagiskFrida-17.28.0-1.zip",
-          "size": 146877641,
+          "versionCode": 17280101,
+          "version": "17.28.1-1",
+          "timestamp": 1795907868.0,
+          "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.28.1-1/MagiskFrida-17.28.1-1.zip",
+          "size": 146884277,
           "changelog": "https://raw.githubusercontent.com/ViRb3/magisk-frida/master/CHANGELOG.md"
         }
       ],
@@ -14518,7 +14654,7 @@
       "description": "Run frida-server on boot: ✅ (active)",
       "support": "https://github.com/ViRb3/magisk-frida",
       "readme": "https://github.com/ViRb3/magisk-frida",
-      "size": 146877641
+      "size": 146884277
     },
     {
       "id": "magiskhide",
@@ -15189,7 +15325,7 @@
         "security"
       ],
       "permissions": [],
-      "stars": 237
+      "stars": 238
     },
     {
       "id": "microG-GApps",
@@ -15406,7 +15542,7 @@
         "system"
       ],
       "permissions": [],
-      "stars": 49
+      "stars": 51
     },
     {
       "id": "mi_thermal_tuner",
@@ -16270,7 +16406,7 @@
         {
           "versionCode": 54,
           "version": "v1.2",
-          "timestamp": 1795795357.0,
+          "timestamp": 1795907868.0,
           "zipUrl": "https://github.com/Rem01Gaming/net-switch/releases/download/1.2/net-switch-1.2-54-64b5764-release.zip",
           "size": 18560,
           "changelog": "https://raw.githubusercontent.com/Rem01Gaming/net-switch/main/changelog.md"
@@ -16346,7 +16482,7 @@
       ],
       "permissions": [],
       "size": 28085826,
-      "stars": 1486
+      "stars": 1489
     },
     {
       "id": "netproxy_xray",
@@ -16430,7 +16566,7 @@
         "security"
       ],
       "permissions": [],
-      "stars": 36
+      "stars": 39
     },
     {
       "id": "nfqttl",
@@ -16462,6 +16598,31 @@
         "System"
       ],
       "size": 86467
+    },
+    {
+      "id": "nidhi_wlblock",
+      "name": "NidhiKernel Wakelock Blocker",
+      "version": "v1",
+      "versionCode": 1,
+      "author": "kaixenberg",
+      "description": "Writes the wakelock names in \"list\" to the kernel's Boeffla wakelock blocker on every boot. Disable and reboot to block nothing.",
+      "homepage": "https://github.com/kaixenberg/nidhiwakelockblocker",
+      "size": 2804,
+      "verified": false,
+      "track": {
+        "type": "GIT",
+        "added": 1795870304.0,
+        "source": "https://github.com/kaixenberg/nidhiwakelockblocker"
+      },
+      "versions": [
+        {
+          "version": "v1",
+          "versionCode": 1,
+          "zipUrl": "https://github.com/kaixenberg/NidhiWakelockBlocker/releases/download/v1/NidhiWakelockBlocker-v1.zip",
+          "timestamp": 1795870304.0,
+          "size": 2804
+        }
+      ]
     },
     {
       "id": "NLSound",
@@ -17273,6 +17434,31 @@
       ]
     },
     {
+      "id": "lunaris_dualband_hotspot",
+      "name": "OnePlus 8T Dual-Band Bridged Hotspot (Lunaris)",
+      "version": "v1.3",
+      "versionCode": 130,
+      "author": "Rahul",
+      "description": "Enables 2.4 GHz + 5 GHz concurrent Dual-Band Bridged SoftAP (ap_br_wlan2) on OnePlus 8T (kebab) Lunaris AOSP with SELinux bridge ioctl fix and KernelSU fallback.",
+      "homepage": "https://github.com/rahulhingve/oneplus8t-dualband-hotspot-wifi",
+      "size": 9223,
+      "verified": false,
+      "track": {
+        "type": "GIT",
+        "added": 1795864852.0,
+        "source": "https://github.com/rahulhingve/oneplus8t-dualband-hotspot-wifi"
+      },
+      "versions": [
+        {
+          "version": "v1.3",
+          "versionCode": 130,
+          "zipUrl": "https://github.com/rahulhingve/oneplus8t-dualband-hotspot-wifi/releases/download/v1.3/ksu_lunaris_dualband_hotspot.zip",
+          "timestamp": 1795864852.0,
+          "size": 9223
+        }
+      ]
+    },
+    {
       "id": "oneplus_global_wifi_beast",
       "name": "OnePlus Universal Wi-Fi Beast",
       "version": "v2.6.1",
@@ -17348,30 +17534,30 @@
       ]
     },
     {
-      "id": "opcamera_derp17_allinone",
+      "id": "opcamera_8t_9r",
       "name": "OPCamera for OnePlus 8T / 9R",
       "author": "OnePlus / DerpFest contributors / juliazero",
-      "version": "1.0.2",
-      "versionCode": 112,
+      "version": "1.0.3",
+      "versionCode": 113,
       "track": {
-        "type": "UNKNOWN",
-        "added": 1795747698.0,
-        "source": "https://github.com/zelect0r/zamr/releases/tag/opcamera-v1.0.2"
+        "type": "GIT",
+        "added": 1795862447.0,
+        "source": "https://github.com/juliazero/OPCamera-source"
       },
       "versions": [
         {
-          "versionCode": 112,
-          "version": "1.0.2",
-          "timestamp": 1795797448.0,
-          "zipUrl": "https://github.com/zelect0r/zamr/releases/download/opcamera-v1.0.2/OPCamera-v1.0.2-8T-9R.zip",
-          "size": 208004723,
-          "changelog": "https://zelect0r.github.io/zamr/modules/opcamera_derp17_allinone/v1.0.2_112.md"
+          "versionCode": 113,
+          "version": "1.0.3",
+          "timestamp": 1795861981.0,
+          "zipUrl": "https://github.com/juliazero/OPCamera-source/releases/download/v1.0.3/OPCamera-v1.0.3-8T-9R.zip",
+          "size": 207793420,
+          "changelog": "https://github.com/juliazero/OPCamera-source/releases/download/v1.0.3/CHANGELOG.md"
         }
       ],
       "verified": false,
-      "description": "OxygenOS Camera 5.9.84 for Android 17 (kebab, lemonades). Magisk / KernelSU / APatch. 48MP, DSP, Portrait, PDC and Night Vision Buffer Fixes",
-      "homepage": "https://github.com/zelect0r/zamr/releases/tag/opcamera-v1.0.2",
-      "support": "https://github.com/zelect0r/zamr/issues",
+      "description": "OxygenOS Camera 5.9.84 for Android 17 on OnePlus 8T / 9R. Magisk / KernelSU / APatch.",
+      "homepage": "https://github.com/juliazero/OPCamera-source",
+      "support": "https://github.com/juliazero/OPCamera-source/issues",
       "license": "Proprietary",
       "categories": [
         "APatch",
@@ -17385,7 +17571,7 @@
         "magisk.permission.SEPOLICY"
       ],
       "maxApi": 37,
-      "size": 208004723
+      "size": 207793420
     },
     {
       "id": "open_fonts",
@@ -17516,6 +17702,44 @@
           "size": 13233963
         }
       ]
+    },
+    {
+      "id": "ospl-fix",
+      "name": "OSPL-Fix",
+      "author": "zelect0r",
+      "version": "1.0",
+      "versionCode": 100,
+      "track": {
+        "type": "GIT",
+        "added": 1795867679.0,
+        "source": "https://github.com/zelect0r/ospl-fix"
+      },
+      "versions": [
+        {
+          "versionCode": 100,
+          "version": "1.0",
+          "timestamp": 1795867669.0,
+          "zipUrl": "https://github.com/zelect0r/ospl-fix/releases/download/v1.0/ospl-fix-v1.0.zip",
+          "size": 7792,
+          "changelog": ""
+        }
+      ],
+      "verified": false,
+      "description": "Resets the system SPL to the real ROM SPL at boot so the built-in OTA updater no longer treats spoofed dates as a downgrade.",
+      "homepage": "https://github.com/zelect0r/ospl-fix",
+      "license": "GPL-3.0",
+      "categories": [
+        "Utility",
+        "WebUI"
+      ],
+      "permissions": [
+        "magisk.permission.SERVICE",
+        "magisk.permission.RESETPROP",
+        "magisk.permission.ACTION",
+        "kernelsu.permission.WEBUI"
+      ],
+      "maxApi": 36,
+      "size": 7792
     },
     {
       "id": "font_collection_oswald",
@@ -18544,7 +18768,7 @@
         "mmrl.permission.DEXS"
       ],
       "size": 347894,
-      "stars": 4729
+      "stars": 4732
     },
     {
       "id": "playintegrityfork",
@@ -20837,7 +21061,7 @@
         "magisk.permission.ZYGISK"
       ],
       "size": 4979675,
-      "stars": 25687
+      "stars": 25701
     },
     {
       "id": "font_collection_sharetech",
@@ -21093,14 +21317,22 @@
       "id": "sidewire",
       "name": "sidewire",
       "author": "mzggr0914",
-      "version": "1.1.0",
-      "versionCode": 36,
+      "version": "1.2.0",
+      "versionCode": 37,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1792763658.0,
         "source": "https://github.com/mzggr0914/sidewire"
       },
       "versions": [
+        {
+          "versionCode": 37,
+          "version": "1.2.0",
+          "timestamp": 1795881176.0,
+          "zipUrl": "https://github.com/mzggr0914/sidewire/releases/download/v1.2.0/SideWire-KernelSU-v1.2.0-arm64.zip",
+          "size": 1212305,
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/sidewire/changelogs/1.2.0.md"
+        },
         {
           "versionCode": 36,
           "version": "1.1.0",
@@ -21132,14 +21364,6 @@
           "zipUrl": "https://github.com/mzggr0914/sidewire/releases/download/v1.0.6/SideWire-KernelSU-v1.0.6-arm64.zip",
           "size": 1244900,
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/sidewire/changelogs/1.0.6.md"
-        },
-        {
-          "versionCode": 32,
-          "version": "1.0.5",
-          "timestamp": 1792838326.0,
-          "zipUrl": "https://github.com/mzggr0914/sidewire/releases/download/v1.0.5/SideWire-KernelSU-v1.0.5-arm64.zip",
-          "size": 1244915,
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/sidewire/changelogs/1.0.5.md"
         }
       ],
       "verified": false,
@@ -21151,7 +21375,7 @@
         "tools"
       ],
       "permissions": [],
-      "size": 1178399,
+      "size": 1212305,
       "stars": 48
     },
     {
@@ -22064,6 +22288,31 @@
       "stars": 84
     },
     {
+      "id": "yg_storage_isolation",
+      "name": "Storage Isolation Rebuild",
+      "version": "0.8.10",
+      "versionCode": 18,
+      "author": "Storage Isolation Rebuild",
+      "description": "Storage isolation for Magisk 31+ or KernelSU with NyaZygisk v2.5 (364)+; configure applications in the manager",
+      "homepage": "https://github.com/wannenqingnian/storage-isolation",
+      "size": 2107615,
+      "verified": false,
+      "track": {
+        "type": "GIT",
+        "added": 1795884732.0,
+        "source": "https://github.com/wannenqingnian/storage-isolation"
+      },
+      "versions": [
+        {
+          "version": "0.8.10",
+          "versionCode": 18,
+          "zipUrl": "https://github.com/wannenqingnian/storage-isolation/releases/download/v1.2.8/yg-storage-isolation-0.8.10.zip",
+          "timestamp": 1795884732.0,
+          "size": 2107615
+        }
+      ]
+    },
+    {
       "id": "strongbox_oplimit_unlock",
       "name": "StrongBox Op-Limit Unlocker",
       "version": "v1.0",
@@ -22116,25 +22365,25 @@
     {
       "id": "sub-store-runsv",
       "name": "Sub-Store (runsv)",
-      "version": "2.44.31-r3.79b7dcb46dc3",
-      "versionCode": 217926533,
+      "version": "2.44.33-r3.a8ac620d49a1",
+      "versionCode": 218095267,
       "author": "sorubedo(github)",
       "description": "Sub-Store frontend and backend in merged mode, with Android Node.js LTS. Requires runsvdir-magisk. No http-meta.",
       "homepage": "https://github.com/sorubedo/sub-store-magisk-runsv",
-      "size": 38048683,
+      "size": 38050433,
       "verified": false,
       "track": {
         "type": "GIT",
-        "added": 1795763356.0,
+        "added": 1795932085.0,
         "source": "https://github.com/sorubedo/sub-store-magisk-runsv"
       },
       "versions": [
         {
-          "version": "2.44.31-r3.79b7dcb46dc3",
-          "versionCode": 217926533,
-          "zipUrl": "https://github.com/sorubedo/sub-store-magisk-runsv/releases/download/v2.44.31-r3.79b7dcb46dc3/sub-store-runsv-2.44.31-r3.79b7dcb46dc3-arm64-v8a.zip",
-          "timestamp": 1795763356.0,
-          "size": 38048683
+          "version": "2.44.33-r3.a8ac620d49a1",
+          "versionCode": 218095267,
+          "zipUrl": "https://github.com/sorubedo/sub-store-magisk-runsv/releases/download/v2.44.33-r3.a8ac620d49a1/sub-store-runsv-2.44.33-r3.a8ac620d49a1-arm64-v8a.zip",
+          "timestamp": 1795932085.0,
+          "size": 38050433
         }
       ]
     },
@@ -22368,7 +22617,7 @@
       ],
       "permissions": [],
       "size": 30505,
-      "stars": 8
+      "stars": 9
     },
     {
       "id": "susfs_lkm_x64",
@@ -22531,7 +22780,7 @@
       ],
       "permissions": [],
       "size": 155681,
-      "stars": 37
+      "stars": 39
     },
     {
       "id": "Swap-Disabler",
@@ -25064,7 +25313,7 @@
       ],
       "permissions": [],
       "size": 4060477,
-      "stars": 19
+      "stars": 20
     },
     {
       "id": "Vazirmatn-Regular",
@@ -25192,7 +25441,7 @@
         "kernelsu.permission.WEBUI"
       ],
       "size": 2693146,
-      "stars": 26
+      "stars": 27
     },
     {
       "id": "vdgoogle",
@@ -25311,7 +25560,7 @@
         "mmrl.permission.WEBUI_CONFIG"
       ],
       "size": 4026709,
-      "stars": 25
+      "stars": 26
     },
     {
       "id": "vector",
@@ -25367,7 +25616,7 @@
         {
           "versionCode": 3080,
           "version": "v2.2",
-          "timestamp": 1795795357.0,
+          "timestamp": 1795907868.0,
           "zipUrl": "https://github.com/JingMatrix/Vector/releases/download/v2.2/Vector-v2.2-3080-Release.zip",
           "size": 9316843,
           "changelog": "https://raw.githubusercontent.com/JingMatrix/Vector/master/zygisk/changelog.md"
@@ -25952,7 +26201,7 @@
         "development"
       ],
       "permissions": [],
-      "stars": 899
+      "stars": 905
     },
     {
       "id": "webview_optimizer",
@@ -25982,25 +26231,25 @@
     {
       "id": "wg-shield",
       "name": "WG Shield Arm64",
-      "version": "2.9.4",
-      "versionCode": 19,
+      "version": "2.10",
+      "versionCode": 20,
       "author": "Tears Burn",
       "description": "Always-on kernel WireGuard / AmneziaWG tunnel without an app, with kill switch. Status: Init",
       "homepage": "https://github.com/nikakvo/wg-shield-arm64",
-      "size": 570843,
+      "size": 578073,
       "verified": false,
       "track": {
         "type": "GIT",
-        "added": 1795331405.0,
+        "added": 1795937531.0,
         "source": "https://github.com/nikakvo/wg-shield-arm64"
       },
       "versions": [
         {
-          "version": "2.9.4",
-          "versionCode": 19,
-          "zipUrl": "https://github.com/nikakvo/wg-shield-arm64/releases/download/v2.9.4/wg-shield-arm64-v2.9.4.zip",
-          "timestamp": 1795331405.0,
-          "size": 570843
+          "version": "2.10",
+          "versionCode": 20,
+          "zipUrl": "https://github.com/nikakvo/wg-shield-arm64/releases/download/v2.10/wg-shield-arm64-v2.10.zip",
+          "timestamp": 1795937531.0,
+          "size": 578073
         }
       ]
     },
@@ -26299,7 +26548,7 @@
         "security"
       ],
       "permissions": [],
-      "stars": 181
+      "stars": 183
     },
     {
       "id": "powershell",
@@ -27018,7 +27267,7 @@
         {
           "versionCode": 166,
           "version": "v21.30.216 (patches 2.4.0.mpp)",
-          "timestamp": 1795795357.0,
+          "timestamp": 1795907868.0,
           "zipUrl": "https://github.com/NoName-exe/revanced-extended/releases/download/166/youtube-morphe-module-v21.30.216-all.zip",
           "size": 239839812,
           "changelog": "https://raw.githubusercontent.com/NoName-exe/revanced-extended/update/build.md"
@@ -27093,7 +27342,7 @@
         {
           "versionCode": 166,
           "version": "v9.30.53 (patches 2.4.0.mpp)",
-          "timestamp": 1795795357.0,
+          "timestamp": 1795907868.0,
           "zipUrl": "https://github.com/NoName-exe/revanced-extended/releases/download/166/youtube-music-morphe-module-v9.30.53-arm64-v8a.zip",
           "size": 71441955,
           "changelog": "https://raw.githubusercontent.com/NoName-exe/revanced-extended/update/build.md"
@@ -27109,14 +27358,22 @@
       "id": "yukizygisk",
       "name": "YukiZygisk",
       "author": "Rouyashiki Developers",
-      "version": "v0.5.0-10163",
-      "versionCode": 10163,
+      "version": "v0.5.0-10165",
+      "versionCode": 10165,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1794095268.0,
+        "added": 1794105735.0,
         "source": "https://github.com/Rouyashiki/YukiZygisk"
       },
       "versions": [
+        {
+          "versionCode": 10165,
+          "version": "v0.5.0-10165",
+          "timestamp": 1795878030.0,
+          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-46157205923/YukiZygisk-v0.5.0-10165-all-kmi-arm64-v8a.zip",
+          "size": 3687074,
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/yukizygisk/changelogs/v0.5.0-10165.md"
+        },
         {
           "versionCode": 10163,
           "version": "v0.5.0-10163",
@@ -27148,14 +27405,6 @@
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-45154188178/YukiZygisk-v0.5.0-10158-all-kmi-arm64-v8a.zip",
           "size": 3576001,
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/yukizygisk/changelogs/v0.5.0-10158.md"
-        },
-        {
-          "versionCode": 10151,
-          "version": "v0.4.0-10151",
-          "timestamp": 1794742610.0,
-          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-43709444414/YukiZygisk-v0.4.0-10151-all-kmi-arm64-v8a.zip",
-          "size": 3416152,
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/yukizygisk/changelogs/v0.4.0-10151.md"
         }
       ],
       "verified": false,
@@ -27169,8 +27418,8 @@
         "system"
       ],
       "permissions": [],
-      "size": 3597856,
-      "stars": 162
+      "size": 3687074,
+      "stars": 165
     },
     {
       "id": "yumi",
@@ -27220,7 +27469,7 @@
         {
           "versionCode": 310,
           "version": "3.1.0",
-          "timestamp": 1795795357.0,
+          "timestamp": 1795907868.0,
           "zipUrl": "https://github.com/Yurii0307/yurikey/releases/download/v3.1.0/Yurikey-v3.1.0.signed.zip",
           "changelog": "https://raw.githubusercontent.com/Yurii0307/yurikey/main/changelog.md"
         }
@@ -27418,25 +27667,25 @@
     {
       "id": "zygisknextsu",
       "name": "ZNNext",
-      "version": "v2.22.0.1 (458-952f9de-release)",
-      "versionCode": 458,
+      "version": "v2.22.2.2 (500-68d8953-release)",
+      "versionCode": 500,
       "author": "VeryBaaad",
       "description": "Standalone Zygisk Next module loader.",
       "homepage": "https://github.com/verybaaad/znnext",
-      "size": 6336729,
+      "size": 6564555,
       "verified": false,
       "track": {
         "type": "GIT",
-        "added": 1795790155.0,
+        "added": 1795872592.0,
         "source": "https://github.com/verybaaad/znnext"
       },
       "versions": [
         {
-          "version": "v2.22.0.1 (458-952f9de-release)",
-          "versionCode": 458,
-          "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.22.0.1/ZNNext-v2.22.0.1-458-952f9de-release.zip",
-          "timestamp": 1795790155.0,
-          "size": 6336729
+          "version": "v2.22.2.2 (500-68d8953-release)",
+          "versionCode": 500,
+          "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.22.2.2/ZNNext-v2.22.2.2-500-68d8953-release.zip",
+          "timestamp": 1795872592.0,
+          "size": 6564555
         }
       ]
     },
@@ -27853,7 +28102,7 @@
       ],
       "permissions": [],
       "size": 1608246,
-      "stars": 25
+      "stars": 26
     },
     {
       "id": "zygisk_sui",
@@ -28313,7 +28562,7 @@
         "kernelsu.permission.WEBUI"
       ],
       "size": 5810459,
-      "stars": 11193
+      "stars": 11206
     },
     {
       "id": "zygiskfrida",
@@ -28587,7 +28836,7 @@
       ],
       "permissions": [],
       "size": 4686532,
-      "stars": 79
+      "stars": 81
     },
     {
       "id": "MemoryOpt",
@@ -28918,6 +29167,43 @@
       ]
     },
     {
+      "id": "A-STEPS",
+      "name": "拟步[HyperOS]",
+      "author": "xiaoji0308",
+      "version": "1128",
+      "versionCode": 20261128,
+      "track": {
+        "type": "ONLINE_JSON",
+        "added": 1794280035.0,
+        "source": "https://github.com/xiaoji0308/Steps"
+      },
+      "versions": [
+        {
+          "versionCode": 20261128,
+          "version": "1128",
+          "timestamp": 1795852540.0,
+          "zipUrl": "https://github.com/xiaoji0308/Steps/releases/download/1128/26.1128.zip",
+          "size": 131682,
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/A-STEPS/changelogs/1128.md"
+        },
+        {
+          "versionCode": 20261110,
+          "version": "1110",
+          "timestamp": 1794280035.0,
+          "zipUrl": "https://github.com/xiaoji0308/Steps/releases/download/1110/26.1110.zip",
+          "size": 61224,
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/A-STEPS/changelogs/1110.md"
+        }
+      ],
+      "verified": false,
+      "description": "拟步 · 智能步数与步数管理",
+      "support": "https://github.com/xiaoji0308/Steps",
+      "readme": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/A-STEPS/README.md",
+      "permissions": [],
+      "size": 131682,
+      "stars": 19
+    },
+    {
       "id": "hoshitele",
       "name": "星屑☆テレパス",
       "version": "AGH v1.0.0-b.1 + SmartDNS 48.4",
@@ -29021,14 +29307,22 @@
       "id": "mirage_forge",
       "name": "蜃楼工坊 · MirageForge",
       "author": "jjh138792",
-      "version": "1.2.2",
-      "versionCode": 1220,
+      "version": "1.3.0",
+      "versionCode": 1300,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794460579.0,
         "source": "https://github.com/jjh138792/MirageForge"
       },
       "versions": [
+        {
+          "versionCode": 1300,
+          "version": "1.3.0",
+          "timestamp": 1795840350.0,
+          "zipUrl": "https://github.com/jjh138792/MirageForge/releases/download/1.3.0/MirageForge-Zygisk-1.3.0.zip",
+          "size": 2748799,
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/mirage_forge/changelogs/1.3.0.md"
+        },
         {
           "versionCode": 1220,
           "version": "1.2.2",
@@ -29067,7 +29361,7 @@
         "zygisk"
       ],
       "permissions": [],
-      "size": 2428904,
+      "size": 2748799,
       "stars": 11
     },
     {
@@ -29112,7 +29406,7 @@
       ],
       "permissions": [],
       "size": 5622549,
-      "stars": 74
+      "stars": 76
     },
     {
       "id": "Lowlife",

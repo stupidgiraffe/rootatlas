@@ -416,6 +416,10 @@
       "kind": "catalog",
       "url": "https://github.com/draumaz/dozedisabler"
     },
+    "noadbroot": {
+      "kind": "catalog",
+      "url": "https://github.com/kaixenberg/noadbroot"
+    },
     "sshserverpwd": {
       "kind": "catalog",
       "url": "https://github.com/ayoubvvch/sshserver-magisk"
@@ -544,6 +548,10 @@
       "kind": "catalog",
       "url": "https://github.com/jun430/g750-boost"
     },
+    "a57_safe_highend": {
+      "kind": "catalog",
+      "url": "https://github.com/poliipietro-cmd/galaxy-a57-highend-animations"
+    },
     "galaxy-multiuser": {
       "kind": "catalog",
       "url": "https://github.com/elvex10/galaxy-multiuser"
@@ -559,6 +567,10 @@
     "force_120hz_x1s": {
       "kind": "catalog",
       "url": "https://github.com/cameleonnbss/galaxyhz"
+    },
+    "gallery_srgb_fix": {
+      "kind": "catalog",
+      "url": "https://github.com/lan13443/google-photo-on-xringo1"
     },
     "gs_guard": {
       "kind": "catalog",
@@ -752,6 +764,10 @@
       "kind": "catalog",
       "url": "https://github.com/NativeStar/KernelSUGrantToast"
     },
+    "ksu-ssh": {
+      "kind": "catalog",
+      "url": "https://github.com/chisewaguri/ksu-ssh"
+    },
     "KernelSU-Tuner": {
       "kind": "catalog",
       "url": "https://github.com/ylh440104/kernelsu-tuner"
@@ -819,6 +835,10 @@
     "lune_bridge": {
       "kind": "mmrl",
       "url": "https://gr.dergoogler.com/gmr/"
+    },
+    "zygisk_fart15_mumu": {
+      "kind": "catalog",
+      "url": "https://github.com/inverx/lysis"
     },
     "Lynx": {
       "kind": "catalog",
@@ -952,6 +972,10 @@
       "kind": "catalog",
       "url": "https://github.com/llp2333/netproxy-xtls-kernelsu"
     },
+    "nidhi_wlblock": {
+      "kind": "catalog",
+      "url": "https://github.com/kaixenberg/nidhiwakelockblocker"
+    },
     "NLSound": {
       "kind": "catalog",
       "url": "https://github.com/Briclyaz/NLSound_module_QCom"
@@ -1027,6 +1051,10 @@
     "oneplus-8series-9r-camera-unlocker": {
       "kind": "catalog",
       "url": "https://github.com/Magisk-Modules-Alt-Repo/oneplus-8series-9r-camera-unlocker"
+    },
+    "lunaris_dualband_hotspot": {
+      "kind": "catalog",
+      "url": "https://github.com/rahulhingve/oneplus8t-dualband-hotspot-wifi"
     },
     "oneplus_global_wifi_beast": {
       "kind": "catalog",
@@ -1315,6 +1343,10 @@
     "stevenblock": {
       "kind": "catalog",
       "url": "https://github.com/mikropsoft/StevenBlock"
+    },
+    "yg_storage_isolation": {
+      "kind": "catalog",
+      "url": "https://github.com/wannenqingnian/storage-isolation"
     },
     "strongbox_oplimit_unlock": {
       "kind": "catalog",
@@ -3368,7 +3400,11 @@
       "kind": "mmrl",
       "url": "https://zelect0r.github.io/zamr/"
     },
-    "opcamera_derp17_allinone": {
+    "opcamera_8t_9r": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "ospl-fix": {
       "kind": "mmrl",
       "url": "https://zelect0r.github.io/zamr/"
     },
@@ -3875,7 +3911,8 @@
     "alwaysstrong-inject": 1,
     "alwaysstrong-nopif": 1,
     "ashlooper": 1,
-    "opcamera_derp17_allinone": 1
+    "opcamera_8t_9r": 1,
+    "ospl-fix": 1
   },
   "ksu_origins": {
     "https://github.com/rrr333nnn333/brene": "catalog",
@@ -3975,6 +4012,7 @@
     "https://github.com/mgksu/dockerd": "catalog",
     "https://github.com/xpasha/dozeaodwallpaper": "catalog",
     "https://github.com/draumaz/dozedisabler": "catalog",
+    "https://github.com/kaixenberg/noadbroot": "catalog",
     "https://github.com/ayoubvvch/sshserver-magisk": "catalog",
     "https://github.com/2ertwo6/dropbear-ssh-android-module": "catalog",
     "https://github.com/ahmed-alnassif/dsp-audiofix": "catalog",
@@ -4004,10 +4042,12 @@
     "https://github.com/vip-svip/sy": "catalog",
     "https://github.com/mango0oo/g-news-control": "catalog",
     "https://github.com/jun430/g750-boost": "catalog",
+    "https://github.com/poliipietro-cmd/galaxy-a57-highend-animations": "catalog",
     "https://github.com/elvex10/galaxy-multiuser": "catalog",
     "https://github.com/fawpie/galaxy-tab-s9-fe-plus-gsi-autobrightness": "catalog",
     "https://github.com/bluescorpiovr/galaxyxr-modules": "catalog",
     "https://github.com/cameleonnbss/galaxyhz": "catalog",
+    "https://github.com/lan13443/google-photo-on-xringo1": "catalog",
     "https://github.com/youtiaoll1745055735-afk/gameshield": "catalog",
     "https://github.com/denniswung/gamepaddex": "catalog",
     "https://github.com/arimacose/keep_default_assistant_as_gemini": "catalog",
@@ -4054,6 +4094,7 @@
     "https://github.com/jeoor/kayro-secureguard-lite": "catalog",
     "https://github.com/raajk20pro/kernelenhancer": "catalog",
     "https://github.com/nativestar/kernelsugranttoast": "catalog",
+    "https://github.com/chisewaguri/ksu-ssh": "catalog",
     "https://github.com/ylh440104/kernelsu-tuner": "catalog",
     "https://github.com/barsikus007/ksu-webui-module-template": "catalog",
     "https://github.com/tbc0309/kpa-modules": "catalog",
@@ -4069,6 +4110,7 @@
     "https://github.com/scozzadroid-cpu/lockjaw-magisk-ksu": "catalog",
     "https://github.com/hxreborn/log-catcher": "catalog",
     "https://github.com/uraniam9/lune-bridge": "catalog",
+    "https://github.com/inverx/lysis": "catalog",
     "https://github.com/zy0x/lynx": "catalog",
     "https://github.com/kernelsu-modules-repo/meta-mm": "catalog",
     "https://github.com/programminghoch10/magicalprotection": "catalog",
@@ -4098,6 +4140,7 @@
     "https://github.com/magisk-modules-alt-repo/hidenavbar": "catalog",
     "https://github.com/rem01gaming/net-switch": "catalog",
     "https://github.com/fanju6/netproxy-magisk": "catalog",
+    "https://github.com/kaixenberg/nidhiwakelockblocker": "catalog",
     "https://github.com/briclyaz/nlsound_module_qcom": "catalog",
     "https://github.com/chandr1000/nm-compat-scanner": "catalog",
     "https://github.com/ymuuuu/noemulator": "catalog",
@@ -4113,6 +4156,7 @@
     "https://github.com/suspectworkers/omk-pif-suite": "catalog",
     "https://github.com/christuo-dev/oneplus15-beidou-gnss-guard": "catalog",
     "https://github.com/magisk-modules-alt-repo/oneplus-8series-9r-camera-unlocker": "catalog",
+    "https://github.com/rahulhingve/oneplus8t-dualband-hotspot-wifi": "catalog",
     "https://github.com/aloozchips/oneuiemojipack": "catalog",
     "https://github.com/kernelsu-modules-repo/meta-overlayfs": "catalog",
     "https://github.com/epicmann24/oosgms-optimiser": "catalog",
@@ -4181,6 +4225,7 @@
     "https://github.com/nadelacruz-00/status-bar-guard": "catalog",
     "https://github.com/kanaodnd/stellar-tweaks": "catalog",
     "https://github.com/mikropsoft/stevenblock": "catalog",
+    "https://github.com/wannenqingnian/storage-isolation": "catalog",
     "https://github.com/jas0n1ee0315/strongbox-oplimit-unlocker": "catalog",
     "https://github.com/ymuuuu/susfs4ksu-lkm-x64": "catalog",
     "https://github.com/sidex15/susfs4ksu-module": "catalog",
@@ -4244,8 +4289,6 @@
     "https://github.com/sevcator/zapret-magisk": "catalog",
     "https://github.com/sevcator/zapret-pocket": "catalog",
     "https://github.com/soufied/zapret-ksu": "catalog",
-    "https://github.com/verybaaad/znnext": "catalog",
-    "https://github.com/verybaaad/zygisknextnext": "catalog",
     "https://github.com/kahramanedit/redmagic-11-pro-zram-16gb-ramslider": "catalog",
     "https://github.com/2108282/zram-lz4kds-sddc-houji-6.1": "catalog",
     "https://github.com/furlc/zram-module": "catalog",

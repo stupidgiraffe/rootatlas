@@ -3,19 +3,19 @@
   "source": "https://github.com/krishna3163/best-root-apps-for-android",
   "upstream_website": "https://krishna3163.github.io/best-root-apps-for-android/",
   "summary": {
-    "total_entries": 2086,
-    "readme_entries": 2041,
+    "total_entries": 2104,
+    "readme_entries": 2059,
     "morphe_entries": 45,
     "tracker_extras": 0,
-    "unique_github_repositories": 1976,
+    "unique_github_repositories": 1994,
     "by_kind": {
       "android_app": 36,
-      "android_tool": 740,
+      "android_tool": 745,
       "lsposed": 194,
-      "lsposed_or_zygisk": 342,
+      "lsposed_or_zygisk": 347,
       "patched_apk": 45,
-      "root_module_candidate": 512,
-      "shizuku": 217
+      "root_module_candidate": 516,
+      "shizuku": 221
     },
     "by_provider": {
       "adguard.com": 1,
@@ -23,7 +23,7 @@
       "blokada.org": 1,
       "codeberg.org": 3,
       "gitea.angry.im": 1,
-      "github.com": 2023,
+      "github.com": 2041,
       "gitlab.com": 6,
       "joycondroid.gitbook.io": 1,
       "lsposed.zip": 1,
@@ -37,14 +37,14 @@
       "revanced.app": 1,
       "xdaforums.com": 2
     },
-    "repository_candidates": 1976,
-    "checked_repositories": 1976,
+    "repository_candidates": 1994,
+    "checked_repositories": 1994,
     "pending_repositories": 0,
-    "valid_module_repositories": 439,
-    "mmrl_modules": 896,
-    "kernelsu_next_modules": 401,
-    "catalog_mmrl_modules": 423,
-    "catalog_kernelsu_next_modules": 384,
+    "valid_module_repositories": 447,
+    "mmrl_modules": 905,
+    "kernelsu_next_modules": 407,
+    "catalog_mmrl_modules": 431,
+    "catalog_kernelsu_next_modules": 390,
     "federated_mmrl_sources": 51,
     "federated_ksu_sources": 2
   },
@@ -27885,6 +27885,348 @@
       "repository": "hongphong5115/zygote-heap-scrub"
     },
     {
+      "id": "590a5a7e38e2d72925",
+      "name": "Android-Hotspot-Launcher",
+      "url": "https://github.com/pulipulichen/android-hotspot-launcher",
+      "description": "A lightweight Android app that automatically enables Wi-Fi hotspot on launch, supports manual control and customizable auto-off timers, and integrates with Shizuku for rootless hotspot management.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/pulipulichen/android-hotspot-launcher"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "pulipulichen/android-hotspot-launcher"
+    },
+    {
+      "id": "c9afff56493690b0ae",
+      "name": "BiliAdSkip",
+      "url": "https://github.com/alei2020/biliadskip",
+      "description": "B站跳广告奖励 — LSPosed 模块，跳过 B站 开屏广告，激励广告点开即退也能拿奖励",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/alei2020/biliadskip"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "alei2020/biliadskip"
+    },
+    {
+      "id": "bcf7a7c90451ce0475",
+      "name": "Galaxy-A57-HighEnd-Animations",
+      "url": "https://github.com/poliipietro-cmd/galaxy-a57-highend-animations",
+      "description": "Systemless Magisk/KernelSU/APatch module to enable Galaxy S-series High-End animations on Samsung Galaxy A57 5G (One UI 9 / Android 17).",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/poliipietro-cmd/galaxy-a57-highend-animations"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "poliipietro-cmd/galaxy-a57-highend-animations"
+    },
+    {
+      "id": "012b45119f63ecd181",
+      "name": "HFW",
+      "url": "https://github.com/everyoneexe/hfw",
+      "description": "LSPosed/Vector module to rename apps, change icons, and hide apps and notifications per profile",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/everyoneexe/hfw"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "everyoneexe/hfw"
+    },
+    {
+      "id": "4ebd1825d89c590339",
+      "name": "Lysis",
+      "url": "https://github.com/inverx/lysis",
+      "description": "Dual-ABI (x86_64/x86) Zygisk DEX/ELF analysis module for Android 15 (MuMuPlayer), with zero-Dobby stealth_got, Houdini ARM64 support, and a standalone WebUI host. \\| 面向 Android 15 (MuMuPlayer) 的双架构 Zygisk DEX/ELF 分析模块，零 Dobby 纯 stealth_got，支持 Houdini ARM64 与独立 WebUI 宿主。",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/inverx/lysis"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "inverx/lysis"
+    },
+    {
+      "id": "043d85438fc6be3f04",
+      "name": "milossavicgit.github.io",
+      "url": "https://github.com/milossavicgit/milossavicgit.github.io",
+      "description": "Site root for my GitHub Pages apps. Holds the Android app ownership file for Pomalo.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/milossavicgit/milossavicgit.github.io"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "milossavicgit/milossavicgit.github.io"
+    },
+    {
+      "id": "804d9731b8128e6701",
+      "name": "MrCuisineVibeConnect",
+      "url": "https://github.com/wuki60/mrcuisinevibeconnect",
+      "description": "Toque: a modern replacement interface for the Lidl Monsieur Cuisine Connect (SKMC 1200, SKMC 1100) and Smart (SKMS 1200, in test), with the official recipes, community recipes from toqueapp.org, your Mealie recipes, guided cooking, a companion app, Home Assistant support and an AI-agent-friendly install guide for Windows, macOS and Linux.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/wuki60/mrcuisinevibeconnect"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "wuki60/mrcuisinevibeconnect"
+    },
+    {
+      "id": "92b81840a55ddff5cb",
+      "name": "NidhiWakelockBlocker",
+      "url": "https://github.com/kaixenberg/nidhiwakelockblocker",
+      "description": "KernelSU module: block wakeup sources by name through NidhiKernel's Boeffla wakelock blocker",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/kaixenberg/nidhiwakelockblocker"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "kaixenberg/nidhiwakelockblocker"
+    },
+    {
+      "id": "52d016c740658e3804",
+      "name": "NoAdbRoot",
+      "url": "https://github.com/kaixenberg/noadbroot",
+      "description": "KernelSU module: drop the shell->su SELinux transition to clear the 'shell -> su' dirty-sepolicy detection",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/kaixenberg/noadbroot"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "kaixenberg/noadbroot"
+    },
+    {
+      "id": "7171aaa33125dfce8d",
+      "name": "oneos-guest-modules",
+      "url": "https://github.com/theboringhumane/oneos-guest-modules",
+      "description": "KernelSU-style modules for OneOS guest systems on Samsung: Android Auto as a system app, and Bluetooth A2DP through the vendor module",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/theboringhumane/oneos-guest-modules"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "theboringhumane/oneos-guest-modules"
+    },
+    {
+      "id": "0266c96f7b4b0a4c3c",
+      "name": "oneplus8t-dualband-hotspot-wifi",
+      "url": "https://github.com/rahulhingve/oneplus8t-dualband-hotspot-wifi",
+      "description": "KernelSU / Magisk module + RRO source enabling 2.4 GHz + 5 GHz concurrent Dual-Band Bridged Hotspot (ap_br_wlan2) on OnePlus 8T (kebab) Lunaris AOSP Android 16",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/rahulhingve/oneplus8t-dualband-hotspot-wifi"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "rahulhingve/oneplus8t-dualband-hotspot-wifi"
+    },
+    {
+      "id": "e79561d345b0ed8fc2",
+      "name": "PhigrosOffline",
+      "url": "https://github.com/jimmyxiao2026/phigrosoffline",
+      "description": "完全离线的 Phigros 存档分析安卓 App：本地读取 B30 / X30 / 越30 / 所有成绩，需 Shizuku 或 Root，不联网。",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/jimmyxiao2026/phigrosoffline"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "jimmyxiao2026/phigrosoffline"
+    },
+    {
+      "id": "24384220f85a922f43",
+      "name": "RecentsMeter",
+      "url": "https://github.com/kaixenberg/recentsmeter",
+      "description": "LSPosed module (libxposed API 102): live RAM, ZRAM and CPU usage in Pixel Launcher Recents",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/kaixenberg/recentsmeter"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "kaixenberg/recentsmeter"
+    },
+    {
+      "id": "412261502ed803c082",
+      "name": "SeparateAppSound",
+      "url": "https://github.com/ziadzero0/separateappsound",
+      "description": "Separate selected app audio to Bluetooth, AUX, or USB on Android 12+ via Root or Shizuku",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ziadzero0/separateappsound"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "ziadzero0/separateappsound"
+    },
+    {
+      "id": "2e8157089fd3c3d1df",
+      "name": "storage-isolation",
+      "url": "https://github.com/wannenqingnian/storage-isolation",
+      "description": "Independent open-source reimplementation of Android Storage Isolation (Kotlin/Compose manager + C++17 root daemon + Zygisk API 5 module)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/wannenqingnian/storage-isolation"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "wannenqingnian/storage-isolation"
+    },
+    {
+      "id": "57fbba7ac65dbace96",
+      "name": "trames-android",
+      "url": "https://github.com/project-trames/trames-android",
+      "description": "Trames on Android: a non-root app with shared Trames Runtime and a JIT execution roadmap.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/project-trames/trames-android"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "project-trames/trames-android"
+    },
+    {
+      "id": "b1329d791b4dcf5394",
+      "name": "WifiConnect",
+      "url": "https://github.com/dimlos-jp/wificonnect",
+      "description": "Android app that connects to a saved Wi-Fi network via Shizuku without a password, triggered by broadcast Intents (MacroDroid / Tasker).",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/dimlos-jp/wificonnect"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "dimlos-jp/wificonnect"
+    },
+    {
+      "id": "5b23f7eed3f7b20f56",
+      "name": "ZapretByeDPI",
+      "url": "https://github.com/boltorev/zapretbyedpi",
+      "description": "Android-клиент для обхода DPI на базе ByeDPI + hev-socks5-tunnel. Без root: одна кнопка, автоматический подбор стратегий, per-host правила YouTube/Discord/X, Per-App VPN и отдельный Telegram MTProto→WS прокси. MIT.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/boltorev/zapretbyedpi"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "boltorev/zapretbyedpi"
+    },
+    {
       "id": "cc52f8fa35dcda6edd",
       "name": "⭐ KernelSU",
       "url": "https://github.com/tiann/KernelSU",
@@ -41014,5 +41356,5 @@
       "build_type": "release"
     }
   ],
-  "updated": 1795857801
+  "updated": 1795944197
 }
