@@ -408,6 +408,10 @@
       "kind": "catalog",
       "url": "https://github.com/mgksu/dockerd"
     },
+    "doppid": {
+      "kind": "catalog",
+      "url": "https://github.com/andrielc/doppid"
+    },
     "doze_aod_wallpaper": {
       "kind": "catalog",
       "url": "https://github.com/xpasha/dozeaodwallpaper"
@@ -628,6 +632,10 @@
       "kind": "catalog",
       "url": "https://github.com/zhangdunlong/groupguard-magisk"
     },
+    "hackerboot": {
+      "kind": "catalog",
+      "url": "https://github.com/adhiraj36/hackerboot"
+    },
     "HDAudio": {
       "kind": "catalog",
       "url": "https://github.com/mikary29/hdaudio-magisk-module"
@@ -832,6 +840,10 @@
       "kind": "catalog",
       "url": "https://github.com/hxreborn/Log-Catcher"
     },
+    "logd_disable": {
+      "kind": "catalog",
+      "url": "https://github.com/ricklou2/logd-disable"
+    },
     "lune_bridge": {
       "kind": "mmrl",
       "url": "https://gr.dergoogler.com/gmr/"
@@ -943,6 +955,10 @@
     "moto_g15_raw": {
       "kind": "catalog",
       "url": "https://github.com/rchrdariza/moto-g15-raw"
+    },
+    "mmfu": {
+      "kind": "catalog",
+      "url": "https://github.com/zelect0r/mmfu"
     },
     "MoveCertificate": {
       "kind": "mmrl",
@@ -1212,6 +1228,10 @@
       "kind": "catalog",
       "url": "https://github.com/moloo4ni/statusbar-fix-obsidian"
     },
+    "redlang": {
+      "kind": "catalog",
+      "url": "https://github.com/maoyuna0w0/redreply-kernelsu-module"
+    },
     "remotesh": {
       "kind": "catalog",
       "url": "https://github.com/alfnnnnyy/ssh-ksu"
@@ -1228,9 +1248,17 @@
       "kind": "catalog",
       "url": "https://github.com/ahmed-alnassif/resusfs"
     },
+    "revancex-tools": {
+      "kind": "catalog",
+      "url": "https://github.com/thunderkex/revancex"
+    },
     "rezygisk": {
       "kind": "mmrl",
       "url": "https://apt.izzysoft.de/magisk/"
+    },
+    "rdes": {
+      "kind": "catalog",
+      "url": "https://github.com/zelect0r/rdes"
     },
     "rotation_suggestions_toggle": {
       "kind": "catalog",
@@ -1619,6 +1647,10 @@
     "YetAnotherBootloopProtector": {
       "kind": "mmrl",
       "url": "https://magisk-modules-alt-repo.github.io/json-v2/"
+    },
+    "yafm": {
+      "kind": "catalog",
+      "url": "https://github.com/h1nchek/yafm-module"
     },
     "Yurikey": {
       "kind": "mmrl",
@@ -3746,6 +3778,8 @@
     "busybox-ndk": 3,
     "mountify": 6,
     "stevenblock": 2,
+    "mmfu": 2,
+    "rdes": 2,
     "Malwack": 2,
     "MiXplorer": 2,
     "Xtreme-Battery-Saver": 2,
@@ -4010,6 +4044,7 @@
     "https://github.com/gasciljh/dnscrypt-proxy-webui": "catalog",
     "https://github.com/gegedevs/dnsresolve-termux": "catalog",
     "https://github.com/mgksu/dockerd": "catalog",
+    "https://github.com/andrielc/doppid": "catalog",
     "https://github.com/xpasha/dozeaodwallpaper": "catalog",
     "https://github.com/draumaz/dozedisabler": "catalog",
     "https://github.com/kaixenberg/noadbroot": "catalog",
@@ -4062,6 +4097,7 @@
     "https://github.com/k3v1991/green2priv-beta": "catalog",
     "https://github.com/drsexo/greenify4magisk-ksu-reborn": "catalog",
     "https://github.com/zhangdunlong/groupguard-magisk": "catalog",
+    "https://github.com/adhiraj36/hackerboot": "catalog",
     "https://github.com/mikary29/hdaudio-magisk-module": "catalog",
     "https://github.com/dat-hoangnguyentuandat/hermesandroid": "catalog",
     "https://github.com/kelexine/hid-gadget-module": "catalog",
@@ -4109,6 +4145,7 @@
     "https://github.com/cyanmint/lkm4ctr": "catalog",
     "https://github.com/scozzadroid-cpu/lockjaw-magisk-ksu": "catalog",
     "https://github.com/hxreborn/log-catcher": "catalog",
+    "https://github.com/ricklou2/logd-disable": "catalog",
     "https://github.com/uraniam9/lune-bridge": "catalog",
     "https://github.com/inverx/lysis": "catalog",
     "https://github.com/zy0x/lynx": "catalog",
@@ -4134,6 +4171,7 @@
     "https://github.com/nangongjing1/misans-module-for-magisk": "catalog",
     "https://github.com/aaronmurniadi/morphe-autodetach": "catalog",
     "https://github.com/rchrdariza/moto-g15-raw": "catalog",
+    "https://github.com/zelect0r/mmfu": "catalog",
     "https://github.com/ys1231/movecertificate": "catalog",
     "https://github.com/insertx2k/multiuseruienabler": "catalog",
     "https://github.com/tbc0309/myuppy-font-crdroid12": "catalog",
@@ -4193,10 +4231,12 @@
     "https://github.com/literallyaxo/quest2-touch-on-quest3": "catalog",
     "https://github.com/zg089/re-malwack": "catalog",
     "https://github.com/moloo4ni/statusbar-fix-obsidian": "catalog",
+    "https://github.com/maoyuna0w0/redreply-kernelsu-module": "catalog",
     "https://github.com/alfnnnnyy/ssh-ksu": "catalog",
     "https://github.com/exloud/render-switcher": "catalog",
     "https://github.com/xeloria/resonancefx": "catalog",
     "https://github.com/ahmed-alnassif/resusfs": "catalog",
+    "https://github.com/zelect0r/rdes": "catalog",
     "https://github.com/astoritin/rotationsuggestionsclosed": "catalog",
     "https://github.com/katelynthestargazer/rsync-magisk": "catalog",
     "https://github.com/andresuhensleeby-a11y/thermal-fire-universal-v1.4.0": "catalog",
@@ -4285,6 +4325,7 @@
     "https://github.com/k3v1991/yandex-dns4magisk-family": "catalog",
     "https://github.com/k3v1991/yandex-dns4magisk-safe": "catalog",
     "https://github.com/magisk-modules-alt-repo/yetanotherbootloopprotector": "catalog",
+    "https://github.com/h1nchek/yafm-module": "catalog",
     "https://github.com/dpejoh/yurikey": "catalog",
     "https://github.com/sevcator/zapret-magisk": "catalog",
     "https://github.com/sevcator/zapret-pocket": "catalog",

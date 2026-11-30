@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": 1795944197,
+  "generated": 1796030961,
   "repositories": {
     "cabiamdos/my-mmrl-repository": {
       "kind": "mmrl",
@@ -44,7 +44,7 @@
       "status": "unmatched",
       "repository": "DeeShawna84/magisk-modules-alt-repo",
       "last_error": "HTTPError",
-      "checked": 1794754302
+      "checked": 1796030961
     },
     "abocn/modules": {
       "kind": "none",
@@ -58,21 +58,21 @@
       "status": "unmatched",
       "repository": "Devroot-magisk/Magisk-module-repo",
       "last_error": "HTTPError",
-      "checked": 1794754302
+      "checked": 1796030961
     },
     "digijeth/magisk_module_manager_repo": {
       "kind": "none",
       "status": "unmatched",
       "repository": "DigijEth/Magisk_Module_Manager_Repo",
       "last_error": "HTTPError",
-      "checked": 1794754302
+      "checked": 1796030961
     },
     "easakaza/kalinethunter-magisk-modules-repo": {
       "kind": "none",
       "status": "unmatched",
       "repository": "EasaKaza/KaliNethunter-Magisk-Modules-Repo",
       "last_error": "HTTPError",
-      "checked": 1794754302
+      "checked": 1796030961
     },
     "gabrielmmf/remove-storage.xml": {
       "kind": "none",
@@ -123,7 +123,7 @@
       "status": "unmatched",
       "repository": "liuran001/Magisk-Modules-Repo_Fast",
       "last_error": "HTTPError",
-      "checked": 1794754302
+      "checked": 1796030961
     },
     "ilhan-athn7/freedreno_turnip-ci": {
       "kind": "none",
@@ -144,21 +144,21 @@
       "status": "unmatched",
       "repository": "Googlers-Repo/node_magisk-module_install-prototype",
       "last_error": "HTTPError",
-      "checked": 1794754302
+      "checked": 1796030961
     },
     "anonymousik/magisk_module_ferro_repo": {
       "kind": "none",
       "status": "unmatched",
       "repository": "anonymousik/MAGISK_MODULE_FERRO_REPO",
       "last_error": "HTTPError",
-      "checked": 1794754302
+      "checked": 1796030961
     },
     "googlers-repo/magisk-module-repo-builder": {
       "kind": "none",
       "status": "unmatched",
       "repository": "Googlers-Repo/Magisk-Module-Repo-Builder",
       "last_error": "HTTPError",
-      "checked": 1794754302
+      "checked": 1796030961
     },
     "mystster/module-repo": {
       "kind": "mmrl",
@@ -188,21 +188,21 @@
       "status": "unmatched",
       "repository": "Magisk-Modules-Alt-Repo/magisk-module-koruri-font",
       "last_error": "HTTPError",
-      "checked": 1794754302
+      "checked": 1796030961
     },
     "magisk-modules-alt-repo/magisk-module-mejiro-font": {
       "kind": "none",
       "status": "unmatched",
       "repository": "Magisk-Modules-Alt-Repo/magisk-module-mejiro-font",
       "last_error": "HTTPError",
-      "checked": 1794754302
+      "checked": 1796030961
     },
     "mathcarneiro90/magisk-modules-alt-repo": {
       "kind": "none",
       "status": "unmatched",
       "repository": "Mathcarneiro90/Magisk-Modules-Alt-Repo",
       "last_error": "HTTPError",
-      "checked": 1794754302
+      "checked": 1796030961
     },
     "privshell/privshell-repo": {
       "kind": "mmrl",
@@ -271,7 +271,7 @@
       "status": "unmatched",
       "repository": "QZLin/Magisk-Modules-Alt-Repo-json",
       "last_error": "HTTPError",
-      "checked": 1794754302
+      "checked": 1796030961
     },
     "vd171/vd-modules": {
       "kind": "mmrl",
@@ -301,7 +301,7 @@
       "status": "unmatched",
       "repository": "Urielcrak/https-github.com-Magisk-Modules-Repo-MagiskHidePropsConf",
       "last_error": "HTTPError",
-      "checked": 1794754302
+      "checked": 1796030961
     },
     "viralbanda/nothingify-magisk": {
       "kind": "none",
@@ -323,21 +323,21 @@
       "status": "unmatched",
       "repository": "w1s3one805/https-github.com-Magisk-Modules-Alt-Repo-OneController.git-to-w1s3one805",
       "last_error": "HTTPError",
-      "checked": 1794754302
+      "checked": 1796030961
     },
     "w1s3one805/magisk-modules-alt-repo": {
       "kind": "none",
       "status": "unmatched",
       "repository": "w1s3one805/Magisk-Modules-Alt-Repo",
       "last_error": "HTTPError",
-      "checked": 1794754302
+      "checked": 1796030961
     },
     "w1s3one805/magisk-module-alt-repo": {
       "kind": "none",
       "status": "unmatched",
       "repository": "w1s3one805/Magisk-Module-Alt-Repo",
       "last_error": "HTTPError",
-      "checked": 1794754302
+      "checked": 1796030961
     },
     "mmrlapp/mmrl": {
       "kind": "none",
@@ -351,7 +351,7 @@
       "status": "unmatched",
       "repository": "vaginessa/magisk-modules-repo",
       "last_error": "HTTPError",
-      "checked": 1794754302
+      "checked": 1796030961
     },
     "neternels/neternels-modules": {
       "kind": "none",
@@ -1368,6 +1368,69 @@
       "repository": "Y-SOFTBREEZE/openp2p-magisk",
       "last_error": "HTTPError",
       "checked": 1795944197
+    },
+    "zelect0r/mmfu": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "zelect0r/mmfu",
+      "last_error": "HTTPError",
+      "checked": 1796030961
+    },
+    "zelect0r/ospl-fix": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "zelect0r/ospl-fix",
+      "last_error": "HTTPError",
+      "checked": 1796030961
+    },
+    "zelect0r/dt2w-fix": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "zelect0r/dt2w-fix",
+      "last_error": "HTTPError",
+      "checked": 1796030961
+    },
+    "h1nchek/yafm-module": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "h1nchek/YAFM-module",
+      "last_error": "HTTPError",
+      "checked": 1796030961
+    },
+    "zelect0r/rdes": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "zelect0r/rdes",
+      "last_error": "HTTPError",
+      "checked": 1796030961
+    },
+    "ash-iir/ihateads": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "ash-iir/ihateads",
+      "last_error": "HTTPError",
+      "checked": 1796030961
+    },
+    "maoyuna0w0/redreply-kernelsu-module": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "maoyuna0w0/redreply-KernelSU-Module",
+      "last_error": "HTTPError",
+      "checked": 1796030961
+    },
+    "hafiezanarman/cj7xgaming-mlbb-booster": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "Hafiezanarman/CJ7xGAMING-MLBB-Booster",
+      "last_error": "HTTPError",
+      "checked": 1796030961
+    },
+    "zvklvdnxy/samsung-bluetooth-ultimate": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "ZVKLVDNXY/Samsung-Bluetooth-Ultimate",
+      "last_error": "HTTPError",
+      "checked": 1796030961
     }
   }
 }

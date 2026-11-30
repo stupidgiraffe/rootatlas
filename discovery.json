@@ -3,19 +3,19 @@
   "source": "https://github.com/krishna3163/best-root-apps-for-android",
   "upstream_website": "https://krishna3163.github.io/best-root-apps-for-android/",
   "summary": {
-    "total_entries": 2104,
-    "readme_entries": 2059,
+    "total_entries": 2126,
+    "readme_entries": 2081,
     "morphe_entries": 45,
     "tracker_extras": 0,
-    "unique_github_repositories": 1994,
+    "unique_github_repositories": 2016,
     "by_kind": {
       "android_app": 36,
-      "android_tool": 745,
+      "android_tool": 752,
       "lsposed": 194,
-      "lsposed_or_zygisk": 347,
+      "lsposed_or_zygisk": 355,
       "patched_apk": 45,
-      "root_module_candidate": 516,
-      "shizuku": 221
+      "root_module_candidate": 519,
+      "shizuku": 225
     },
     "by_provider": {
       "adguard.com": 1,
@@ -23,7 +23,7 @@
       "blokada.org": 1,
       "codeberg.org": 3,
       "gitea.angry.im": 1,
-      "github.com": 2041,
+      "github.com": 2063,
       "gitlab.com": 6,
       "joycondroid.gitbook.io": 1,
       "lsposed.zip": 1,
@@ -37,14 +37,14 @@
       "revanced.app": 1,
       "xdaforums.com": 2
     },
-    "repository_candidates": 1994,
-    "checked_repositories": 1994,
+    "repository_candidates": 2016,
+    "checked_repositories": 2016,
     "pending_repositories": 0,
-    "valid_module_repositories": 447,
-    "mmrl_modules": 905,
-    "kernelsu_next_modules": 407,
-    "catalog_mmrl_modules": 431,
-    "catalog_kernelsu_next_modules": 390,
+    "valid_module_repositories": 455,
+    "mmrl_modules": 913,
+    "kernelsu_next_modules": 414,
+    "catalog_mmrl_modules": 439,
+    "catalog_kernelsu_next_modules": 397,
     "federated_mmrl_sources": 51,
     "federated_ksu_sources": 2
   },
@@ -28227,6 +28227,424 @@
       "repository": "boltorev/zapretbyedpi"
     },
     {
+      "id": "a09994aba88ce67f1c",
+      "name": "airplay-cast-bridge",
+      "url": "https://github.com/picazsoo/airplay-cast-bridge",
+      "description": "AirPlay to Chromecast speakers from an Android TV / Google TV box, no root. Runs AirConnect's aircast as an app.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/picazsoo/airplay-cast-bridge"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "picazsoo/airplay-cast-bridge"
+    },
+    {
+      "id": "9f92f63c1a0cc53811",
+      "name": "Alibi-Mock-Location",
+      "url": "https://github.com/kizaki-r/alibi-mock-location",
+      "description": "Every mock location needs an airtight alibi. Pure Modern Xposed API 101+ LSPosed module to hide mock location traces.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/kizaki-r/alibi-mock-location"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "kizaki-r/alibi-mock-location"
+    },
+    {
+      "id": "a204f0dfd18e65a5ba",
+      "name": "asl",
+      "url": "https://github.com/seregaosm66pon/asl",
+      "description": "ASL — Android Subsystem for Linux (0% emulation Rust + C++20 native container runtime, BlueStacks-style UI, full device spoofing, Magisk/KernelSU/Zygisk modules, ADB/Root/Shizuku)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/seregaosm66pon/asl"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "seregaosm66pon/asl"
+    },
+    {
+      "id": "d619e71704064a7b55",
+      "name": "battery-cutoff-android",
+      "url": "https://github.com/sabin-poudel-46/battery-cutoff-android",
+      "description": "Android app that automatically powers off your phone when the battery drops to a level you choose (Accessibility, Shizuku or root).",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/sabin-poudel-46/battery-cutoff-android"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "sabin-poudel-46/battery-cutoff-android"
+    },
+    {
+      "id": "a35b5333bc4a825276",
+      "name": "bilihd-portrait",
+      "url": "https://github.com/coppskaho/bilihd-portrait",
+      "description": "LSPosed module for Bilibili HD (portrait-first). Developed by DSH / DeepSeek 4.1 Flash; some features still experimental — Issues and PRs welcome.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/coppskaho/bilihd-portrait"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "coppskaho/bilihd-portrait"
+    },
+    {
+      "id": "3b04390307279c1883",
+      "name": "doppid",
+      "url": "https://github.com/andrielc/doppid",
+      "description": "Per-app device identity for rooted Android: android_id, advertising ID, app set ID and Widevine device ID. KernelSU/Magisk + Zygisk.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/andrielc/doppid"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "andrielc/doppid"
+    },
+    {
+      "id": "be49eea32fe2d77faf",
+      "name": "drxtool",
+      "url": "https://github.com/arbdevai/drxtool",
+      "description": "DrxTool (Droid Execution Tool) — Android 11-16 debloat app using wireless ADB, no Shizuku, no PC.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/arbdevai/drxtool"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "arbdevai/drxtool"
+    },
+    {
+      "id": "342d0c1463c6d24874",
+      "name": "foldwifi",
+      "url": "https://github.com/nnti3n/foldwifi",
+      "description": "Android app for clamshell handhelds (Retroid Pocket Duo): Wi-Fi off when folded, back on when unfolded. Reads the SW_LID switch; no root.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/nnti3n/foldwifi"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "nnti3n/foldwifi"
+    },
+    {
+      "id": "10c8ea1e0afb8c0d74",
+      "name": "hackerboot",
+      "url": "https://github.com/adhiraj36/hackerboot",
+      "description": "Live, code-generated ASCII hacker boot animation for rooted Android 13 (KernelSU / Magisk module). Tested on Redmi 8 + crDroid + KernelSU Next.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/adhiraj36/hackerboot"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "adhiraj36/hackerboot"
+    },
+    {
+      "id": "9ef399c4b1f867b63e",
+      "name": "hidden-android-settings",
+      "url": "https://github.com/hamziboos/hidden-android-settings",
+      "description": "Android app to discover and launch hidden system settings and activities with Shizuku support.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/hamziboos/hidden-android-settings"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "hamziboos/hidden-android-settings"
+    },
+    {
+      "id": "5e679563204c3805d4",
+      "name": "Keep-Music-Playing",
+      "url": "https://github.com/h1ddenadm1n/keep-music-playing",
+      "description": "Android 16 LSPosed module for persistent audio playback, competitor attenuation, and experimental AppOps muting",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/h1ddenadm1n/keep-music-playing"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "h1ddenadm1n/keep-music-playing"
+    },
+    {
+      "id": "3ff50bb73f206fd6a5",
+      "name": "logd-disable",
+      "url": "https://github.com/ricklou2/logd-disable",
+      "description": "Generic Magisk module that disables Android logd; device-independent, works on any rooted phone",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ricklou2/logd-disable"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "ricklou2/logd-disable"
+    },
+    {
+      "id": "76000b9cb1c240db29",
+      "name": "lsposed-tls-unpin",
+      "url": "https://github.com/cadmin1/lsposed-tls-unpin",
+      "description": "LSPosed module to bypass TLS certificate pinning (SSL Pinning) on Android - OkHttp, Conscrypt, Cronet, BoringSSL native GOT hooks. 安卓抓包证书固定绕过模块。",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/cadmin1/lsposed-tls-unpin"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "cadmin1/lsposed-tls-unpin"
+    },
+    {
+      "id": "209085c1710cc130f2",
+      "name": "mmfu",
+      "url": "https://github.com/zelect0r/mmfu",
+      "description": "No-hook Zygisk module that masks module-owned mounts in the private mount namespace of every app except skip_packages.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/zelect0r/mmfu"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "zelect0r/mmfu"
+    },
+    {
+      "id": "64cc599c037c649390",
+      "name": "ModAVDKernelSU",
+      "url": "https://github.com/modavd/modavdkernelsu",
+      "description": "KernelSU kernel module (kernelsu.ko) built for the kernels of ModAVD system images / 按 ModAVD 系统镜像的内核编出的 KernelSU 内核模块",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/modavd/modavdkernelsu"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "modavd/modavdkernelsu"
+    },
+    {
+      "id": "2bded5075bd2330e9b",
+      "name": "rdes",
+      "url": "https://github.com/zelect0r/rdes",
+      "description": "Root toggle module with English WebUI for A/B Android devices, including OnePlus 8T. Disable root with a stock boot.img, restore it by booting OrangeFox.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/zelect0r/rdes"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "zelect0r/rdes"
+    },
+    {
+      "id": "670196103ca7e4b5b4",
+      "name": "redreply-KernelSu-Module",
+      "url": "https://github.com/maoyuna0w0/redreply-kernelsu-module",
+      "description": "KernelSU/Magisk module: boot-time autorun for RedReply with a WebUI console (start/stop/restart, live logs)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/maoyuna0w0/redreply-kernelsu-module"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "maoyuna0w0/redreply-kernelsu-module"
+    },
+    {
+      "id": "bc58c23830a68e3f16",
+      "name": "RingerHider",
+      "url": "https://github.com/supersu1103/ringerhider",
+      "description": "LSPosed 模块：隐藏 OriginOS 音量条响铃按钮 + 控制中心磁贴圆角接管（四档预设 / 自定义滑杆，实时生效）",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/supersu1103/ringerhider"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "supersu1103/ringerhider"
+    },
+    {
+      "id": "30f17f93a3ec053c26",
+      "name": "rootinerary-prototype",
+      "url": "https://github.com/yashkumar024/rootinerary-prototype",
+      "description": "Rootinerary: plant guide and care notebook prototype (installable web app + Capacitor iOS/Android)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/yashkumar024/rootinerary-prototype"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "yashkumar024/rootinerary-prototype"
+    },
+    {
+      "id": "589315c993491ce1cd",
+      "name": "vs-for-tablet",
+      "url": "https://github.com/caraxces/vs-for-tablet",
+      "description": "Full VS Code with Rust, Claude Code and Codex running natively on an Android tablet. One-tap app, no cloud, no root.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/caraxces/vs-for-tablet"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "caraxces/vs-for-tablet"
+    },
+    {
+      "id": "c903d630df66a1163b",
+      "name": "WearBrigde",
+      "url": "https://github.com/799953468/wearbrigde",
+      "description": "Two-way DND & Sleep-mode sync between Galaxy Watch and any non-Samsung Android phone, plus Samsung Health data export, Health Monitor (ECG/BP) region unlock and watch vendor spoof. LSPosed module + miuix app. / 任意非三星安卓手机与 Galaxy Watch 双向同步勿扰和睡眠模式，并支持三星健康数据导出、Health Monitor 区域解锁和手表厂商伪装",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/799953468/wearbrigde"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "799953468/wearbrigde"
+    },
+    {
+      "id": "1c2cbb0d90f503ce4b",
+      "name": "YAFM-module",
+      "url": "https://github.com/h1nchek/yafm-module",
+      "description": "Systemless Android font manager with KernelSU",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/h1nchek/yafm-module"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "h1nchek/yafm-module"
+    },
+    {
       "id": "cc52f8fa35dcda6edd",
       "name": "⭐ KernelSU",
       "url": "https://github.com/tiann/KernelSU",
@@ -41356,5 +41774,5 @@
       "build_type": "release"
     }
   ],
-  "updated": 1795944197
+  "updated": 1796030961
 }

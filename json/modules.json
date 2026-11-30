@@ -6,7 +6,7 @@
   "description": "RootAtlas unifies independent Android module repositories with transparent provenance and daily sync.",
   "metadata": {
     "version": 1,
-    "timestamp": 1795944197.0
+    "timestamp": 1796030961.0
   },
   "modules": [
     {
@@ -77,8 +77,8 @@
       "id": "integrity-box",
       "name": ".𝙄𝙣𝙩𝙚𝙜𝙧𝙞𝙩𝙮 𝘽𝙤𝙭 📦",
       "author": "𝗠𝗘𝗢𝗪𝗻𝗮 💅",
-      "version": "ßeta-7",
-      "versionCode": 48300,
+      "version": "ßeta 8",
+      "versionCode": 48400,
       "track": {
         "type": "GIT",
         "added": 1792260970.0,
@@ -86,11 +86,11 @@
       },
       "versions": [
         {
-          "versionCode": 48300,
-          "version": "ßeta-7",
-          "timestamp": 1795810460.0,
-          "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/Beta-R7/Integrity-Box-Beta-7.zip",
-          "size": 3806905,
+          "versionCode": 48400,
+          "version": "ßeta 8",
+          "timestamp": 1795971338.0,
+          "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/Beta-R8/Integrity-Box-Beta-8.zip",
+          "size": 3811084,
           "changelog": ""
         }
       ],
@@ -114,7 +114,7 @@
         "mmrl.permission.DEXS"
       ],
       "maxApi": 36,
-      "size": 3806905
+      "size": 3811084
     },
     {
       "id": "playintegrity",
@@ -628,7 +628,7 @@
       ],
       "permissions": [],
       "size": 828351,
-      "stars": 8
+      "stars": 10
     },
     {
       "id": "adawayadblocker",
@@ -942,7 +942,7 @@
         "magisk.permission.POST_FS_DATA"
       ],
       "size": 3829,
-      "stars": 429
+      "stars": 430
     },
     {
       "id": "GoogleDNS4Magisk",
@@ -2024,7 +2024,7 @@
         {
           "versionCode": 8,
           "version": "v1.3.4",
-          "timestamp": 1795907868.0,
+          "timestamp": 1795995559.0,
           "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/abootloop/releases/download/v1.3.4/abootloop.zip",
           "size": 5011,
           "changelog": "https://raw.githubusercontent.com/Magisk-Modules-Alt-Repo/abootloop/main/changelog.md"
@@ -3021,7 +3021,7 @@
       ],
       "permissions": [],
       "size": 4027697,
-      "stars": 43
+      "stars": 44
     },
     {
       "id": "Aurora",
@@ -3523,7 +3523,7 @@
         {
           "versionCode": 199680,
           "version": "3.12",
-          "timestamp": 1795907868.0,
+          "timestamp": 1795995559.0,
           "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v3.12/BCR-3.12-release.zip",
           "size": 2714803,
           "changelog": "https://github.com/chenxiaolong/BCR/raw/v3.12/app/magisk/updates/release/changelog.txt"
@@ -3696,30 +3696,30 @@
         "magisk.permission.POST_FS_DATA"
       ],
       "size": 3022006,
-      "stars": 597
+      "stars": 600
     },
     {
       "id": "bfr_webui_go",
       "name": "BFR WEBUI GO",
-      "version": "v1.2.8",
-      "versionCode": 128,
+      "version": "v1.2.9",
+      "versionCode": 129,
       "author": "latifangren",
       "description": "High-performance Android System WebUI & Control Panel built in Go & Svelte 5.",
       "homepage": "https://github.com/latifangren/bfr-webui-go",
-      "size": 7419649,
+      "size": 7525438,
       "verified": false,
       "track": {
         "type": "GIT",
-        "added": 1794057670.0,
+        "added": 1795961201.0,
         "source": "https://github.com/latifangren/bfr-webui-go"
       },
       "versions": [
         {
-          "version": "v1.2.8",
-          "versionCode": 128,
-          "zipUrl": "https://github.com/latifangren/BFR-WEBUI-GO/releases/download/v1.2.8/BFR-WEBUI-Magisk-v1.2.8-nomodem.zip",
-          "timestamp": 1794057670.0,
-          "size": 7419649
+          "version": "v1.2.9",
+          "versionCode": 129,
+          "zipUrl": "https://github.com/latifangren/BFR-WEBUI-GO/releases/download/v1.2.9/BFR-WEBUI-Magisk-v1.2.9-nomodem.zip",
+          "timestamp": 1795961201.0,
+          "size": 7525438
         }
       ]
     },
@@ -4141,7 +4141,7 @@
         "Tools"
       ],
       "size": 9918926,
-      "stars": 1178
+      "stars": 1180
     },
     {
       "id": "Bye-Blur",
@@ -6078,7 +6078,7 @@
         "magisk.permission.POST_FS_DATA"
       ],
       "size": 18191,
-      "stars": 96
+      "stars": 97
     },
     {
       "id": "custom-certificates",
@@ -6568,7 +6568,7 @@
       ],
       "permissions": [],
       "size": 928204,
-      "stars": 932
+      "stars": 935
     },
     {
       "id": "deviceidchanger",
@@ -7209,6 +7209,31 @@
       "size": 7545604
     },
     {
+      "id": "doppid",
+      "name": "DoppId",
+      "version": "0.1.0",
+      "versionCode": 1,
+      "author": "0x88",
+      "description": "Gives chosen apps a different device identity: android id, advertising id, app set id and Widevine device id. Needs Zygisk; the app set id needs Android 14. Reboot after enabling or disabling an app.",
+      "homepage": "https://github.com/andrielc/doppid",
+      "size": 97450,
+      "verified": false,
+      "track": {
+        "type": "GIT",
+        "added": 1795806385.0,
+        "source": "https://github.com/andrielc/doppid"
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "versionCode": 1,
+          "zipUrl": "https://github.com/andrielc/doppid/releases/download/v0.1.0/doppid-v0.1.0.zip",
+          "timestamp": 1795806385.0,
+          "size": 97450
+        }
+      ]
+    },
+    {
       "id": "font_collection_dosis",
       "name": "Dosis Font",
       "author": "Fruitsnack",
@@ -7583,7 +7608,7 @@
         "system"
       ],
       "permissions": [],
-      "stars": 96
+      "stars": 98
     },
     {
       "id": "duckmock",
@@ -9127,24 +9152,24 @@
       "id": "turnip-mesa",
       "name": "Freedreno Turnip Vulkan Driver STABLE",
       "version": "v26.3.1",
-      "versionCode": 20261120,
+      "versionCode": 20261129,
       "author": "V3KT0R-87",
       "description": "Turnip is an open-source vulkan driver for devices with Adreno 6xx-8xx GPUs.",
       "homepage": "https://github.com/v3kt0r-87/mesa-turnip-builder",
-      "size": 2589090,
+      "size": 5175131,
       "verified": false,
       "track": {
         "type": "GIT",
-        "added": 1795200616.0,
+        "added": 1795948646.0,
         "source": "https://github.com/v3kt0r-87/mesa-turnip-builder"
       },
       "versions": [
         {
           "version": "v26.3.1",
-          "versionCode": 20261120,
-          "zipUrl": "https://github.com/v3kt0r-87/Mesa-Turnip-Builder/releases/download/20_nov_2026/Turnip-26.3.1-MAGISK-KSU.zip",
-          "timestamp": 1795200616.0,
-          "size": 2589090
+          "versionCode": 20261129,
+          "zipUrl": "https://github.com/v3kt0r-87/Mesa-Turnip-Builder/releases/download/29_nov_2026/Turnip-26.3.1-MAGISK-KSU.zip",
+          "timestamp": 1795948646.0,
+          "size": 5175131
         }
       ]
     },
@@ -9233,25 +9258,25 @@
     {
       "id": "frida_magisk",
       "name": "Frida Magisk",
-      "version": "17.28.1",
-      "versionCode": 172801,
+      "version": "17.29.0",
+      "versionCode": 172900,
       "author": "xjoker",
       "description": "Run bundled frida-server at boot with watchdog restart and Action status/control entry.",
       "homepage": "https://github.com/xjoker/frida-magisk",
-      "size": 49640296,
+      "size": 49643138,
       "verified": false,
       "track": {
         "type": "GIT",
-        "added": 1795847269.0,
+        "added": 1796019860.0,
         "source": "https://github.com/xjoker/frida-magisk"
       },
       "versions": [
         {
-          "version": "17.28.1",
-          "versionCode": 172801,
-          "zipUrl": "https://github.com/xjoker/frida-magisk/releases/download/v17.28.1/frida-magisk-17.28.1-arm64-v8a.zip",
-          "timestamp": 1795847269.0,
-          "size": 49640296
+          "version": "17.29.0",
+          "versionCode": 172900,
+          "zipUrl": "https://github.com/xjoker/frida-magisk/releases/download/v17.29.0/frida-magisk-17.29.0-arm64-v8a.zip",
+          "timestamp": 1796019860.0,
+          "size": 49643138
         }
       ]
     },
@@ -9313,7 +9338,7 @@
       ],
       "permissions": [],
       "size": 101044,
-      "stars": 1
+      "stars": 2
     },
     {
       "id": "Frosty",
@@ -10521,6 +10546,31 @@
       ]
     },
     {
+      "id": "hackerboot",
+      "name": "Hackerboot - live ASCII boot animation",
+      "version": "v1.1",
+      "versionCode": 2,
+      "author": "Adhiraj36",
+      "description": "Live, code-generated ASCII hacker-terminal boot animation (Android 13). Built for: crDroidAndroid-13.0-20250205-Mi439_4_19-v9.24. Disable or uninstall to restore the stock animation.",
+      "homepage": "https://github.com/adhiraj36/hackerboot",
+      "size": 33011,
+      "verified": false,
+      "track": {
+        "type": "GIT",
+        "added": 1795952918.0,
+        "source": "https://github.com/adhiraj36/hackerboot"
+      },
+      "versions": [
+        {
+          "version": "v1.1",
+          "versionCode": 2,
+          "zipUrl": "https://github.com/Adhiraj36/hackerboot/releases/download/v1.1/hackerboot-v1.1.zip",
+          "timestamp": 1795952918.0,
+          "size": 33011
+        }
+      ]
+    },
+    {
       "id": "HDAudio",
       "name": "HD Audio",
       "version": "v25.2",
@@ -11097,7 +11147,7 @@
         "system"
       ],
       "permissions": [],
-      "stars": 507
+      "stars": 510
     },
     {
       "id": "hybrid_mount",
@@ -11361,25 +11411,25 @@
     {
       "id": "hypercool",
       "name": "HyperCool - Heat & Battery Fix",
-      "version": "v2.4.2",
-      "versionCode": 242,
+      "version": "v2.5.0",
+      "versionCode": 250,
       "author": "Yudharn",
       "description": "Heat and battery fix for Android - Device: Qualcomm | MediaTek (one-shot at boot, only tiny opt-in keepers). Configure in WebUI, then reboot. Telegram Channel: @ModuleArchives.",
       "homepage": "https://github.com/yudharn/hypercool",
-      "size": 424059,
+      "size": 444000,
       "verified": false,
       "track": {
         "type": "GIT",
-        "added": 1795785153.0,
+        "added": 1796014709.0,
         "source": "https://github.com/yudharn/hypercool"
       },
       "versions": [
         {
-          "version": "v2.4.2",
-          "versionCode": 242,
-          "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.4.2/HyperCool_v2.4.2.zip",
-          "timestamp": 1795785153.0,
-          "size": 424059
+          "version": "v2.5.0",
+          "versionCode": 250,
+          "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.5.0/HyperCool_v2.5.0.zip",
+          "timestamp": 1796014709.0,
+          "size": 444000
         }
       ]
     },
@@ -13548,6 +13598,31 @@
       ]
     },
     {
+      "id": "logd_disable",
+      "name": "logd_disable",
+      "version": "v1",
+      "versionCode": 1,
+      "author": "OPlusWearTool",
+      "description": "Disable logd (blank + stop on boot)",
+      "homepage": "https://github.com/ricklou2/logd-disable",
+      "size": 5432,
+      "verified": false,
+      "track": {
+        "type": "GIT",
+        "added": 1795966300.0,
+        "source": "https://github.com/ricklou2/logd-disable"
+      },
+      "versions": [
+        {
+          "version": "v1",
+          "versionCode": 1,
+          "zipUrl": "https://github.com/ricklou2/logd-disable/releases/download/2026-11-29/logd-disable.zip",
+          "timestamp": 1795966300.0,
+          "size": 5432
+        }
+      ]
+    },
+    {
       "id": "LowRAMFlagEnabler",
       "name": "Low RAM Flag Enabler",
       "author": "Cyberdev",
@@ -13902,7 +13977,7 @@
       "support": "https://github.com/Magisk-Modules-Alt-Repo/magic-flash/issues",
       "license": "GPL-3.0",
       "size": 4150924,
-      "stars": 206
+      "stars": 207
     },
     {
       "id": "meta-mm",
@@ -13977,7 +14052,7 @@
       ],
       "permissions": [],
       "size": 5854640,
-      "stars": 643
+      "stars": 645
     },
     {
       "id": "magic_v2ray",
@@ -14047,7 +14122,7 @@
       ],
       "permissions": [],
       "size": 3447,
-      "stars": 74
+      "stars": 76
     },
     {
       "id": "magisk_overlayfs",
@@ -14116,25 +14191,25 @@
     {
       "id": "MagicNet",
       "name": "MagicNet",
-      "version": "v1.9.3",
-      "versionCode": 10621,
+      "version": "v1.9.4",
+      "versionCode": 10622,
       "author": "LIghtJUNction",
       "description": "[MagicNet]:Android root network module with magicnet0 TUN, sing-box, WebUI, MCP, and DNS leak guard tools. Built with KAM.",
       "homepage": "https://github.com/LIghtJUNction/MagicNet",
-      "size": 3467434,
+      "size": 3467498,
       "verified": false,
       "track": {
         "type": "GIT",
-        "added": 1795371200.0,
+        "added": 1796026384.0,
         "source": "https://github.com/LIghtJUNction/MagicNet"
       },
       "versions": [
         {
-          "version": "v1.9.3",
-          "versionCode": 10621,
-          "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.3/MagicNet-core.zip",
-          "timestamp": 1795371200.0,
-          "size": 3467434
+          "version": "v1.9.4",
+          "versionCode": 10622,
+          "zipUrl": "https://github.com/LIghtJUNction/MagicNet/releases/download/v1.9.4/MagicNet-core.zip",
+          "timestamp": 1796026384.0,
+          "size": 3467498
         }
       ]
     },
@@ -14633,8 +14708,8 @@
       "id": "magisk-frida",
       "name": "MagiskFrida",
       "author": "ViRb3 & enovella",
-      "version": "17.28.1-1",
-      "versionCode": 17280101,
+      "version": "17.29.0-1",
+      "versionCode": 17290001,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1775213261.0,
@@ -14642,11 +14717,11 @@
       },
       "versions": [
         {
-          "versionCode": 17280101,
-          "version": "17.28.1-1",
-          "timestamp": 1795907868.0,
-          "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.28.1-1/MagiskFrida-17.28.1-1.zip",
-          "size": 146884277,
+          "versionCode": 17290001,
+          "version": "17.29.0-1",
+          "timestamp": 1795995559.0,
+          "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.29.0-1/MagiskFrida-17.29.0-1.zip",
+          "size": 146885566,
           "changelog": "https://raw.githubusercontent.com/ViRb3/magisk-frida/master/CHANGELOG.md"
         }
       ],
@@ -14654,7 +14729,7 @@
       "description": "Run frida-server on boot: ✅ (active)",
       "support": "https://github.com/ViRb3/magisk-frida",
       "readme": "https://github.com/ViRb3/magisk-frida",
-      "size": 146884277
+      "size": 146885566
     },
     {
       "id": "magiskhide",
@@ -15325,7 +15400,7 @@
         "security"
       ],
       "permissions": [],
-      "stars": 238
+      "stars": 240
     },
     {
       "id": "microG-GApps",
@@ -15837,6 +15912,31 @@
       ]
     },
     {
+      "id": "mmfu",
+      "name": "Mount Mask For Userspace",
+      "version": "v1.3",
+      "versionCode": 103,
+      "author": "zelect0r",
+      "description": "Mount Mask For Userspace (formerly Mount Unveil). No-hook Zygisk module, default all=1: cleans module-owned mounts in the private namespace of every app except skip_packages. Live config + WebUI, no rebuild, new apps and other profiles covered. Needs ZygiskNext; tested on APatch. APatch Exclude self-heal and diagnose script included.",
+      "homepage": "https://github.com/zelect0r/mmfu",
+      "size": 738363,
+      "verified": false,
+      "track": {
+        "type": "GIT",
+        "added": 1796012769.0,
+        "source": "https://github.com/zelect0r/mmfu"
+      },
+      "versions": [
+        {
+          "version": "v1.3",
+          "versionCode": 103,
+          "zipUrl": "https://github.com/zelect0r/mmfu/releases/download/v1.3/mmfu-v1.3.zip",
+          "timestamp": 1796012769.0,
+          "size": 738363
+        }
+      ]
+    },
+    {
       "id": "mountify",
       "name": "Mountify",
       "author": "xx and KOWX712",
@@ -16140,8 +16240,8 @@
       "id": "music-morphe",
       "name": "Music Morphe",
       "author": "j-hc",
-      "version": "v21.30.216 (patches 2.4.0.mpp)",
-      "versionCode": 20221130,
+      "version": "v7.92.0.977185651 (patches 1.6.6.mpp)",
+      "versionCode": 20221131,
       "track": {
         "type": "GIT",
         "added": 1786750000.0,
@@ -16149,11 +16249,11 @@
       },
       "versions": [
         {
-          "versionCode": 20221130,
-          "version": "v21.30.216 (patches 2.4.0.mpp)",
-          "timestamp": 1795710091.0,
-          "zipUrl": "https://github.com/j-hc/revanced-magisk-module/releases/download/20221130/music-morphe-module-v9.30.53-arm64-v8a.zip",
-          "size": 71411155,
+          "versionCode": 20221131,
+          "version": "v7.92.0.977185651 (patches 1.6.6.mpp)",
+          "timestamp": 1795968395.0,
+          "zipUrl": "https://github.com/j-hc/revanced-magisk-module/releases/download/20221131/googlephotos-devanced-module-v7.92.0.977185651-all.zip",
+          "size": 233792842,
           "changelog": ""
         }
       ],
@@ -16170,7 +16270,7 @@
         "mmrl.permission.APKS"
       ],
       "maxApi": 36,
-      "size": 71411155
+      "size": 233792842
     },
     {
       "id": "MyDNS",
@@ -16406,7 +16506,7 @@
         {
           "versionCode": 54,
           "version": "v1.2",
-          "timestamp": 1795907868.0,
+          "timestamp": 1795995559.0,
           "zipUrl": "https://github.com/Rem01Gaming/net-switch/releases/download/1.2/net-switch-1.2-54-64b5764-release.zip",
           "size": 18560,
           "changelog": "https://raw.githubusercontent.com/Rem01Gaming/net-switch/main/changelog.md"
@@ -16482,7 +16582,7 @@
       ],
       "permissions": [],
       "size": 28085826,
-      "stars": 1489
+      "stars": 1495
     },
     {
       "id": "netproxy_xray",
@@ -16566,7 +16666,7 @@
         "security"
       ],
       "permissions": [],
-      "stars": 39
+      "stars": 43
     },
     {
       "id": "nfqttl",
@@ -17537,8 +17637,8 @@
       "id": "opcamera_8t_9r",
       "name": "OPCamera for OnePlus 8T / 9R",
       "author": "OnePlus / DerpFest contributors / juliazero",
-      "version": "1.0.3",
-      "versionCode": 113,
+      "version": "1.1.0",
+      "versionCode": 117,
       "track": {
         "type": "GIT",
         "added": 1795862447.0,
@@ -17546,12 +17646,12 @@
       },
       "versions": [
         {
-          "versionCode": 113,
-          "version": "1.0.3",
-          "timestamp": 1795861981.0,
-          "zipUrl": "https://github.com/juliazero/OPCamera-source/releases/download/v1.0.3/OPCamera-v1.0.3-8T-9R.zip",
-          "size": 207793420,
-          "changelog": "https://github.com/juliazero/OPCamera-source/releases/download/v1.0.3/CHANGELOG.md"
+          "versionCode": 117,
+          "version": "1.1.0",
+          "timestamp": 1795995584.0,
+          "zipUrl": "https://github.com/juliazero/OPCamera-source/releases/download/v1.1.0/OPCamera-v1.1.0-8T-9R.zip",
+          "size": 318813221,
+          "changelog": ""
         }
       ],
       "verified": false,
@@ -17571,7 +17671,7 @@
         "magisk.permission.SEPOLICY"
       ],
       "maxApi": 37,
-      "size": 207793420
+      "size": 318813221
     },
     {
       "id": "open_fonts",
@@ -17704,44 +17804,6 @@
       ]
     },
     {
-      "id": "ospl-fix",
-      "name": "OSPL-Fix",
-      "author": "zelect0r",
-      "version": "1.0",
-      "versionCode": 100,
-      "track": {
-        "type": "GIT",
-        "added": 1795867679.0,
-        "source": "https://github.com/zelect0r/ospl-fix"
-      },
-      "versions": [
-        {
-          "versionCode": 100,
-          "version": "1.0",
-          "timestamp": 1795867669.0,
-          "zipUrl": "https://github.com/zelect0r/ospl-fix/releases/download/v1.0/ospl-fix-v1.0.zip",
-          "size": 7792,
-          "changelog": ""
-        }
-      ],
-      "verified": false,
-      "description": "Resets the system SPL to the real ROM SPL at boot so the built-in OTA updater no longer treats spoofed dates as a downgrade.",
-      "homepage": "https://github.com/zelect0r/ospl-fix",
-      "license": "GPL-3.0",
-      "categories": [
-        "Utility",
-        "WebUI"
-      ],
-      "permissions": [
-        "magisk.permission.SERVICE",
-        "magisk.permission.RESETPROP",
-        "magisk.permission.ACTION",
-        "kernelsu.permission.WEBUI"
-      ],
-      "maxApi": 36,
-      "size": 7792
-    },
-    {
       "id": "font_collection_oswald",
       "name": "Oswald Font",
       "author": "Fruitsnack",
@@ -17763,6 +17825,44 @@
       ],
       "verified": false,
       "description": "Magisk module to install Oswald font systemlessly"
+    },
+    {
+      "id": "ospl-fix",
+      "name": "OTA Security Patch Level Fix",
+      "author": "zelect0r",
+      "version": "v1.2",
+      "versionCode": 102,
+      "track": {
+        "type": "GIT",
+        "added": 1795867679.0,
+        "source": "https://github.com/zelect0r/ospl-fix"
+      },
+      "versions": [
+        {
+          "versionCode": 102,
+          "version": "v1.2",
+          "timestamp": 1796012769.0,
+          "zipUrl": "https://github.com/zelect0r/ospl-fix/releases/download/v1.2/ospl-fix-v1.2.zip",
+          "size": 18896,
+          "changelog": ""
+        }
+      ],
+      "verified": false,
+      "description": "Resets the system SPL to the real ROM SPL at boot so the built-in OTA updater no longer treats spoofed dates as a downgrade.",
+      "homepage": "https://github.com/zelect0r/ospl-fix",
+      "license": "GPL-3.0",
+      "categories": [
+        "Utility",
+        "WebUI"
+      ],
+      "permissions": [
+        "magisk.permission.SERVICE",
+        "magisk.permission.RESETPROP",
+        "magisk.permission.ACTION",
+        "kernelsu.permission.WEBUI"
+      ],
+      "maxApi": 36,
+      "size": 18896
     },
     {
       "id": "font_collection_outfit",
@@ -18768,7 +18868,7 @@
         "mmrl.permission.DEXS"
       ],
       "size": 347894,
-      "stars": 4732
+      "stars": 4737
     },
     {
       "id": "playintegrityfork",
@@ -20036,6 +20136,31 @@
       ]
     },
     {
+      "id": "redlang",
+      "name": "RedReply 红色问答 开机自启",
+      "version": "v1.3.4",
+      "versionCode": 10,
+      "author": "caudi",
+      "description": "开机自动后台运行红色问答并守护；动作按钮用浏览器打开服务网页；WebUI（MIUIX）支持启停、日志与 Python 环境安装",
+      "homepage": "https://github.com/maoyuna0w0/redreply-kernelsu-module",
+      "size": 15632698,
+      "verified": false,
+      "track": {
+        "type": "GIT",
+        "added": 1796010998.0,
+        "source": "https://github.com/maoyuna0w0/redreply-kernelsu-module"
+      },
+      "versions": [
+        {
+          "version": "v1.3.4",
+          "versionCode": 10,
+          "zipUrl": "https://github.com/maoyuna0w0/redreply-KernelSU-Module/releases/download/v1.3.4/RedLang_Module_v1.3.4.zip",
+          "timestamp": 1796010998.0,
+          "size": 15632698
+        }
+      ]
+    },
+    {
       "id": "RE-LSP",
       "name": "ReLSPosed",
       "author": "ThePedroo, JingMatrix and LSPosed Developers",
@@ -20255,6 +20380,31 @@
       ]
     },
     {
+      "id": "revancex-tools",
+      "name": "ReVanceX Tools Bundle",
+      "version": "auto-v1.2.0-2026.11.30-b199",
+      "versionCode": 2026113001,
+      "author": "Thunderkex",
+      "description": "Patched module for ReVanceX Tools Bundle via ReVanceX",
+      "homepage": "https://github.com/thunderkex/revancex",
+      "size": 52402564,
+      "verified": false,
+      "track": {
+        "type": "GIT",
+        "added": 1796010711.0,
+        "source": "https://github.com/thunderkex/revancex"
+      },
+      "versions": [
+        {
+          "version": "auto-v1.2.0-2026.11.30-b199",
+          "versionCode": 2026113001,
+          "zipUrl": "https://github.com/thunderkex/revancex/releases/download/auto-v1.2.0-2026.11.30-b199/revancex-bundle-tools.zip",
+          "timestamp": 1796010711.0,
+          "size": 52402564
+        }
+      ]
+    },
+    {
       "id": "1sOtoOo63t0d",
       "name": "ReZygisk",
       "author": "The PerformanC Organization",
@@ -20310,7 +20460,7 @@
         "miscellaneous"
       ],
       "permissions": [],
-      "stars": 251
+      "stars": 254
     },
     {
       "id": "rezygisk",
@@ -20567,6 +20717,31 @@
       ],
       "verified": false,
       "description": "Magisk module to install Roboto font systemlessly"
+    },
+    {
+      "id": "rdes",
+      "name": "Root Disable Enable Switch",
+      "version": "v1.7.2",
+      "versionCode": 113,
+      "author": "zelect0r",
+      "description": "Enable/disable root via WebUI. OrangeFox auto-restores apatch*.img without manual flashing.",
+      "homepage": "https://github.com/zelect0r/rdes",
+      "size": 2848528,
+      "verified": false,
+      "track": {
+        "type": "GIT",
+        "added": 1796026545.0,
+        "source": "https://github.com/zelect0r/rdes"
+      },
+      "versions": [
+        {
+          "version": "v1.7.2",
+          "versionCode": 113,
+          "zipUrl": "https://github.com/zelect0r/rdes/releases/download/v1.7.2/rdes-v1.7.2.zip",
+          "timestamp": 1796026545.0,
+          "size": 2848528
+        }
+      ]
     },
     {
       "id": "disable-rotate-suggest",
@@ -21061,7 +21236,7 @@
         "magisk.permission.ZYGISK"
       ],
       "size": 4979675,
-      "stars": 25701
+      "stars": 25728
     },
     {
       "id": "font_collection_sharetech",
@@ -21201,7 +21376,7 @@
       ],
       "permissions": [],
       "size": 13457214,
-      "stars": 41
+      "stars": 42
     },
     {
       "id": "bdJJPDbVGjKU",
@@ -21231,7 +21406,7 @@
         "system"
       ],
       "permissions": [],
-      "stars": 145
+      "stars": 147
     },
     {
       "id": "MagiskShowCameraSoundsModule",
@@ -21415,7 +21590,7 @@
         "magisk.permission.SERVICE"
       ],
       "size": 15151,
-      "stars": 99
+      "stars": 100
     },
     {
       "id": "skia-motion-blur",
@@ -22290,25 +22465,25 @@
     {
       "id": "yg_storage_isolation",
       "name": "Storage Isolation Rebuild",
-      "version": "0.8.10",
-      "versionCode": 18,
+      "version": "0.8.13",
+      "versionCode": 21,
       "author": "Storage Isolation Rebuild",
       "description": "Storage isolation for Magisk 31+ or KernelSU with NyaZygisk v2.5 (364)+; configure applications in the manager",
       "homepage": "https://github.com/wannenqingnian/storage-isolation",
-      "size": 2107615,
+      "size": 2122156,
       "verified": false,
       "track": {
         "type": "GIT",
-        "added": 1795884732.0,
+        "added": 1796015722.0,
         "source": "https://github.com/wannenqingnian/storage-isolation"
       },
       "versions": [
         {
-          "version": "0.8.10",
-          "versionCode": 18,
-          "zipUrl": "https://github.com/wannenqingnian/storage-isolation/releases/download/v1.2.8/yg-storage-isolation-0.8.10.zip",
-          "timestamp": 1795884732.0,
-          "size": 2107615
+          "version": "0.8.13",
+          "versionCode": 21,
+          "zipUrl": "https://github.com/wannenqingnian/storage-isolation/releases/download/v1.3.1/yg-storage-isolation-0.8.13.zip",
+          "timestamp": 1796015722.0,
+          "size": 2122156
         }
       ]
     },
@@ -22365,25 +22540,25 @@
     {
       "id": "sub-store-runsv",
       "name": "Sub-Store (runsv)",
-      "version": "2.44.33-r3.a8ac620d49a1",
-      "versionCode": 218095267,
+      "version": "2.44.35-r3.f24453809a9e",
+      "versionCode": 218184147,
       "author": "sorubedo(github)",
       "description": "Sub-Store frontend and backend in merged mode, with Android Node.js LTS. Requires runsvdir-magisk. No http-meta.",
       "homepage": "https://github.com/sorubedo/sub-store-magisk-runsv",
-      "size": 38050433,
+      "size": 38051336,
       "verified": false,
       "track": {
         "type": "GIT",
-        "added": 1795932085.0,
+        "added": 1796020967.0,
         "source": "https://github.com/sorubedo/sub-store-magisk-runsv"
       },
       "versions": [
         {
-          "version": "2.44.33-r3.a8ac620d49a1",
-          "versionCode": 218095267,
-          "zipUrl": "https://github.com/sorubedo/sub-store-magisk-runsv/releases/download/v2.44.33-r3.a8ac620d49a1/sub-store-runsv-2.44.33-r3.a8ac620d49a1-arm64-v8a.zip",
-          "timestamp": 1795932085.0,
-          "size": 38050433
+          "version": "2.44.35-r3.f24453809a9e",
+          "versionCode": 218184147,
+          "zipUrl": "https://github.com/sorubedo/sub-store-magisk-runsv/releases/download/v2.44.35-r3.f24453809a9e/sub-store-runsv-2.44.35-r3.f24453809a9e-arm64-v8a.zip",
+          "timestamp": 1796020967.0,
+          "size": 38051336
         }
       ]
     },
@@ -22780,7 +22955,7 @@
       ],
       "permissions": [],
       "size": 155681,
-      "stars": 39
+      "stars": 40
     },
     {
       "id": "Swap-Disabler",
@@ -25399,14 +25574,22 @@
       "id": "vddropbear",
       "name": "VD Dropbear",
       "author": "VD171",
-      "version": "v1.15",
-      "versionCode": 10015,
+      "version": "v1.15.1",
+      "versionCode": 11501,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794698472.0,
         "source": "https://github.com/VD171/VD-dropbear"
       },
       "versions": [
+        {
+          "versionCode": 11501,
+          "version": "v1.15.1",
+          "timestamp": 1795972134.0,
+          "zipUrl": "https://vd171.github.io/VD-Modules/modules/vddropbear/v1.15.1_11501.zip",
+          "size": 2693723,
+          "changelog": "https://vd171.github.io/VD-Modules/modules/vddropbear/v1.15.1_11501.md"
+        },
         {
           "versionCode": 10015,
           "version": "v1.15",
@@ -25422,14 +25605,6 @@
           "zipUrl": "https://vd171.github.io/VD-Modules/modules/vddropbear/v1.14_10014.zip",
           "size": 2707707,
           "changelog": ""
-        },
-        {
-          "versionCode": 10013,
-          "version": "v1.13",
-          "timestamp": 1795607633.0,
-          "zipUrl": "https://vd171.github.io/VD-Modules/modules/vddropbear/v1.13_10013.zip",
-          "size": 2693985,
-          "changelog": "https://vd171.github.io/VD-Modules/modules/vddropbear/v1.13_10013.md"
         }
       ],
       "verified": false,
@@ -25440,21 +25615,29 @@
         "magisk.permission.ACTION",
         "kernelsu.permission.WEBUI"
       ],
-      "size": 2693146,
+      "size": 2693723,
       "stars": 27
     },
     {
       "id": "vdgoogle",
       "name": "VD Google",
       "author": "VD171",
-      "version": "v1.16",
-      "versionCode": 19,
+      "version": "v1.16.1",
+      "versionCode": 20,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794619623.0,
         "source": "https://github.com/VD171/VD-Google"
       },
       "versions": [
+        {
+          "versionCode": 20,
+          "version": "v1.16.1",
+          "timestamp": 1795971577.0,
+          "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdgoogle/v1.16.1_20.zip",
+          "size": 4812447,
+          "changelog": "https://vd171.github.io/VD-Modules/modules/vdgoogle/v1.16.1_20.md"
+        },
         {
           "versionCode": 19,
           "version": "v1.16",
@@ -25470,14 +25653,6 @@
           "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdgoogle/v1.15_18.zip",
           "size": 2378100,
           "changelog": "https://vd171.github.io/VD-Modules/modules/vdgoogle/v1.15_18.md"
-        },
-        {
-          "versionCode": 17,
-          "version": "v1.14",
-          "timestamp": 1794483932.0,
-          "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdgoogle/v1.14_17.zip",
-          "size": 2372375,
-          "changelog": "https://vd171.github.io/VD-Modules/modules/vdgoogle/v1.14_17.md"
         }
       ],
       "verified": false,
@@ -25486,7 +25661,7 @@
         "kernelsu.permission.WEBUI",
         "mmrl.permission.WEBUI_CONFIG"
       ],
-      "size": 4812154,
+      "size": 4812447,
       "stars": 151
     },
     {
@@ -25518,14 +25693,22 @@
       "id": "vdinstaller",
       "name": "VDInstaller",
       "author": "VD171",
-      "version": "v1.04",
-      "versionCode": 10400,
+      "version": "v1.04.1",
+      "versionCode": 10401,
       "track": {
         "type": "ONLINE_JSON",
         "added": 0.0,
         "source": "https://github.com/VD171/VD-Installer"
       },
       "versions": [
+        {
+          "versionCode": 10401,
+          "version": "v1.04.1",
+          "timestamp": 1795970052.0,
+          "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdinstaller/v1.04.1_10401.zip",
+          "size": 4026709,
+          "changelog": "https://vd171.github.io/VD-Modules/modules/vdinstaller/v1.04.1_10401.md"
+        },
         {
           "versionCode": 10400,
           "version": "v1.04",
@@ -25541,14 +25724,6 @@
           "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdinstaller/v1.03_10300.zip",
           "size": 4004304,
           "changelog": "https://vd171.github.io/VD-Modules/modules/vdinstaller/v1.03_10300.md"
-        },
-        {
-          "versionCode": 10200,
-          "version": "v1.02",
-          "timestamp": 1795271987.0,
-          "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdinstaller/v1.02_10200.zip",
-          "size": 4003289,
-          "changelog": "https://vd171.github.io/VD-Modules/modules/vdinstaller/v1.02_10200.md"
         }
       ],
       "verified": false,
@@ -25560,7 +25735,7 @@
         "mmrl.permission.WEBUI_CONFIG"
       ],
       "size": 4026709,
-      "stars": 26
+      "stars": 28
     },
     {
       "id": "vector",
@@ -25616,7 +25791,7 @@
         {
           "versionCode": 3080,
           "version": "v2.2",
-          "timestamp": 1795907868.0,
+          "timestamp": 1795995559.0,
           "zipUrl": "https://github.com/JingMatrix/Vector/releases/download/v2.2/Vector-v2.2-3080-Release.zip",
           "size": 9316843,
           "changelog": "https://raw.githubusercontent.com/JingMatrix/Vector/master/zygisk/changelog.md"
@@ -26201,7 +26376,7 @@
         "development"
       ],
       "permissions": [],
-      "stars": 905
+      "stars": 916
     },
     {
       "id": "webview_optimizer",
@@ -26548,7 +26723,7 @@
         "security"
       ],
       "permissions": [],
-      "stars": 183
+      "stars": 185
     },
     {
       "id": "powershell",
@@ -27159,7 +27334,32 @@
         "kernelsu.permission.WEBUI"
       ],
       "size": 16401,
-      "stars": 211
+      "stars": 212
+    },
+    {
+      "id": "yafm",
+      "name": "Yet Another Font Manager",
+      "version": "1.0.0",
+      "versionCode": 100,
+      "author": "h1nchek",
+      "description": "Status: Ready | Profile: None | Add TTF/OTF files to /sdcard/CustomFonts",
+      "homepage": "https://github.com/h1nchek/yafm-module",
+      "size": 32907,
+      "verified": false,
+      "track": {
+        "type": "GIT",
+        "added": 1795957254.0,
+        "source": "https://github.com/h1nchek/yafm-module"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "versionCode": 100,
+          "zipUrl": "https://github.com/h1nchek/YAFM-module/releases/download/V1.0.0/YAFM-v1.0.0.zip",
+          "timestamp": 1795957254.0,
+          "size": 32907
+        }
+      ]
     },
     {
       "id": "YAKT",
@@ -27220,8 +27420,8 @@
       "id": "youtube-morphe",
       "name": "YouTube Morphe",
       "author": "j-hc",
-      "version": "v21.30.216 (patches 2.4.0.mpp)",
-      "versionCode": 20221130,
+      "version": "v7.92.0.977185651 (patches 1.6.6.mpp)",
+      "versionCode": 20221131,
       "track": {
         "type": "GIT",
         "added": 1786750000.0,
@@ -27229,11 +27429,11 @@
       },
       "versions": [
         {
-          "versionCode": 20221130,
-          "version": "v21.30.216 (patches 2.4.0.mpp)",
-          "timestamp": 1795710091.0,
-          "zipUrl": "https://github.com/j-hc/revanced-magisk-module/releases/download/20221130/youtube-morphe-module-v21.30.216-all.zip",
-          "size": 239826888,
+          "versionCode": 20221131,
+          "version": "v7.92.0.977185651 (patches 1.6.6.mpp)",
+          "timestamp": 1795968395.0,
+          "zipUrl": "https://github.com/j-hc/revanced-magisk-module/releases/download/20221131/googlephotos-devanced-module-v7.92.0.977185651-all.zip",
+          "size": 233792842,
           "changelog": ""
         }
       ],
@@ -27250,7 +27450,7 @@
         "mmrl.permission.APKS"
       ],
       "maxApi": 36,
-      "size": 239826888
+      "size": 233792842
     },
     {
       "id": "yt-morphe",
@@ -27267,7 +27467,7 @@
         {
           "versionCode": 166,
           "version": "v21.30.216 (patches 2.4.0.mpp)",
-          "timestamp": 1795907868.0,
+          "timestamp": 1795995559.0,
           "zipUrl": "https://github.com/NoName-exe/revanced-extended/releases/download/166/youtube-morphe-module-v21.30.216-all.zip",
           "size": 239839812,
           "changelog": "https://raw.githubusercontent.com/NoName-exe/revanced-extended/update/build.md"
@@ -27342,7 +27542,7 @@
         {
           "versionCode": 166,
           "version": "v9.30.53 (patches 2.4.0.mpp)",
-          "timestamp": 1795907868.0,
+          "timestamp": 1795995559.0,
           "zipUrl": "https://github.com/NoName-exe/revanced-extended/releases/download/166/youtube-music-morphe-module-v9.30.53-arm64-v8a.zip",
           "size": 71441955,
           "changelog": "https://raw.githubusercontent.com/NoName-exe/revanced-extended/update/build.md"
@@ -27419,7 +27619,7 @@
       ],
       "permissions": [],
       "size": 3687074,
-      "stars": 165
+      "stars": 168
     },
     {
       "id": "yumi",
@@ -27469,7 +27669,7 @@
         {
           "versionCode": 310,
           "version": "3.1.0",
-          "timestamp": 1795907868.0,
+          "timestamp": 1795995559.0,
           "zipUrl": "https://github.com/Yurii0307/yurikey/releases/download/v3.1.0/Yurikey-v3.1.0.signed.zip",
           "changelog": "https://raw.githubusercontent.com/Yurii0307/yurikey/main/changelog.md"
         }
@@ -27891,14 +28091,30 @@
       "id": "zygisk_fusehide",
       "name": "Zygisk - FuseHide",
       "author": "XiaoTong",
-      "version": "1.222 (222-53997de-release)",
-      "versionCode": 222,
+      "version": "1.225 (225-d458642-release)",
+      "versionCode": 225,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1795155877.0,
+        "added": 1795368525.0,
         "source": "https://github.com/XiaoTong6666/zygisk_fusehide"
       },
       "versions": [
+        {
+          "versionCode": 225,
+          "version": "1.225 (225-d458642-release)",
+          "timestamp": 1796013587.0,
+          "zipUrl": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/download/v225-d458642/FuseHide-1.225_225-d458642-release.zip",
+          "size": 7952922,
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk_fusehide/changelogs/1.225__225-d458642-release_.md"
+        },
+        {
+          "versionCode": 224,
+          "version": "1.224 (224-f5141f6-release)",
+          "timestamp": 1796008327.0,
+          "zipUrl": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/download/v224-f5141f6/FuseHide-1.224_224-f5141f6-release.zip",
+          "size": 7952922,
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk_fusehide/changelogs/1.224__224-f5141f6-release_.md"
+        },
         {
           "versionCode": 222,
           "version": "1.222 (222-53997de-release)",
@@ -27922,22 +28138,6 @@
           "zipUrl": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/download/v220-0976471/FuseHide-1.220_220-0976471-release.zip",
           "size": 7952978,
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk_fusehide/changelogs/1.220__220-0976471-release_.md"
-        },
-        {
-          "versionCode": 219,
-          "version": "1.219 (219-518b820-release)",
-          "timestamp": 1795419707.0,
-          "zipUrl": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/download/v219-518b820/FuseHide-1.219_219-518b820-release.zip",
-          "size": 7952978,
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk_fusehide/changelogs/1.219__219-518b820-release_.md"
-        },
-        {
-          "versionCode": 218,
-          "version": "1.218 (218-11d7059-release)",
-          "timestamp": 1795406760.0,
-          "zipUrl": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/download/v218-11d7059/FuseHide-1.218_218-11d7059-release.zip",
-          "size": 7801426,
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk_fusehide/changelogs/1.218__218-11d7059-release_.md"
         }
       ],
       "verified": false,
@@ -28038,14 +28238,30 @@
       "id": "zygisk-sui",
       "name": "Zygisk - Sui",
       "author": "XiaoTong, RikkaW, Sui Contributors",
-      "version": "v13.5.4.3 (595-9857c07-release)",
-      "versionCode": 595,
+      "version": "v13.5.4.3 (597-0a9f053-release)",
+      "versionCode": 597,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1793949381.0,
+        "added": 1795069227.0,
         "source": "https://github.com/XiaoTong6666/zygisk-sui"
       },
       "versions": [
+        {
+          "versionCode": 597,
+          "version": "v13.5.4.3 (597-0a9f053-release)",
+          "timestamp": 1796004895.0,
+          "zipUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v597-0a9f053/Sui-v13.5.4.3_597-0a9f053-release.zip",
+          "size": 1608662,
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk-sui/changelogs/v13.5.4.3__597-0a9f053-release_.md"
+        },
+        {
+          "versionCode": 596,
+          "version": "v13.5.4.3 (596-dfbb97c-release)",
+          "timestamp": 1795954124.0,
+          "zipUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v596-dfbb97c/Sui-v13.5.4.3_596-dfbb97c-release.zip",
+          "size": 1608430,
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk-sui/changelogs/v13.5.4.3__596-dfbb97c-release_.md"
+        },
         {
           "versionCode": 595,
           "version": "v13.5.4.3 (595-9857c07-release)",
@@ -28069,22 +28285,6 @@
           "zipUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v589-cb157fa/Sui-v13.5.4.3_589-cb157fa-release.zip",
           "size": 1505878,
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk-sui/changelogs/v13.5.4.3__589-cb157fa-release_.md"
-        },
-        {
-          "versionCode": 587,
-          "version": "v13.5.4.3 (587-f7dd660-release)",
-          "timestamp": 1795263497.0,
-          "zipUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v587-f7dd660/Sui-v13.5.4.3_587-f7dd660-release.zip",
-          "size": 1505875,
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk-sui/changelogs/v13.5.4.3__587-f7dd660-release_.md"
-        },
-        {
-          "versionCode": 586,
-          "version": "v13.5.4.3 (586-a672eb8-release)",
-          "timestamp": 1795099110.0,
-          "zipUrl": "https://github.com/XiaoTong6666/zygisk-sui/releases/download/v586-a672eb8/Sui-v13.5.4.3_586-a672eb8-release.zip",
-          "size": 1505712,
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk-sui/changelogs/v13.5.4.3__586-a672eb8-release_.md"
         }
       ],
       "verified": false,
@@ -28101,7 +28301,7 @@
         "zygisk"
       ],
       "permissions": [],
-      "size": 1608246,
+      "size": 1608662,
       "stars": 26
     },
     {
@@ -28562,7 +28762,7 @@
         "kernelsu.permission.WEBUI"
       ],
       "size": 5810459,
-      "stars": 11206
+      "stars": 11223
     },
     {
       "id": "zygiskfrida",
@@ -28836,7 +29036,7 @@
       ],
       "permissions": [],
       "size": 4686532,
-      "stars": 81
+      "stars": 82
     },
     {
       "id": "MemoryOpt",

@@ -676,6 +676,13 @@
     "visibility": 1
   },
   {
+    "name": "DoppId",
+    "description": "Gives chosen apps a different device identity: android id, advertising id, app set id and Widevine device id. Needs Zygisk; the app set id needs Android 14. Reboot after enabling or disabling an app.",
+    "author": "0x88",
+    "repoUrl": "https://github.com/andrielc/doppid",
+    "visibility": 1
+  },
+  {
     "name": "Doze AOD Wallpaper",
     "description": "Enable wallpaper on Always-On Display and raise doze brightness. Brightness: 40 (set via Action/WebUI). Framework: AOD wallpaper + doze brightness. Clean uninstall restores stock settings.",
     "author": "pavel",
@@ -1050,6 +1057,13 @@
     "visibility": 1
   },
   {
+    "name": "Hackerboot - live ASCII boot animation",
+    "description": "Live, code-generated ASCII hacker-terminal boot animation (Android 13). Built for: crDroidAndroid-13.0-20250205-Mi439_4_19-v9.24. Disable or uninstall to restore the stock animation.",
+    "author": "Adhiraj36",
+    "repoUrl": "https://github.com/adhiraj36/hackerboot",
+    "visibility": 1
+  },
+  {
     "name": "HD Audio",
     "description": "SoundMod of goodies.",
     "author": "Michael C Swartout",
@@ -1407,6 +1421,13 @@
     "visibility": 1
   },
   {
+    "name": "logd_disable",
+    "description": "Disable logd (blank + stop on boot)",
+    "author": "OPlusWearTool",
+    "repoUrl": "https://github.com/ricklou2/logd-disable",
+    "visibility": 1
+  },
+  {
     "name": "Lune Bridge",
     "description": "Warmer, darker, calmer screens. Candlelight to 1700K, dimming below the panel minimum, flicker-safe mode for PWM eye strain, and Quiet Field to stop apps waking you. Companion to SonoLune.",
     "author": "uraniam9",
@@ -1605,6 +1626,13 @@
     "description": "Exposes RAW16 on rear (4080x3072) and front (3264x2448) cameras via a patched libmtkcam_metastore.so bind mount. Stock lib sha256 d4d71c54 required.",
     "author": "richard",
     "repoUrl": "https://github.com/rchrdariza/moto-g15-raw",
+    "visibility": 1
+  },
+  {
+    "name": "Mount Mask For Userspace",
+    "description": "Mount Mask For Userspace (formerly Mount Unveil). No-hook Zygisk module, default all=1: cleans module-owned mounts in the private namespace of every app except skip_packages. Live config + WebUI, no rebuild, new apps and other profiles covered. Needs ZygiskNext; tested on APatch. APatch Exclude self-heal and diagnose script included.",
+    "author": "zelect0r",
+    "repoUrl": "https://github.com/zelect0r/mmfu",
     "visibility": 1
   },
   {
@@ -2058,6 +2086,13 @@
     "visibility": 1
   },
   {
+    "name": "RedReply 红色问答 开机自启",
+    "description": "开机自动后台运行红色问答并守护；动作按钮用浏览器打开服务网页；WebUI（MIUIX）支持启停、日志与 Python 环境安装",
+    "author": "caudi",
+    "repoUrl": "https://github.com/maoyuna0w0/redreply-kernelsu-module",
+    "visibility": 1
+  },
+  {
     "name": "RemoteSH (Dropbear + playit.gg)",
     "description": "Mount-free root SSH server (Dropbear PBKDF2 + playit.gg tunnel) for KernelSU/APatch/Magisk with WebUI, output file control, and SuSFS auto-hide.",
     "author": "RemoteSH",
@@ -2092,6 +2127,13 @@
     "repoUrl": "https://github.com/PerformanC/ReZygisk",
     "visibility": 1,
     "license": "GPL-3.0"
+  },
+  {
+    "name": "Root Disable Enable Switch",
+    "description": "Enable/disable root via WebUI. OrangeFox auto-restores apatch*.img without manual flashing.",
+    "author": "zelect0r",
+    "repoUrl": "https://github.com/zelect0r/rdes",
+    "visibility": 1
   },
   {
     "name": "Rotation Suggestions Toggle",
@@ -2726,6 +2768,13 @@
     "description": "This module try to detect and fix bootloops caused by Magisk modules.",
     "author": "rhythmcache.t.me",
     "repoUrl": "https://github.com/Magisk-Modules-Alt-Repo/YetAnotherBootloopProtector",
+    "visibility": 1
+  },
+  {
+    "name": "Yet Another Font Manager",
+    "description": "Status: Ready | Profile: None | Add TTF/OTF files to /sdcard/CustomFonts",
+    "author": "h1nchek",
+    "repoUrl": "https://github.com/h1nchek/yafm-module",
     "visibility": 1
   },
   {
