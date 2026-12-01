@@ -132,6 +132,10 @@
       "kind": "catalog",
       "url": "https://github.com/cinitdev/appopt"
     },
+    "arkmodloader": {
+      "kind": "catalog",
+      "url": "https://github.com/kapiushoni/ark-modloader"
+    },
     "AshLooper": {
       "kind": "catalog",
       "url": "https://github.com/RipperHybrid/AshLooper"
@@ -584,6 +588,10 @@
       "kind": "catalog",
       "url": "https://github.com/denniswung/gamepaddex"
     },
+    "gaming_tweak": {
+      "kind": "catalog",
+      "url": "https://github.com/hafiezanarman/gaming-tweak-v1.0.0"
+    },
     "gemini_default_assistant_keeper": {
       "kind": "catalog",
       "url": "https://github.com/arimacose/keep_default_assistant_as_gemini"
@@ -844,6 +852,10 @@
       "kind": "catalog",
       "url": "https://github.com/ricklou2/logd-disable"
     },
+    "LuciferVeil": {
+      "kind": "catalog",
+      "url": "https://github.com/shibry88-netizen/luciferveil"
+    },
     "lune_bridge": {
       "kind": "mmrl",
       "url": "https://gr.dergoogler.com/gmr/"
@@ -1084,6 +1096,10 @@
       "kind": "catalog",
       "url": "https://github.com/ban-sky/openeuicc_for_magisk"
     },
+    "ospl-fix": {
+      "kind": "catalog",
+      "url": "https://github.com/zelect0r/ospl-fix"
+    },
     "meta-overlayfs": {
       "kind": "catalog",
       "url": "https://github.com/KernelSU-Modules-Repo/meta-overlayfs"
@@ -1123,6 +1139,10 @@
     "pi-sing": {
       "kind": "catalog",
       "url": "https://github.com/thoitiettxl-cyber/pi-sing"
+    },
+    "pico4-steamlink-velfix": {
+      "kind": "catalog",
+      "url": "https://github.com/ubootvrc/pico4-steamlink-velfix"
     },
     "pillarbox": {
       "kind": "catalog",
@@ -1536,10 +1556,6 @@
       "kind": "catalog",
       "url": "https://github.com/reveny/Android-VBMeta-Fixer"
     },
-    "vdbackup": {
-      "kind": "catalog",
-      "url": "https://github.com/vd171/vd-backup"
-    },
     "zygisk_vector": {
       "kind": "mmrl",
       "url": "https://shamratrh-web.github.io/mmrl-repo/"
@@ -1615,6 +1631,10 @@
     "mmrl_wpd": {
       "kind": "mmrl",
       "url": "https://vc-teahouse.github.io/magisk-module-repo/"
+    },
+    "xiaomi_dialer_mms_hos4_eea": {
+      "kind": "catalog",
+      "url": "https://github.com/como-cuando-que/poco-x7-pro-hyperos4-ksu-modules"
     },
     "uu-wheel-evdev": {
       "kind": "catalog",
@@ -1723,6 +1743,10 @@
     "COPG": {
       "kind": "catalog",
       "url": "https://github.com/AlirezaParsi/COPG"
+    },
+    "nabu_pen_buttons": {
+      "kind": "catalog",
+      "url": "https://github.com/xinya28/nabu-os3-a16-module"
     },
     "secondspace_hotspot_guard": {
       "kind": "catalog",
@@ -3436,10 +3460,6 @@
       "kind": "mmrl",
       "url": "https://zelect0r.github.io/zamr/"
     },
-    "ospl-fix": {
-      "kind": "mmrl",
-      "url": "https://zelect0r.github.io/zamr/"
-    },
     "BCR": {
       "kind": "mmrl",
       "url": "https://zguation-projects.github.io/ZG-R/"
@@ -3503,6 +3523,10 @@
     "systemless_hosts": {
       "kind": "mmrl",
       "url": "https://raw.githubusercontent.com/RavenWolf1998/MMRL-Magisk-Module-Repo/main/"
+    },
+    "vdbackup": {
+      "kind": "mmrl",
+      "url": "https://raw.githubusercontent.com/VD171/VD-Modules/master/"
     },
     "vddropbear": {
       "kind": "mmrl",
@@ -3778,6 +3802,7 @@
     "busybox-ndk": 3,
     "mountify": 6,
     "stevenblock": 2,
+    "ospl-fix": 2,
     "mmfu": 2,
     "rdes": 2,
     "Malwack": 2,
@@ -3883,7 +3908,6 @@
     "bypasser": 1,
     "aa4mg": 1,
     "COPG-VD": 1,
-    "vdbackup": 1,
     "fas_rs": 1,
     "hostsredirect": 1,
     "magisk_custompinyindictionary_fcitx": 1,
@@ -3945,8 +3969,7 @@
     "alwaysstrong-inject": 1,
     "alwaysstrong-nopif": 1,
     "ashlooper": 1,
-    "opcamera_8t_9r": 1,
-    "ospl-fix": 1
+    "opcamera_8t_9r": 1
   },
   "ksu_origins": {
     "https://github.com/rrr333nnn333/brene": "catalog",
@@ -4085,6 +4108,7 @@
     "https://github.com/lan13443/google-photo-on-xringo1": "catalog",
     "https://github.com/youtiaoll1745055735-afk/gameshield": "catalog",
     "https://github.com/denniswung/gamepaddex": "catalog",
+    "https://github.com/hafiezanarman/gaming-tweak-v1.0.0": "catalog",
     "https://github.com/arimacose/keep_default_assistant_as_gemini": "catalog",
     "https://github.com/kahramanedit/magisk-gifboot": "catalog",
     "https://github.com/privshell/gitmigrator-ksu": "catalog",
@@ -4146,6 +4170,7 @@
     "https://github.com/scozzadroid-cpu/lockjaw-magisk-ksu": "catalog",
     "https://github.com/hxreborn/log-catcher": "catalog",
     "https://github.com/ricklou2/logd-disable": "catalog",
+    "https://github.com/shibry88-netizen/luciferveil": "catalog",
     "https://github.com/uraniam9/lune-bridge": "catalog",
     "https://github.com/inverx/lysis": "catalog",
     "https://github.com/zy0x/lynx": "catalog",
@@ -4196,6 +4221,7 @@
     "https://github.com/magisk-modules-alt-repo/oneplus-8series-9r-camera-unlocker": "catalog",
     "https://github.com/rahulhingve/oneplus8t-dualband-hotspot-wifi": "catalog",
     "https://github.com/aloozchips/oneuiemojipack": "catalog",
+    "https://github.com/zelect0r/ospl-fix": "catalog",
     "https://github.com/kernelsu-modules-repo/meta-overlayfs": "catalog",
     "https://github.com/epicmann24/oosgms-optimiser": "catalog",
     "https://github.com/rhythmcache/partition-backup": "catalog",
@@ -4205,6 +4231,7 @@
     "https://github.com/silvertax/phhims-volte-o2": "catalog",
     "https://github.com/kailoinf/phoneserver": "catalog",
     "https://github.com/thoitiettxl-cyber/pi-sing": "catalog",
+    "https://github.com/ubootvrc/pico4-steamlink-velfix": "catalog",
     "https://github.com/orev7s/pillarbox": "catalog",
     "https://github.com/bennybrit/pixel-5g-enabler": "catalog",
     "https://github.com/elcapitanoe/komodo-build-prop": "catalog",
@@ -4317,6 +4344,7 @@
     "https://github.com/hyperramzey/wcg_f946b": "catalog",
     "https://github.com/e3n-glotm/wifi7-lab-safe": "catalog",
     "https://github.com/googlers-repo/wpd": "catalog",
+    "https://github.com/como-cuando-que/poco-x7-pro-hyperos4-ksu-modules": "catalog",
     "https://github.com/nosiybugs/uu-wheel-evdev": "catalog",
     "https://github.com/leapdragon/xiaomiplaystorefix": "catalog",
     "https://github.com/cherwing/xiaomi_usb_security_bypass": "catalog",
@@ -4339,6 +4367,7 @@
     "https://github.com/j-hc/zygisk-detach": "catalog",
     "https://github.com/hongphong5115/zygote-heap-scrub": "catalog",
     "https://github.com/alirezaparsi/copg": "catalog",
+    "https://github.com/xinya28/nabu-os3-a16-module": "catalog",
     "https://github.com/earlchen945/secondspacehotspotguard": "catalog",
     "https://github.com/luoyi0914/thermocharge": "catalog",
     "https://github.com/tsangasuna/hoshitele-dns-module": "catalog",

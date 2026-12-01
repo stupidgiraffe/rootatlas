@@ -3,19 +3,19 @@
   "source": "https://github.com/krishna3163/best-root-apps-for-android",
   "upstream_website": "https://krishna3163.github.io/best-root-apps-for-android/",
   "summary": {
-    "total_entries": 2126,
-    "readme_entries": 2081,
+    "total_entries": 2149,
+    "readme_entries": 2104,
     "morphe_entries": 45,
     "tracker_extras": 0,
-    "unique_github_repositories": 2016,
+    "unique_github_repositories": 2039,
     "by_kind": {
       "android_app": 36,
-      "android_tool": 752,
+      "android_tool": 763,
       "lsposed": 194,
-      "lsposed_or_zygisk": 355,
+      "lsposed_or_zygisk": 361,
       "patched_apk": 45,
-      "root_module_candidate": 519,
-      "shizuku": 225
+      "root_module_candidate": 523,
+      "shizuku": 227
     },
     "by_provider": {
       "adguard.com": 1,
@@ -23,7 +23,7 @@
       "blokada.org": 1,
       "codeberg.org": 3,
       "gitea.angry.im": 1,
-      "github.com": 2063,
+      "github.com": 2086,
       "gitlab.com": 6,
       "joycondroid.gitbook.io": 1,
       "lsposed.zip": 1,
@@ -37,14 +37,14 @@
       "revanced.app": 1,
       "xdaforums.com": 2
     },
-    "repository_candidates": 2016,
-    "checked_repositories": 2016,
+    "repository_candidates": 2039,
+    "checked_repositories": 2039,
     "pending_repositories": 0,
-    "valid_module_repositories": 455,
-    "mmrl_modules": 913,
-    "kernelsu_next_modules": 414,
-    "catalog_mmrl_modules": 439,
-    "catalog_kernelsu_next_modules": 397,
+    "valid_module_repositories": 461,
+    "mmrl_modules": 919,
+    "kernelsu_next_modules": 420,
+    "catalog_mmrl_modules": 445,
+    "catalog_kernelsu_next_modules": 403,
     "federated_mmrl_sources": 51,
     "federated_ksu_sources": 2
   },
@@ -28645,6 +28645,443 @@
       "repository": "h1nchek/yafm-module"
     },
     {
+      "id": "afe01d09f219b6f550",
+      "name": "android-debloater",
+      "url": "https://github.com/xliviax-dev/android-debloater",
+      "description": "Windows app to remove and disable Android bloatware over ADB, without root. Reversible.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/xliviax-dev/android-debloater"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "xliviax-dev/android-debloater"
+    },
+    {
+      "id": "4e175f36543d790f83",
+      "name": "android-usb-bluetooth-hal",
+      "url": "https://github.com/prithic05/android-usb-bluetooth-hal",
+      "description": "Userspace USB-HCI Bluetooth HAL & Magisk module for Android — route Android’s native Bluetooth stack (including software LHDC v5 192kHz/1000kbps) through an external TP-Link UB500 Plus (RTL8761BU) USB adapter over usbfs without kernel recompilation, with automatic fallback to internal Bluetooth.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/prithic05/android-usb-bluetooth-hal"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "prithic05/android-usb-bluetooth-hal"
+    },
+    {
+      "id": "4ffd3da8d3c417ace3",
+      "name": "ark-modloader",
+      "url": "https://github.com/kapiushoni/ark-modloader",
+      "description": "Mod loader for ARK: Survival Evolved Mobile 2.0.29 (UE 4.17): mods as folders with mod.json — AngelScript with direct access to game types, UFunction and native C++ hooks, .pak assets, live reload, in-game MODS menu. MuMu installer and Magisk/Zygisk module.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/kapiushoni/ark-modloader"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "kapiushoni/ark-modloader"
+    },
+    {
+      "id": "13f246eba8f91260d3",
+      "name": "camara-nativa-aosp-s20fe",
+      "url": "https://github.com/juancamilocastaneda85/camara-nativa-aosp-s20fe",
+      "description": "Samsung One UI camera (SamsungCamera 13.1) ported to crDroid / AOSP Android 16 on Galaxy S20 FE (r8q) — KernelSU module with multi-frame processing, slow motion, panorama and 4K60",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/juancamilocastaneda85/camara-nativa-aosp-s20fe"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "juancamilocastaneda85/camara-nativa-aosp-s20fe"
+    },
+    {
+      "id": "9232234e77f36e40a0",
+      "name": "exlinkdev",
+      "url": "https://github.com/sol01st/exlinkdev",
+      "description": "点击和复制链接可选择系统浏览器打开或直达跳转目标应用（LSPosed 模块，libxposed API 102）",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/sol01st/exlinkdev"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "sol01st/exlinkdev"
+    },
+    {
+      "id": "361b414177c41299e9",
+      "name": "GAMING-TWEAK-v1.0.0",
+      "url": "https://github.com/hafiezanarman/gaming-tweak-v1.0.0",
+      "description": "GAMING-TWEAK is an advanced Magisk module powered by Zygisk, designed to enhance Android gaming performance through CPU/GPU optimization, RAM management, and system tweaks. Supports multiple games, including Unity Engine titles, for smoother gameplay, improved responsiveness, and reduced lag. Developed by CJ7xGAMING.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/hafiezanarman/gaming-tweak-v1.0.0"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "hafiezanarman/gaming-tweak-v1.0.0"
+    },
+    {
+      "id": "7c4cab70dff1ac5085",
+      "name": "gnirehtet-gui",
+      "url": "https://github.com/sawongam/gnirehtet-gui",
+      "description": "Desktop app for gnirehtet: use your computer's internet on your Android phone over USB, no root needed",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/sawongam/gnirehtet-gui"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "sawongam/gnirehtet-gui"
+    },
+    {
+      "id": "f9a3d27ad39298cddd",
+      "name": "linux-movil",
+      "url": "https://github.com/carlosrtrt/linux-movil",
+      "description": "Escritorio Linux completo (Ubuntu 24.04, XFCE o GNOME) en Android, con GPU Adreno, en una sola app. Sin root.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/carlosrtrt/linux-movil"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "carlosrtrt/linux-movil"
+    },
+    {
+      "id": "102ee3e539534ed498",
+      "name": "LuciferVeil",
+      "url": "https://github.com/shibry88-netizen/luciferveil",
+      "description": "Environment hiding module for Android (KernelSU/Magisk/APatch) - property & residual layer. For Android tech research only.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/shibry88-netizen/luciferveil"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "shibry88-netizen/luciferveil"
+    },
+    {
+      "id": "0877d689404a48d9f1",
+      "name": "macro-forge",
+      "url": "https://github.com/brunoccst/macro-forge",
+      "description": "Build your own on-phone macro app for any Android game: screen reading, OCR and template matching, accessibility taps, YAML macros, hot-loaded logic and macro packs, and a Claude connector to play and write macros from chat. No PC, no root.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/brunoccst/macro-forge"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "brunoccst/macro-forge"
+    },
+    {
+      "id": "7c3a0a16915fb3ac03",
+      "name": "nabu-os3-a16-module",
+      "url": "https://github.com/xinya28/nabu-os3-a16-module",
+      "description": "小米平板 5（nabu）HyperOS 3 / Android 16 的 KernelSU 模块合并仓库",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/xinya28/nabu-os3-a16-module"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "xinya28/nabu-os3-a16-module"
+    },
+    {
+      "id": "17dd986289cc916636",
+      "name": "ospl-fix",
+      "url": "https://github.com/zelect0r/ospl-fix",
+      "description": "Root module that restores the real system security patch level so the built-in OTA updater works with integrity modules.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/zelect0r/ospl-fix"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "zelect0r/ospl-fix"
+    },
+    {
+      "id": "4120bba057a6bb7264",
+      "name": "pico4-steamlink-velfix",
+      "url": "https://github.com/ubootvrc/pico4-steamlink-velfix",
+      "description": "Zygisk module that fixes the Pico 4 Steam Link head wobble after recentering, without patching the app",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ubootvrc/pico4-steamlink-velfix"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "ubootvrc/pico4-steamlink-velfix"
+    },
+    {
+      "id": "7c6a9aa62e57271baf",
+      "name": "POCO-X7-Pro-HyperOS4-KSU-Modules",
+      "url": "https://github.com/como-cuando-que/poco-x7-pro-hyperos4-ksu-modules",
+      "description": "KernelSU Next modules for POCO X7 Pro (rodin_eea) on HyperOS 4 EEA (Android 17): Xiaomi Dialer/InCallUI/Messages & Flagship Visual Unlock (Advanced Textures + Liquid Glass)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/como-cuando-que/poco-x7-pro-hyperos4-ksu-modules"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "como-cuando-que/poco-x7-pro-hyperos4-ksu-modules"
+    },
+    {
+      "id": "924deb9bb01793bc47",
+      "name": "QQM3Bar",
+      "url": "https://github.com/xiaowu8848/qqm3bar",
+      "description": "QQ 底栏 → Material Design 3 导航栏｜LSPatch / LSPosed 模块",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/xiaowu8848/qqm3bar"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "xiaowu8848/qqm3bar"
+    },
+    {
+      "id": "83b02dcc34360b42f7",
+      "name": "QuickBuds",
+      "url": "https://github.com/spizganed/quickbuds",
+      "description": "Open-source alternative to HeyMelody, realme Link and the Soundcore app for Android, Windows, Linux and macOS. Control OnePlus, OPPO, realme, DIZO and Soundcore earbuds over Bluetooth, no root: noise control, equalizer, hearing profile, gestures, wear detection, find my earbuds, dual connection, low latency, widgets and a tray panel.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/spizganed/quickbuds"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "spizganed/quickbuds"
+    },
+    {
+      "id": "2549fb19e3f02ea28c",
+      "name": "rivoxagroup.github.io",
+      "url": "https://github.com/rivoxagroup/rivoxagroup.github.io",
+      "description": "GitHub Pages root site for Android App Links verification",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/rivoxagroup/rivoxagroup.github.io"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "rivoxagroup/rivoxagroup.github.io"
+    },
+    {
+      "id": "b63b441b8bfa8f5873",
+      "name": "Stylish-Volume",
+      "url": "https://github.com/hassan-l/stylish-volume",
+      "description": "Stylish Volume: compact Android volume panels and automatic per-app mixing with Shizuku, root and Monet.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/hassan-l/stylish-volume"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "hassan-l/stylish-volume"
+    },
+    {
+      "id": "7b8aaf0844b02fe1d1",
+      "name": "SurfaceFlinger-120Hz-VSYNC",
+      "url": "https://github.com/cyaniket999/surfaceflinger-120hz-vsync",
+      "description": "Universal Magisk/KernelSU module that tightens SurfaceFlinger VSYNC phase durations and unlocks 120Hz+ frame pacing in Android 12–16+ games with zero background overhead.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/cyaniket999/surfaceflinger-120hz-vsync"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "cyaniket999/surfaceflinger-120hz-vsync"
+    },
+    {
+      "id": "23daba719c3bcba942",
+      "name": "taskmanager-gaming",
+      "url": "https://github.com/damak98/taskmanager-gaming",
+      "description": "Android Task Manager with Shizuku Gaming Mode (freeze background apps until Gaming Mode is OFF)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/damak98/taskmanager-gaming"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "damak98/taskmanager-gaming"
+    },
+    {
+      "id": "3b2bc191ec4b696ead",
+      "name": "UidPermGuard",
+      "url": "https://github.com/kaixenberg/uidpermguard",
+      "description": "LSPosed module (API 102): stops hidden apps' UIDs from leaking through IPackageManager.checkUidPermission",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/kaixenberg/uidpermguard"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "kaixenberg/uidpermguard"
+    },
+    {
+      "id": "56d038d3fc77178595",
+      "name": "unshort-android",
+      "url": "https://github.com/lextis/unshort-android",
+      "description": "UnShort is a lightweight, open-source, no-root YouTube Shorts blocker built for Android 17 (API 37). It runs locally via native Accessibility APIs to automatically exit Shorts views without requiring modified apps, background polling, or Internet permissions.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/lextis/unshort-android"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "lextis/unshort-android"
+    },
+    {
+      "id": "db4c02be5beb929039",
+      "name": "wsa-next",
+      "url": "https://github.com/wesmar/wsa-next",
+      "description": "WSA-Next: Android 15 for Windows Subsystem for Android (WSA) on Windows 11, built from AOSP with Google Play. One-click C++23 installer and updater, Bluetooth, Windows Hello as fingerprint, SIM, SMS and MMS from the PC's modem, root confirmed by Windows Hello (no Magisk), ARM64 apps via ndk_translation. Free, open source (MIT), signed releases.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/wesmar/wsa-next"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "wesmar/wsa-next"
+    },
+    {
       "id": "cc52f8fa35dcda6edd",
       "name": "⭐ KernelSU",
       "url": "https://github.com/tiann/KernelSU",
@@ -41774,5 +42211,5 @@
       "build_type": "release"
     }
   ],
-  "updated": 1796030961
+  "updated": 1796117560
 }

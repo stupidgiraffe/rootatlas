@@ -6,7 +6,7 @@
   "description": "RootAtlas unifies independent Android module repositories with transparent provenance and daily sync.",
   "metadata": {
     "version": 1,
-    "timestamp": 1796030961.0
+    "timestamp": 1796117560.0
   },
   "modules": [
     {
@@ -77,8 +77,8 @@
       "id": "integrity-box",
       "name": ".𝙄𝙣𝙩𝙚𝙜𝙧𝙞𝙩𝙮 𝘽𝙤𝙭 📦",
       "author": "𝗠𝗘𝗢𝗪𝗻𝗮 💅",
-      "version": "ßeta 8",
-      "versionCode": 48400,
+      "version": "v49",
+      "versionCode": 49000,
       "track": {
         "type": "GIT",
         "added": 1792260970.0,
@@ -86,11 +86,11 @@
       },
       "versions": [
         {
-          "versionCode": 48400,
-          "version": "ßeta 8",
-          "timestamp": 1795971338.0,
-          "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/Beta-R8/Integrity-Box-Beta-8.zip",
-          "size": 3811084,
+          "versionCode": 49000,
+          "version": "v49",
+          "timestamp": 1796062051.0,
+          "zipUrl": "https://github.com/MeowDump/Integrity-Box/releases/download/v49/v49-Integrity-Box-01-12-2026.zip",
+          "size": 3823913,
           "changelog": ""
         }
       ],
@@ -114,7 +114,7 @@
         "mmrl.permission.DEXS"
       ],
       "maxApi": 36,
-      "size": 3811084
+      "size": 3823913
     },
     {
       "id": "playintegrity",
@@ -628,7 +628,7 @@
       ],
       "permissions": [],
       "size": 828351,
-      "stars": 10
+      "stars": 12
     },
     {
       "id": "adawayadblocker",
@@ -1072,25 +1072,25 @@
     {
       "id": "AdGuardHome",
       "name": "AdGuardHome for Root",
-      "version": "20261027",
-      "versionCode": 55,
+      "version": "20261201",
+      "versionCode": 56,
       "author": "twoone3",
       "description": "none",
       "homepage": "https://github.com/twoone-3/AdGuardHomeForRoot",
-      "size": 11321973,
+      "size": 10741795,
       "verified": false,
       "track": {
         "type": "GIT",
-        "added": 1793106671.0,
+        "added": 1796106840.0,
         "source": "https://github.com/twoone-3/AdGuardHomeForRoot"
       },
       "versions": [
         {
-          "version": "20261027",
-          "versionCode": 55,
-          "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20261027/AdGuardHomeForRoot_arm64.zip",
-          "timestamp": 1793106671.0,
-          "size": 11321973
+          "version": "20261201",
+          "versionCode": 56,
+          "zipUrl": "https://github.com/twoone-3/AdGuardHomeForRoot/releases/download/20261201/AdGuardHomeForRoot_arm64.zip",
+          "timestamp": 1796106840.0,
+          "size": 10741795
         }
       ]
     },
@@ -1854,8 +1854,8 @@
       "id": "android_luks_mounter",
       "name": "Android LUKS Mounter",
       "author": "Rex Ackermann",
-      "version": "v1.5.87",
-      "versionCode": 1587,
+      "version": "v1.5.88",
+      "versionCode": 1588,
       "track": {
         "type": "GIT",
         "added": 1794104428.0,
@@ -1863,11 +1863,11 @@
       },
       "versions": [
         {
-          "versionCode": 1587,
-          "version": "v1.5.87",
-          "timestamp": 1795429793.0,
-          "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.87/android-luks-mounter-v1.5.87.zip",
-          "size": 47641,
+          "versionCode": 1588,
+          "version": "v1.5.88",
+          "timestamp": 1796037505.0,
+          "zipUrl": "https://github.com/rexackermann/android-luks-mounter/releases/download/v1.5.88/android-luks-mounter-v1.5.88.zip",
+          "size": 47642,
           "changelog": ""
         }
       ],
@@ -1886,7 +1886,7 @@
         "kernelsu.permission.WEBUI"
       ],
       "maxApi": 36,
-      "size": 47641
+      "size": 47642
     },
     {
       "id": "pppoe-enabler",
@@ -2024,7 +2024,7 @@
         {
           "versionCode": 8,
           "version": "v1.3.4",
-          "timestamp": 1795995559.0,
+          "timestamp": 1796018208.0,
           "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/abootloop/releases/download/v1.3.4/abootloop.zip",
           "size": 5011,
           "changelog": "https://raw.githubusercontent.com/Magisk-Modules-Alt-Repo/abootloop/main/changelog.md"
@@ -2504,6 +2504,31 @@
       ],
       "verified": false,
       "description": "Magisk module to install Arimo font systemlessly"
+    },
+    {
+      "id": "arkmodloader",
+      "name": "ArkModLoader",
+      "version": "v1.1.3",
+      "versionCode": 10103,
+      "author": "ArkModLoader",
+      "description": "Загрузчик модов для ARK Mobile 2.0.29 (нужен Zygisk). Моды: Android/data/com.studiowildcard.wardrumstudios.ark/files/ArkMods",
+      "homepage": "https://github.com/kapiushoni/ark-modloader",
+      "size": 1561301,
+      "verified": false,
+      "track": {
+        "type": "GIT",
+        "added": 1796075121.0,
+        "source": "https://github.com/kapiushoni/ark-modloader"
+      },
+      "versions": [
+        {
+          "version": "v1.1.3",
+          "versionCode": 10103,
+          "zipUrl": "https://github.com/Kapiushoni/ark-modloader/releases/download/v1.1.3/ArkModLoader-1.1.3-magisk.zip",
+          "timestamp": 1796075121.0,
+          "size": 1561301
+        }
+      ]
     },
     {
       "id": "AshLooper",
@@ -3021,7 +3046,7 @@
       ],
       "permissions": [],
       "size": 4027697,
-      "stars": 44
+      "stars": 45
     },
     {
       "id": "Aurora",
@@ -3523,7 +3548,7 @@
         {
           "versionCode": 199680,
           "version": "3.12",
-          "timestamp": 1795995559.0,
+          "timestamp": 1796018208.0,
           "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v3.12/BCR-3.12-release.zip",
           "size": 2714803,
           "changelog": "https://github.com/chenxiaolong/BCR/raw/v3.12/app/magisk/updates/release/changelog.txt"
@@ -3696,7 +3721,7 @@
         "magisk.permission.POST_FS_DATA"
       ],
       "size": 3022006,
-      "stars": 600
+      "stars": 599
     },
     {
       "id": "bfr_webui_go",
@@ -4486,25 +4511,25 @@
     {
       "id": "caros-switcher",
       "name": "CarOS Profile Switcher (Wired & Wireless AA)",
-      "version": "0.2.4",
-      "versionCode": 5,
-      "author": "Vincent+ChatGPT",
-      "description": "Auto WIRED/WIRELESS switching + Smart WiFi + Nova default + charge limit + carbox parking mode. Config: /data/adb/caros/config.env. v0.2.4: reliable detection, safe charge limit, safer config",
+      "version": "0.2.7",
+      "versionCode": 8,
+      "author": "Doezer",
+      "description": "Auto WIRED/WIRELESS switching + Smart WiFi + Nova default + charge limit + carbox parking mode. Config: /data/adb/caros/config.env. v0.2.7: author metadata update",
       "homepage": "https://github.com/doezer/caros-profile-switcher",
-      "size": 12587,
+      "size": 16716,
       "verified": false,
       "track": {
         "type": "GIT",
-        "added": 1795180307.0,
+        "added": 1796069962.0,
         "source": "https://github.com/doezer/caros-profile-switcher"
       },
       "versions": [
         {
-          "version": "0.2.4",
-          "versionCode": 5,
-          "zipUrl": "https://github.com/Doezer/CarOS-Profile-Switcher/releases/download/v0.2.4/CarOS_Profile_Switcher-v0.2.4.zip",
-          "timestamp": 1795180307.0,
-          "size": 12587
+          "version": "0.2.7",
+          "versionCode": 8,
+          "zipUrl": "https://github.com/Doezer/CarOS-Profile-Switcher/releases/download/v0.2.7/CarOS_Profile_Switcher-v0.2.7.zip",
+          "timestamp": 1796069962.0,
+          "size": 16716
         }
       ]
     },
@@ -5013,25 +5038,25 @@
     {
       "id": "cliproxyapi",
       "name": "CLIProxyAPI",
-      "version": "v8.1.8",
-      "versionCode": 800100800,
+      "version": "v8.1.9",
+      "versionCode": 800100900,
       "author": "tsaQB",
       "description": "CLIProxyAPI boot service for Android.",
       "homepage": "https://github.com/as-tsaqib/cliproxyapi-module",
-      "size": 29558369,
+      "size": 30457538,
       "verified": false,
       "track": {
         "type": "GIT",
-        "added": 1795812075.0,
+        "added": 1796086791.0,
         "source": "https://github.com/as-tsaqib/cliproxyapi-module"
       },
       "versions": [
         {
-          "version": "v8.1.8",
-          "versionCode": 800100800,
-          "zipUrl": "https://github.com/tsaQB/cliproxyapi-android/releases/download/v8.1.8/cliproxyapi-magisk.zip",
-          "timestamp": 1795812075.0,
-          "size": 29558369
+          "version": "v8.1.9",
+          "versionCode": 800100900,
+          "zipUrl": "https://github.com/tsaQB/cliproxyapi-android/releases/download/v8.1.9/cliproxyapi-magisk.zip",
+          "timestamp": 1796086791.0,
+          "size": 30457538
         }
       ]
     },
@@ -5364,7 +5389,7 @@
       ],
       "permissions": [],
       "size": 141595,
-      "stars": 16
+      "stars": 17
     },
     {
       "id": "oplus-cloud-block",
@@ -5424,7 +5449,7 @@
       ],
       "permissions": [],
       "size": 168486,
-      "stars": 7
+      "stars": 8
     },
     {
       "id": "Logd_Disabler_ColorOS16",
@@ -5463,7 +5488,7 @@
       ],
       "permissions": [],
       "size": 642548,
-      "stars": 25
+      "stars": 26
     },
     {
       "id": "73sydney.coloursatmod",
@@ -5902,14 +5927,22 @@
       "id": "cubic-adblock",
       "name": "Cubic-AdBlock",
       "author": "Vaz15k",
-      "version": "v3.28",
-      "versionCode": 3028,
+      "version": "v3.29",
+      "versionCode": 3029,
       "track": {
         "type": "ONLINE_JSON",
         "added": 0.0,
         "source": "https://github.com/Vaz15k/Cubic-AdBlock"
       },
       "versions": [
+        {
+          "versionCode": 3029,
+          "version": "v3.29",
+          "timestamp": 1796088742.784418,
+          "zipUrl": "https://gr.dergoogler.com/gmr/modules/cubic-adblock/v3.29_3029.zip",
+          "size": 3755994,
+          "changelog": "https://gr.dergoogler.com/gmr/modules/cubic-adblock/v3.29_3029.md"
+        },
         {
           "versionCode": 3028,
           "version": "v3.28",
@@ -5941,14 +5974,6 @@
           "zipUrl": "https://gr.dergoogler.com/gmr/modules/cubic-adblock/v3.25_3025.zip",
           "size": 3737632,
           "changelog": "https://gr.dergoogler.com/gmr/modules/cubic-adblock/v3.25_3025.md"
-        },
-        {
-          "versionCode": 3024,
-          "version": "v3.24",
-          "timestamp": 1793053737.165855,
-          "zipUrl": "https://gr.dergoogler.com/gmr/modules/cubic-adblock/v3.24_3024.zip",
-          "size": 3704101,
-          "changelog": "https://gr.dergoogler.com/gmr/modules/cubic-adblock/v3.24_3024.md"
         }
       ],
       "verified": false,
@@ -5960,7 +5985,7 @@
       "categories": [
         "Adblocking and Hosts Files"
       ],
-      "size": 3729050,
+      "size": 3755994,
       "stars": 80
     },
     {
@@ -6316,7 +6341,7 @@
         "magisk.permission.RESETPROP"
       ],
       "size": 3962,
-      "stars": 49
+      "stars": 50
     },
     {
       "id": "damon_reclaim_off",
@@ -6568,7 +6593,7 @@
       ],
       "permissions": [],
       "size": 928204,
-      "stars": 935
+      "stars": 937
     },
     {
       "id": "deviceidchanger",
@@ -7608,7 +7633,7 @@
         "system"
       ],
       "permissions": [],
-      "stars": 98
+      "stars": 101
     },
     {
       "id": "duckmock",
@@ -9208,7 +9233,7 @@
       ],
       "permissions": [],
       "size": 213346,
-      "stars": 324
+      "stars": 325
     },
     {
       "id": "fresh-emoji",
@@ -9746,6 +9771,31 @@
           "zipUrl": "https://github.com/denniswung/GamePadDex/releases/download/v1.70/gpm_dex-v1.70.zip",
           "timestamp": 1795761152.0,
           "size": 368446
+        }
+      ]
+    },
+    {
+      "id": "gaming_tweak",
+      "name": "GAMING TWEAK",
+      "version": "1.0.6",
+      "versionCode": 10006,
+      "author": "CJ7",
+      "description": "Powered by CJ7 - Zygisk Native Gaming Engine (auto/manual game list, active-tweak notification, real scheduler, I/O and socket tweaks)",
+      "homepage": "https://github.com/hafiezanarman/gaming-tweak-v1.0.0",
+      "size": 699633,
+      "verified": false,
+      "track": {
+        "type": "GIT",
+        "added": 1796051813.0,
+        "source": "https://github.com/hafiezanarman/gaming-tweak-v1.0.0"
+      },
+      "versions": [
+        {
+          "version": "1.0.6",
+          "versionCode": 10006,
+          "zipUrl": "https://github.com/Hafiezanarman/GAMING-TWEAK-v1.0.0/releases/download/v1.0.6/GAMING-TWEAK-v1.0.6.zip",
+          "timestamp": 1796051813.0,
+          "size": 699633
         }
       ]
     },
@@ -10573,25 +10623,25 @@
     {
       "id": "HDAudio",
       "name": "HD Audio",
-      "version": "v25.2",
-      "versionCode": 252,
+      "version": "v25.6",
+      "versionCode": 256,
       "author": "Michael C Swartout",
       "description": "SoundMod of goodies.",
       "homepage": "https://github.com/mikary29/hdaudio-magisk-module",
-      "size": 1673234,
+      "size": 1674983,
       "verified": false,
       "track": {
         "type": "GIT",
-        "added": 1795900019.0,
+        "added": 1796086212.0,
         "source": "https://github.com/mikary29/hdaudio-magisk-module"
       },
       "versions": [
         {
-          "version": "v25.2",
-          "versionCode": 252,
-          "zipUrl": "https://github.com/Mikary29/HDAudio-Magisk-Module/releases/download/v6.0.0/HDAudio.zip",
-          "timestamp": 1795900019.0,
-          "size": 1673234
+          "version": "v25.6",
+          "versionCode": 256,
+          "zipUrl": "https://github.com/Mikary29/HDAudio-Magisk-Module/releases/download/v7.0.0/HDAudio.zip",
+          "timestamp": 1796086212.0,
+          "size": 1674983
         }
       ]
     },
@@ -11147,7 +11197,7 @@
         "system"
       ],
       "permissions": [],
-      "stars": 510
+      "stars": 511
     },
     {
       "id": "hybrid_mount",
@@ -11411,25 +11461,25 @@
     {
       "id": "hypercool",
       "name": "HyperCool - Heat & Battery Fix",
-      "version": "v2.5.0",
-      "versionCode": 250,
+      "version": "v2.5.3",
+      "versionCode": 253,
       "author": "Yudharn",
       "description": "Heat and battery fix for Android - Device: Qualcomm | MediaTek (one-shot at boot, only tiny opt-in keepers). Configure in WebUI, then reboot. Telegram Channel: @ModuleArchives.",
       "homepage": "https://github.com/yudharn/hypercool",
-      "size": 444000,
+      "size": 789576,
       "verified": false,
       "track": {
         "type": "GIT",
-        "added": 1796014709.0,
+        "added": 1796109871.0,
         "source": "https://github.com/yudharn/hypercool"
       },
       "versions": [
         {
-          "version": "v2.5.0",
-          "versionCode": 250,
-          "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.5.0/HyperCool_v2.5.0.zip",
-          "timestamp": 1796014709.0,
-          "size": 444000
+          "version": "v2.5.3",
+          "versionCode": 253,
+          "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.5.3/HyperCool_v2.5.3.zip",
+          "timestamp": 1796109871.0,
+          "size": 789576
         }
       ]
     },
@@ -13167,25 +13217,25 @@
     {
       "id": "android17-lhdc-a2dp-universal",
       "name": "LHDC A2DP Enabler (Android 17 universal)",
-      "version": "v2.2.0",
-      "versionCode": 20020,
+      "version": "v2.2.1",
+      "versionCode": 20021,
       "author": "Makuro-Arisaka",
       "description": "自动定位 audio_policy_configuration.xml，把 A2DP 输出端口迁进 bluetooth module 并声明 AUDIO_FORMAT_LHDC，让 Android 17 的原生 LHDC 真正出声。面向「LHDC 协商成功但完全无声」的 AOSP 蓝牙栈 + 高通音频 HAL 混合架构设备。",
       "homepage": "https://github.com/makuro-arisaka/android17-lhdc-a2dp-universal",
-      "size": 44745,
+      "size": 46144,
       "verified": false,
       "track": {
         "type": "GIT",
-        "added": 1795254767.0,
+        "added": 1796078520.0,
         "source": "https://github.com/makuro-arisaka/android17-lhdc-a2dp-universal"
       },
       "versions": [
         {
-          "version": "v2.2.0",
-          "versionCode": 20020,
-          "zipUrl": "https://github.com/Makuro-Arisaka/android17-lhdc-a2dp-universal/releases/download/v2.2.0/android17-lhdc-a2dp-universal.zip",
-          "timestamp": 1795254767.0,
-          "size": 44745
+          "version": "v2.2.1",
+          "versionCode": 20021,
+          "zipUrl": "https://github.com/Makuro-Arisaka/android17-lhdc-a2dp-universal/releases/download/v2.2.1/android17-lhdc-a2dp-universal.zip",
+          "timestamp": 1796078520.0,
+          "size": 46144
         }
       ]
     },
@@ -13758,6 +13808,31 @@
       "size": 5942906
     },
     {
+      "id": "LuciferVeil",
+      "name": "LuciferVeil",
+      "version": "v1.1.0",
+      "versionCode": 110,
+      "author": "Lucifer",
+      "description": "环境隐藏（属性层+残留层）：修正解锁/验证启动属性、补齐 ro.boot.vbmeta.digest、清理 logd/vold/PIF 残留、修复 /data/local/tmp 元数据。最小干预，只改确实坏的。配套 WebUI 与 doctor。仅供 Android 技术学习与环境自查。",
+      "homepage": "https://github.com/shibry88-netizen/luciferveil",
+      "size": 23184,
+      "verified": false,
+      "track": {
+        "type": "GIT",
+        "added": 1796053675.0,
+        "source": "https://github.com/shibry88-netizen/luciferveil"
+      },
+      "versions": [
+        {
+          "version": "v1.1.0",
+          "versionCode": 110,
+          "zipUrl": "https://github.com/shibry88-netizen/LuciferVeil/releases/download/v1.1.0/LuciferVeil-v1.1.0.zip",
+          "timestamp": 1796053675.0,
+          "size": 23184
+        }
+      ]
+    },
+    {
       "id": "lune_bridge",
       "name": "Lune Bridge",
       "author": "uraniam9",
@@ -14052,20 +14127,28 @@
       ],
       "permissions": [],
       "size": 5854640,
-      "stars": 645
+      "stars": 648
     },
     {
       "id": "magic_v2ray",
       "name": "Magic V2Ray",
       "author": "HuskyDG, vincentng295",
-      "version": "v5.1",
-      "versionCode": 219,
+      "version": "v5.2",
+      "versionCode": 221,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1795337241.0,
         "source": "https://github.com/vincentng295/Magic_V2Ray"
       },
       "versions": [
+        {
+          "versionCode": 221,
+          "version": "v5.2",
+          "timestamp": 1796046605.0,
+          "zipUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v5.2/magic_v2ray-v5.2-stub.zip",
+          "size": 3447,
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magic_v2ray/changelogs/v5.2.md"
+        },
         {
           "versionCode": 219,
           "version": "v5.1",
@@ -14097,14 +14180,6 @@
           "zipUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v4.0/magic_v2ray-v4.0-stub.zip",
           "size": 3292,
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magic_v2ray/changelogs/v4.0.md"
-        },
-        {
-          "versionCode": 211,
-          "version": "v3.4",
-          "timestamp": 1795337241.0,
-          "zipUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v3.4/magic_v2ray-v3.4-stub.zip",
-          "size": 3291,
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/magic_v2ray/changelogs/v3.4.md"
         }
       ],
       "verified": false,
@@ -14122,7 +14197,7 @@
       ],
       "permissions": [],
       "size": 3447,
-      "stars": 76
+      "stars": 78
     },
     {
       "id": "magisk_overlayfs",
@@ -14719,7 +14794,7 @@
         {
           "versionCode": 17290001,
           "version": "17.29.0-1",
-          "timestamp": 1795995559.0,
+          "timestamp": 1796018208.0,
           "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.29.0-1/MagiskFrida-17.29.0-1.zip",
           "size": 146885566,
           "changelog": "https://raw.githubusercontent.com/ViRb3/magisk-frida/master/CHANGELOG.md"
@@ -16506,7 +16581,7 @@
         {
           "versionCode": 54,
           "version": "v1.2",
-          "timestamp": 1795995559.0,
+          "timestamp": 1796018208.0,
           "zipUrl": "https://github.com/Rem01Gaming/net-switch/releases/download/1.2/net-switch-1.2-54-64b5764-release.zip",
           "size": 18560,
           "changelog": "https://raw.githubusercontent.com/Rem01Gaming/net-switch/main/changelog.md"
@@ -16582,7 +16657,7 @@
       ],
       "permissions": [],
       "size": 28085826,
-      "stars": 1495
+      "stars": 1501
     },
     {
       "id": "netproxy_xray",
@@ -16666,7 +16741,7 @@
         "security"
       ],
       "permissions": [],
-      "stars": 43
+      "stars": 44
     },
     {
       "id": "nfqttl",
@@ -17637,8 +17712,8 @@
       "id": "opcamera_8t_9r",
       "name": "OPCamera for OnePlus 8T / 9R",
       "author": "OnePlus / DerpFest contributors / juliazero",
-      "version": "1.1.0",
-      "versionCode": 117,
+      "version": "1.1.1",
+      "versionCode": 118,
       "track": {
         "type": "GIT",
         "added": 1795862447.0,
@@ -17646,11 +17721,11 @@
       },
       "versions": [
         {
-          "versionCode": 117,
-          "version": "1.1.0",
-          "timestamp": 1795995584.0,
-          "zipUrl": "https://github.com/juliazero/OPCamera-source/releases/download/v1.1.0/OPCamera-v1.1.0-8T-9R.zip",
-          "size": 318813221,
+          "versionCode": 118,
+          "version": "1.1.1",
+          "timestamp": 1796057921.0,
+          "zipUrl": "https://github.com/juliazero/OPCamera-8t-9r/releases/download/v1.1.1/OPCamera-v1.1.1-8T-9R.zip",
+          "size": 348084473,
           "changelog": ""
         }
       ],
@@ -17671,7 +17746,7 @@
         "magisk.permission.SEPOLICY"
       ],
       "maxApi": 37,
-      "size": 318813221
+      "size": 348084473
     },
     {
       "id": "open_fonts",
@@ -17829,40 +17904,27 @@
     {
       "id": "ospl-fix",
       "name": "OTA Security Patch Level Fix",
-      "author": "zelect0r",
       "version": "v1.2",
       "versionCode": 102,
+      "author": "zelect0r",
+      "description": "Resets the system SPL to the real ROM SPL at boot so the built-in OTA updater no longer treats spoofed dates as a downgrade. Includes a checker WebUI.",
+      "homepage": "https://github.com/zelect0r/ospl-fix",
+      "size": 18896,
+      "verified": false,
       "track": {
         "type": "GIT",
-        "added": 1795867679.0,
+        "added": 1796012769.0,
         "source": "https://github.com/zelect0r/ospl-fix"
       },
       "versions": [
         {
-          "versionCode": 102,
           "version": "v1.2",
-          "timestamp": 1796012769.0,
+          "versionCode": 102,
           "zipUrl": "https://github.com/zelect0r/ospl-fix/releases/download/v1.2/ospl-fix-v1.2.zip",
-          "size": 18896,
-          "changelog": ""
+          "timestamp": 1796012769.0,
+          "size": 18896
         }
-      ],
-      "verified": false,
-      "description": "Resets the system SPL to the real ROM SPL at boot so the built-in OTA updater no longer treats spoofed dates as a downgrade.",
-      "homepage": "https://github.com/zelect0r/ospl-fix",
-      "license": "GPL-3.0",
-      "categories": [
-        "Utility",
-        "WebUI"
-      ],
-      "permissions": [
-        "magisk.permission.SERVICE",
-        "magisk.permission.RESETPROP",
-        "magisk.permission.ACTION",
-        "kernelsu.permission.WEBUI"
-      ],
-      "maxApi": 36,
-      "size": 18896
+      ]
     },
     {
       "id": "font_collection_outfit",
@@ -18120,25 +18182,25 @@
     {
       "id": "phhims_volte",
       "name": "PhhIms VoLTE (r8q)",
-      "version": "v0.3.10",
-      "versionCode": 19,
+      "version": "v0.3.11",
+      "versionCode": 20,
       "author": "Silvertax, based on buddi0812's r8q-volte-phhims",
       "description": "Open-source IMS (PhhIms) for VoLTE and SMS over IMS on the Galaxy S20 FE Snapdragon (r8q), Android 17 and 16. Tested with o2 (DE), ONDO (MN), VIVACOM and A1 (BG), Turkcell and Vodafone (TR) and Jio (IN); testers wanted. Action button shows the VoLTE status. Boot-loop protected, log: /data/adb/phhims-volte.log",
       "homepage": "https://github.com/silvertax/phhims-volte-o2",
-      "size": 4928867,
+      "size": 4930880,
       "verified": false,
       "track": {
         "type": "GIT",
-        "added": 1795720901.0,
+        "added": 1796066134.0,
         "source": "https://github.com/silvertax/phhims-volte-o2"
       },
       "versions": [
         {
-          "version": "v0.3.10",
-          "versionCode": 19,
-          "zipUrl": "https://github.com/Silvertax/phhims-volte-o2/releases/download/v0.3.10/phhims_volte-v0.3.10.zip",
-          "timestamp": 1795720901.0,
-          "size": 4928867
+          "version": "v0.3.11",
+          "versionCode": 20,
+          "zipUrl": "https://github.com/Silvertax/phhims-volte-o2/releases/download/v0.3.11/phhims_volte-v0.3.11.zip",
+          "timestamp": 1796066134.0,
+          "size": 4930880
         }
       ]
     },
@@ -18189,6 +18251,31 @@
           "zipUrl": "https://github.com/thoitiettxl-cyber/pi-sing/releases/download/v1.8.8/Pi-Sing-v1.8.8.zip",
           "timestamp": 1795345751.0,
           "size": 41636
+        }
+      ]
+    },
+    {
+      "id": "pico4-steamlink-velfix",
+      "name": "Pico 4 Steam Link Head-Velocity Fix",
+      "version": "v1.2",
+      "versionCode": 102,
+      "author": "UbootVRC",
+      "description": "Fixes the Steam Link head wobble on Pico 4 by replacing the forwarded head linear velocity with a position-derived one, and corrects the eye-gaze position used for foveation on headsets with eye tracking. Works on official Steam Link, no APK patch. Scoped to Steam Link only. Needs Zygisk. Tune via /data/local/tmp/pico4velfix-corr \"mode window_ms gaze\" (default 1 35 1).",
+      "homepage": "https://github.com/ubootvrc/pico4-steamlink-velfix",
+      "size": 87753,
+      "verified": false,
+      "track": {
+        "type": "GIT",
+        "added": 1794530175.0,
+        "source": "https://github.com/ubootvrc/pico4-steamlink-velfix"
+      },
+      "versions": [
+        {
+          "version": "v1.2",
+          "versionCode": 102,
+          "zipUrl": "https://github.com/UbootVRC/pico4-steamlink-velfix/releases/download/v1.2/pico4-steamlink-velfix-v1.2.zip",
+          "timestamp": 1794530175.0,
+          "size": 87753
         }
       ]
     },
@@ -18868,7 +18955,7 @@
         "mmrl.permission.DEXS"
       ],
       "size": 347894,
-      "stars": 4737
+      "stars": 4740
     },
     {
       "id": "playintegrityfork",
@@ -20721,25 +20808,25 @@
     {
       "id": "rdes",
       "name": "Root Disable Enable Switch",
-      "version": "v1.7.2",
-      "versionCode": 113,
+      "version": "v1.7.5",
+      "versionCode": 116,
       "author": "zelect0r",
       "description": "Enable/disable root via WebUI. OrangeFox auto-restores apatch*.img without manual flashing.",
       "homepage": "https://github.com/zelect0r/rdes",
-      "size": 2848528,
+      "size": 2882395,
       "verified": false,
       "track": {
         "type": "GIT",
-        "added": 1796026545.0,
+        "added": 1796053108.0,
         "source": "https://github.com/zelect0r/rdes"
       },
       "versions": [
         {
-          "version": "v1.7.2",
-          "versionCode": 113,
-          "zipUrl": "https://github.com/zelect0r/rdes/releases/download/v1.7.2/rdes-v1.7.2.zip",
-          "timestamp": 1796026545.0,
-          "size": 2848528
+          "version": "v1.7.5",
+          "versionCode": 116,
+          "zipUrl": "https://github.com/zelect0r/rdes/releases/download/v1.7.5/rdes-v1.7.5.zip",
+          "timestamp": 1796053108.0,
+          "size": 2882395
         }
       ]
     },
@@ -21236,7 +21323,7 @@
         "magisk.permission.ZYGISK"
       ],
       "size": 4979675,
-      "stars": 25728
+      "stars": 25744
     },
     {
       "id": "font_collection_sharetech",
@@ -21376,7 +21463,7 @@
       ],
       "permissions": [],
       "size": 13457214,
-      "stars": 42
+      "stars": 43
     },
     {
       "id": "bdJJPDbVGjKU",
@@ -22460,7 +22547,7 @@
       "license": "GPL-2.0",
       "readme": "https://raw.githubusercontent.com/Magisk-Modules-Alt-Repo/StevenBlock/main/README.md",
       "size": 3414177,
-      "stars": 84
+      "stars": 85
     },
     {
       "id": "yg_storage_isolation",
@@ -22955,7 +23042,7 @@
       ],
       "permissions": [],
       "size": 155681,
-      "stars": 40
+      "stars": 42
     },
     {
       "id": "Swap-Disabler",
@@ -23701,8 +23788,8 @@
       "id": "teesimulator",
       "name": "TEESimulator",
       "author": "JingMatrix",
-      "version": "v4.0 (76-06f9f2e-release)",
-      "versionCode": 76,
+      "version": "v4.0 (77-83f75fc-release)",
+      "versionCode": 77,
       "track": {
         "type": "GIT",
         "added": 1786750000.0,
@@ -23710,11 +23797,11 @@
       },
       "versions": [
         {
-          "versionCode": 76,
-          "version": "v4.0 (76-06f9f2e-release)",
-          "timestamp": 1792777536.0,
-          "zipUrl": "https://github.com/JingMatrix/TEESimulator/releases/download/canary-76/TEESimulator-v4.0-76-06f9f2e-Release.zip",
-          "size": 18160200,
+          "versionCode": 77,
+          "version": "v4.0 (77-83f75fc-release)",
+          "timestamp": 1796072452.0,
+          "zipUrl": "https://github.com/JingMatrix/TEESimulator/releases/download/canary-77/TEESimulator-v4.0-77-83f75fc-Release.zip",
+          "size": 18262223,
           "changelog": ""
         }
       ],
@@ -23732,7 +23819,7 @@
         "mmrl.permission.DEXS"
       ],
       "maxApi": 36,
-      "size": 18160200
+      "size": 18262223
     },
     {
       "id": "teesimulator-rs",
@@ -24839,7 +24926,7 @@
       "license": "MIT",
       "readme": "https://raw.githubusercontent.com/Magisk-Modules-Alt-Repo/ttf-twemoji/main/README.md",
       "size": 3332274,
-      "stars": 26
+      "stars": 27
     },
     {
       "id": "Twemoji-systemless",
@@ -25662,45 +25749,78 @@
         "mmrl.permission.WEBUI_CONFIG"
       ],
       "size": 4812447,
-      "stars": 151
+      "stars": 152
     },
     {
       "id": "vdbackup",
       "name": "VDBackup",
+      "author": "VD171",
       "version": "v1.19",
       "versionCode": 11900,
-      "author": "VD171",
-      "description": "Full app and data backup & restore.",
-      "homepage": "https://github.com/vd171/vd-backup",
-      "size": 65442142,
-      "verified": false,
       "track": {
-        "type": "GIT",
-        "added": 1795790753.0,
-        "source": "https://github.com/vd171/vd-backup"
+        "type": "ONLINE_JSON",
+        "added": 0.0,
+        "source": "https://github.com/VD171/VD-Backup"
       },
       "versions": [
         {
-          "version": "v1.19",
           "versionCode": 11900,
-          "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.19/VD-Backup-v1.19-universal-lite.zip",
-          "timestamp": 1795790753.0,
-          "size": 65442142
+          "version": "v1.19",
+          "timestamp": 1795790742.0,
+          "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdbackup/v1.19_11900.zip",
+          "size": 65442142,
+          "changelog": "https://vd171.github.io/VD-Modules/modules/vdbackup/v1.19_11900.md"
+        },
+        {
+          "versionCode": 11800,
+          "version": "v1.18",
+          "timestamp": 1795707883.0,
+          "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdbackup/v1.18_11800.zip",
+          "size": 65429049,
+          "changelog": "https://vd171.github.io/VD-Modules/modules/vdbackup/v1.18_11800.md"
+        },
+        {
+          "versionCode": 11700,
+          "version": "v1.17",
+          "timestamp": 1795635355.0,
+          "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdbackup/v1.17_11700.zip",
+          "size": 65422761,
+          "changelog": "https://vd171.github.io/VD-Modules/modules/vdbackup/v1.17_11700.md"
         }
-      ]
+      ],
+      "verified": false,
+      "description": "Full app and data backup & restore.",
+      "permissions": [
+        "magisk.permission.SERVICE",
+        "magisk.permission.SEPOLICY",
+        "kernelsu.permission.WEBUI",
+        "mmrl.permission.WEBUI_CONFIG",
+        "mmrl.permission.APKS",
+        "mmrl.permission.DEXS"
+      ],
+      "size": 65442142,
+      "stars": 105
     },
     {
       "id": "vdinstaller",
       "name": "VDInstaller",
       "author": "VD171",
-      "version": "v1.04.1",
-      "versionCode": 10401,
+      "version": "v1.05",
+      "versionCode": 100500,
       "track": {
         "type": "ONLINE_JSON",
         "added": 0.0,
         "source": "https://github.com/VD171/VD-Installer"
       },
       "versions": [
+        {
+          "versionCode": 100500,
+          "version": "v1.05",
+          "timestamp": 1796105852.0,
+          "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdinstaller/v1.05_100500.zip",
+          "size": 4062557,
+          "changelog": "https://vd171.github.io/VD-Modules/modules/vdinstaller/v1.05_100500.md"
+        },
         {
           "versionCode": 10401,
           "version": "v1.04.1",
@@ -25716,14 +25836,6 @@
           "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdinstaller/v1.04_10400.zip",
           "size": 4026709,
           "changelog": "https://vd171.github.io/VD-Modules/modules/vdinstaller/v1.04_10400.md"
-        },
-        {
-          "versionCode": 10300,
-          "version": "v1.03",
-          "timestamp": 1795556551.0,
-          "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdinstaller/v1.03_10300.zip",
-          "size": 4004304,
-          "changelog": "https://vd171.github.io/VD-Modules/modules/vdinstaller/v1.03_10300.md"
         }
       ],
       "verified": false,
@@ -25734,15 +25846,15 @@
         "kernelsu.permission.WEBUI",
         "mmrl.permission.WEBUI_CONFIG"
       ],
-      "size": 4026709,
-      "stars": 28
+      "size": 4062557,
+      "stars": 29
     },
     {
       "id": "vector",
       "name": "Vector",
       "author": "JingMatrix",
-      "version": "v2.2 (3119-6f6b976e-JingMatrix-Vector)",
-      "versionCode": 3119,
+      "version": "v2.2 (3120-7afa2b83-JingMatrix-Vector)",
+      "versionCode": 3120,
       "track": {
         "type": "GIT",
         "added": 1786750000.0,
@@ -25750,11 +25862,11 @@
       },
       "versions": [
         {
-          "versionCode": 3119,
-          "version": "v2.2 (3119-6f6b976e-JingMatrix-Vector)",
-          "timestamp": 1794735915.0,
-          "zipUrl": "https://github.com/JingMatrix/Vector/releases/download/canary-3119/Vector-v2.2-3119-Release.zip",
-          "size": 7458120,
+          "versionCode": 3120,
+          "version": "v2.2 (3120-7afa2b83-JingMatrix-Vector)",
+          "timestamp": 1796073316.0,
+          "zipUrl": "https://github.com/JingMatrix/Vector/releases/download/canary-3120/Vector-v2.2-3120-Release.zip",
+          "size": 7534147,
           "changelog": ""
         }
       ],
@@ -25774,7 +25886,7 @@
         "mmrl.permission.DEXS"
       ],
       "maxApi": 36,
-      "size": 7458120
+      "size": 7534147
     },
     {
       "id": "zygisk_vector",
@@ -25791,7 +25903,7 @@
         {
           "versionCode": 3080,
           "version": "v2.2",
-          "timestamp": 1795995559.0,
+          "timestamp": 1796018208.0,
           "zipUrl": "https://github.com/JingMatrix/Vector/releases/download/v2.2/Vector-v2.2-3080-Release.zip",
           "size": 9316843,
           "changelog": "https://raw.githubusercontent.com/JingMatrix/Vector/master/zygisk/changelog.md"
@@ -26376,7 +26488,7 @@
         "development"
       ],
       "permissions": [],
-      "stars": 916
+      "stars": 921
     },
     {
       "id": "webview_optimizer",
@@ -26562,25 +26674,25 @@
     {
       "id": "wifi7_lab_safe",
       "name": "WiFi 7 Lab Full Control",
-      "version": "v1.5.1",
-      "versionCode": 151,
+      "version": "v1.6.5",
+      "versionCode": 165,
       "author": "E3N",
       "description": "驱动:待读取 | 系统:待读取 | 请求:US | TX:N/A [未验证]",
       "homepage": "https://github.com/e3n-glotm/wifi7-lab-safe",
-      "size": 19783,
+      "size": 36495,
       "verified": false,
       "track": {
         "type": "GIT",
-        "added": 1795403682.0,
+        "added": 1796112866.0,
         "source": "https://github.com/e3n-glotm/wifi7-lab-safe"
       },
       "versions": [
         {
-          "version": "v1.5.1",
-          "versionCode": 151,
-          "zipUrl": "https://github.com/E3N-glotm/WiFi7-Lab-Safe/releases/download/v1.5.1/WiFi7-Lab-Safe-v1.5.1.zip",
-          "timestamp": 1795403682.0,
-          "size": 19783
+          "version": "v1.6.5",
+          "versionCode": 165,
+          "zipUrl": "https://github.com/E3N-glotm/WiFi7-Lab-Safe/releases/download/v1.6.5/WiFi7-Lab-Safe-v1.6.5.zip",
+          "timestamp": 1796112866.0,
+          "size": 36495
         }
       ]
     },
@@ -26723,7 +26835,7 @@
         "security"
       ],
       "permissions": [],
-      "stars": 185
+      "stars": 188
     },
     {
       "id": "powershell",
@@ -26929,6 +27041,31 @@
       ],
       "size": 4614463,
       "stars": 30
+    },
+    {
+      "id": "xiaomi_dialer_mms_hos4_eea",
+      "name": "Xiaomi Dialer, InCallUI & Messages (HyperOS 4 EEA)",
+      "version": "v1.2-HOS4",
+      "versionCode": 120,
+      "author": "como-cuando-que & Antigravity",
+      "description": "Instala Contacts (18.30.00.75), InCallUI (40.01.64) y Messages (18.0.0.54-gl) en /system_ext/priv-app con privapp-permissions para Android 17 (enforce). Al reiniciar retira automaticamente Telefono/Mensajes/Contactos de Google y asigna roles DIALER y SMS a Xiaomi.",
+      "homepage": "https://github.com/como-cuando-que/poco-x7-pro-hyperos4-ksu-modules",
+      "size": 37584202,
+      "verified": false,
+      "track": {
+        "type": "GIT",
+        "added": 1796046874.0,
+        "source": "https://github.com/como-cuando-que/poco-x7-pro-hyperos4-ksu-modules"
+      },
+      "versions": [
+        {
+          "version": "v1.2-HOS4",
+          "versionCode": 120,
+          "zipUrl": "https://github.com/como-cuando-que/POCO-X7-Pro-HyperOS4-KSU-Modules/releases/download/dialer-v1.2-HOS4/Xiaomi_Dialer_InCallUI_Messages_HOS4_EEA_v1.2-HOS4.zip",
+          "timestamp": 1796046874.0,
+          "size": 37584202
+        }
+      ]
     },
     {
       "id": "uu-wheel-evdev",
@@ -27339,25 +27476,25 @@
     {
       "id": "yafm",
       "name": "Yet Another Font Manager",
-      "version": "1.0.0",
-      "versionCode": 100,
+      "version": "1.0.1",
+      "versionCode": 101,
       "author": "h1nchek",
       "description": "Status: Ready | Profile: None | Add TTF/OTF files to /sdcard/CustomFonts",
       "homepage": "https://github.com/h1nchek/yafm-module",
-      "size": 32907,
+      "size": 35442,
       "verified": false,
       "track": {
         "type": "GIT",
-        "added": 1795957254.0,
+        "added": 1796045034.0,
         "source": "https://github.com/h1nchek/yafm-module"
       },
       "versions": [
         {
-          "version": "1.0.0",
-          "versionCode": 100,
-          "zipUrl": "https://github.com/h1nchek/YAFM-module/releases/download/V1.0.0/YAFM-v1.0.0.zip",
-          "timestamp": 1795957254.0,
-          "size": 32907
+          "version": "1.0.1",
+          "versionCode": 101,
+          "zipUrl": "https://github.com/h1nchek/YAFM-module/releases/download/V1.0.1/YAFM-v1.0.1.zip",
+          "timestamp": 1796045034.0,
+          "size": 35442
         }
       ]
     },
@@ -27467,7 +27604,7 @@
         {
           "versionCode": 166,
           "version": "v21.30.216 (patches 2.4.0.mpp)",
-          "timestamp": 1795995559.0,
+          "timestamp": 1796018208.0,
           "zipUrl": "https://github.com/NoName-exe/revanced-extended/releases/download/166/youtube-morphe-module-v21.30.216-all.zip",
           "size": 239839812,
           "changelog": "https://raw.githubusercontent.com/NoName-exe/revanced-extended/update/build.md"
@@ -27542,7 +27679,7 @@
         {
           "versionCode": 166,
           "version": "v9.30.53 (patches 2.4.0.mpp)",
-          "timestamp": 1795995559.0,
+          "timestamp": 1796018208.0,
           "zipUrl": "https://github.com/NoName-exe/revanced-extended/releases/download/166/youtube-music-morphe-module-v9.30.53-arm64-v8a.zip",
           "size": 71441955,
           "changelog": "https://raw.githubusercontent.com/NoName-exe/revanced-extended/update/build.md"
@@ -27558,14 +27695,22 @@
       "id": "yukizygisk",
       "name": "YukiZygisk",
       "author": "Rouyashiki Developers",
-      "version": "v0.5.0-10165",
-      "versionCode": 10165,
+      "version": "v0.5.0-10166",
+      "versionCode": 10166,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1794105735.0,
+        "added": 1794163824.0,
         "source": "https://github.com/Rouyashiki/YukiZygisk"
       },
       "versions": [
+        {
+          "versionCode": 10166,
+          "version": "v0.5.0-10166",
+          "timestamp": 1796088298.0,
+          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-46552643657/YukiZygisk-v0.5.0-10166-all-kmi-arm64-v8a.zip",
+          "size": 3688941,
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/yukizygisk/changelogs/v0.5.0-10166.md"
+        },
         {
           "versionCode": 10165,
           "version": "v0.5.0-10165",
@@ -27597,14 +27742,6 @@
           "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-45347236241/YukiZygisk-v0.5.0-10159-all-kmi-arm64-v8a.zip",
           "size": 3549917,
           "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/yukizygisk/changelogs/v0.5.0-10159.md"
-        },
-        {
-          "versionCode": 10158,
-          "version": "v0.5.0-10158",
-          "timestamp": 1795429110.0,
-          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-45154188178/YukiZygisk-v0.5.0-10158-all-kmi-arm64-v8a.zip",
-          "size": 3576001,
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/yukizygisk/changelogs/v0.5.0-10158.md"
         }
       ],
       "verified": false,
@@ -27618,8 +27755,8 @@
         "system"
       ],
       "permissions": [],
-      "size": 3687074,
-      "stars": 168
+      "size": 3688941,
+      "stars": 172
     },
     {
       "id": "yumi",
@@ -27669,7 +27806,7 @@
         {
           "versionCode": 310,
           "version": "3.1.0",
-          "timestamp": 1795995559.0,
+          "timestamp": 1796018208.0,
           "zipUrl": "https://github.com/Yurii0307/yurikey/releases/download/v3.1.0/Yurikey-v3.1.0.signed.zip",
           "changelog": "https://raw.githubusercontent.com/Yurii0307/yurikey/main/changelog.md"
         }
@@ -28091,53 +28228,53 @@
       "id": "zygisk_fusehide",
       "name": "Zygisk - FuseHide",
       "author": "XiaoTong",
-      "version": "1.225 (225-d458642-release)",
-      "versionCode": 225,
+      "version": "1.235 (235-ebdaeb1-release)",
+      "versionCode": 235,
       "track": {
         "type": "ONLINE_JSON",
-        "added": 1795368525.0,
+        "added": 1796008327.0,
         "source": "https://github.com/XiaoTong6666/zygisk_fusehide"
       },
       "versions": [
         {
-          "versionCode": 225,
-          "version": "1.225 (225-d458642-release)",
-          "timestamp": 1796013587.0,
-          "zipUrl": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/download/v225-d458642/FuseHide-1.225_225-d458642-release.zip",
-          "size": 7952922,
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk_fusehide/changelogs/1.225__225-d458642-release_.md"
+          "versionCode": 235,
+          "version": "1.235 (235-ebdaeb1-release)",
+          "timestamp": 1796056847.0,
+          "zipUrl": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/download/v235-ebdaeb1/FuseHide-1.235_235-ebdaeb1-release.zip",
+          "size": 7969306,
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk_fusehide/changelogs/1.235__235-ebdaeb1-release_.md"
         },
         {
-          "versionCode": 224,
-          "version": "1.224 (224-f5141f6-release)",
-          "timestamp": 1796008327.0,
-          "zipUrl": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/download/v224-f5141f6/FuseHide-1.224_224-f5141f6-release.zip",
-          "size": 7952922,
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk_fusehide/changelogs/1.224__224-f5141f6-release_.md"
+          "versionCode": 234,
+          "version": "1.234 (234-c215bff-release)",
+          "timestamp": 1796032372.0,
+          "zipUrl": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/download/v234-c215bff/FuseHide-1.234_234-c215bff-release.zip",
+          "size": 7969306,
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk_fusehide/changelogs/1.234__234-c215bff-release_.md"
         },
         {
-          "versionCode": 222,
-          "version": "1.222 (222-53997de-release)",
-          "timestamp": 1795685939.0,
-          "zipUrl": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/download/v222-53997de/FuseHide-1.222_222-53997de-release.zip",
-          "size": 7952922,
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk_fusehide/changelogs/1.222__222-53997de-release_.md"
+          "versionCode": 233,
+          "version": "1.233 (233-5338294-release)",
+          "timestamp": 1796030840.0,
+          "zipUrl": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/download/v233-5338294/FuseHide-1.233_233-5338294-release.zip",
+          "size": 7969306,
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk_fusehide/changelogs/1.233__233-5338294-release_.md"
         },
         {
-          "versionCode": 221,
-          "version": "1.221 (221-caffd6f-release)",
-          "timestamp": 1795424976.0,
-          "zipUrl": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/download/v221-caffd6f/FuseHide-1.221_221-caffd6f-release.zip",
-          "size": 7948826,
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk_fusehide/changelogs/1.221__221-caffd6f-release_.md"
+          "versionCode": 232,
+          "version": "1.232 (232-b7a83e6-release)",
+          "timestamp": 1796030241.0,
+          "zipUrl": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/download/v232-b7a83e6/FuseHide-1.232_232-b7a83e6-release.zip",
+          "size": 7969306,
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk_fusehide/changelogs/1.232__232-b7a83e6-release_.md"
         },
         {
-          "versionCode": 220,
-          "version": "1.220 (220-0976471-release)",
-          "timestamp": 1795422647.0,
-          "zipUrl": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/download/v220-0976471/FuseHide-1.220_220-0976471-release.zip",
-          "size": 7952978,
-          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk_fusehide/changelogs/1.220__220-0976471-release_.md"
+          "versionCode": 230,
+          "version": "1.230 (230-135947e-release)",
+          "timestamp": 1796027750.0,
+          "zipUrl": "https://github.com/XiaoTong6666/zygisk_fusehide/releases/download/v230-135947e/FuseHide-1.230_230-135947e-release.zip",
+          "size": 7969306,
+          "changelog": "https://raw.githubusercontent.com/MMRLApp/repo/refs/heads/master/ksu/modules/zygisk_fusehide/changelogs/1.230__230-135947e-release_.md"
         }
       ],
       "verified": false,
@@ -28153,8 +28290,8 @@
         "fusehide"
       ],
       "permissions": [],
-      "size": 7952922,
-      "stars": 38
+      "size": 7969306,
+      "stars": 40
     },
     {
       "id": "zygisk_ifw_enhance",
@@ -28762,7 +28899,7 @@
         "kernelsu.permission.WEBUI"
       ],
       "size": 5810459,
-      "stars": 11223
+      "stars": 11243
     },
     {
       "id": "zygiskfrida",
@@ -28988,6 +29125,31 @@
       "stars": 2
     },
     {
+      "id": "nabu_pen_buttons",
+      "name": "侧键自定义（Dell PN7522W）",
+      "version": "v1.0.2",
+      "versionCode": 3,
+      "author": "xinya28",
+      "description": "把触控笔前/后侧键的单按、双击、长按映射为按键、启动应用、执行命令或截屏；配置在管理器 WebUI 中修改，保存即生效。",
+      "homepage": "https://github.com/xinya28/nabu-os3-a16-module",
+      "size": 970603,
+      "verified": false,
+      "track": {
+        "type": "GIT",
+        "added": 1796057903.0,
+        "source": "https://github.com/xinya28/nabu-os3-a16-module"
+      },
+      "versions": [
+        {
+          "version": "v1.0.2",
+          "versionCode": 3,
+          "zipUrl": "https://github.com/xinya28/nabu-os3-a16-module/releases/download/v1.0.2/nabu_pen_buttons-1.0.2.zip",
+          "timestamp": 1796057903.0,
+          "size": 970603
+        }
+      ]
+    },
+    {
       "id": "QSC_Battery",
       "name": "充电控制",
       "author": "top大佬, 许小墨",
@@ -29036,7 +29198,7 @@
       ],
       "permissions": [],
       "size": 4686532,
-      "stars": 82
+      "stars": 83
     },
     {
       "id": "MemoryOpt",

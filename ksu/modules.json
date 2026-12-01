@@ -417,8 +417,8 @@
   },
   {
     "name": "CarOS Profile Switcher (Wired & Wireless AA)",
-    "description": "Auto WIRED/WIRELESS switching + Smart WiFi + Nova default + charge limit + carbox parking mode. Config: /data/adb/caros/config.env. v0.2.4: reliable detection, safe charge limit, safer config",
-    "author": "Vincent+ChatGPT",
+    "description": "Auto WIRED/WIRELESS switching + Smart WiFi + Nova default + charge limit + carbox parking mode. Config: /data/adb/caros/config.env. v0.2.7: author metadata update",
+    "author": "Doezer",
     "repoUrl": "https://github.com/doezer/caros-profile-switcher",
     "visibility": 1
   },
@@ -973,6 +973,13 @@
     "visibility": 1
   },
   {
+    "name": "GAMING TWEAK",
+    "description": "Powered by CJ7 - Zygisk Native Gaming Engine (auto/manual game list, active-tweak notification, real scheduler, I/O and socket tweaks)",
+    "author": "CJ7",
+    "repoUrl": "https://github.com/hafiezanarman/gaming-tweak-v1.0.0",
+    "visibility": 1
+  },
+  {
     "name": "Gemini Default Assistant Keeper",
     "description": "Keeps Google/Gemini as Android's default assistant on HyperOS, repairs role and VoiceInteractionService drift, applies required app-ops, and thaws the Gemini interactor cgroup if needed.",
     "author": "Arimacose",
@@ -1428,6 +1435,13 @@
     "visibility": 1
   },
   {
+    "name": "LuciferVeil",
+    "description": "环境隐藏（属性层+残留层）：修正解锁/验证启动属性、补齐 ro.boot.vbmeta.digest、清理 logd/vold/PIF 残留、修复 /data/local/tmp 元数据。最小干预，只改确实坏的。配套 WebUI 与 doctor。仅供 Android 技术学习与环境自查。",
+    "author": "Lucifer",
+    "repoUrl": "https://github.com/shibry88-netizen/luciferveil",
+    "visibility": 1
+  },
+  {
     "name": "Lune Bridge",
     "description": "Warmer, darker, calmer screens. Candlelight to 1700K, dimming below the panel minimum, flicker-safe mode for PWM eye strain, and Quiet Field to stop apps waking you. Companion to SonoLune.",
     "author": "uraniam9",
@@ -1836,6 +1850,13 @@
     "visibility": 1
   },
   {
+    "name": "OTA Security Patch Level Fix",
+    "description": "Resets the system SPL to the real ROM SPL at boot so the built-in OTA updater no longer treats spoofed dates as a downgrade. Includes a checker WebUI.",
+    "author": "zelect0r",
+    "repoUrl": "https://github.com/zelect0r/ospl-fix",
+    "visibility": 1
+  },
+  {
     "name": "OverlayFS MetaModule",
     "description": "An implementation of a metamodule using OverlayFS for KernelSU",
     "author": "KernelSU Developers",
@@ -1897,6 +1918,13 @@
     "description": "🔴 Stopped | sing-box + TPROXY",
     "author": "Pi",
     "repoUrl": "https://github.com/thoitiettxl-cyber/pi-sing",
+    "visibility": 1
+  },
+  {
+    "name": "Pico 4 Steam Link Head-Velocity Fix",
+    "description": "Fixes the Steam Link head wobble on Pico 4 by replacing the forwarded head linear velocity with a position-derived one, and corrects the eye-gaze position used for foveation on headsets with eye tracking. Works on official Steam Link, no APK patch. Scoped to Steam Link only. Needs Zygisk. Tune via /data/local/tmp/pico4velfix-corr \"mode window_ms ga",
+    "author": "UbootVRC",
+    "repoUrl": "https://github.com/ubootvrc/pico4-steamlink-velfix",
     "visibility": 1
   },
   {
@@ -2715,6 +2743,13 @@
     "visibility": 1
   },
   {
+    "name": "Xiaomi Dialer, InCallUI & Messages (HyperOS 4 EEA)",
+    "description": "Instala Contacts (18.30.00.75), InCallUI (40.01.64) y Messages (18.0.0.54-gl) en /system_ext/priv-app con privapp-permissions para Android 17 (enforce). Al reiniciar retira automaticamente Telefono/Mensajes/Contactos de Google y asigna roles DIALER y SMS a Xiaomi.",
+    "author": "como-cuando-que & Antigravity",
+    "repoUrl": "https://github.com/como-cuando-que/poco-x7-pro-hyperos4-ksu-modules",
+    "visibility": 1
+  },
+  {
     "name": "Xiaomi Pad 5 Mouse Wheel Invert",
     "description": "Mouse wheel direction inversion for Xiaomi Pad 5 series (local apps + UU Remote); configurable target mice; stable uinput",
     "author": "opencode",
@@ -2887,6 +2922,13 @@
     "visibility": 1,
     "bannerUrl": "https://raw.githubusercontent.com/AlirezaParsi/COPG/JSON/banner.png",
     "license": "Apache-2.0"
+  },
+  {
+    "name": "侧键自定义（Dell PN7522W）",
+    "description": "把触控笔前/后侧键的单按、双击、长按映射为按键、启动应用、执行命令或截屏；配置在管理器 WebUI 中修改，保存即生效。",
+    "author": "xinya28",
+    "repoUrl": "https://github.com/xinya28/nabu-os3-a16-module",
+    "visibility": 1
   },
   {
     "name": "分身热点保活",
