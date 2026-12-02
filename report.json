@@ -1,22 +1,22 @@
 {
-  "updated": 1796117560,
+  "updated": 1796203934,
   "source": "krishna3163/best-root-apps-for-android",
-  "catalog_entries": 2149,
-  "catalog_readme_entries": 2104,
+  "catalog_entries": 2173,
+  "catalog_readme_entries": 2128,
   "morphe_apks": 45,
   "tracked_extras": 0,
-  "github_repositories": 2039,
-  "checked_repositories": 2039,
+  "github_repositories": 2063,
+  "checked_repositories": 2063,
   "pending_repositories": 0,
-  "checked_this_run": 1902,
-  "verified_module_repositories": 461,
-  "mmrl_modules": 919,
-  "kernelsu_next_modules": 420,
+  "checked_this_run": 622,
+  "verified_module_repositories": 462,
+  "mmrl_modules": 920,
+  "kernelsu_next_modules": 421,
   "catalog_mmrl_modules": 445,
-  "catalog_ksu_modules": 403,
+  "catalog_ksu_modules": 404,
   "federation": {
-    "fetched": 49,
-    "failed": 4,
+    "fetched": 47,
+    "failed": 6,
     "malformed_modules": 1,
     "failures": [
       {
@@ -39,6 +39,18 @@
       },
       {
         "kind": "mmrl",
+        "source": "https://privshell.github.io/privshell-repo/",
+        "status": "stale",
+        "error": "HTTPError"
+      },
+      {
+        "kind": "mmrl",
+        "source": "https://raw.githubusercontent.com/privshell/privshell-repo/master/",
+        "status": "stale",
+        "error": "HTTPError"
+      },
+      {
+        "kind": "mmrl",
         "source": "https://ssmg4.github.io/SSR/",
         "status": "excluded",
         "error": "HTTPError"
@@ -48,18 +60,18 @@
     "mmrl_upstream_sources": 51,
     "ksu_upstream_sources": 2,
     "base_mmrl_modules": 445,
-    "base_ksu_modules": 403,
-    "unified_mmrl_modules": 919,
-    "unified_ksu_modules": 420,
-    "mmrl_external_selected": 512,
+    "base_ksu_modules": 404,
+    "unified_mmrl_modules": 920,
+    "unified_ksu_modules": 421,
+    "mmrl_external_selected": 513,
     "ksu_external_selected": 17,
     "duplicate_ids_resolved": 292,
     "directory_notes": [],
     "independent_discovery": {
       "github_queries": 8,
       "github_search_errors": [],
-      "github_search_candidates_this_run": 50,
-      "new_candidates_inspected": 17,
+      "github_search_candidates_this_run": 49,
+      "new_candidates_inspected": 2,
       "remaining_unchecked_candidates": 0,
       "candidates_ever_checked": 200,
       "discovered_feeds": 30,
@@ -69,7 +81,7 @@
   },
   "exclusions_by_reason": {
     "ambiguous_multiple_module_ids": 16,
-    "no_latest_release": 543,
-    "no_valid_module_zip": 737
+    "no_latest_release": 557,
+    "no_valid_module_zip": 746
   }
 }

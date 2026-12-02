@@ -3,19 +3,19 @@
   "source": "https://github.com/krishna3163/best-root-apps-for-android",
   "upstream_website": "https://krishna3163.github.io/best-root-apps-for-android/",
   "summary": {
-    "total_entries": 2149,
-    "readme_entries": 2104,
+    "total_entries": 2173,
+    "readme_entries": 2128,
     "morphe_entries": 45,
     "tracker_extras": 0,
-    "unique_github_repositories": 2039,
+    "unique_github_repositories": 2063,
     "by_kind": {
       "android_app": 36,
-      "android_tool": 763,
+      "android_tool": 773,
       "lsposed": 194,
-      "lsposed_or_zygisk": 361,
+      "lsposed_or_zygisk": 367,
       "patched_apk": 45,
-      "root_module_candidate": 523,
-      "shizuku": 227
+      "root_module_candidate": 529,
+      "shizuku": 229
     },
     "by_provider": {
       "adguard.com": 1,
@@ -23,7 +23,7 @@
       "blokada.org": 1,
       "codeberg.org": 3,
       "gitea.angry.im": 1,
-      "github.com": 2086,
+      "github.com": 2110,
       "gitlab.com": 6,
       "joycondroid.gitbook.io": 1,
       "lsposed.zip": 1,
@@ -37,14 +37,14 @@
       "revanced.app": 1,
       "xdaforums.com": 2
     },
-    "repository_candidates": 2039,
-    "checked_repositories": 2039,
+    "repository_candidates": 2063,
+    "checked_repositories": 2063,
     "pending_repositories": 0,
-    "valid_module_repositories": 461,
-    "mmrl_modules": 919,
-    "kernelsu_next_modules": 420,
+    "valid_module_repositories": 462,
+    "mmrl_modules": 920,
+    "kernelsu_next_modules": 421,
     "catalog_mmrl_modules": 445,
-    "catalog_kernelsu_next_modules": 403,
+    "catalog_kernelsu_next_modules": 404,
     "federated_mmrl_sources": 51,
     "federated_ksu_sources": 2
   },
@@ -29082,6 +29082,462 @@
       "repository": "wesmar/wsa-next"
     },
     {
+      "id": "605065521804cb59dd",
+      "name": "About-Phone-Video",
+      "url": "https://github.com/huyzxr/about-phone-video",
+      "description": "Unified LSPosed module for OriginOS 5 & 6 — Video & Photo About Phone banner + full-screen background with real-time Crop & Rotate, live module status, 1-tap Force Stop, and EN/VI UI.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/huyzxr/about-phone-video"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "huyzxr/about-phone-video"
+    },
+    {
+      "id": "b0225c26c589879ad9",
+      "name": "Air-Force",
+      "url": "https://github.com/aswadhkrishna22-prog/air-force",
+      "description": "Air-Force: BGMI Boost, RadioOff & Live Telemetry Android App (Shizuku + Root)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/aswadhkrishna22-prog/air-force"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "aswadhkrishna22-prog/air-force"
+    },
+    {
+      "id": "c84daa1548511c908d",
+      "name": "Automator",
+      "url": "https://github.com/imcode249/automator",
+      "description": "Automator is an Android App that helps you automate things like music, podcasts, WiFi, Bluetooth and more!",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/imcode249/automator"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "imcode249/automator"
+    },
+    {
+      "id": "a0475121d44e56f209",
+      "name": "ColorOS-MiHomeBridge",
+      "url": "https://github.com/bytejuno/coloros-mihomebridge",
+      "description": "LSPosed module bridging Mi Home devices into ColorOS 17 Control Center & Device Space \\| 将米家设备接入 ColorOS 17 原生设备空间和控制中心的 LSPosed 模块",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/bytejuno/coloros-mihomebridge"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "bytejuno/coloros-mihomebridge"
+    },
+    {
+      "id": "71121fd4e549d2db3b",
+      "name": "Dante-OS-Full",
+      "url": "https://github.com/picqueanthony-arch/dante-os-full",
+      "description": "Dante OS : un univers Android vivant. Plus de 30 modules, Genesis qui crée tes mini-apps, Dante Core (un vrai Linux, Kali inclus). The living Android universe: 30+ modules, Genesis builds your mini-apps, Dante Core (real Linux, Kali included).",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/picqueanthony-arch/dante-os-full"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "picqueanthony-arch/dante-os-full"
+    },
+    {
+      "id": "78030a675ebf7e4dde",
+      "name": "ElKingTech-BlurUI-TempRoot",
+      "url": "https://github.com/elkin151123/elkingtech-blurui-temproot",
+      "description": "[ElKing Tech] Liquid Glass Studio & iOS Multi-Page Control Center LSPosed Module (Android 12–16)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/elkin151123/elkingtech-blurui-temproot"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "elkin151123/elkingtech-blurui-temproot"
+    },
+    {
+      "id": "f4ae226a219568ed4b",
+      "name": "ElKingTech-StackRecents-TempRoot",
+      "url": "https://github.com/elkin151123/elkingtech-stackrecents-temproot",
+      "description": "[ElKing Tech] iOS Stacked Recents LSPosed Module for Android 12–16 (Zero Bootloop)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/elkin151123/elkingtech-stackrecents-temproot"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "elkin151123/elkingtech-stackrecents-temproot"
+    },
+    {
+      "id": "e553c4f809d0521dd3",
+      "name": "enzimos-mobile-host",
+      "url": "https://github.com/enz1m/enzimos-mobile-host",
+      "description": "The Android side of enzimOS on Android phones: the Smithay compositor app, the Magisk module and App Link",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/enz1m/enzimos-mobile-host"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "enz1m/enzimos-mobile-host"
+    },
+    {
+      "id": "19870135a6b0e9a15f",
+      "name": "ExtraDim-NightLight-ReadingMode-Magisk",
+      "url": "https://github.com/shivrajtode/extradim-nightlight-readingmode-magisk",
+      "description": "Extra Dim, Night Light & Reading Mode for ROMs that lack them (Android 8 to 17+): auto-detect (KCAL / SurfaceFlinger / backlight / overlay), colour-matrix dimming + QS tiles, no overlay, no root grant. Magisk module.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/shivrajtode/extradim-nightlight-readingmode-magisk"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "shivrajtode/extradim-nightlight-readingmode-magisk"
+    },
+    {
+      "id": "2e6c18c19d9ec7c96b",
+      "name": "fcmfix-coloros",
+      "url": "https://github.com/bytejuno/fcmfix-coloros",
+      "description": "LSPosed module fixing blocked Google FCM push notifications on China-ROM ColorOS 16 / 17 \\| 修复国行 ColorOS 16 / 17 拦截 Google FCM 推送的 LSPosed 模块",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/bytejuno/fcmfix-coloros"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "bytejuno/fcmfix-coloros"
+    },
+    {
+      "id": "da9529bfdbe10035a3",
+      "name": "fflag-studio",
+      "url": "https://github.com/nani201992/fflag-studio",
+      "description": "android fflag editor without root, open sourced app",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/nani201992/fflag-studio"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "nani201992/fflag-studio"
+    },
+    {
+      "id": "1e5d13adb334502ef7",
+      "name": "Fpsmatters-apps",
+      "url": "https://github.com/chitogetsundere-sys/fpsmatters-apps",
+      "description": "Help you diagnose your gaming performance phone",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/chitogetsundere-sys/fpsmatters-apps"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "chitogetsundere-sys/fpsmatters-apps"
+    },
+    {
+      "id": "fdd8101c269203e21f",
+      "name": "HarnessGeek",
+      "url": "https://github.com/zephyr7030/harnessgeek",
+      "description": "A root AI agent living on your Android phone: edits scripts, drives apps and patches APKs in the background. Magisk/KernelSU/APatch module, DeepSeek/OpenAI/Anthropic. 手机上的 root AI 智能体",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/zephyr7030/harnessgeek"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "zephyr7030/harnessgeek"
+    },
+    {
+      "id": "7d9c773619fca44943",
+      "name": "ihateads",
+      "url": "https://github.com/ash-iir/ihateads",
+      "description": "🛡️ System-wide ad blocker for rooted Android in Rust — DNS + HTTPS filtering, per-app firewall & root WireGuard. ~38 MB RAM, zero reboot, VPN slot stays free. KernelSU · APatch · Magisk",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ash-iir/ihateads"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "ash-iir/ihateads"
+    },
+    {
+      "id": "bebaef94b462238467",
+      "name": "infinix-XL422-android-audio-fix",
+      "url": "https://github.com/vigneshvijayk/infinix-xl422-android-audio-fix",
+      "description": "Internal speaker fix for the Infinix INBOOK X3 Slim (XL422) on Aluminium OS / Googlebook OS (gbOS86) - retasks the Realtek ALC269VB speaker pin via HDA codec verbs (KernelSU module)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/vigneshvijayk/infinix-xl422-android-audio-fix"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "vigneshvijayk/infinix-xl422-android-audio-fix"
+    },
+    {
+      "id": "4c3e9f4535794de7f2",
+      "name": "InstallerX-Revived-AOSP-Module",
+      "url": "https://github.com/bytejuno/installerx-revived-aosp-module",
+      "description": "Auto-synced Magisk / KernelSU / APatch module installing InstallerX Revived as system PackageInstaller \\| 自动同步构建的 InstallerX Revived 系统安装器模块",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/bytejuno/installerx-revived-aosp-module"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "bytejuno/installerx-revived-aosp-module"
+    },
+    {
+      "id": "927a62c5cf877ac0d8",
+      "name": "jio-fixes",
+      "url": "https://github.com/sahilb69/jio-fixes",
+      "description": "Core Android TV fixes Magisk module for Jio STB (JMSK200A / JMSB200A), including JioBtAudioHelper for Fire TV-style BT popup & BLE remote volume auto-switching",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/sahilb69/jio-fixes"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "sahilb69/jio-fixes"
+    },
+    {
+      "id": "880d790b902ace8d9d",
+      "name": "launcher-injector",
+      "url": "https://github.com/1992ade/launcher-injector",
+      "description": "An Xposed module (LSPosed / Vector) that makes any Android activity, including activities of system apps, show up in the launcher's app drawer. No APK patching, no broken signatures.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/1992ade/launcher-injector"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "1992ade/launcher-injector"
+    },
+    {
+      "id": "f3f528d5605e8f3f33",
+      "name": "localsend-daemon",
+      "url": "https://github.com/lu-jiejie/localsend-daemon",
+      "description": "为 LocalSend 安卓端补上后台常驻的 Magisk / KernelSU / APatch 模块：刷入即 7x24 可被电脑发现，身份与配置全部沿用官方 App。 \\| A module that adds the always-on receive side LocalSend for Android is missing.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/lu-jiejie/localsend-daemon"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "lu-jiejie/localsend-daemon"
+    },
+    {
+      "id": "c748d844831977e466",
+      "name": "mt6639-wifi7-dijun",
+      "url": "https://github.com/hi-jiajun/mt6639-wifi7-dijun",
+      "description": "MT6639 Wi-Fi 7 / 6GHz, EHT Hotspot & LE Audio research and modules for Xiaomi 15S Pro (dijun), Pad 7S Pro (violin) & Pad 7 Ultra (jinghu)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/hi-jiajun/mt6639-wifi7-dijun"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "hi-jiajun/mt6639-wifi7-dijun"
+    },
+    {
+      "id": "468d33c4bdff8b12e8",
+      "name": "NetVeil",
+      "url": "https://github.com/sora-apps/netveil",
+      "description": "On-device ad, tracker & malware blocker and per-app firewall for Android (no root, no cloud, no telemetry).",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/sora-apps/netveil"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "sora-apps/netveil"
+    },
+    {
+      "id": "ecc2dc0eab5c96b542",
+      "name": "NotifyEverything",
+      "url": "https://github.com/k-ttymane/notifyeverything",
+      "description": "Resets all Android apps' notification types to Default with Pop-Up (requires Shizuku running via adb debugging)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/k-ttymane/notifyeverything"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "k-ttymane/notifyeverything"
+    },
+    {
+      "id": "094679c794dc0e69c8",
+      "name": "root_access",
+      "url": "https://github.com/amitkhairnar44/root_access",
+      "description": "A Flutter plugin for getting root access in Android apps.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/amitkhairnar44/root_access"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "amitkhairnar44/root_access"
+    },
+    {
+      "id": "6c63f3ddcf80a0dab2",
+      "name": "TailDroid",
+      "url": "https://github.com/kmou424/taildroid",
+      "description": "Root-level Tailscale module and dual-theme Companion app for Android (KernelSU / Magisk / APatch)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/kmou424/taildroid"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "kmou424/taildroid"
+    },
+    {
       "id": "cc52f8fa35dcda6edd",
       "name": "⭐ KernelSU",
       "url": "https://github.com/tiann/KernelSU",
@@ -42211,5 +42667,5 @@
       "build_type": "release"
     }
   ],
-  "updated": 1796117560
+  "updated": 1796203934
 }

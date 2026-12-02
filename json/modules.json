@@ -6,7 +6,7 @@
   "description": "RootAtlas unifies independent Android module repositories with transparent provenance and daily sync.",
   "metadata": {
     "version": 1,
-    "timestamp": 1796117560.0
+    "timestamp": 1796203934.0
   },
   "modules": [
     {
@@ -1098,14 +1098,22 @@
       "id": "adguardhome",
       "name": "AdGuardHome for Root",
       "author": "twoone3",
-      "version": "20261027",
-      "versionCode": 55,
+      "version": "20261201",
+      "versionCode": 56,
       "track": {
         "type": "ONLINE_JSON",
         "added": 0.0,
         "source": "https://github.com/twoone-3/AdGuardHomeForMagisk"
       },
       "versions": [
+        {
+          "versionCode": 56,
+          "version": "20261201",
+          "timestamp": 1796106839.0,
+          "zipUrl": "https://misak10.github.io/mmrl-repo/modules/adguardhome/20261201_56.zip",
+          "size": 10741795,
+          "changelog": "https://misak10.github.io/mmrl-repo/modules/adguardhome/20261201_56.md"
+        },
         {
           "versionCode": 55,
           "version": "20261027",
@@ -1137,14 +1145,6 @@
           "zipUrl": "https://misak10.github.io/mmrl-repo/modules/adguardhome/20260728_52.zip",
           "size": 11359262,
           "changelog": "https://misak10.github.io/mmrl-repo/modules/adguardhome/20260728_52.md"
-        },
-        {
-          "versionCode": 51,
-          "version": "20260710",
-          "timestamp": 1783680437.0,
-          "zipUrl": "https://misak10.github.io/mmrl-repo/modules/adguardhome/20260710_51.zip",
-          "size": 10889947,
-          "changelog": "https://misak10.github.io/mmrl-repo/modules/adguardhome/20260710_51.md"
         }
       ],
       "verified": false,
@@ -1157,7 +1157,7 @@
         "magisk.permission.ACTION",
         "kernelsu.permission.WEBUI"
       ],
-      "size": 11321973
+      "size": 10741795
     },
     {
       "id": "acc",
@@ -2024,7 +2024,7 @@
         {
           "versionCode": 8,
           "version": "v1.3.4",
-          "timestamp": 1796018208.0,
+          "timestamp": 1796063605.0,
           "zipUrl": "https://github.com/Magisk-Modules-Alt-Repo/abootloop/releases/download/v1.3.4/abootloop.zip",
           "size": 5011,
           "changelog": "https://raw.githubusercontent.com/Magisk-Modules-Alt-Repo/abootloop/main/changelog.md"
@@ -2246,31 +2246,6 @@
           "zipUrl": "https://github.com/mirsella/aod-battery-saver-override/releases/download/6-0.2.1/aod-battery-saver-override-0.2.1.zip",
           "timestamp": 1790194018.0,
           "size": 9787
-        }
-      ]
-    },
-    {
-      "id": "apex_apps",
-      "name": "APEX // APPS",
-      "version": "v1.0.2",
-      "versionCode": 102,
-      "author": "privshell",
-      "description": "App manager with WebUI. Review and disable preinstalled apps with snapshot restore, freeze apps, control background permissions, back up app data, and tune battery policy per app.",
-      "homepage": "https://github.com/privshell/apex-apps",
-      "size": 29009,
-      "verified": false,
-      "track": {
-        "type": "GIT",
-        "added": 1792929008.0,
-        "source": "https://github.com/privshell/apex-apps"
-      },
-      "versions": [
-        {
-          "version": "v1.0.2",
-          "versionCode": 102,
-          "zipUrl": "https://github.com/privshell/apex-apps/releases/download/v1.0.2/apex_apps-102-v1.0.2.zip",
-          "timestamp": 1792929008.0,
-          "size": 29009
         }
       ]
     },
@@ -2783,7 +2758,7 @@
         "magisk.permission.POST_FS_DATA"
       ],
       "size": 20250,
-      "stars": 145
+      "stars": 146
     },
     {
       "id": "audio-misc-settings",
@@ -2832,7 +2807,7 @@
         "magisk.permission.RESETPROP"
       ],
       "size": 26321,
-      "stars": 351
+      "stars": 353
     },
     {
       "id": "aml",
@@ -3548,7 +3523,7 @@
         {
           "versionCode": 199680,
           "version": "3.12",
-          "timestamp": 1796018208.0,
+          "timestamp": 1796063605.0,
           "zipUrl": "https://github.com/chenxiaolong/BCR/releases/download/v3.12/BCR-3.12-release.zip",
           "size": 2714803,
           "changelog": "https://github.com/chenxiaolong/BCR/raw/v3.12/app/magisk/updates/release/changelog.txt"
@@ -3721,7 +3696,7 @@
         "magisk.permission.POST_FS_DATA"
       ],
       "size": 3022006,
-      "stars": 599
+      "stars": 600
     },
     {
       "id": "bfr_webui_go",
@@ -3880,25 +3855,25 @@
     {
       "id": "SH_Blocker",
       "name": "BlockADs",
-      "version": "v2.75",
+      "version": "v3.84",
       "versionCode": 7,
       "author": "Kninja",
       "description": "🔥️ Say Goodbye To Ads Forever",
-      "homepage": "https://github.com/pantsufan/BlockAds",
-      "size": 538508,
+      "homepage": "https://github.com/pantsufan/Magisk-Ad-Blocking-Module",
+      "size": 972399,
       "verified": false,
       "track": {
         "type": "GIT",
-        "added": 1794756377.0,
-        "source": "https://github.com/pantsufan/BlockAds"
+        "added": 1796189406.0,
+        "source": "https://github.com/pantsufan/Magisk-Ad-Blocking-Module"
       },
       "versions": [
         {
-          "version": "v2.75",
+          "version": "v3.84",
           "versionCode": 7,
-          "zipUrl": "https://github.com/pantsufan/BlockAds/releases/download/v2.75/BlockAds-v2.75.zip",
-          "timestamp": 1794756377.0,
-          "size": 538508
+          "zipUrl": "https://github.com/pantsufan/Magisk-Ad-Blocking-Module/releases/download/v3.84/BlockAds-v3.84.zip",
+          "timestamp": 1796189406.0,
+          "size": 972399
         }
       ]
     },
@@ -5616,30 +5591,30 @@
       "license": "AGPL-3.0",
       "readme": "https://raw.githubusercontent.com/Magisk-Modules-Alt-Repo/compatible-magisk-mirroring/main/README.md",
       "size": 17267,
-      "stars": 110
+      "stars": 111
     },
     {
       "id": "COPG-VD",
       "name": "COPG-VD",
-      "version": "v6.19-vd",
-      "versionCode": 61900,
+      "version": "v6.20-vd",
+      "versionCode": 602000,
       "author": "fork by VD171",
       "description": "Spoof your device.",
       "homepage": "https://github.com/VD171/COPG-VD",
-      "size": 892267,
+      "size": 898504,
       "verified": false,
       "track": {
         "type": "GIT",
-        "added": 1795713102.0,
+        "added": 1796168420.0,
         "source": "https://github.com/VD171/COPG-VD"
       },
       "versions": [
         {
-          "version": "v6.19-vd",
-          "versionCode": 61900,
-          "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.19-vd/COPG-VD-v6.19-vd.zip",
-          "timestamp": 1795713102.0,
-          "size": 892267
+          "version": "v6.20-vd",
+          "versionCode": 602000,
+          "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.20-vd/COPG-VD-v6.20-vd.zip",
+          "timestamp": 1796168420.0,
+          "size": 898504
         }
       ]
     },
@@ -8280,26 +8255,26 @@
     },
     {
       "id": "extradim",
-      "name": "Extra Dim (Android 8-17+)",
-      "version": "v3.4",
-      "versionCode": 10,
+      "name": "Extra Dim, Night Light & Reading Mode",
+      "version": "v3.5",
+      "versionCode": 11,
       "author": "Shivraj_editx",
-      "description": "Extra Dim for ROMs that lack it, Android 8 to 17+: root helper + bundled Quick Settings tile, works on Magisk, KernelSU and APatch without a root grant. Made with ❤️ by t.me/Shivraj_editx",
-      "homepage": "https://github.com/shivrajtode/extradim-magisk",
-      "size": 26961,
+      "description": "Extra Dim, Night Light & Reading Mode for ROMs that lack them, Android 8 to 17+: root helper + bundled Quick Settings tiles, auto-detects the working engine (native, KCAL, SurfaceFlinger or backlight), works on Magisk, KernelSU and APatch without a root grant. Made with ❤️ by t.me/Shivraj_editx",
+      "homepage": "https://github.com/shivrajtode/extradim-nightlight-readingmode-magisk",
+      "size": 42254,
       "verified": false,
       "track": {
         "type": "GIT",
-        "added": 1794979091.0,
-        "source": "https://github.com/shivrajtode/extradim-magisk"
+        "added": 1796185579.0,
+        "source": "https://github.com/shivrajtode/extradim-nightlight-readingmode-magisk"
       },
       "versions": [
         {
-          "version": "v3.4",
-          "versionCode": 10,
-          "zipUrl": "https://github.com/shivrajtode/ExtraDim-Magisk/releases/download/v3.4/ExtraDim-v3.4.zip",
-          "timestamp": 1794979091.0,
-          "size": 26961
+          "version": "v3.5",
+          "versionCode": 11,
+          "zipUrl": "https://github.com/shivrajtode/ExtraDim-NightLight-ReadingMode-Magisk/releases/download/v3.5/ExtraDim-NightLight-ReadingMode-v3.5.zip",
+          "timestamp": 1796185579.0,
+          "size": 42254
         }
       ]
     },
@@ -9101,31 +9076,6 @@
       ]
     },
     {
-      "id": "forge_git",
-      "name": "FORGE // GIT",
-      "version": "v1.0.0",
-      "versionCode": 100,
-      "author": "kreza6173-pixel",
-      "description": "GitHub client inside your root manager. Repos, Actions, releases, push and full API access with your personal access token. Keys stay root-only.",
-      "homepage": "https://github.com/privshell/forge-git",
-      "size": 14404,
-      "verified": false,
-      "track": {
-        "type": "GIT",
-        "added": 1792611920.0,
-        "source": "https://github.com/privshell/forge-git"
-      },
-      "versions": [
-        {
-          "version": "v1.0.0",
-          "versionCode": 100,
-          "zipUrl": "https://github.com/privshell/FORGE-GIT/releases/download/v1.0.0/forge_git-v1.0.0.zip",
-          "timestamp": 1792611920.0,
-          "size": 14404
-        }
-      ]
-    },
-    {
       "id": "FOXXD_A67L_CallFix",
       "name": "FOXXD A67L Incoming Call Fix",
       "version": "v1.0",
@@ -9175,26 +9125,26 @@
     },
     {
       "id": "turnip-mesa",
-      "name": "Freedreno Turnip Vulkan Driver STABLE",
-      "version": "v26.3.1",
-      "versionCode": 20261129,
+      "name": "Freedreno Turnip Vulkan Driver GCC",
+      "version": "v26.3.1-gcc",
+      "versionCode": 20261202,
       "author": "V3KT0R-87",
       "description": "Turnip is an open-source vulkan driver for devices with Adreno 6xx-8xx GPUs.",
       "homepage": "https://github.com/v3kt0r-87/mesa-turnip-builder",
-      "size": 5175131,
+      "size": 6459930,
       "verified": false,
       "track": {
         "type": "GIT",
-        "added": 1795948646.0,
+        "added": 1796163074.0,
         "source": "https://github.com/v3kt0r-87/mesa-turnip-builder"
       },
       "versions": [
         {
-          "version": "v26.3.1",
-          "versionCode": 20261129,
-          "zipUrl": "https://github.com/v3kt0r-87/Mesa-Turnip-Builder/releases/download/29_nov_2026/Turnip-26.3.1-MAGISK-KSU.zip",
-          "timestamp": 1795948646.0,
-          "size": 5175131
+          "version": "v26.3.1-gcc",
+          "versionCode": 20261202,
+          "zipUrl": "https://github.com/v3kt0r-87/Mesa-Turnip-Builder/releases/download/02_dec_2026-gcc/Turnip-26.3.1-gcc-MAGISK-KSU.zip",
+          "timestamp": 1796163074.0,
+          "size": 6459930
         }
       ]
     },
@@ -9283,25 +9233,25 @@
     {
       "id": "frida_magisk",
       "name": "Frida Magisk",
-      "version": "17.29.0",
-      "versionCode": 172900,
+      "version": "17.30.0",
+      "versionCode": 173000,
       "author": "xjoker",
       "description": "Run bundled frida-server at boot with watchdog restart and Action status/control entry.",
       "homepage": "https://github.com/xjoker/frida-magisk",
-      "size": 49643138,
+      "size": 49648096,
       "verified": false,
       "track": {
         "type": "GIT",
-        "added": 1796019860.0,
+        "added": 1796135371.0,
         "source": "https://github.com/xjoker/frida-magisk"
       },
       "versions": [
         {
-          "version": "17.29.0",
-          "versionCode": 172900,
-          "zipUrl": "https://github.com/xjoker/frida-magisk/releases/download/v17.29.0/frida-magisk-17.29.0-arm64-v8a.zip",
-          "timestamp": 1796019860.0,
-          "size": 49643138
+          "version": "17.30.0",
+          "versionCode": 173000,
+          "zipUrl": "https://github.com/xjoker/frida-magisk/releases/download/v17.30.0/frida-magisk-17.30.0-arm64-v8a.zip",
+          "timestamp": 1796135371.0,
+          "size": 49648096
         }
       ]
     },
@@ -10055,27 +10005,31 @@
     {
       "id": "gitmigrator",
       "name": "Git Migrator",
-      "version": "v1.0.2",
-      "versionCode": 102,
       "author": "privshell",
-      "description": "AMOLED WebUI to back up GitHub repos, move them (all branches/tags/history) to a new account, upload folders and fix old-username links. Needs Termux (git + python).",
-      "homepage": "https://github.com/privshell/gitmigrator-ksu",
-      "size": 13540,
-      "verified": false,
+      "version": "v1.0.0",
+      "versionCode": 1,
       "track": {
-        "type": "GIT",
-        "added": 1792838714.0,
-        "source": "https://github.com/privshell/gitmigrator-ksu"
+        "type": "ONLINE_ZIP",
+        "added": 0.0,
+        "source": "https://github.com/privshell/GitMigrator-KSU"
       },
       "versions": [
         {
-          "version": "v1.0.2",
-          "versionCode": 102,
-          "zipUrl": "https://github.com/privshell/GitMigrator-KSU/releases/download/v1.0.2/gitmigrator-102-v1.0.2.zip",
-          "timestamp": 1792838714.0,
-          "size": 13540
+          "versionCode": 1,
+          "version": "v1.0.0",
+          "timestamp": 1792727943.0,
+          "zipUrl": "https://privshell.github.io/privshell-repo/modules/gitmigrator/v1.0.0_1.zip",
+          "size": 26955,
+          "changelog": ""
         }
-      ]
+      ],
+      "verified": false,
+      "description": "AMOLED WebUI to back up GitHub repos, move them (all branches/tags/history) to a new account, upload folders and fix old-username links. Needs Termux (git + python).",
+      "permissions": [
+        "kernelsu.permission.WEBUI"
+      ],
+      "size": 26955,
+      "stars": 0
     },
     {
       "id": "glyphkeeper",
@@ -10623,25 +10577,25 @@
     {
       "id": "HDAudio",
       "name": "HD Audio",
-      "version": "v25.6",
-      "versionCode": 256,
+      "version": "v26.0",
+      "versionCode": 260,
       "author": "Michael C Swartout",
       "description": "SoundMod of goodies.",
       "homepage": "https://github.com/mikary29/hdaudio-magisk-module",
-      "size": 1674983,
+      "size": 1675656,
       "verified": false,
       "track": {
         "type": "GIT",
-        "added": 1796086212.0,
+        "added": 1796163223.0,
         "source": "https://github.com/mikary29/hdaudio-magisk-module"
       },
       "versions": [
         {
-          "version": "v25.6",
-          "versionCode": 256,
-          "zipUrl": "https://github.com/Mikary29/HDAudio-Magisk-Module/releases/download/v7.0.0/HDAudio.zip",
-          "timestamp": 1796086212.0,
-          "size": 1674983
+          "version": "v26.0",
+          "versionCode": 260,
+          "zipUrl": "https://github.com/Mikary29/HDAudio-Magisk-Module/releases/download/v9.0.0/HDAudio.zip",
+          "timestamp": 1796163223.0,
+          "size": 1675656
         }
       ]
     },
@@ -11461,25 +11415,25 @@
     {
       "id": "hypercool",
       "name": "HyperCool - Heat & Battery Fix",
-      "version": "v2.5.3",
-      "versionCode": 253,
+      "version": "v2.5.4",
+      "versionCode": 254,
       "author": "Yudharn",
       "description": "Heat and battery fix for Android - Device: Qualcomm | MediaTek (one-shot at boot, only tiny opt-in keepers). Configure in WebUI, then reboot. Telegram Channel: @ModuleArchives.",
       "homepage": "https://github.com/yudharn/hypercool",
-      "size": 789576,
+      "size": 791735,
       "verified": false,
       "track": {
         "type": "GIT",
-        "added": 1796109871.0,
+        "added": 1796132262.0,
         "source": "https://github.com/yudharn/hypercool"
       },
       "versions": [
         {
-          "version": "v2.5.3",
-          "versionCode": 253,
-          "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.5.3/HyperCool_v2.5.3.zip",
-          "timestamp": 1796109871.0,
-          "size": 789576
+          "version": "v2.5.4",
+          "versionCode": 254,
+          "zipUrl": "https://github.com/yudharn/HyperCool/releases/download/v2.5.4/HyperCool_v2.5.4.zip",
+          "timestamp": 1796132262.0,
+          "size": 791735
         }
       ]
     },
@@ -11505,6 +11459,31 @@
           "zipUrl": "https://github.com/xe-ark/sbc-xq-hyperos/releases/download/v1.0.0/sbc_xq_magisk_module_v1.0.zip",
           "timestamp": 1794819040.0,
           "size": 15817219
+        }
+      ]
+    },
+    {
+      "id": "hyperos_rust_launcher_mod",
+      "name": "HyperOS 4 Launcher Mod (Rust/Flutter) [POCO Fix]",
+      "version": "v1.4-poco",
+      "versionCode": 6,
+      "author": "🅺🅰🆂🅷🅸 (POCO Fix: como-cuando-que & Antigravity)",
+      "description": "Patched HyperOS 4 launcher (native Dock, soft glass, search app, icons, widgets/App Vault MIUI, recents) + HyperLauncherExt + built-in POCO Fix (system.prop, MiLauncherGlobal whiteout & Android 17 FINDER_ACCESS). Original: https://gitlab.com/mods-center/HyperOS-Rust-Launcher-Mod | Telegram: https://t.me/kashis_cringey_stuffs",
+      "homepage": "https://github.com/como-cuando-que/poco-x7-pro-hyperos4-ksu-modules",
+      "size": 37207968,
+      "verified": false,
+      "track": {
+        "type": "GIT",
+        "added": 1796186193.0,
+        "source": "https://github.com/como-cuando-que/poco-x7-pro-hyperos4-ksu-modules"
+      },
+      "versions": [
+        {
+          "version": "v1.4-poco",
+          "versionCode": 6,
+          "zipUrl": "https://github.com/como-cuando-que/POCO-X7-Pro-HyperOS4-KSU-Modules/releases/download/rustlauncher-v1.4-poco/HyperOS4_RustLauncherMod_v1.4_POCO_Fix.zip",
+          "timestamp": 1796186193.0,
+          "size": 37207968
         }
       ]
     },
@@ -11817,6 +11796,31 @@
       ]
     },
     {
+      "id": "ihateads",
+      "name": "IHateAds",
+      "version": "v1.0.88",
+      "versionCode": 188,
+      "author": "ihateads",
+      "description": "[⚡ Ready] Ultra-lightweight Rust DNS + HTTPS AdBlocker with WebUI",
+      "homepage": "https://github.com/ash-iir/ihateads",
+      "size": 5449787,
+      "verified": false,
+      "track": {
+        "type": "GIT",
+        "added": 1796195698.0,
+        "source": "https://github.com/ash-iir/ihateads"
+      },
+      "versions": [
+        {
+          "version": "v1.0.88",
+          "versionCode": 188,
+          "zipUrl": "https://github.com/ash-iir/ihateads/releases/download/v1.0.88/ihateads-v1.0.88-universal.zip",
+          "timestamp": 1796195698.0,
+          "size": 5449787
+        }
+      ]
+    },
+    {
       "id": "image_copy_hide",
       "name": "ImageCopyHide",
       "version": "1.0",
@@ -12045,6 +12049,31 @@
           "zipUrl": "https://github.com/hiruko-puppetmaster/Infinix-Loading-Bootanimation/releases/download/v1.0.0/INFINIX_Bootanimation.zip",
           "timestamp": 1794668598.0,
           "size": 25742409
+        }
+      ]
+    },
+    {
+      "id": "infinix-hda-speaker",
+      "name": "Infinix INBOOK X3 Slim - internal speaker pin fix",
+      "version": "v1.0",
+      "versionCode": 1,
+      "author": "OpenCode",
+      "description": "Internal speaker fix for the Infinix INBOOK X3 Slim (XL422) on Aluminium OS / Googlebook OS (gbOS86). Retasks HDA pin 0x1b as the internal speaker on Realtek ALC269VB (SSID 2782:0250). The BIOS declares 0x1b as no-connect and 0x14 as the speaker, so Android drives a pin nothing is wired to. This kernel has CONFIG_SND_HDA_HWDEP/RECONFIG off, so gbOS's HDA_PINS cannot work; the module writes codec verbs through the controller's Immediate Command registers instead.",
+      "homepage": "https://github.com/vigneshvijayk/infinix-xl422-android-audio-fix",
+      "size": 796614,
+      "verified": false,
+      "track": {
+        "type": "GIT",
+        "added": 1796136629.0,
+        "source": "https://github.com/vigneshvijayk/infinix-xl422-android-audio-fix"
+      },
+      "versions": [
+        {
+          "version": "v1.0",
+          "versionCode": 1,
+          "zipUrl": "https://github.com/VigneshVijayK/infinix-XL422-android-audio-fix/releases/download/v1.0/infinix-hda-speaker-v1.0.zip",
+          "timestamp": 1796136629.0,
+          "size": 796614
         }
       ]
     },
@@ -12598,6 +12627,31 @@
           "zipUrl": "https://github.com/Mars-Wave/jetbrains-font-magisk-module/releases/download/v1.0.1/magisk-jetbrains-mono-system-font.zip",
           "timestamp": 1795683593.0,
           "size": 534166
+        }
+      ]
+    },
+    {
+      "id": "jio-fixes",
+      "name": "Jio STB Fixes (JMSK200A / JMSB200A)",
+      "version": "v1.1-jmsk200a",
+      "versionCode": 3,
+      "author": "community",
+      "description": "Core Android TV fixes, debloat (merged jio-debloat + Live TV/TalkBack/Feedback removal), telemetry cleanup, ATV11 bootanim, HDMI-CEC, BT audio helper, and keylayout for Jio JMSK200A / JMSB200A",
+      "homepage": "https://github.com/sahilb69/jio-fixes",
+      "size": 41161667,
+      "verified": false,
+      "track": {
+        "type": "GIT",
+        "added": 1796200141.0,
+        "source": "https://github.com/sahilb69/jio-fixes"
+      },
+      "versions": [
+        {
+          "version": "v1.1-jmsk200a",
+          "versionCode": 3,
+          "zipUrl": "https://github.com/SahilB69/jio-fixes/releases/download/v1.1-jmsk200a/jio-fixes.zip",
+          "timestamp": 1796200141.0,
+          "size": 41161667
         }
       ]
     },
@@ -13596,6 +13650,31 @@
         "System"
       ],
       "size": 21180
+    },
+    {
+      "id": "localsend_daemon",
+      "name": "LocalSend Daemon (常驻接收)",
+      "version": "v0.5.7",
+      "versionCode": 13,
+      "author": "localsend-daemon",
+      "description": "Adds the piece LocalSend for Android is missing: an always-on receive side. This module runs a root daemon outside the app lifecycle, so the phone stays discoverable 24/7, and mirrors the official app's identity and settings (alias, fingerprint, port, certificate, PIN, quick-save, favorites), stepping aside whenever the app is open — the PC never sees a second device. Ships a control panel (KernelSU WebUI) and an Action button to start or stop the service. | 补足 LocalSend 安卓端的后台常驻：刷入模块即可 7×24 被电脑",
+      "homepage": "https://github.com/lu-jiejie/localsend-daemon",
+      "size": 10039226,
+      "verified": false,
+      "track": {
+        "type": "GIT",
+        "added": 1796149701.0,
+        "source": "https://github.com/lu-jiejie/localsend-daemon"
+      },
+      "versions": [
+        {
+          "version": "v0.5.7",
+          "versionCode": 13,
+          "zipUrl": "https://github.com/Lu-Jiejie/localsend-daemon/releases/download/v0.5.7/localsend-daemon-v0.5.7.zip",
+          "timestamp": 1796149701.0,
+          "size": 10039226
+        }
+      ]
     },
     {
       "id": "physical_hardening",
@@ -14747,7 +14826,7 @@
         "magisk.permission.SERVICE"
       ],
       "size": 13287,
-      "stars": 205
+      "stars": 204
     },
     {
       "id": "magisk-autoboot",
@@ -14783,8 +14862,8 @@
       "id": "magisk-frida",
       "name": "MagiskFrida",
       "author": "ViRb3 & enovella",
-      "version": "17.29.0-1",
-      "versionCode": 17290001,
+      "version": "17.30.0-1",
+      "versionCode": 17300001,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1775213261.0,
@@ -14792,11 +14871,11 @@
       },
       "versions": [
         {
-          "versionCode": 17290001,
-          "version": "17.29.0-1",
-          "timestamp": 1796018208.0,
-          "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.29.0-1/MagiskFrida-17.29.0-1.zip",
-          "size": 146885566,
+          "versionCode": 17300001,
+          "version": "17.30.0-1",
+          "timestamp": 1796063605.0,
+          "zipUrl": "https://github.com/ViRb3/magisk-frida/releases/download/17.30.0-1/MagiskFrida-17.30.0-1.zip",
+          "size": 146903017,
           "changelog": "https://raw.githubusercontent.com/ViRb3/magisk-frida/master/CHANGELOG.md"
         }
       ],
@@ -14804,7 +14883,7 @@
       "description": "Run frida-server on boot: ✅ (active)",
       "support": "https://github.com/ViRb3/magisk-frida",
       "readme": "https://github.com/ViRb3/magisk-frida",
-      "size": 146885566
+      "size": 146903017
     },
     {
       "id": "magiskhide",
@@ -16479,7 +16558,7 @@
         "System"
       ],
       "size": 866802,
-      "stars": 203
+      "stars": 204
     },
     {
       "id": "font_collection_nanumgothic",
@@ -16581,7 +16660,7 @@
         {
           "versionCode": 54,
           "version": "v1.2",
-          "timestamp": 1796018208.0,
+          "timestamp": 1796063605.0,
           "zipUrl": "https://github.com/Rem01Gaming/net-switch/releases/download/1.2/net-switch-1.2-54-64b5764-release.zip",
           "size": 18560,
           "changelog": "https://raw.githubusercontent.com/Rem01Gaming/net-switch/main/changelog.md"
@@ -17611,25 +17690,25 @@
     {
       "id": "lunaris_dualband_hotspot",
       "name": "OnePlus 8T Dual-Band Bridged Hotspot (Lunaris)",
-      "version": "v1.3",
-      "versionCode": 130,
+      "version": "v2.0",
+      "versionCode": 200,
       "author": "Rahul",
-      "description": "Enables 2.4 GHz + 5 GHz concurrent Dual-Band Bridged SoftAP (ap_br_wlan2) on OnePlus 8T (kebab) Lunaris AOSP with SELinux bridge ioctl fix and KernelSU fallback.",
+      "description": "Dual-Band (2.4 + 5 GHz) Bridged SoftAP on OnePlus 8T (kebab) with 5 GHz anti-drop fix, split per-band SSIDs, band switcher (Split/Unified/5G Only/2.4G Only), and KernelSU WebUI.",
       "homepage": "https://github.com/rahulhingve/oneplus8t-dualband-hotspot-wifi",
-      "size": 9223,
+      "size": 31825,
       "verified": false,
       "track": {
         "type": "GIT",
-        "added": 1795864852.0,
+        "added": 1796132118.0,
         "source": "https://github.com/rahulhingve/oneplus8t-dualband-hotspot-wifi"
       },
       "versions": [
         {
-          "version": "v1.3",
-          "versionCode": 130,
-          "zipUrl": "https://github.com/rahulhingve/oneplus8t-dualband-hotspot-wifi/releases/download/v1.3/ksu_lunaris_dualband_hotspot.zip",
-          "timestamp": 1795864852.0,
-          "size": 9223
+          "version": "v2.0",
+          "versionCode": 200,
+          "zipUrl": "https://github.com/rahulhingve/oneplus8t-dualband-hotspot-wifi/releases/download/v2.0/ksu_lunaris_dualband_hotspot.zip",
+          "timestamp": 1796132118.0,
+          "size": 31825
         }
       ]
     },
@@ -18955,7 +19034,7 @@
         "mmrl.permission.DEXS"
       ],
       "size": 347894,
-      "stars": 4740
+      "stars": 4744
     },
     {
       "id": "playintegrityfork",
@@ -19693,20 +19772,20 @@
       "versionCode": 23,
       "author": "Wowsoftware",
       "description": "❌ Inactive — Zygisk engine for HideMyAndroid + HideMyEmulator. Enable Zygisk, then reboot.",
-      "homepage": "https://github.com/xposed-modules-repo/net.wowsoftware.hidemyemulator",
+      "homepage": "https://github.com/Xposed-Modules-Repo/com.wowsoftware.hidemyandroid",
       "size": 593751,
       "verified": false,
       "track": {
         "type": "GIT",
-        "added": 1795683837.0,
-        "source": "https://github.com/xposed-modules-repo/net.wowsoftware.hidemyemulator"
+        "added": 1796125644.0,
+        "source": "https://github.com/Xposed-Modules-Repo/com.wowsoftware.hidemyandroid"
       },
       "versions": [
         {
           "version": "v1.0 (release)",
           "versionCode": 23,
-          "zipUrl": "https://github.com/Xposed-Modules-Repo/net.wowsoftware.hidemyemulator/releases/download/11-1.10/proteus-v1.0-release.zip",
-          "timestamp": 1795683837.0,
+          "zipUrl": "https://github.com/Xposed-Modules-Repo/com.wowsoftware.hidemyandroid/releases/download/182-1.8.2/proteus-v1.0-release.zip",
+          "timestamp": 1796125644.0,
           "size": 593751
         }
       ]
@@ -20469,25 +20548,25 @@
     {
       "id": "revancex-tools",
       "name": "ReVanceX Tools Bundle",
-      "version": "auto-v1.2.0-2026.11.30-b199",
-      "versionCode": 2026113001,
+      "version": "auto-v1.2.0-2026.12.01-b201",
+      "versionCode": 2026120101,
       "author": "Thunderkex",
       "description": "Patched module for ReVanceX Tools Bundle via ReVanceX",
       "homepage": "https://github.com/thunderkex/revancex",
-      "size": 52402564,
+      "size": 52402420,
       "verified": false,
       "track": {
         "type": "GIT",
-        "added": 1796010711.0,
+        "added": 1796124619.0,
         "source": "https://github.com/thunderkex/revancex"
       },
       "versions": [
         {
-          "version": "auto-v1.2.0-2026.11.30-b199",
-          "versionCode": 2026113001,
-          "zipUrl": "https://github.com/thunderkex/revancex/releases/download/auto-v1.2.0-2026.11.30-b199/revancex-bundle-tools.zip",
-          "timestamp": 1796010711.0,
-          "size": 52402564
+          "version": "auto-v1.2.0-2026.12.01-b201",
+          "versionCode": 2026120101,
+          "zipUrl": "https://github.com/thunderkex/revancex/releases/download/auto-v1.2.0-2026.12.01-b201/revancex-bundle-tools.zip",
+          "timestamp": 1796124619.0,
+          "size": 52402420
         }
       ]
     },
@@ -20808,25 +20887,25 @@
     {
       "id": "rdes",
       "name": "Root Disable Enable Switch",
-      "version": "v1.7.5",
-      "versionCode": 116,
+      "version": "v1.8.2",
+      "versionCode": 132,
       "author": "zelect0r",
       "description": "Enable/disable root via WebUI. OrangeFox auto-restores apatch*.img without manual flashing.",
       "homepage": "https://github.com/zelect0r/rdes",
-      "size": 2882395,
+      "size": 2995384,
       "verified": false,
       "track": {
         "type": "GIT",
-        "added": 1796053108.0,
+        "added": 1796201472.0,
         "source": "https://github.com/zelect0r/rdes"
       },
       "versions": [
         {
-          "version": "v1.7.5",
-          "versionCode": 116,
-          "zipUrl": "https://github.com/zelect0r/rdes/releases/download/v1.7.5/rdes-v1.7.5.zip",
-          "timestamp": 1796053108.0,
-          "size": 2882395
+          "version": "v1.8.2",
+          "versionCode": 132,
+          "zipUrl": "https://github.com/zelect0r/rdes/releases/download/v1.8.2/rdes-v1.8.2.zip",
+          "timestamp": 1796201472.0,
+          "size": 2995384
         }
       ]
     },
@@ -21323,7 +21402,7 @@
         "magisk.permission.ZYGISK"
       ],
       "size": 4979675,
-      "stars": 25744
+      "stars": 25757
     },
     {
       "id": "font_collection_sharetech",
@@ -22547,30 +22626,30 @@
       "license": "GPL-2.0",
       "readme": "https://raw.githubusercontent.com/Magisk-Modules-Alt-Repo/StevenBlock/main/README.md",
       "size": 3414177,
-      "stars": 85
+      "stars": 86
     },
     {
       "id": "yg_storage_isolation",
       "name": "Storage Isolation Rebuild",
-      "version": "0.8.13",
-      "versionCode": 21,
+      "version": "0.8.14",
+      "versionCode": 22,
       "author": "Storage Isolation Rebuild",
       "description": "Storage isolation for Magisk 31+ or KernelSU with NyaZygisk v2.5 (364)+; configure applications in the manager",
       "homepage": "https://github.com/wannenqingnian/storage-isolation",
-      "size": 2122156,
+      "size": 2132464,
       "verified": false,
       "track": {
         "type": "GIT",
-        "added": 1796015722.0,
+        "added": 1796192954.0,
         "source": "https://github.com/wannenqingnian/storage-isolation"
       },
       "versions": [
         {
-          "version": "0.8.13",
-          "versionCode": 21,
-          "zipUrl": "https://github.com/wannenqingnian/storage-isolation/releases/download/v1.3.1/yg-storage-isolation-0.8.13.zip",
-          "timestamp": 1796015722.0,
-          "size": 2122156
+          "version": "0.8.14",
+          "versionCode": 22,
+          "zipUrl": "https://github.com/wannenqingnian/storage-isolation/releases/download/v1.3.2/yg-storage-isolation-0.8.14.zip",
+          "timestamp": 1796192954.0,
+          "size": 2132464
         }
       ]
     },
@@ -22627,25 +22706,25 @@
     {
       "id": "sub-store-runsv",
       "name": "Sub-Store (runsv)",
-      "version": "2.44.35-r3.f24453809a9e",
-      "versionCode": 218184147,
+      "version": "2.44.36-r3.606f795a76c9",
+      "versionCode": 218299553,
       "author": "sorubedo(github)",
       "description": "Sub-Store frontend and backend in merged mode, with Android Node.js LTS. Requires runsvdir-magisk. No http-meta.",
       "homepage": "https://github.com/sorubedo/sub-store-magisk-runsv",
-      "size": 38051336,
+      "size": 38051372,
       "verified": false,
       "track": {
         "type": "GIT",
-        "added": 1796020967.0,
+        "added": 1796136375.0,
         "source": "https://github.com/sorubedo/sub-store-magisk-runsv"
       },
       "versions": [
         {
-          "version": "2.44.35-r3.f24453809a9e",
-          "versionCode": 218184147,
-          "zipUrl": "https://github.com/sorubedo/sub-store-magisk-runsv/releases/download/v2.44.35-r3.f24453809a9e/sub-store-runsv-2.44.35-r3.f24453809a9e-arm64-v8a.zip",
-          "timestamp": 1796020967.0,
-          "size": 38051336
+          "version": "2.44.36-r3.606f795a76c9",
+          "versionCode": 218299553,
+          "zipUrl": "https://github.com/sorubedo/sub-store-magisk-runsv/releases/download/v2.44.36-r3.606f795a76c9/sub-store-runsv-2.44.36-r3.606f795a76c9-arm64-v8a.zip",
+          "timestamp": 1796136375.0,
+          "size": 38051372
         }
       ]
     },
@@ -25661,14 +25740,22 @@
       "id": "vddropbear",
       "name": "VD Dropbear",
       "author": "VD171",
-      "version": "v1.15.1",
-      "versionCode": 11501,
+      "version": "v1.15.2",
+      "versionCode": 101502,
       "track": {
         "type": "ONLINE_JSON",
         "added": 1794698472.0,
         "source": "https://github.com/VD171/VD-dropbear"
       },
       "versions": [
+        {
+          "versionCode": 101502,
+          "version": "v1.15.2",
+          "timestamp": 1796144730.0,
+          "zipUrl": "https://vd171.github.io/VD-Modules/modules/vddropbear/v1.15.2_101502.zip",
+          "size": 2651901,
+          "changelog": "https://vd171.github.io/VD-Modules/modules/vddropbear/v1.15.2_101502.md"
+        },
         {
           "versionCode": 11501,
           "version": "v1.15.1",
@@ -25684,14 +25771,6 @@
           "zipUrl": "https://vd171.github.io/VD-Modules/modules/vddropbear/v1.15_10015.zip",
           "size": 2693146,
           "changelog": ""
-        },
-        {
-          "versionCode": 10014,
-          "version": "v1.14",
-          "timestamp": 1795708919.0,
-          "zipUrl": "https://vd171.github.io/VD-Modules/modules/vddropbear/v1.14_10014.zip",
-          "size": 2707707,
-          "changelog": ""
         }
       ],
       "verified": false,
@@ -25702,7 +25781,7 @@
         "magisk.permission.ACTION",
         "kernelsu.permission.WEBUI"
       ],
-      "size": 2693723,
+      "size": 2651901,
       "stars": 27
     },
     {
@@ -25755,8 +25834,8 @@
       "id": "vdbackup",
       "name": "VDBackup",
       "author": "VD171",
-      "version": "v1.19",
-      "versionCode": 11900,
+      "version": "v1.21",
+      "versionCode": 102100,
       "track": {
         "type": "ONLINE_JSON",
         "added": 0.0,
@@ -25764,28 +25843,28 @@
       },
       "versions": [
         {
+          "versionCode": 102100,
+          "version": "v1.21",
+          "timestamp": 1796148578.0,
+          "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdbackup/v1.21_102100.zip",
+          "size": 65468631,
+          "changelog": "https://vd171.github.io/VD-Modules/modules/vdbackup/v1.21_102100.md"
+        },
+        {
+          "versionCode": 102000,
+          "version": "v1.20",
+          "timestamp": 1796135097.0,
+          "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdbackup/v1.20_102000.zip",
+          "size": 65468738,
+          "changelog": "https://vd171.github.io/VD-Modules/modules/vdbackup/v1.20_102000.md"
+        },
+        {
           "versionCode": 11900,
           "version": "v1.19",
           "timestamp": 1795790742.0,
           "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdbackup/v1.19_11900.zip",
           "size": 65442142,
           "changelog": "https://vd171.github.io/VD-Modules/modules/vdbackup/v1.19_11900.md"
-        },
-        {
-          "versionCode": 11800,
-          "version": "v1.18",
-          "timestamp": 1795707883.0,
-          "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdbackup/v1.18_11800.zip",
-          "size": 65429049,
-          "changelog": "https://vd171.github.io/VD-Modules/modules/vdbackup/v1.18_11800.md"
-        },
-        {
-          "versionCode": 11700,
-          "version": "v1.17",
-          "timestamp": 1795635355.0,
-          "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdbackup/v1.17_11700.zip",
-          "size": 65422761,
-          "changelog": "https://vd171.github.io/VD-Modules/modules/vdbackup/v1.17_11700.md"
         }
       ],
       "verified": false,
@@ -25798,21 +25877,29 @@
         "mmrl.permission.APKS",
         "mmrl.permission.DEXS"
       ],
-      "size": 65442142,
-      "stars": 105
+      "size": 65468631,
+      "stars": 106
     },
     {
       "id": "vdinstaller",
       "name": "VDInstaller",
       "author": "VD171",
-      "version": "v1.05",
-      "versionCode": 100500,
+      "version": "v1.05.1",
+      "versionCode": 100501,
       "track": {
         "type": "ONLINE_JSON",
         "added": 0.0,
         "source": "https://github.com/VD171/VD-Installer"
       },
       "versions": [
+        {
+          "versionCode": 100501,
+          "version": "v1.05.1",
+          "timestamp": 1796147386.0,
+          "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdinstaller/v1.05.1_100501.zip",
+          "size": 4062645,
+          "changelog": "https://vd171.github.io/VD-Modules/modules/vdinstaller/v1.05.1_100501.md"
+        },
         {
           "versionCode": 100500,
           "version": "v1.05",
@@ -25828,14 +25915,6 @@
           "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdinstaller/v1.04.1_10401.zip",
           "size": 4026709,
           "changelog": "https://vd171.github.io/VD-Modules/modules/vdinstaller/v1.04.1_10401.md"
-        },
-        {
-          "versionCode": 10400,
-          "version": "v1.04",
-          "timestamp": 1795712750.0,
-          "zipUrl": "https://vd171.github.io/VD-Modules/modules/vdinstaller/v1.04_10400.zip",
-          "size": 4026709,
-          "changelog": "https://vd171.github.io/VD-Modules/modules/vdinstaller/v1.04_10400.md"
         }
       ],
       "verified": false,
@@ -25846,8 +25925,8 @@
         "kernelsu.permission.WEBUI",
         "mmrl.permission.WEBUI_CONFIG"
       ],
-      "size": 4062557,
-      "stars": 29
+      "size": 4062645,
+      "stars": 30
     },
     {
       "id": "vector",
@@ -25903,7 +25982,7 @@
         {
           "versionCode": 3080,
           "version": "v2.2",
-          "timestamp": 1796018208.0,
+          "timestamp": 1796063605.0,
           "zipUrl": "https://github.com/JingMatrix/Vector/releases/download/v2.2/Vector-v2.2-3080-Release.zip",
           "size": 9316843,
           "changelog": "https://raw.githubusercontent.com/JingMatrix/Vector/master/zygisk/changelog.md"
@@ -26883,7 +26962,7 @@
         "System"
       ],
       "size": 535557,
-      "stars": 34
+      "stars": 35
     },
     {
       "id": "wadbd",
@@ -27041,31 +27120,6 @@
       ],
       "size": 4614463,
       "stars": 30
-    },
-    {
-      "id": "xiaomi_dialer_mms_hos4_eea",
-      "name": "Xiaomi Dialer, InCallUI & Messages (HyperOS 4 EEA)",
-      "version": "v1.2-HOS4",
-      "versionCode": 120,
-      "author": "como-cuando-que & Antigravity",
-      "description": "Instala Contacts (18.30.00.75), InCallUI (40.01.64) y Messages (18.0.0.54-gl) en /system_ext/priv-app con privapp-permissions para Android 17 (enforce). Al reiniciar retira automaticamente Telefono/Mensajes/Contactos de Google y asigna roles DIALER y SMS a Xiaomi.",
-      "homepage": "https://github.com/como-cuando-que/poco-x7-pro-hyperos4-ksu-modules",
-      "size": 37584202,
-      "verified": false,
-      "track": {
-        "type": "GIT",
-        "added": 1796046874.0,
-        "source": "https://github.com/como-cuando-que/poco-x7-pro-hyperos4-ksu-modules"
-      },
-      "versions": [
-        {
-          "version": "v1.2-HOS4",
-          "versionCode": 120,
-          "zipUrl": "https://github.com/como-cuando-que/POCO-X7-Pro-HyperOS4-KSU-Modules/releases/download/dialer-v1.2-HOS4/Xiaomi_Dialer_InCallUI_Messages_HOS4_EEA_v1.2-HOS4.zip",
-          "timestamp": 1796046874.0,
-          "size": 37584202
-        }
-      ]
     },
     {
       "id": "uu-wheel-evdev",
@@ -27604,7 +27658,7 @@
         {
           "versionCode": 166,
           "version": "v21.30.216 (patches 2.4.0.mpp)",
-          "timestamp": 1796018208.0,
+          "timestamp": 1796063605.0,
           "zipUrl": "https://github.com/NoName-exe/revanced-extended/releases/download/166/youtube-morphe-module-v21.30.216-all.zip",
           "size": 239839812,
           "changelog": "https://raw.githubusercontent.com/NoName-exe/revanced-extended/update/build.md"
@@ -27679,7 +27733,7 @@
         {
           "versionCode": 166,
           "version": "v9.30.53 (patches 2.4.0.mpp)",
-          "timestamp": 1796018208.0,
+          "timestamp": 1796063605.0,
           "zipUrl": "https://github.com/NoName-exe/revanced-extended/releases/download/166/youtube-music-morphe-module-v9.30.53-arm64-v8a.zip",
           "size": 71441955,
           "changelog": "https://raw.githubusercontent.com/NoName-exe/revanced-extended/update/build.md"
@@ -27806,7 +27860,7 @@
         {
           "versionCode": 310,
           "version": "3.1.0",
-          "timestamp": 1796018208.0,
+          "timestamp": 1796063605.0,
           "zipUrl": "https://github.com/Yurii0307/yurikey/releases/download/v3.1.0/Yurikey-v3.1.0.signed.zip",
           "changelog": "https://raw.githubusercontent.com/Yurii0307/yurikey/main/changelog.md"
         }
@@ -28899,7 +28953,7 @@
         "kernelsu.permission.WEBUI"
       ],
       "size": 5810459,
-      "stars": 11243
+      "stars": 11254
     },
     {
       "id": "zygiskfrida",
@@ -29123,31 +29177,6 @@
       "permissions": [],
       "size": 24672,
       "stars": 2
-    },
-    {
-      "id": "nabu_pen_buttons",
-      "name": "侧键自定义（Dell PN7522W）",
-      "version": "v1.0.2",
-      "versionCode": 3,
-      "author": "xinya28",
-      "description": "把触控笔前/后侧键的单按、双击、长按映射为按键、启动应用、执行命令或截屏；配置在管理器 WebUI 中修改，保存即生效。",
-      "homepage": "https://github.com/xinya28/nabu-os3-a16-module",
-      "size": 970603,
-      "verified": false,
-      "track": {
-        "type": "GIT",
-        "added": 1796057903.0,
-        "source": "https://github.com/xinya28/nabu-os3-a16-module"
-      },
-      "versions": [
-        {
-          "version": "v1.0.2",
-          "versionCode": 3,
-          "zipUrl": "https://github.com/xinya28/nabu-os3-a16-module/releases/download/v1.0.2/nabu_pen_buttons-1.0.2.zip",
-          "timestamp": 1796057903.0,
-          "size": 970603
-        }
-      ]
     },
     {
       "id": "QSC_Battery",

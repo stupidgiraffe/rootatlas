@@ -120,10 +120,6 @@
       "kind": "catalog",
       "url": "https://github.com/mirsella/aod-battery-saver-override"
     },
-    "apex_apps": {
-      "kind": "catalog",
-      "url": "https://github.com/privshell/apex-apps"
-    },
     "system_app_nuker": {
       "kind": "mmrl",
       "url": "https://mmrl.dev/repo/"
@@ -218,7 +214,7 @@
     },
     "SH_Blocker": {
       "kind": "catalog",
-      "url": "https://github.com/pantsufan/BlockAds"
+      "url": "https://github.com/pantsufan/Magisk-Ad-Blocking-Module"
     },
     "bootanimation-module-ronux": {
       "kind": "catalog",
@@ -462,7 +458,7 @@
     },
     "extradim": {
       "kind": "catalog",
-      "url": "https://github.com/shivrajtode/extradim-magisk"
+      "url": "https://github.com/shivrajtode/extradim-nightlight-readingmode-magisk"
     },
     "extremegmsdoze": {
       "kind": "catalog",
@@ -519,10 +515,6 @@
     "force_skiavk": {
       "kind": "catalog",
       "url": "https://github.com/silvertax/force-skiavk"
-    },
-    "forge_git": {
-      "kind": "catalog",
-      "url": "https://github.com/privshell/forge-git"
     },
     "FOXXD_A67L_CallFix": {
       "kind": "catalog",
@@ -599,10 +591,6 @@
     "gifboot": {
       "kind": "catalog",
       "url": "https://github.com/kahramanedit/magisk-gifboot"
-    },
-    "gitmigrator": {
-      "kind": "catalog",
-      "url": "https://github.com/privshell/gitmigrator-ksu"
     },
     "glyphkeeper": {
       "kind": "catalog",
@@ -708,6 +696,10 @@
       "kind": "catalog",
       "url": "https://github.com/xe-ark/sbc-xq-hyperos"
     },
+    "hyperos_rust_launcher_mod": {
+      "kind": "catalog",
+      "url": "https://github.com/como-cuando-que/poco-x7-pro-hyperos4-ksu-modules"
+    },
     "hyperos-accessibility-fix": {
       "kind": "catalog",
       "url": "https://github.com/chickendrop89/hyperos-accessibility-fix"
@@ -724,6 +716,10 @@
       "kind": "catalog",
       "url": "https://github.com/j-hc/ih8SecureLock"
     },
+    "ihateads": {
+      "kind": "catalog",
+      "url": "https://github.com/ash-iir/ihateads"
+    },
     "image_copy_hide": {
       "kind": "catalog",
       "url": "https://github.com/cookieof/ImageCopyHide"
@@ -739,6 +735,10 @@
     "infinix_bootanimation": {
       "kind": "catalog",
       "url": "https://github.com/hiruko-puppetmaster/infinix-loading-bootanimation"
+    },
+    "infinix-hda-speaker": {
+      "kind": "catalog",
+      "url": "https://github.com/vigneshvijayk/infinix-xl422-android-audio-fix"
     },
     "iOS_Emoji": {
       "kind": "catalog",
@@ -763,6 +763,10 @@
     "MyJetBrainsMonoFont": {
       "kind": "catalog",
       "url": "https://github.com/Mars-Wave/jetbrains-font-magisk-module"
+    },
+    "jio-fixes": {
+      "kind": "catalog",
+      "url": "https://github.com/sahilb69/jio-fixes"
     },
     "JoyConDroidCompanion": {
       "kind": "catalog",
@@ -839,6 +843,10 @@
     "lkm4ctr": {
       "kind": "catalog",
       "url": "https://github.com/cyanmint/lkm4ctr"
+    },
+    "localsend_daemon": {
+      "kind": "catalog",
+      "url": "https://github.com/lu-jiejie/localsend-daemon"
     },
     "physical_hardening": {
       "kind": "catalog",
@@ -1222,7 +1230,7 @@
     },
     "proteus": {
       "kind": "catalog",
-      "url": "https://github.com/xposed-modules-repo/net.wowsoftware.hidemyemulator"
+      "url": "https://github.com/Xposed-Modules-Repo/com.wowsoftware.hidemyandroid"
     },
     "py2droid": {
       "kind": "catalog",
@@ -1632,10 +1640,6 @@
       "kind": "mmrl",
       "url": "https://vc-teahouse.github.io/magisk-module-repo/"
     },
-    "xiaomi_dialer_mms_hos4_eea": {
-      "kind": "catalog",
-      "url": "https://github.com/como-cuando-que/poco-x7-pro-hyperos4-ksu-modules"
-    },
     "uu-wheel-evdev": {
       "kind": "catalog",
       "url": "https://github.com/nosiybugs/uu-wheel-evdev"
@@ -1743,10 +1747,6 @@
     "COPG": {
       "kind": "catalog",
       "url": "https://github.com/AlirezaParsi/COPG"
-    },
-    "nabu_pen_buttons": {
-      "kind": "catalog",
-      "url": "https://github.com/xinya28/nabu-os3-a16-module"
     },
     "secondspace_hotspot_guard": {
       "kind": "catalog",
@@ -3244,6 +3244,10 @@
       "kind": "mmrl",
       "url": "https://privshell.github.io/privshell-repo/"
     },
+    "gitmigrator": {
+      "kind": "mmrl",
+      "url": "https://privshell.github.io/privshell-repo/"
+    },
     "fluttertap": {
       "kind": "mmrl",
       "url": "https://raw.githubusercontent.com/script-or-script/FlutterTap-mmrl/main/"
@@ -3794,7 +3798,6 @@
     "wipe_cache": 1,
     "zygisknextsu": 1,
     "zygisk_shamiko": 9,
-    "gitmigrator": 2,
     "Yurikey": 2,
     "com.chiller3.bcr": 2,
     "cache_cleaner": 2,
@@ -3921,6 +3924,7 @@
     "Kernel_Module_Loader": 1,
     "fake_sudo": 1,
     "aegis_firewall": 1,
+    "gitmigrator": 1,
     "magisk-frida": 1,
     "yt-morphe": 1,
     "ytm-morphe-arm64": 1,
@@ -4000,7 +4004,6 @@
     "https://github.com/rgws-liulai/any_ca": "catalog",
     "https://github.com/rgws-liulai/anykeybox_module": "catalog",
     "https://github.com/mirsella/aod-battery-saver-override": "catalog",
-    "https://github.com/privshell/apex-apps": "catalog",
     "https://github.com/chisewaguri/systemapp_nuker": "catalog",
     "https://github.com/cinitdev/appopt": "catalog",
     "https://github.com/ripperhybrid/ashlooper": "catalog",
@@ -4080,6 +4083,7 @@
     "https://github.com/mizuno-sachiko/easytier-magisk": "catalog",
     "https://github.com/rem01gaming/encore": "catalog",
     "https://github.com/shivrajtode/extradim-magisk": "catalog",
+    "https://github.com/shivrajtode/extradim-nightlight-readingmode-magisk": "catalog",
     "https://github.com/skyghost090/extreme-gms-doze": "catalog",
     "https://github.com/ahmed2111x/falcon_integrity_fix": "catalog",
     "https://github.com/sabbirafat96/fast-animation-stable-fps-": "catalog",
@@ -4093,7 +4097,6 @@
     "https://github.com/ripperhybrid/fontcraft": "catalog",
     "https://github.com/luferos/forcedns_magisk-kernelsu": "catalog",
     "https://github.com/silvertax/force-skiavk": "catalog",
-    "https://github.com/privshell/forge-git": "catalog",
     "https://github.com/1ndevelopment/unisoc_gsi_callfix": "catalog",
     "https://github.com/ayusmannanda/fridamanager": "catalog",
     "https://github.com/drsexo/frosty": "catalog",
@@ -4111,7 +4114,6 @@
     "https://github.com/hafiezanarman/gaming-tweak-v1.0.0": "catalog",
     "https://github.com/arimacose/keep_default_assistant_as_gemini": "catalog",
     "https://github.com/kahramanedit/magisk-gifboot": "catalog",
-    "https://github.com/privshell/gitmigrator-ksu": "catalog",
     "https://github.com/vaccreate/glyphkeeper": "catalog",
     "https://github.com/rev4n1/gphotosunlimited": "catalog",
     "https://github.com/andyching168/gwallet-cardart": "catalog",
@@ -4137,19 +4139,23 @@
     "https://github.com/tatshsiow/hyperoptimize": "catalog",
     "https://github.com/yudharn/hypercool": "catalog",
     "https://github.com/xe-ark/sbc-xq-hyperos": "catalog",
+    "https://github.com/como-cuando-que/poco-x7-pro-hyperos4-ksu-modules": "catalog",
     "https://github.com/ukriu/hyperunlocked": "catalog",
     "https://github.com/leohearts/i-dont-want-to-catch-up": "catalog",
     "https://github.com/j-hc/ih8securelock": "catalog",
+    "https://github.com/ash-iir/ihateads": "catalog",
     "https://github.com/cookieof/imagecopyhide": "catalog",
     "https://github.com/chengdong-yu/imei-privacy": "catalog",
     "https://github.com/infamousmick/infamick-script": "catalog",
     "https://github.com/hiruko-puppetmaster/infinix-loading-bootanimation": "catalog",
+    "https://github.com/vigneshvijayk/infinix-xl422-android-audio-fix": "catalog",
     "https://github.com/keinta15/magisk-ios-emoji": "catalog",
     "https://github.com/jevcje0-gif/arabic-and-english-ios-fonts-magisk-module": "catalog",
     "https://github.com/nikakvo/ipset-arm64": "catalog",
     "https://github.com/i-taylo/iunlockergl": "catalog",
     "https://github.com/james34602/jamesdspmanager": "catalog",
     "https://github.com/mars-wave/jetbrains-font-magisk-module": "catalog",
+    "https://github.com/sahilb69/jio-fixes": "catalog",
     "https://github.com/teamjcd/joycondroidcompanion": "catalog",
     "https://github.com/jeoor/kayro-secureguard-lite": "catalog",
     "https://github.com/raajk20pro/kernelenhancer": "catalog",
@@ -4167,6 +4173,7 @@
     "https://github.com/symbuzzer/livebootmodule": "catalog",
     "https://github.com/idklelpigeon/liveboot-enhanced": "catalog",
     "https://github.com/cyanmint/lkm4ctr": "catalog",
+    "https://github.com/lu-jiejie/localsend-daemon": "catalog",
     "https://github.com/scozzadroid-cpu/lockjaw-magisk-ksu": "catalog",
     "https://github.com/hxreborn/log-catcher": "catalog",
     "https://github.com/ricklou2/logd-disable": "catalog",
@@ -4344,7 +4351,6 @@
     "https://github.com/hyperramzey/wcg_f946b": "catalog",
     "https://github.com/e3n-glotm/wifi7-lab-safe": "catalog",
     "https://github.com/googlers-repo/wpd": "catalog",
-    "https://github.com/como-cuando-que/poco-x7-pro-hyperos4-ksu-modules": "catalog",
     "https://github.com/nosiybugs/uu-wheel-evdev": "catalog",
     "https://github.com/leapdragon/xiaomiplaystorefix": "catalog",
     "https://github.com/cherwing/xiaomi_usb_security_bypass": "catalog",
@@ -4367,7 +4373,6 @@
     "https://github.com/j-hc/zygisk-detach": "catalog",
     "https://github.com/hongphong5115/zygote-heap-scrub": "catalog",
     "https://github.com/alirezaparsi/copg": "catalog",
-    "https://github.com/xinya28/nabu-os3-a16-module": "catalog",
     "https://github.com/earlchen945/secondspacehotspotguard": "catalog",
     "https://github.com/luoyi0914/thermocharge": "catalog",
     "https://github.com/tsangasuna/hoshitele-dns-module": "catalog",

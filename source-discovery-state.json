@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": 1796117560,
+  "generated": 1796203934,
   "repositories": {
     "cabiamdos/my-mmrl-repository": {
       "kind": "mmrl",
@@ -372,14 +372,14 @@
       "status": "unmatched",
       "repository": "Skorpion96/KernelSU-APatch-Manager-for-Recovery-Mode",
       "last_error": "HTTPError",
-      "checked": 1794821620
+      "checked": 1796203934
     },
     "cwifisb/ksurusda": {
       "kind": "none",
       "status": "unmatched",
       "repository": "CWIFISB/ksurusda",
       "last_error": "HTTPError",
-      "checked": 1794821620
+      "checked": 1796203934
     },
     "crayinsanejames/magisk-modules-jamesed": {
       "kind": "mmrl",

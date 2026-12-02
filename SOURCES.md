@@ -1,14 +1,14 @@
 # RootAtlas — all tracked source repositories
 
 Automatically generated from the actual source configuration and discovery state.
-Last successful feed update: **2026-12-01 09:32 UTC**.
+Last successful feed update: **2026-12-02 09:32 UTC**.
 
 ## Live coverage
 
-- Best Root Apps catalog: **2149** discovery entries, 2039 GitHub project candidates.
-- MMRL modules after deduplication: **919**.
-- KernelSU Next entries after deduplication: **420**.
-- External feeds fetched: **49 / 53** (some failed sources may retain cached entries).
+- Best Root Apps catalog: **2173** discovery entries, 2063 GitHub project candidates.
+- MMRL modules after deduplication: **920**.
+- KernelSU Next entries after deduplication: **421**.
+- External feeds fetched: **47 / 53** (some failed sources may retain cached entries).
 
 ## Original discovery catalog (1)
 
@@ -37,7 +37,7 @@ Last successful feed update: **2026-12-01 09:32 UTC**.
 | [VC Teahouse](https://vc-teahouse.github.io/magisk-module-repo/) | [Open feed](https://vc-teahouse.github.io/magisk-module-repo/) | Loaded |
 | [ZAMR (zelect0r)](https://zelect0r.github.io/zamr/) | [Open feed](https://zelect0r.github.io/zamr/) | Loaded |
 | [Yukari](https://yukari0201.github.io/mmrl-repo/) | [Open feed](https://yukari0201.github.io/mmrl-repo/) | Loaded |
-| [PrivShell](https://privshell.github.io/privshell-repo/) | [Open feed](https://privshell.github.io/privshell-repo/) | Loaded |
+| [PrivShell](https://privshell.github.io/privshell-repo/) | [Open feed](https://privshell.github.io/privshell-repo/) | Failed (retrying) |
 | [MMRL Repo](https://mmrl.dev/repo/) | [Open feed](https://mmrl.dev/repo/) | Loaded |
 | [MMRL KernelSU](https://mmrl.dev/repo/ksu/) | [Open feed](https://mmrl.dev/repo/ksu/) | Loaded |
 | [FlutterTap](https://raw.githubusercontent.com/script-or-script/FlutterTap-mmrl/main/) | [Open feed](https://raw.githubusercontent.com/script-or-script/FlutterTap-mmrl/main/) | Loaded |

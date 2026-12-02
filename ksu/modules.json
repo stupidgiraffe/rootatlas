@@ -197,13 +197,6 @@
     "visibility": 1
   },
   {
-    "name": "APEX // APPS",
-    "description": "App manager with WebUI. Review and disable preinstalled apps with snapshot restore, freeze apps, control background permissions, back up app data, and tune battery policy per app.",
-    "author": "privshell",
-    "repoUrl": "https://github.com/privshell/apex-apps",
-    "visibility": 1
-  },
-  {
     "name": "App Nuker",
     "description": "WebUI-based debloater and whiteout creator",
     "author": "ChiseWaguri & Contributors",
@@ -769,6 +762,13 @@
     "visibility": 1
   },
   {
+    "name": "Extra Dim, Night Light & Reading Mode",
+    "description": "Extra Dim, Night Light & Reading Mode for ROMs that lack them, Android 8 to 17+: root helper + bundled Quick Settings tiles, auto-detects the working engine (native, KCAL, SurfaceFlinger or backlight), works on Magisk, KernelSU and APatch without a root grant. Made with ❤️ by t.me/Shivraj_editx",
+    "author": "Shivraj_editx",
+    "repoUrl": "https://github.com/shivrajtode/extradim-nightlight-readingmode-magisk",
+    "visibility": 1
+  },
+  {
     "name": "Extreme Gms Doze",
     "description": "Module to kill gms on screen off",
     "author": "Skyghost090",
@@ -857,13 +857,6 @@
     "description": "Draws the Android UI with Vulkan instead of OpenGL ES (debug.hwui.renderer=skiavk). Can fix rendering glitches such as a garbled fingerprint animation.",
     "author": "Silvertax",
     "repoUrl": "https://github.com/silvertax/force-skiavk",
-    "visibility": 1
-  },
-  {
-    "name": "FORGE // GIT",
-    "description": "GitHub client inside your root manager. Repos, Actions, releases, push and full API access with your personal access token. Keys stay root-only.",
-    "author": "kreza6173-pixel",
-    "repoUrl": "https://github.com/privshell/forge-git",
     "visibility": 1
   },
   {
@@ -991,13 +984,6 @@
     "description": "WebUI'den GIF/video secip cihazin ekran cozunurlugune uygun boot animasyonu olusturur",
     "author": "you",
     "repoUrl": "https://github.com/kahramanedit/magisk-gifboot",
-    "visibility": 1
-  },
-  {
-    "name": "Git Migrator",
-    "description": "AMOLED WebUI to back up GitHub repos, move them (all branches/tags/history) to a new account, upload folders and fix old-username links. Needs Termux (git + python).",
-    "author": "privshell",
-    "repoUrl": "https://github.com/privshell/gitmigrator-ksu",
     "visibility": 1
   },
   {
@@ -1192,6 +1178,13 @@
     "visibility": 1
   },
   {
+    "name": "HyperOS 4 Launcher Mod (Rust/Flutter) [POCO Fix]",
+    "description": "Patched HyperOS 4 launcher (native Dock, soft glass, search app, icons, widgets/App Vault MIUI, recents) + HyperLauncherExt + built-in POCO Fix (system.prop, MiLauncherGlobal whiteout & Android 17 FINDER_ACCESS). Original: https://gitlab.com/mods-center/HyperOS-Rust-Launcher-Mod | Telegram: https://t.me/kashis_cringey_stuffs",
+    "author": "🅺🅰🆂🅷🅸 (POCO Fix: como-cuando-que & Antigravity)",
+    "repoUrl": "https://github.com/como-cuando-que/poco-x7-pro-hyperos4-ksu-modules",
+    "visibility": 1
+  },
+  {
     "name": "HyperUnlocked",
     "description": "Unlock high-end Xiaomi features on all of your Xiaomi devices!",
     "author": "ukriu",
@@ -1212,6 +1205,13 @@
     "description": "Prevent apps from blocking and listening to your screenshots with Zygisk",
     "author": "j-hc",
     "repoUrl": "https://github.com/j-hc/ih8SecureLock",
+    "visibility": 1
+  },
+  {
+    "name": "IHateAds",
+    "description": "[⚡ Ready] Ultra-lightweight Rust DNS + HTTPS AdBlocker with WebUI",
+    "author": "ihateads",
+    "repoUrl": "https://github.com/ash-iir/ihateads",
     "visibility": 1
   },
   {
@@ -1240,6 +1240,13 @@
     "description": "Replaces stock bootanimation with INFINIX loading animation (1080x1080 @60fps). Compatible with Magisk, KernelSU, and APatch.",
     "author": "hiruko-puppetmaster",
     "repoUrl": "https://github.com/hiruko-puppetmaster/infinix-loading-bootanimation",
+    "visibility": 1
+  },
+  {
+    "name": "Infinix INBOOK X3 Slim - internal speaker pin fix",
+    "description": "Internal speaker fix for the Infinix INBOOK X3 Slim (XL422) on Aluminium OS / Googlebook OS (gbOS86). Retasks HDA pin 0x1b as the internal speaker on Realtek ALC269VB (SSID 2782:0250). The BIOS declares 0x1b as no-connect and 0x14 as the speaker, so Android drives a pin nothing is wired to. This kernel has CONFIG_SND_HDA_HWDEP/RECONFIG off, so gbOS",
+    "author": "OpenCode",
+    "repoUrl": "https://github.com/vigneshvijayk/infinix-xl422-android-audio-fix",
     "visibility": 1
   },
   {
@@ -1282,6 +1289,13 @@
     "description": "Replaces the system Roboto font with JetBrains Mono.",
     "author": "Mars-Wave",
     "repoUrl": "https://github.com/Mars-Wave/jetbrains-font-magisk-module",
+    "visibility": 1
+  },
+  {
+    "name": "Jio STB Fixes (JMSK200A / JMSB200A)",
+    "description": "Core Android TV fixes, debloat (merged jio-debloat + Live TV/TalkBack/Feedback removal), telemetry cleanup, ATV11 bootanim, HDMI-CEC, BT audio helper, and keylayout for Jio JMSK200A / JMSB200A",
+    "author": "community",
+    "repoUrl": "https://github.com/sahilb69/jio-fixes",
     "visibility": 1
   },
   {
@@ -1411,6 +1425,13 @@
     "description": "Auto-load lkm4ctr.ko enables Docker and containers on all currently released arm64 Android GKI KMIs; no custom kernel flash.",
     "author": "cyanmint",
     "repoUrl": "https://github.com/cyanmint/lkm4ctr",
+    "visibility": 1
+  },
+  {
+    "name": "LocalSend Daemon (常驻接收)",
+    "description": "Adds the piece LocalSend for Android is missing: an always-on receive side. This module runs a root daemon outside the app lifecycle, so the phone stays discoverable 24/7, and mirrors the official app's identity and settings (alias, fingerprint, port, certificate, PIN, quick-save, favorites), stepping aside whenever the app is open — the PC never s",
+    "author": "localsend-daemon",
+    "repoUrl": "https://github.com/lu-jiejie/localsend-daemon",
     "visibility": 1
   },
   {
@@ -1837,7 +1858,7 @@
   },
   {
     "name": "OnePlus 8T Dual-Band Bridged Hotspot (Lunaris)",
-    "description": "Enables 2.4 GHz + 5 GHz concurrent Dual-Band Bridged SoftAP (ap_br_wlan2) on OnePlus 8T (kebab) Lunaris AOSP with SELinux bridge ioctl fix and KernelSU fallback.",
+    "description": "Dual-Band (2.4 + 5 GHz) Bridged SoftAP on OnePlus 8T (kebab) with 5 GHz anti-drop fix, split per-band SSIDs, band switcher (Split/Unified/5G Only/2.4G Only), and KernelSU WebUI.",
     "author": "Rahul",
     "repoUrl": "https://github.com/rahulhingve/oneplus8t-dualband-hotspot-wifi",
     "visibility": 1
@@ -2743,13 +2764,6 @@
     "visibility": 1
   },
   {
-    "name": "Xiaomi Dialer, InCallUI & Messages (HyperOS 4 EEA)",
-    "description": "Instala Contacts (18.30.00.75), InCallUI (40.01.64) y Messages (18.0.0.54-gl) en /system_ext/priv-app con privapp-permissions para Android 17 (enforce). Al reiniciar retira automaticamente Telefono/Mensajes/Contactos de Google y asigna roles DIALER y SMS a Xiaomi.",
-    "author": "como-cuando-que & Antigravity",
-    "repoUrl": "https://github.com/como-cuando-que/poco-x7-pro-hyperos4-ksu-modules",
-    "visibility": 1
-  },
-  {
     "name": "Xiaomi Pad 5 Mouse Wheel Invert",
     "description": "Mouse wheel direction inversion for Xiaomi Pad 5 series (local apps + UU Remote); configurable target mice; stable uinput",
     "author": "opencode",
@@ -2922,13 +2936,6 @@
     "visibility": 1,
     "bannerUrl": "https://raw.githubusercontent.com/AlirezaParsi/COPG/JSON/banner.png",
     "license": "Apache-2.0"
-  },
-  {
-    "name": "侧键自定义（Dell PN7522W）",
-    "description": "把触控笔前/后侧键的单按、双击、长按映射为按键、启动应用、执行命令或截屏；配置在管理器 WebUI 中修改，保存即生效。",
-    "author": "xinya28",
-    "repoUrl": "https://github.com/xinya28/nabu-os3-a16-module",
-    "visibility": 1
   },
   {
     "name": "分身热点保活",
