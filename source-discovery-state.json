@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": 1796290337,
+  "generated": 1796334618,
   "repositories": {
     "cabiamdos/my-mmrl-repository": {
       "kind": "mmrl",
@@ -801,7 +801,7 @@
       "status": "unmatched",
       "repository": "Rem01Gaming/encore",
       "last_error": "HTTPError",
-      "checked": 1794907477
+      "checked": 1796334618
     },
     "sagxd/awesome-stars": {
       "kind": "none",
@@ -922,7 +922,7 @@
       "status": "unmatched",
       "repository": "yuzlyn/font-settings",
       "last_error": "HTTPError",
-      "checked": 1794907477
+      "checked": 1796334618
     },
     "zg089/re-malwack": {
       "kind": "none",
@@ -1522,6 +1522,27 @@
       "repository": "Najip/RKP-Mfr-Auto-Match",
       "last_error": "HTTPError",
       "checked": 1796290337
+    },
+    "heoudonkey/pixel7-nexmon-inject": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "HeouDonkey/pixel7-nexmon-inject",
+      "last_error": "HTTPError",
+      "checked": 1796334618
+    },
+    "clustix/bootstudio": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "clustix/BootStudio",
+      "last_error": "HTTPError",
+      "checked": 1796334618
+    },
+    "yadavnikhil03/gameunlocker": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "yadavnikhil03/GameUnlocker",
+      "last_error": "HTTPError",
+      "checked": 1796334618
     }
   }
 }

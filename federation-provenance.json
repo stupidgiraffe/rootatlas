@@ -12,6 +12,10 @@
       "kind": "catalog",
       "url": "https://github.com/mistu01/mffmv14"
     },
+    "supl-replacer": {
+      "kind": "mmrl",
+      "url": "https://apt.izzysoft.de/magisk/"
+    },
     "asoul_affinity_opt": {
       "kind": "catalog",
       "url": "https://github.com/nakixii/Magisk_AsoulOpt"
@@ -104,6 +108,10 @@
       "kind": "mmrl",
       "url": "https://shamratrh-web.github.io/mmrl-repo/"
     },
+    "anti_safetycore": {
+      "kind": "catalog",
+      "url": "https://github.com/Astoritin/AntiSafetyCore"
+    },
     "Any_CA": {
       "kind": "catalog",
       "url": "https://github.com/rgws-liulai/any_ca"
@@ -143,6 +151,10 @@
     "audio-samplerate-changer": {
       "kind": "mmrl",
       "url": "https://magisk-modules-alt-repo.github.io/json-v2/"
+    },
+    "auditpatch": {
+      "kind": "catalog",
+      "url": "https://github.com/silvzr/AuditPatch"
     },
     "Aurora": {
       "kind": "catalog",
@@ -212,6 +224,10 @@
       "kind": "catalog",
       "url": "https://github.com/pantsufan/Magisk-Ad-Blocking-Module"
     },
+    "blurclosed": {
+      "kind": "catalog",
+      "url": "https://github.com/Astoritin/BlurClosed"
+    },
     "bootanimation-module-ronux": {
       "kind": "catalog",
       "url": "https://github.com/readonlynux/bootanimation-module"
@@ -231,6 +247,14 @@
     "box4": {
       "kind": "catalog",
       "url": "https://github.com/CHIZI-0618/box4magisk"
+    },
+    "busybox-ndk": {
+      "kind": "mmrl",
+      "url": "https://gr.dergoogler.com/gmr/"
+    },
+    "zygisk_cacerts": {
+      "kind": "catalog",
+      "url": "https://github.com/vvb2060/zygisk_cacerts"
     },
     "callbridge": {
       "kind": "catalog",
@@ -259,6 +283,10 @@
     "chroot-distro": {
       "kind": "mmrl",
       "url": "https://zguation-projects.github.io/ZG-R/"
+    },
+    "cj7_game_engine": {
+      "kind": "catalog",
+      "url": "https://github.com/hafiezanarman/game-engine-"
     },
     "cj7x_mlbb_boost": {
       "kind": "catalog",
@@ -335,6 +363,10 @@
     "custom-min-brightness": {
       "kind": "catalog",
       "url": "https://github.com/ritikthakur22/brightnesscontrol"
+    },
+    "CZero": {
+      "kind": "catalog",
+      "url": "https://github.com/Xocio/CZero"
     },
     "damon_reclaim_off": {
       "kind": "catalog",
@@ -416,6 +448,10 @@
       "kind": "catalog",
       "url": "https://github.com/draumaz/dozedisabler"
     },
+    "drc-remover": {
+      "kind": "catalog",
+      "url": "https://github.com/Magisk-Modules-Alt-Repo/drc-remover"
+    },
     "noadbroot": {
       "kind": "catalog",
       "url": "https://github.com/kaixenberg/noadbroot"
@@ -442,7 +478,7 @@
     },
     "DynamicSystemTweaks": {
       "kind": "catalog",
-      "url": "https://github.com/PS2ClassicsVault/Dynamic-System-Tweaks-Magisk-Module"
+      "url": "https://github.com/g7755726/Dynamic-System-Tweaks-Magisk-Module"
     },
     "easytier_personal": {
       "kind": "catalog",
@@ -451,6 +487,10 @@
     "encore": {
       "kind": "catalog",
       "url": "https://github.com/Rem01Gaming/encore"
+    },
+    "EvilFont": {
+      "kind": "catalog",
+      "url": "https://github.com/dedeadend/EvilFont"
     },
     "extradim": {
       "kind": "catalog",
@@ -463,6 +503,10 @@
     "falcon_integrity_fix": {
       "kind": "catalog",
       "url": "https://github.com/ahmed2111x/falcon_integrity_fix"
+    },
+    "fas_rs": {
+      "kind": "catalog",
+      "url": "https://github.com/shadow3aaa/fas-rs"
     },
     "FastAnimation": {
       "kind": "catalog",
@@ -519,6 +563,10 @@
     "turnip-mesa-gcc": {
       "kind": "catalog",
       "url": "https://github.com/v3kt0r-87/mesa-turnip-builder"
+    },
+    "FreePPS": {
+      "kind": "mmrl",
+      "url": "https://mmrl.dev/repo/ksu/"
     },
     "frida_magisk": {
       "kind": "catalog",
@@ -591,6 +639,10 @@
     "glyphkeeper": {
       "kind": "catalog",
       "url": "https://github.com/vaccreate/glyphkeeper"
+    },
+    "googledirect": {
+      "kind": "catalog",
+      "url": "https://github.com/dioedh/google-accelerator"
     },
     "unlimitedphotos": {
       "kind": "catalog",
@@ -736,6 +788,10 @@
       "kind": "catalog",
       "url": "https://github.com/vigneshvijayk/infinix-xl422-android-audio-fix"
     },
+    "instagram_amoled_black": {
+      "kind": "catalog",
+      "url": "https://github.com/juanmacasado/instagram-amoled-black"
+    },
     "iOS_Emoji": {
       "kind": "catalog",
       "url": "https://github.com/Keinta15/Magisk-iOS-Emoji"
@@ -840,6 +896,10 @@
       "kind": "catalog",
       "url": "https://github.com/cyanmint/lkm4ctr"
     },
+    "lmk_controller_feerd": {
+      "kind": "mmrl",
+      "url": "https://apt.izzysoft.de/magisk/"
+    },
     "localsend_daemon": {
       "kind": "catalog",
       "url": "https://github.com/lu-jiejie/localsend-daemon"
@@ -875,6 +935,10 @@
     "meta-mm": {
       "kind": "catalog",
       "url": "https://github.com/KernelSU-Modules-Repo/meta-mm"
+    },
+    "magic_mount_rs": {
+      "kind": "catalog",
+      "url": "https://github.com/Tools-cx-app/meta-magic_mount-rs"
     },
     "MagicalProtection": {
       "kind": "catalog",
@@ -940,6 +1004,10 @@
       "kind": "catalog",
       "url": "https://github.com/mben25/micloud-a16"
     },
+    "mihomo": {
+      "kind": "catalog",
+      "url": "https://github.com/easleyclaymore/module"
+    },
     "MinecraftFont": {
       "kind": "catalog",
       "url": "https://github.com/DethByte64/Magisk-Minecraft-Font"
@@ -984,13 +1052,21 @@
       "kind": "catalog",
       "url": "https://github.com/InsertX2k/multiuseruienabler"
     },
+    "meta-myoverlayfs": {
+      "kind": "catalog",
+      "url": "https://github.com/MySU-org/meta-overlayfs"
+    },
     "myuppy_font_a16": {
       "kind": "catalog",
       "url": "https://github.com/tbc0309/myuppy-font-crdroid12"
     },
+    "nano-ndk": {
+      "kind": "mmrl",
+      "url": "https://gr.dergoogler.com/gmr/"
+    },
     "HideNavBar": {
       "kind": "catalog",
-      "url": "https://github.com/Magisk-Modules-Alt-Repo/HideNavBar"
+      "url": "https://github.com/DanGLVK/Hide-Navbar"
     },
     "net-switch": {
       "kind": "mmrl",
@@ -1010,7 +1086,7 @@
     },
     "NLSound": {
       "kind": "catalog",
-      "url": "https://github.com/Briclyaz/NLSound_module_QCom"
+      "url": "https://github.com/Briclyaz/NLSound"
     },
     "nm_scanner": {
       "kind": "catalog",
@@ -1076,6 +1152,10 @@
       "kind": "catalog",
       "url": "https://github.com/suspectworkers/omk-pif-suite"
     },
+    "op12_fod_color_fix": {
+      "kind": "catalog",
+      "url": "https://github.com/juanmacasado/oneplus-12-yaap-fod-color-fix"
+    },
     "oneplus15_bds_guard": {
       "kind": "catalog",
       "url": "https://github.com/christuo-dev/oneplus15-beidou-gnss-guard"
@@ -1095,6 +1175,10 @@
     "OneUIEmojiPack": {
       "kind": "catalog",
       "url": "https://github.com/aloozchips/OneUIEmojiPack"
+    },
+    "onyxzygisk": {
+      "kind": "catalog",
+      "url": "https://github.com/OnyxZygisk/OnyxZygisk"
     },
     "openeuicc": {
       "kind": "catalog",
@@ -1264,6 +1348,10 @@
       "kind": "catalog",
       "url": "https://github.com/exloud/render-switcher"
     },
+    "resampling-for-cheapies": {
+      "kind": "mmrl",
+      "url": "https://magisk-modules-alt-repo.github.io/json-v2/"
+    },
     "resonancefx": {
       "kind": "catalog",
       "url": "https://github.com/xeloria/resonancefx"
@@ -1276,10 +1364,6 @@
       "kind": "catalog",
       "url": "https://github.com/thunderkex/revancex"
     },
-    "rezygisk": {
-      "kind": "mmrl",
-      "url": "https://apt.izzysoft.de/magisk/"
-    },
     "rdes": {
       "kind": "catalog",
       "url": "https://github.com/zelect0r/rdes"
@@ -1290,7 +1374,7 @@
     },
     "rsync": {
       "kind": "catalog",
-      "url": "https://github.com/KatelynTheStargazer/rsync-magisk"
+      "url": "https://github.com/AdalynAstatine/rsync-magisk"
     },
     "dragonfire_thermal": {
       "kind": "catalog",
@@ -1332,6 +1416,10 @@
       "kind": "catalog",
       "url": "https://github.com/5jona/sideveil-proxy"
     },
+    "simple_bootloopsaver": {
+      "kind": "catalog",
+      "url": "https://github.com/Magisk-Modules-Alt-Repo/Simple_BootloopSaver"
+    },
     "skia-motion-blur": {
       "kind": "catalog",
       "url": "https://github.com/yassernull/skia-motion-blur"
@@ -1356,6 +1444,10 @@
       "kind": "catalog",
       "url": "https://github.com/shuo67713-stack/smoothflow"
     },
+    "smoothrom-lxx521": {
+      "kind": "catalog",
+      "url": "https://github.com/bigfguy8/lxx521-smoothrom"
+    },
     "smsforward": {
       "kind": "catalog",
       "url": "https://github.com/maksim-venus/magisk-sms-forward"
@@ -1367,6 +1459,10 @@
     "sound_universal": {
       "kind": "catalog",
       "url": "https://github.com/andresuhensleeby-a11y/sound-universal-update-5.1.4"
+    },
+    "ezme-dex-space": {
+      "kind": "mmrl",
+      "url": "https://magisk-modules-alt-repo.github.io/json-v2/"
     },
     "specter": {
       "kind": "catalog",
@@ -1384,6 +1480,10 @@
       "kind": "catalog",
       "url": "https://github.com/sabbirafat96/spoof-gt-50-pro"
     },
+    "sqlite3": {
+      "kind": "catalog",
+      "url": "https://github.com/rojenzaman/sqlite3-magisk-module"
+    },
     "statusbarguard": {
       "kind": "catalog",
       "url": "https://github.com/nadelacruz-00/status-bar-guard"
@@ -1399,6 +1499,10 @@
     "yg_storage_isolation": {
       "kind": "catalog",
       "url": "https://github.com/wannenqingnian/storage-isolation"
+    },
+    "strace": {
+      "kind": "catalog",
+      "url": "https://github.com/evdenis/strace"
     },
     "strongbox_oplimit_unlock": {
       "kind": "catalog",
@@ -1500,6 +1604,10 @@
       "kind": "mmrl",
       "url": "https://juliazero.github.io/mrbj/"
     },
+    "TA_enhanced": {
+      "kind": "catalog",
+      "url": "https://github.com/Enginex0/tricky-addon-enhanced"
+    },
     "trustmycert": {
       "kind": "catalog",
       "url": "https://github.com/konanguyen/trustmycert"
@@ -1510,11 +1618,15 @@
     },
     "TurnOffSensors": {
       "kind": "catalog",
-      "url": "https://github.com/KatelynTheStargazer/TurnOffSensors-Magisk"
+      "url": "https://github.com/AdalynAstatine/TurnOffSensors-Magisk"
     },
     "tvremoteweb": {
       "kind": "catalog",
       "url": "https://github.com/disc0nnctd/tvremoteweb"
+    },
+    "ttf-twemoji": {
+      "kind": "mmrl",
+      "url": "https://magisk-modules-alt-repo.github.io/json-v2/"
     },
     "Twemoji-systemless": {
       "kind": "catalog",
@@ -1532,6 +1644,10 @@
       "kind": "catalog",
       "url": "https://github.com/reinanbr/uburoot"
     },
+    "ultra_performance": {
+      "kind": "catalog",
+      "url": "https://github.com/hafiezanarman/ultra-performance"
+    },
     "unicode_font_set": {
       "kind": "catalog",
       "url": "https://github.com/Losketch/UnicodeFontSet-magisk-module"
@@ -1539,6 +1655,10 @@
     "universal-gms-doze": {
       "kind": "catalog",
       "url": "https://github.com/MarsPatrick/universal-gms-doze"
+    },
+    "com.fei_ke.unlockcngms": {
+      "kind": "catalog",
+      "url": "https://github.com/fei-ke/unlock-cn-gms"
     },
     "uperf": {
       "kind": "mmrl",
@@ -1552,6 +1672,14 @@
       "kind": "catalog",
       "url": "https://github.com/Enginex0/UsbMassStorage"
     },
+    "usb-samplerate-unlocker": {
+      "kind": "mmrl",
+      "url": "https://magisk-modules-alt-repo.github.io/json-v2/"
+    },
+    "Vanadium-WebViewBrowser": {
+      "kind": "catalog",
+      "url": "https://github.com/NoneBaiano/Vanadium-WebViewBrowser"
+    },
     "vbmeta_disguiser": {
       "kind": "catalog",
       "url": "https://github.com/Astoritin/VBMetaDisguiser"
@@ -1560,6 +1688,10 @@
       "kind": "catalog",
       "url": "https://github.com/reveny/Android-VBMeta-Fixer"
     },
+    "vdbackup": {
+      "kind": "catalog",
+      "url": "https://github.com/vd171/vd-backup"
+    },
     "zygisk_vector": {
       "kind": "mmrl",
       "url": "https://shamratrh-web.github.io/mmrl-repo/"
@@ -1567,6 +1699,10 @@
     "vgd": {
       "kind": "catalog",
       "url": "https://github.com/1213015988/verity-guard"
+    },
+    "rezygisk": {
+      "kind": "catalog",
+      "url": "https://github.com/LxyaoX/VexZygisk"
     },
     "video-to-bootanimation": {
       "kind": "catalog",
@@ -1636,6 +1772,14 @@
       "kind": "mmrl",
       "url": "https://vc-teahouse.github.io/magisk-module-repo/"
     },
+    "wadbd": {
+      "kind": "catalog",
+      "url": "https://github.com/Magisk-Modules-Alt-Repo/wadbd"
+    },
+    "xhhttp": {
+      "kind": "mmrl",
+      "url": "https://magisk-modules-alt-repo.github.io/json-v2/"
+    },
     "uu-wheel-evdev": {
       "kind": "catalog",
       "url": "https://github.com/nosiybugs/uu-wheel-evdev"
@@ -1647,6 +1791,10 @@
     "xiaomi_usb_sec_bypass": {
       "kind": "catalog",
       "url": "https://github.com/cherwing/xiaomi_usb_security_bypass"
+    },
+    "XtremeBS": {
+      "kind": "catalog",
+      "url": "https://github.com/DethByte64/Xtreme-Battery-Saver"
     },
     "y700_device_name": {
       "kind": "catalog",
@@ -1692,6 +1840,10 @@
       "kind": "catalog",
       "url": "https://github.com/eventlOwOp/zerotier-magisk"
     },
+    "zerotier_root": {
+      "kind": "catalog",
+      "url": "https://github.com/thesingular/zerotier-root-ksu"
+    },
     "zygisknextsu": {
       "kind": "catalog",
       "url": "https://github.com/verybaaad/znnext"
@@ -1735,6 +1887,10 @@
     "zygisk-detach": {
       "kind": "mmrl",
       "url": "https://mmrl.dev/repo/"
+    },
+    "zygiskfrida": {
+      "kind": "mmrl",
+      "url": "https://shamratrh-web.github.io/mmrl-repo/"
     },
     "zygote_heap_scrub": {
       "kind": "catalog",
@@ -2060,10 +2216,6 @@
       "kind": "mmrl",
       "url": "https://apt.izzysoft.de/magisk/"
     },
-    "drc-remover": {
-      "kind": "mmrl",
-      "url": "https://apt.izzysoft.de/magisk/"
-    },
     "enable-blurs": {
       "kind": "mmrl",
       "url": "https://magisk-modules-alt-repo.github.io/json-v2/"
@@ -2117,10 +2269,6 @@
       "url": "https://apt.izzysoft.de/magisk/"
     },
     "lineage_dialer_rro": {
-      "kind": "mmrl",
-      "url": "https://apt.izzysoft.de/magisk/"
-    },
-    "lmk_controller_feerd": {
       "kind": "mmrl",
       "url": "https://apt.izzysoft.de/magisk/"
     },
@@ -2184,10 +2332,6 @@
       "kind": "mmrl",
       "url": "https://apt.izzysoft.de/magisk/"
     },
-    "supl-replacer": {
-      "kind": "mmrl",
-      "url": "https://apt.izzysoft.de/magisk/"
-    },
     "systemui-bootloop": {
       "kind": "mmrl",
       "url": "https://magisk-modules-alt-repo.github.io/json-v2/"
@@ -2199,10 +2343,6 @@
     "unlimited-hotspot": {
       "kind": "mmrl",
       "url": "https://apt.izzysoft.de/magisk/"
-    },
-    "usb-samplerate-unlocker": {
-      "kind": "mmrl",
-      "url": "https://magisk-modules-alt-repo.github.io/json-v2/"
     },
     "xray4magisk": {
       "kind": "mmrl",
@@ -2664,10 +2804,6 @@
       "kind": "mmrl",
       "url": "https://gr.dergoogler.com/gmr/"
     },
-    "busybox-ndk": {
-      "kind": "mmrl",
-      "url": "https://gr.dergoogler.com/gmr/"
-    },
     "ccbins": {
       "kind": "mmrl",
       "url": "https://gr.dergoogler.com/gmr/"
@@ -2676,15 +2812,7 @@
       "kind": "mmrl",
       "url": "https://gr.dergoogler.com/gmr/"
     },
-    "magic_mount_rs": {
-      "kind": "mmrl",
-      "url": "https://mmrl.dev/repo/ksu/"
-    },
     "mmrl": {
-      "kind": "mmrl",
-      "url": "https://gr.dergoogler.com/gmr/"
-    },
-    "nano-ndk": {
       "kind": "mmrl",
       "url": "https://gr.dergoogler.com/gmr/"
     },
@@ -2876,10 +3004,6 @@
       "kind": "mmrl",
       "url": "https://magisk-modules-alt-repo.github.io/json-v2/"
     },
-    "ezme-dex-space": {
-      "kind": "mmrl",
-      "url": "https://magisk-modules-alt-repo.github.io/json-v2/"
-    },
     "ezme-nodebug": {
       "kind": "mmrl",
       "url": "https://magisk-modules-alt-repo.github.io/json-v2/"
@@ -2968,15 +3092,7 @@
       "kind": "mmrl",
       "url": "https://magisk-modules-alt-repo.github.io/json-v2/"
     },
-    "resampling-for-cheapies": {
-      "kind": "mmrl",
-      "url": "https://magisk-modules-alt-repo.github.io/json-v2/"
-    },
     "saturation": {
-      "kind": "mmrl",
-      "url": "https://magisk-modules-alt-repo.github.io/json-v2/"
-    },
-    "sqlite3": {
       "kind": "mmrl",
       "url": "https://magisk-modules-alt-repo.github.io/json-v2/"
     },
@@ -2985,10 +3101,6 @@
       "url": "https://magisk-modules-alt-repo.github.io/json-v2/"
     },
     "tree": {
-      "kind": "mmrl",
-      "url": "https://magisk-modules-alt-repo.github.io/json-v2/"
-    },
-    "ttf-twemoji": {
       "kind": "mmrl",
       "url": "https://magisk-modules-alt-repo.github.io/json-v2/"
     },
@@ -3004,15 +3116,7 @@
       "kind": "mmrl",
       "url": "https://magisk-modules-alt-repo.github.io/json-v2/"
     },
-    "wadbd": {
-      "kind": "mmrl",
-      "url": "https://magisk-modules-alt-repo.github.io/json-v2/"
-    },
     "wifi-bonding-nolog": {
-      "kind": "mmrl",
-      "url": "https://magisk-modules-alt-repo.github.io/json-v2/"
-    },
-    "xhhttp": {
       "kind": "mmrl",
       "url": "https://magisk-modules-alt-repo.github.io/json-v2/"
     },
@@ -3160,10 +3264,6 @@
       "kind": "mmrl",
       "url": "https://mmrl.dev/repo/ksu/"
     },
-    "FreePPS": {
-      "kind": "mmrl",
-      "url": "https://mmrl.dev/repo/ksu/"
-    },
     "frida-ksu": {
       "kind": "mmrl",
       "url": "https://mmrl.dev/repo/ksu/"
@@ -3268,10 +3368,6 @@
       "kind": "mmrl",
       "url": "https://mmrl.dev/repo/ksu/"
     },
-    "vdbackup": {
-      "kind": "mmrl",
-      "url": "https://mmrl.dev/repo/ksu/"
-    },
     "vddropbear": {
       "kind": "mmrl",
       "url": "https://mmrl.dev/repo/ksu/"
@@ -3360,10 +3456,6 @@
       "kind": "mmrl",
       "url": "https://shamratrh-web.github.io/mmrl-repo/"
     },
-    "zygiskfrida": {
-      "kind": "mmrl",
-      "url": "https://shamratrh-web.github.io/mmrl-repo/"
-    },
     "HyperOSMonetProject": {
       "kind": "mmrl",
       "url": "https://vc-teahouse.github.io/magisk-module-repo/"
@@ -3403,10 +3495,6 @@
     "zygisk_sui": {
       "kind": "mmrl",
       "url": "https://vc-teahouse.github.io/magisk-module-repo/"
-    },
-    "fas_rs": {
-      "kind": "mmrl",
-      "url": "https://yukari0201.github.io/mmrl-repo/"
     },
     "hostsredirect": {
       "kind": "mmrl",
@@ -3751,21 +3839,25 @@
     "box_for_root": 1,
     "com.chiller3.alterinstaller": 1,
     "disable-low-ram": 3,
+    "drc-remover": 3,
     "fastcharge-next": 1,
     "hifi-maximizer-mod": 1,
     "high_perf_dac": 1,
     "hma_oss_zygisk": 3,
     "kp_enhancer": 1,
     "livebootmagisk": 3,
+    "lmk_controller_feerd": 1,
     "magisk-swapspace": 3,
     "mm": 3,
     "net-switch": 8,
     "openeuicc": 1,
     "playintegrityfix": 14,
     "rezygisk": 7,
+    "supl-replacer": 3,
     "systemless-hosts-KernelSU-module": 3,
     "universal-gms-doze": 3,
     "uperf": 5,
+    "usb-samplerate-unlocker": 5,
     "zapret": 1,
     "zygisk-assistant": 7,
     "zygisk-sui": 4,
@@ -3778,18 +3870,20 @@
     "TA_utl": 9,
     "acp": 2,
     "aml": 2,
+    "busybox-ndk": 4,
     "cubic-adblock": 3,
     "djs": 4,
     "flagsecurepatcher": 4,
     "iOS_Emoji": 5,
     "lune_bridge": 4,
+    "magic_mount_rs": 3,
     "magisk-wifiadb": 2,
     "meta-overlayfs": 2,
+    "nano-ndk": 2,
     "sensitive_props": 5,
     "susfs4ksu": 9,
     "system_app_nuker": 4,
     "tricky_store": 13,
-    "usb-samplerate-unlocker": 4,
     "vbmeta-fixer": 2,
     "zygisk-detach": 14,
     "zygisk_lsposed": 10,
@@ -3812,23 +3906,26 @@
     "data_backup": 2,
     "data_isolation_support": 2,
     "data_restore_Courier": 2,
-    "drc-remover": 2,
     "enable-blurs": 2,
+    "ezme-dex-space": 2,
     "isodrive": 2,
     "magisk-autoboot": 2,
     "magisk_proc_monitor": 2,
     "oneplus-8series-9r-camera-unlocker": 2,
     "open_fonts": 2,
     "open_webview": 3,
+    "resampling-for-cheapies": 2,
     "selinux_mode": 2,
     "smallbattery": 3,
-    "supl-replacer": 2,
+    "sqlite3": 2,
     "systemui-bootloop": 2,
     "trichromelibrary-squoosh": 2,
+    "ttf-twemoji": 2,
+    "wadbd": 2,
+    "xhhttp": 4,
     "AZenith": 3,
     "COPG": 6,
     "encore": 6,
-    "xhhttp": 3,
     "altdb": 1,
     "auriya": 1,
     "Clear_Rubbish": 1,
@@ -3836,12 +3933,12 @@
     "CRecordEvolution": 1,
     "device_faker": 1,
     "duck-toolbox": 2,
+    "FreePPS": 1,
     "hypercool": 1,
     "hyperos-accessibility-fix": 1,
     "KernelSU-Tuner": 1,
     "ksuGrantToast": 1,
     "lkm4ctr": 1,
-    "magic_mount_rs": 2,
     "MagicNet": 1,
     "motion_cues_port": 1,
     "MoveCertificate": 1,
@@ -3850,14 +3947,16 @@
     "oh_my_keymint": 3,
     "ReSuSFS": 1,
     "unityfix": 2,
+    "vdbackup": 2,
     "wipe_cache": 1,
     "zygisknextsu": 1,
     "zygisk_shamiko": 9,
     "Yurikey": 2,
     "com.chiller3.bcr": 2,
     "cache_cleaner": 2,
+    "zygiskfrida": 2,
     "asoul_affinity_opt": 2,
-    "busybox-ndk": 3,
+    "fas_rs": 2,
     "mountify": 6,
     "stevenblock": 2,
     "ospl-fix": 2,
@@ -3873,7 +3972,6 @@
     "amtsmagisk": 1,
     "ccbins": 1,
     "mmrl": 1,
-    "nano-ndk": 1,
     "powershell": 1,
     "wx_pty_x": 1,
     "zipsigner": 1,
@@ -3928,7 +4026,6 @@
     "charch_sshd": 1,
     "cmdpatch": 1,
     "compatible-magisk-mirroring": 1,
-    "ezme-dex-space": 1,
     "ezme-nodebug": 1,
     "faina": 1,
     "fbind": 1,
@@ -3950,25 +4047,19 @@
     "pixel-tensor-audio-decompressor": 1,
     "pmmp": 1,
     "qdl-ndk": 1,
-    "resampling-for-cheapies": 1,
     "saturation": 1,
-    "sqlite3": 1,
     "systemless-adblocker": 1,
     "tree": 1,
-    "ttf-twemoji": 1,
     "upx-ndk": 1,
     "vintf-bypass": 1,
-    "wadbd": 1,
     "wifi-bonding-nolog": 1,
     "xmlpak-RE": 1,
     "ytrevancedinject": 1,
     "bypasser": 1,
     "aa4mg": 1,
-    "vdbackup": 1,
     "vddropbear": 1,
     "vdgoogle": 1,
     "vdinstaller": 1,
-    "fas_rs": 1,
     "hostsredirect": 1,
     "magisk_custompinyindictionary_fcitx": 1,
     "meta-hybrid": 1,
@@ -3991,7 +4082,6 @@
     "huskydg_bootloopsaver": 1,
     "mtu-fix": 1,
     "oneshot-extended": 1,
-    "zygiskfrida": 1,
     "MemoryOpt": 1,
     "asoulopt": 2,
     "neozygisk": 2,
@@ -4035,6 +4125,7 @@
   "ksu_origins": {
     "https://github.com/rrr333nnn333/brene": "catalog",
     "https://github.com/n4bi10p/ios-emoji": "catalog",
+    "https://github.com/magisk-modules-alt-repo/supl-replacer": "catalog",
     "https://github.com/nakixii/magisk_asoulopt": "catalog",
     "https://github.com/raafi-abir/acc-automatic-cache-cleaner": "catalog",
     "https://github.com/wanyoou/adbenable": "catalog",
@@ -4057,6 +4148,7 @@
     "https://github.com/brill594/pppoe_for_android": "catalog",
     "https://github.com/aethermagee/android-sshd": "catalog",
     "https://github.com/magisk-modules-alt-repo/abootloop": "catalog",
+    "https://github.com/astoritin/antisafetycore": "catalog",
     "https://github.com/rgws-liulai/any_ca": "catalog",
     "https://github.com/rgws-liulai/anykeybox_module": "catalog",
     "https://github.com/mirsella/aod-battery-saver-override": "catalog",
@@ -4066,6 +4158,7 @@
     "https://github.com/magisk-modules-alt-repo/audio-jitter-silencer": "catalog",
     "https://github.com/magisk-modules-alt-repo/audio-misc-settings": "catalog",
     "https://github.com/magisk-modules-alt-repo/audio-samplerate-changer": "catalog",
+    "https://github.com/silvzr/auditpatch": "catalog",
     "https://github.com/tkocean/aurora": "catalog",
     "https://github.com/gjr787878/auto-create-app-storage": "catalog",
     "https://github.com/s123123sd/smartclear": "catalog",
@@ -4082,17 +4175,21 @@
     "https://github.com/sakthibalank-f/marble-poco-f5-black-glow-fix": "catalog",
     "https://github.com/pantsufan/blockads": "catalog",
     "https://github.com/pantsufan/magisk-ad-blocking-module": "catalog",
+    "https://github.com/astoritin/blurclosed": "catalog",
     "https://github.com/readonlynux/bootanimation-module": "catalog",
     "https://github.com/hafiezanarman/bootloop-protection-v1.1": "catalog",
     "https://github.com/taamarin/box_for_magisk": "catalog",
     "https://github.com/xrz324/mbox-ksu": "catalog",
     "https://github.com/chizi-0618/box4magisk": "catalog",
+    "https://github.com/magisk-modules-repo/busybox-ndk": "catalog",
+    "https://github.com/vvb2060/zygisk_cacerts": "catalog",
     "https://github.com/moscow146/callbridge": "catalog",
     "https://github.com/kailashrs/camx-fullsize": "catalog",
     "https://github.com/doezer/caros-profile-switcher": "catalog",
     "https://github.com/pwnlogs/cert-fixer": "catalog",
     "https://github.com/abhishektor55/charging-bypass-magisk": "catalog",
     "https://github.com/magisk-modules-alt-repo/chroot-distro": "catalog",
+    "https://github.com/hafiezanarman/game-engine-": "catalog",
     "https://github.com/skypin969/clear-by-skypin": "catalog",
     "https://github.com/flycom-e/clearbox": "catalog",
     "https://github.com/as-tsaqib/cliproxyapi-module": "catalog",
@@ -4111,6 +4208,7 @@
     "https://github.com/magisk-modules-alt-repo/custom-certificate-authorities": "catalog",
     "https://github.com/yujiacheng1996/custom-certificates": "catalog",
     "https://github.com/ritikthakur22/brightnesscontrol": "catalog",
+    "https://github.com/xocio/czero": "catalog",
     "https://github.com/nalbe/shark8-damon-reclaim-off": "catalog",
     "https://github.com/azyrn/deepdoze-enforcer": "catalog",
     "https://github.com/aurora-nasa-1/deepsuppressor": "catalog",
@@ -4129,6 +4227,7 @@
     "https://github.com/andrielc/doppid": "catalog",
     "https://github.com/xpasha/dozeaodwallpaper": "catalog",
     "https://github.com/draumaz/dozedisabler": "catalog",
+    "https://github.com/magisk-modules-alt-repo/drc-remover": "catalog",
     "https://github.com/kaixenberg/noadbroot": "catalog",
     "https://github.com/ayoubvvch/sshserver-magisk": "catalog",
     "https://github.com/2ertwo6/dropbear-ssh-android-module": "catalog",
@@ -4136,12 +4235,15 @@
     "https://github.com/bouteillepleine/duckmock": "catalog",
     "https://github.com/ovehbe/duraspeed-off": "catalog",
     "https://github.com/ps2classicsvault/dynamic-system-tweaks-magisk-module": "catalog",
+    "https://github.com/g7755726/dynamic-system-tweaks-magisk-module": "catalog",
     "https://github.com/mizuno-sachiko/easytier-magisk": "catalog",
     "https://github.com/rem01gaming/encore": "catalog",
+    "https://github.com/dedeadend/evilfont": "catalog",
     "https://github.com/shivrajtode/extradim-magisk": "catalog",
     "https://github.com/shivrajtode/extradim-nightlight-readingmode-magisk": "catalog",
     "https://github.com/skyghost090/extreme-gms-doze": "catalog",
     "https://github.com/ahmed2111x/falcon_integrity_fix": "catalog",
+    "https://github.com/shadow3aaa/fas-rs": "catalog",
     "https://github.com/sabbirafat96/fast-animation-stable-fps-": "catalog",
     "https://github.com/dev97633/fastcharge-next": "catalog",
     "https://github.com/xhamon1/fix-netflix-l1": "catalog",
@@ -4154,6 +4256,7 @@
     "https://github.com/luferos/forcedns_magisk-kernelsu": "catalog",
     "https://github.com/silvertax/force-skiavk": "catalog",
     "https://github.com/1ndevelopment/unisoc_gsi_callfix": "catalog",
+    "https://github.com/seyud/freepps": "catalog",
     "https://github.com/ayusmannanda/fridamanager": "catalog",
     "https://github.com/drsexo/frosty": "catalog",
     "https://github.com/vip-svip/sy": "catalog",
@@ -4171,6 +4274,7 @@
     "https://github.com/arimacose/keep_default_assistant_as_gemini": "catalog",
     "https://github.com/kahramanedit/magisk-gifboot": "catalog",
     "https://github.com/vaccreate/glyphkeeper": "catalog",
+    "https://github.com/dioedh/google-accelerator": "catalog",
     "https://github.com/rev4n1/gphotosunlimited": "catalog",
     "https://github.com/andyching168/gwallet-cardart": "catalog",
     "https://github.com/nikakvo/gps-locker": "catalog",
@@ -4205,6 +4309,7 @@
     "https://github.com/infamousmick/infamick-script": "catalog",
     "https://github.com/hiruko-puppetmaster/infinix-loading-bootanimation": "catalog",
     "https://github.com/vigneshvijayk/infinix-xl422-android-audio-fix": "catalog",
+    "https://github.com/juanmacasado/instagram-amoled-black": "catalog",
     "https://github.com/keinta15/magisk-ios-emoji": "catalog",
     "https://github.com/jevcje0-gif/arabic-and-english-ios-fonts-magisk-module": "catalog",
     "https://github.com/nikakvo/ipset-arm64": "catalog",
@@ -4229,6 +4334,7 @@
     "https://github.com/symbuzzer/livebootmodule": "catalog",
     "https://github.com/idklelpigeon/liveboot-enhanced": "catalog",
     "https://github.com/cyanmint/lkm4ctr": "catalog",
+    "https://github.com/ferrdishx/lmk-controller": "catalog",
     "https://github.com/lu-jiejie/localsend-daemon": "catalog",
     "https://github.com/scozzadroid-cpu/lockjaw-magisk-ksu": "catalog",
     "https://github.com/hxreborn/log-catcher": "catalog",
@@ -4242,6 +4348,7 @@
     "https://github.com/zhu-junwei/magisk-alist": "catalog",
     "https://github.com/rikj000/magisk-manager-for-recovery-mode": "catalog",
     "https://github.com/chickendrop89/magisk-swapspace": "catalog",
+    "https://github.com/chkndrp/magisk-swapspace": "catalog",
     "https://github.com/mrh929/magisk-wifiadb": "catalog",
     "https://github.com/kyliekyler/magnetar": "catalog",
     "https://github.com/duyquang6/maple-mono-android": "catalog",
@@ -4251,6 +4358,7 @@
     "https://github.com/kiran-embedded/micfix-magisk-module": "catalog",
     "https://github.com/guocheng1378/miclaw-api": "catalog",
     "https://github.com/mben25/micloud-a16": "catalog",
+    "https://github.com/easleyclaymore/module": "catalog",
     "https://github.com/dethbyte64/magisk-minecraft-font": "catalog",
     "https://github.com/foxlost/universal-miracast-sink": "catalog",
     "https://github.com/petittux1/mirafix": "catalog",
@@ -4262,11 +4370,15 @@
     "https://github.com/zelect0r/mmfu": "catalog",
     "https://github.com/ys1231/movecertificate": "catalog",
     "https://github.com/insertx2k/multiuseruienabler": "catalog",
+    "https://github.com/mysu-org/meta-overlayfs": "catalog",
     "https://github.com/tbc0309/myuppy-font-crdroid12": "catalog",
+    "https://github.com/magisk-modules-repo/nano-ndk": "catalog",
+    "https://github.com/danglvk/hide-navbar": "catalog",
     "https://github.com/magisk-modules-alt-repo/hidenavbar": "catalog",
     "https://github.com/rem01gaming/net-switch": "catalog",
     "https://github.com/fanju6/netproxy-magisk": "catalog",
     "https://github.com/kaixenberg/nidhiwakelockblocker": "catalog",
+    "https://github.com/briclyaz/nlsound": "catalog",
     "https://github.com/briclyaz/nlsound_module_qcom": "catalog",
     "https://github.com/chandr1000/nm-compat-scanner": "catalog",
     "https://github.com/ymuuuu/noemulator": "catalog",
@@ -4280,10 +4392,12 @@
     "https://github.com/aleopho/nx789j-autobrightness": "catalog",
     "https://github.com/nikitos4683/nzapret": "catalog",
     "https://github.com/suspectworkers/omk-pif-suite": "catalog",
+    "https://github.com/juanmacasado/oneplus-12-yaap-fod-color-fix": "catalog",
     "https://github.com/christuo-dev/oneplus15-beidou-gnss-guard": "catalog",
     "https://github.com/magisk-modules-alt-repo/oneplus-8series-9r-camera-unlocker": "catalog",
     "https://github.com/rahulhingve/oneplus8t-dualband-hotspot-wifi": "catalog",
     "https://github.com/aloozchips/oneuiemojipack": "catalog",
+    "https://github.com/onyxzygisk/onyxzygisk": "catalog",
     "https://github.com/zelect0r/ospl-fix": "catalog",
     "https://github.com/kernelsu-modules-repo/meta-overlayfs": "catalog",
     "https://github.com/epicmann24/oosgms-optimiser": "catalog",
@@ -4324,10 +4438,13 @@
     "https://github.com/maoyuna0w0/redreply-kernelsu-module": "catalog",
     "https://github.com/alfnnnnyy/ssh-ksu": "catalog",
     "https://github.com/exloud/render-switcher": "catalog",
+    "https://github.com/magisk-modules-alt-repo/resampling-for-cheapies": "catalog",
     "https://github.com/xeloria/resonancefx": "catalog",
     "https://github.com/ahmed-alnassif/resusfs": "catalog",
     "https://github.com/zelect0r/rdes": "catalog",
     "https://github.com/astoritin/rotationsuggestionsclosed": "catalog",
+    "https://github.com/astoritin/rotationsuggestionstoggle": "catalog",
+    "https://github.com/adalynastatine/rsync-magisk": "catalog",
     "https://github.com/katelynthestargazer/rsync-magisk": "catalog",
     "https://github.com/andresuhensleeby-a11y/thermal-fire-universal-v1.4.0": "catalog",
     "https://github.com/supermarsx/magisk-samsung-dex-standalone-mode": "catalog",
@@ -4338,24 +4455,29 @@
     "https://github.com/nalbe/shark8-smartrefresh-gsi": "catalog",
     "https://github.com/liyw0205/sidekeyplus": "catalog",
     "https://github.com/5jona/sideveil-proxy": "catalog",
+    "https://github.com/magisk-modules-alt-repo/simple_bootloopsaver": "catalog",
     "https://github.com/yassernull/skia-motion-blur": "catalog",
     "https://github.com/weirdmidas/skysceneaddon": "catalog",
     "https://github.com/saadnahid7/smalipatcherreborn": "catalog",
     "https://github.com/leanxmodulostk/smallbattery": "catalog",
     "https://github.com/charlesgool/smb_smart_sync": "catalog",
     "https://github.com/shuo67713-stack/smoothflow": "catalog",
+    "https://github.com/bigfguy8/lxx521-smoothrom": "catalog",
     "https://github.com/maksim-venus/magisk-sms-forward": "catalog",
     "https://github.com/xcaptain09/sortify": "catalog",
     "https://github.com/andresuhensleeby-a11y/sound-universal-update": "catalog",
     "https://github.com/andresuhensleeby-a11y/sound-universal-update-5.1.4": "catalog",
+    "https://github.com/magisk-modules-alt-repo/ezme-dex-space": "catalog",
     "https://github.com/dpejoh/specter": "catalog",
     "https://github.com/llucs/speedcool-magisk-module": "catalog",
     "https://github.com/orev7s/split": "catalog",
     "https://github.com/sabbirafat96/spoof-gt-50-pro": "catalog",
+    "https://github.com/rojenzaman/sqlite3-magisk-module": "catalog",
     "https://github.com/nadelacruz-00/status-bar-guard": "catalog",
     "https://github.com/kanaodnd/stellar-tweaks": "catalog",
     "https://github.com/mikropsoft/stevenblock": "catalog",
     "https://github.com/wannenqingnian/storage-isolation": "catalog",
+    "https://github.com/evdenis/strace": "catalog",
     "https://github.com/jas0n1ee0315/strongbox-oplimit-unlocker": "catalog",
     "https://github.com/ymuuuu/susfs4ksu-lkm-x64": "catalog",
     "https://github.com/sidex15/susfs4ksu-module": "catalog",
@@ -4382,12 +4504,18 @@
     "https://github.com/5ec1cff/trickystore": "catalog",
     "https://github.com/beakthoven/trickystoreoss": "catalog",
     "https://github.com/de4869/tunclash": "catalog",
+    "https://github.com/adalynastatine/turnoffsensors-magisk": "catalog",
     "https://github.com/katelynthestargazer/turnoffsensors-magisk": "catalog",
     "https://github.com/disc0nnctd/tvremoteweb": "catalog",
+    "https://github.com/magisk-modules-alt-repo/ttf-twemoji": "catalog",
     "https://github.com/deserthouse/twemoji-resurrection": "catalog",
     "https://github.com/magisk-modules-repo/twrp-keep": "catalog",
+    "https://github.com/hafiezanarman/ultra-performance": "catalog",
+    "https://github.com/fei-ke/unlock-cn-gms": "catalog",
     "https://github.com/yinwanxi/uperf-game-turbo": "catalog",
     "https://github.com/ravindu644/usb-arsenal": "catalog",
+    "https://github.com/magisk-modules-alt-repo/usb-samplerate-unlocker": "catalog",
+    "https://github.com/nonebaiano/vanadium-webviewbrowser": "catalog",
     "https://github.com/astoritin/vbmetadisguiser": "catalog",
     "https://github.com/reveny/android-vbmeta-fixer": "catalog",
     "https://github.com/1213015988/verity-guard": "catalog",
@@ -4407,19 +4535,24 @@
     "https://github.com/hyperramzey/wcg_f946b": "catalog",
     "https://github.com/e3n-glotm/wifi7-lab-safe": "catalog",
     "https://github.com/googlers-repo/wpd": "catalog",
+    "https://github.com/magisk-modules-alt-repo/wadbd": "catalog",
+    "https://github.com/magisk-modules-alt-repo/xhhttp": "catalog",
     "https://github.com/nosiybugs/uu-wheel-evdev": "catalog",
     "https://github.com/leapdragon/xiaomiplaystorefix": "catalog",
     "https://github.com/cherwing/xiaomi_usb_security_bypass": "catalog",
+    "https://github.com/dethbyte64/xtreme-battery-saver": "catalog",
     "https://github.com/yapixel/y700-device-name": "catalog",
     "https://github.com/k3v1991/yandex-dns4magisk-basic": "catalog",
     "https://github.com/k3v1991/yandex-dns4magisk-family": "catalog",
     "https://github.com/k3v1991/yandex-dns4magisk-safe": "catalog",
     "https://github.com/magisk-modules-alt-repo/yetanotherbootloopprotector": "catalog",
     "https://github.com/h1nchek/yafm-module": "catalog",
+    "https://github.com/yurii0307/yurikey": "catalog",
     "https://github.com/dpejoh/yurikey": "catalog",
     "https://github.com/sevcator/zapret-magisk": "catalog",
     "https://github.com/sevcator/zapret-pocket": "catalog",
     "https://github.com/soufied/zapret-ksu": "catalog",
+    "https://github.com/thesingular/zerotier-root-ksu": "catalog",
     "https://github.com/kahramanedit/redmagic-11-pro-zram-16gb-ramslider": "catalog",
     "https://github.com/2108282/zram-lz4kds-sddc-houji-6.1": "catalog",
     "https://github.com/furlc/zram-module": "catalog",
@@ -4445,7 +4578,6 @@
     "https://github.com/jingmatrix/teesimulator": "KernelSU Next official open-source",
     "https://github.com/performanc/rezygisk": "KernelSU Next official open-source",
     "https://github.com/rrr333nnn333/brezygisk": "KernelSU Next official open-source",
-    "https://github.com/yurii0307/yurikey": "KernelSU Next official open-source",
     "https://github.com/jingmatrix/vector": "KernelSU Next official open-source",
     "https://github.com/jingmatrix/neozygisk": "KernelSU Next official open-source",
     "https://github.com/numbersf/makefontsgreatagain": "KernelSU Next official open-source",
