@@ -100,10 +100,6 @@
       "kind": "catalog",
       "url": "https://github.com/aethermagee/android-sshd"
     },
-    "android_tweaker": {
-      "kind": "catalog",
-      "url": "https://github.com/c0d3h01/androidtweaker"
-    },
     "abootloop": {
       "kind": "mmrl",
       "url": "https://shamratrh-web.github.io/mmrl-repo/"
@@ -520,7 +516,7 @@
       "kind": "catalog",
       "url": "https://github.com/1ndevelopment/unisoc_gsi_callfix"
     },
-    "turnip-mesa": {
+    "turnip-mesa-gcc": {
       "kind": "catalog",
       "url": "https://github.com/v3kt0r-87/mesa-turnip-builder"
     },
@@ -1230,7 +1226,7 @@
     },
     "proteus": {
       "kind": "catalog",
-      "url": "https://github.com/Xposed-Modules-Repo/com.wowsoftware.hidemyandroid"
+      "url": "https://github.com/xposed-modules-repo/net.wowsoftware.hidemyemulator"
     },
     "py2droid": {
       "kind": "catalog",
@@ -2018,7 +2014,7 @@
     },
     "com.chiller3.msd": {
       "kind": "mmrl",
-      "url": "https://apt.izzysoft.de/magisk/"
+      "url": "https://juliazero.github.io/mrbj/"
     },
     "custom-certificate-authorities": {
       "kind": "mmrl",
@@ -2998,7 +2994,7 @@
     },
     "unityfix": {
       "kind": "mmrl",
-      "url": "https://magisk-modules-alt-repo.github.io/json-v2/"
+      "url": "https://mmrl.dev/repo/ksu/"
     },
     "upx-ndk": {
       "kind": "mmrl",
@@ -3096,6 +3092,22 @@
       "kind": "mmrl",
       "url": "https://mmrl.dev/repo/ksu/"
     },
+    "adblocker": {
+      "kind": "mmrl",
+      "url": "https://mmrl.dev/repo/ksu/"
+    },
+    "ancli": {
+      "kind": "mmrl",
+      "url": "https://mmrl.dev/repo/ksu/"
+    },
+    "autousb": {
+      "kind": "mmrl",
+      "url": "https://mmrl.dev/repo/ksu/"
+    },
+    "big_brother": {
+      "kind": "mmrl",
+      "url": "https://mmrl.dev/repo/ksu/"
+    },
     "ByeBlur": {
       "kind": "mmrl",
       "url": "https://mmrl.dev/repo/ksu/"
@@ -3108,7 +3120,15 @@
       "kind": "mmrl",
       "url": "https://mmrl.dev/repo/ksu/"
     },
+    "chargebypasscap": {
+      "kind": "mmrl",
+      "url": "https://mmrl.dev/repo/ksu/"
+    },
     "chargebypasscap-pmi": {
+      "kind": "mmrl",
+      "url": "https://mmrl.dev/repo/ksu/"
+    },
+    "classic_galaxy_sounds": {
       "kind": "mmrl",
       "url": "https://mmrl.dev/repo/ksu/"
     },
@@ -3121,6 +3141,10 @@
       "url": "https://mmrl.dev/repo/ksu/"
     },
     "coloros_wifi_sense": {
+      "kind": "mmrl",
+      "url": "https://mmrl.dev/repo/ksu/"
+    },
+    "deadhand": {
       "kind": "mmrl",
       "url": "https://mmrl.dev/repo/ksu/"
     },
@@ -3156,11 +3180,23 @@
       "kind": "mmrl",
       "url": "https://mmrl.dev/repo/ksu/"
     },
+    "irqbalance": {
+      "kind": "mmrl",
+      "url": "https://mmrl.dev/repo/ksu/"
+    },
+    "k60_sms_guard": {
+      "kind": "mmrl",
+      "url": "https://mmrl.dev/repo/ksu/"
+    },
     "kernelsu-tailscaled": {
       "kind": "mmrl",
       "url": "https://mmrl.dev/repo/ksu/"
     },
     "ksuwebui_demo": {
+      "kind": "mmrl",
+      "url": "https://mmrl.dev/repo/ksu/"
+    },
+    "leanspoof": {
       "kind": "mmrl",
       "url": "https://mmrl.dev/repo/ksu/"
     },
@@ -3196,11 +3232,23 @@
       "kind": "mmrl",
       "url": "https://mmrl.dev/repo/ksu/"
     },
+    "rkp_mfr_auto": {
+      "kind": "mmrl",
+      "url": "https://mmrl.dev/repo/ksu/"
+    },
     "shellscaled": {
       "kind": "mmrl",
       "url": "https://mmrl.dev/repo/ksu/"
     },
     "sidewire": {
+      "kind": "mmrl",
+      "url": "https://mmrl.dev/repo/ksu/"
+    },
+    "smart_bypass_charging": {
+      "kind": "mmrl",
+      "url": "https://mmrl.dev/repo/ksu/"
+    },
+    "ssmcp": {
       "kind": "mmrl",
       "url": "https://mmrl.dev/repo/ksu/"
     },
@@ -3217,6 +3265,26 @@
       "url": "https://mmrl.dev/repo/ksu/"
     },
     "VanadiumWebviewManager": {
+      "kind": "mmrl",
+      "url": "https://mmrl.dev/repo/ksu/"
+    },
+    "vdbackup": {
+      "kind": "mmrl",
+      "url": "https://mmrl.dev/repo/ksu/"
+    },
+    "vddropbear": {
+      "kind": "mmrl",
+      "url": "https://mmrl.dev/repo/ksu/"
+    },
+    "vdgoogle": {
+      "kind": "mmrl",
+      "url": "https://mmrl.dev/repo/ksu/"
+    },
+    "vdinstaller": {
+      "kind": "mmrl",
+      "url": "https://mmrl.dev/repo/ksu/"
+    },
+    "vivo-xfold-frame-interpolation": {
       "kind": "mmrl",
       "url": "https://mmrl.dev/repo/ksu/"
     },
@@ -3528,22 +3596,6 @@
       "kind": "mmrl",
       "url": "https://raw.githubusercontent.com/RavenWolf1998/MMRL-Magisk-Module-Repo/main/"
     },
-    "vdbackup": {
-      "kind": "mmrl",
-      "url": "https://raw.githubusercontent.com/VD171/VD-Modules/master/"
-    },
-    "vddropbear": {
-      "kind": "mmrl",
-      "url": "https://raw.githubusercontent.com/VD171/VD-Modules/master/"
-    },
-    "vdgoogle": {
-      "kind": "mmrl",
-      "url": "https://raw.githubusercontent.com/VD171/VD-Modules/master/"
-    },
-    "vdinstaller": {
-      "kind": "mmrl",
-      "url": "https://raw.githubusercontent.com/VD171/VD-Modules/master/"
-    },
     "encoretweaks": {
       "kind": "mmrl",
       "url": "https://raw.githubusercontent.com/littlemagehero/littlemagehero-s-modules-repo/master/"
@@ -3780,10 +3832,12 @@
     "altdb": 1,
     "auriya": 1,
     "Clear_Rubbish": 1,
+    "COPG-VD": 2,
     "CRecordEvolution": 1,
     "device_faker": 1,
     "duck-toolbox": 2,
     "hypercool": 1,
+    "hyperos-accessibility-fix": 1,
     "KernelSU-Tuner": 1,
     "ksuGrantToast": 1,
     "lkm4ctr": 1,
@@ -3795,6 +3849,7 @@
     "nomount": 1,
     "oh_my_keymint": 3,
     "ReSuSFS": 1,
+    "unityfix": 2,
     "wipe_cache": 1,
     "zygisknextsu": 1,
     "zygisk_shamiko": 9,
@@ -3901,7 +3956,6 @@
     "systemless-adblocker": 1,
     "tree": 1,
     "ttf-twemoji": 1,
-    "unityfix": 1,
     "upx-ndk": 1,
     "vintf-bypass": 1,
     "wadbd": 1,
@@ -3910,7 +3964,10 @@
     "ytrevancedinject": 1,
     "bypasser": 1,
     "aa4mg": 1,
-    "COPG-VD": 1,
+    "vdbackup": 1,
+    "vddropbear": 1,
+    "vdgoogle": 1,
+    "vdinstaller": 1,
     "fas_rs": 1,
     "hostsredirect": 1,
     "magisk_custompinyindictionary_fcitx": 1,
@@ -3999,7 +4056,6 @@
     "https://github.com/ravindu644/android-bridge": "catalog",
     "https://github.com/brill594/pppoe_for_android": "catalog",
     "https://github.com/aethermagee/android-sshd": "catalog",
-    "https://github.com/c0d3h01/androidtweaker": "catalog",
     "https://github.com/magisk-modules-alt-repo/abootloop": "catalog",
     "https://github.com/rgws-liulai/any_ca": "catalog",
     "https://github.com/rgws-liulai/anykeybox_module": "catalog",

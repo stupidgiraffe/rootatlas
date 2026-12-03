@@ -1,13 +1,13 @@
 # RootAtlas — all tracked source repositories
 
 Automatically generated from the actual source configuration and discovery state.
-Last successful feed update: **2026-12-02 09:32 UTC**.
+Last successful feed update: **2026-12-03 09:32 UTC**.
 
 ## Live coverage
 
 - Best Root Apps catalog: **2173** discovery entries, 2063 GitHub project candidates.
-- MMRL modules after deduplication: **920**.
-- KernelSU Next entries after deduplication: **421**.
+- MMRL modules after deduplication: **933**.
+- KernelSU Next entries after deduplication: **420**.
 - External feeds fetched: **47 / 53** (some failed sources may retain cached entries).
 
 ## Original discovery catalog (1)

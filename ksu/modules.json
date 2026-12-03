@@ -162,13 +162,6 @@
     "visibility": 1
   },
   {
-    "name": "AndroidTweaker",
-    "description": "Android Performance Enhancer - Kernel Manager, Magisk module.",
-    "author": "@c0d3h01 (GitHub)",
-    "repoUrl": "https://github.com/c0d3h01/androidtweaker",
-    "visibility": 1
-  },
-  {
     "name": "Anti bootloop",
     "description": "Bootloop protection",
     "author": "nedorazrab0",
@@ -763,7 +756,7 @@
   },
   {
     "name": "Extra Dim, Night Light & Reading Mode",
-    "description": "Extra Dim, Night Light & Reading Mode for ROMs that lack them, Android 8 to 17+: root helper + bundled Quick Settings tiles, auto-detects the working engine (native, KCAL, SurfaceFlinger or backlight), works on Magisk, KernelSU and APatch without a root grant. Made with ❤️ by t.me/Shivraj_editx",
+    "description": "Extra Dim, Night Light and Reading Mode tiles for ROMs that lack them. Auto-detects the working engine per feature (native, KCAL, backlight, SurfaceFlinger). Android 8-17+, Magisk / KernelSU / APatch.",
     "author": "Shivraj_editx",
     "repoUrl": "https://github.com/shivrajtode/extradim-nightlight-readingmode-magisk",
     "visibility": 1
@@ -1293,7 +1286,7 @@
   },
   {
     "name": "Jio STB Fixes (JMSK200A / JMSB200A)",
-    "description": "Core Android TV fixes, debloat (merged jio-debloat + Live TV/TalkBack/Feedback removal), telemetry cleanup, ATV11 bootanim, HDMI-CEC, BT audio helper, and keylayout for Jio JMSK200A / JMSB200A",
+    "description": "Core Android TV fixes, Cast/Widevine signRSA fix, debloat, telemetry cleanup, ATV11 bootanim, HDMI-CEC, BT audio helper (Jio BLE + Fire TV remote IR/BT auto-switch), and keylayout for Jio JMSK200A / JMSB200A",
     "author": "community",
     "repoUrl": "https://github.com/sahilb69/jio-fixes",
     "visibility": 1
@@ -1457,7 +1450,7 @@
   },
   {
     "name": "LuciferVeil",
-    "description": "环境隐藏（属性层+残留层）：修正解锁/验证启动属性、补齐 ro.boot.vbmeta.digest、清理 logd/vold/PIF 残留、修复 /data/local/tmp 元数据。最小干预，只改确实坏的。配套 WebUI 与 doctor。仅供 Android 技术学习与环境自查。",
+    "description": "环境隐藏套件（属性/残留 + 零宽防护）：修正解锁/验证启动属性、补齐 ro.boot.vbmeta.digest、清理 logd/vold/PIF 残留、修复 /data/local/tmp 元数据；内置 FuseFixer 一键检测/安装，堵住零宽目录读取。配套 WebUI 与 doctor。仅供 Android 技术学习与环境自查。",
     "author": "Lucifer",
     "repoUrl": "https://github.com/shibry88-netizen/luciferveil",
     "visibility": 1
@@ -1964,7 +1957,7 @@
   },
   {
     "name": "Pixel 9 Pro XL (KOMODO_BETA) Props",
-    "description": "Spoof your device props to KOMODO_BETA [DP11.261030.003] (Oct 2026)",
+    "description": "Spoof your device props to KOMODO_BETA [DP11.261109.008] (Nov 2026)",
     "author": "Elcapitanoe, Tesla",
     "repoUrl": "https://github.com/Elcapitanoe/Komodo-Build-Prop",
     "visibility": 1

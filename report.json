@@ -1,5 +1,5 @@
 {
-  "updated": 1796203934,
+  "updated": 1796290337,
   "source": "krishna3163/best-root-apps-for-android",
   "catalog_entries": 2173,
   "catalog_readme_entries": 2128,
@@ -8,12 +8,12 @@
   "github_repositories": 2063,
   "checked_repositories": 2063,
   "pending_repositories": 0,
-  "checked_this_run": 622,
-  "verified_module_repositories": 462,
-  "mmrl_modules": 920,
-  "kernelsu_next_modules": 421,
-  "catalog_mmrl_modules": 445,
-  "catalog_ksu_modules": 404,
+  "checked_this_run": 462,
+  "verified_module_repositories": 461,
+  "mmrl_modules": 933,
+  "kernelsu_next_modules": 420,
+  "catalog_mmrl_modules": 444,
+  "catalog_ksu_modules": 403,
   "federation": {
     "fetched": 47,
     "failed": 6,
@@ -59,21 +59,21 @@
     "total": 53,
     "mmrl_upstream_sources": 51,
     "ksu_upstream_sources": 2,
-    "base_mmrl_modules": 445,
-    "base_ksu_modules": 404,
-    "unified_mmrl_modules": 920,
-    "unified_ksu_modules": 421,
-    "mmrl_external_selected": 513,
+    "base_mmrl_modules": 444,
+    "base_ksu_modules": 403,
+    "unified_mmrl_modules": 933,
+    "unified_ksu_modules": 420,
+    "mmrl_external_selected": 527,
     "ksu_external_selected": 17,
-    "duplicate_ids_resolved": 292,
+    "duplicate_ids_resolved": 297,
     "directory_notes": [],
     "independent_discovery": {
       "github_queries": 8,
       "github_search_errors": [],
-      "github_search_candidates_this_run": 49,
-      "new_candidates_inspected": 2,
+      "github_search_candidates_this_run": 114,
+      "new_candidates_inspected": 42,
       "remaining_unchecked_candidates": 0,
-      "candidates_ever_checked": 200,
+      "candidates_ever_checked": 213,
       "discovered_feeds": 30,
       "discovered_mmrl_feeds": 30,
       "discovered_ksu_feeds": 0
@@ -82,6 +82,6 @@
   "exclusions_by_reason": {
     "ambiguous_multiple_module_ids": 16,
     "no_latest_release": 557,
-    "no_valid_module_zip": 746
+    "no_valid_module_zip": 747
   }
 }

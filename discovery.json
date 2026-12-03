@@ -40,11 +40,11 @@
     "repository_candidates": 2063,
     "checked_repositories": 2063,
     "pending_repositories": 0,
-    "valid_module_repositories": 462,
-    "mmrl_modules": 920,
-    "kernelsu_next_modules": 421,
-    "catalog_mmrl_modules": 445,
-    "catalog_kernelsu_next_modules": 404,
+    "valid_module_repositories": 461,
+    "mmrl_modules": 933,
+    "kernelsu_next_modules": 420,
+    "catalog_mmrl_modules": 444,
+    "catalog_kernelsu_next_modules": 403,
     "federated_mmrl_sources": 51,
     "federated_ksu_sources": 2
   },
@@ -42667,5 +42667,5 @@
       "build_type": "release"
     }
   ],
-  "updated": 1796203934
+  "updated": 1796290337
 }

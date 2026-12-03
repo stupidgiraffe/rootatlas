@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": 1796203934,
+  "generated": 1796290337,
   "repositories": {
     "cabiamdos/my-mmrl-repository": {
       "kind": "mmrl",
@@ -394,7 +394,7 @@
       "status": "unmatched",
       "repository": "ang3lo-azevedo/my-awesome-stars",
       "last_error": "HTTPError",
-      "checked": 1794907477
+      "checked": 1796290337
     },
     "arupen1/auto-samplerate-changer-android": {
       "kind": "none",
@@ -422,21 +422,21 @@
       "status": "unmatched",
       "repository": "AetherMagee/android-tailscaled",
       "last_error": "HTTPError",
-      "checked": 1794907477
+      "checked": 1796290337
     },
     "dea1hwatcher/teleweb": {
       "kind": "none",
       "status": "unmatched",
       "repository": "dea1hwatcher/teleweb",
       "last_error": "HTTPError",
-      "checked": 1794907477
+      "checked": 1796290337
     },
     "2113apps/verified-android-apps": {
       "kind": "none",
       "status": "unmatched",
       "repository": "2113apps/verified-android-apps",
       "last_error": "HTTPError",
-      "checked": 1794907477
+      "checked": 1796290337
     },
     "dikafarabian/finasu": {
       "kind": "none",
@@ -457,63 +457,63 @@
       "status": "unmatched",
       "repository": "D3SOX/awesome-stars",
       "last_error": "HTTPError",
-      "checked": 1794907477
+      "checked": 1796290337
     },
     "easyllls/applist": {
       "kind": "none",
       "status": "unmatched",
       "repository": "Easyllls/AppList",
       "last_error": "HTTPError",
-      "checked": 1794907477
+      "checked": 1796290337
     },
     "enhansome/enhansome-game-security": {
       "kind": "none",
       "status": "unmatched",
       "repository": "enhansome/enhansome-game-security",
       "last_error": "HTTPError",
-      "checked": 1794907477
+      "checked": 1796290337
     },
     "drewbitt/starred": {
       "kind": "none",
       "status": "unmatched",
       "repository": "drewbitt/starred",
       "last_error": "HTTPError",
-      "checked": 1794907477
+      "checked": 1796290337
     },
     "enhansome/enhansome-android-root": {
       "kind": "none",
       "status": "unmatched",
       "repository": "enhansome/enhansome-android-root",
       "last_error": "HTTPError",
-      "checked": 1794907477
+      "checked": 1796290337
     },
     "enhansome/enhansome-shizuku": {
       "kind": "none",
       "status": "unmatched",
       "repository": "enhansome/enhansome-shizuku",
       "last_error": "HTTPError",
-      "checked": 1794907477
+      "checked": 1796290337
     },
     "enhansome/enhansome-material-you-app-list": {
       "kind": "none",
       "status": "unmatched",
       "repository": "enhansome/enhansome-Material-You-app-list",
       "last_error": "HTTPError",
-      "checked": 1794907477
+      "checked": 1796290337
     },
     "gmh5225/awesome-game-security": {
       "kind": "none",
       "status": "unmatched",
       "repository": "gmh5225/awesome-game-security",
       "last_error": "HTTPError",
-      "checked": 1794907477
+      "checked": 1796290337
     },
     "f1owkang/crecordevolution": {
       "kind": "none",
       "status": "unmatched",
       "repository": "f1owkang/CRecordEvolution",
       "last_error": "HTTPError",
-      "checked": 1794907477
+      "checked": 1796290337
     },
     "googlers-repo/gmr": {
       "kind": "mmrl",
@@ -536,7 +536,7 @@
       "status": "unmatched",
       "repository": "ewgikeit/Smartdns-for-Android",
       "last_error": "HTTPError",
-      "checked": 1794907477
+      "checked": 1796290337
     },
     "hiruko-puppetmaster/infinity-tweaks": {
       "kind": "none",
@@ -572,7 +572,7 @@
       "status": "unmatched",
       "repository": "huxc573/workbuddy2api-panel-magisk",
       "last_error": "HTTPError",
-      "checked": 1794907477
+      "checked": 1796290337
     },
     "katiusu/dsha-keepalive": {
       "kind": "none",
@@ -593,7 +593,7 @@
       "status": "unmatched",
       "repository": "krishna3163/best-root-apps-for-android",
       "last_error": "HTTPError",
-      "checked": 1794907477
+      "checked": 1796290337
     },
     "kveld9/microg-minimal": {
       "kind": "none",
@@ -615,7 +615,7 @@
       "status": "unmatched",
       "repository": "Lavax88/SweetClocker",
       "last_error": "HTTPError",
-      "checked": 1794907477
+      "checked": 1796290337
     },
     "kurnia44/cpufakex": {
       "kind": "none",
@@ -644,21 +644,21 @@
       "status": "unmatched",
       "repository": "Lavax88/Fontify",
       "last_error": "HTTPError",
-      "checked": 1794907477
+      "checked": 1796290337
     },
     "ling9ling7/redmagic-fanextreme": {
       "kind": "none",
       "status": "unmatched",
       "repository": "ling9ling7/RedMagic-FanExtreme",
       "last_error": "HTTPError",
-      "checked": 1794907477
+      "checked": 1796290337
     },
     "lyravoid/finasu": {
       "kind": "none",
       "status": "unmatched",
       "repository": "LyraVoid/FinaSU",
       "last_error": "HTTPError",
-      "checked": 1794907477
+      "checked": 1796290337
     },
     "magisk-modules-alt-repo/json-v2": {
       "kind": "mmrl",
@@ -723,7 +723,7 @@
       "status": "unmatched",
       "repository": "nikakvo/Trust-User-Certs",
       "last_error": "HTTPError",
-      "checked": 1794907477
+      "checked": 1796290337
     },
     "nikakvo/sqlite3-android-arm64-only": {
       "kind": "none",
@@ -744,7 +744,7 @@
       "status": "unmatched",
       "repository": "mystivara-creator/CoreFlow-Engine",
       "last_error": "HTTPError",
-      "checked": 1794907477
+      "checked": 1796290337
     },
     "onyxzygisk/onyxzygisk": {
       "kind": "none",
@@ -772,7 +772,7 @@
       "status": "unmatched",
       "repository": "nikakvo/wg-shield-arm64",
       "last_error": "HTTPError",
-      "checked": 1794907477
+      "checked": 1796290337
     },
     "rem01gaming/mrepo": {
       "kind": "mmrl",
@@ -794,7 +794,7 @@
       "status": "unmatched",
       "repository": "rexackermann/android-luks-mounter",
       "last_error": "HTTPError",
-      "checked": 1794907477
+      "checked": 1796290337
     },
     "rem01gaming/encore": {
       "kind": "none",
@@ -836,7 +836,7 @@
       "status": "unmatched",
       "repository": "qianyumeng0228/ShizuSU-Modules",
       "last_error": "no_module_index",
-      "checked": 1794907477
+      "checked": 1796290337
     },
     "sunny090623/wifi-priority-manager": {
       "kind": "none",
@@ -850,7 +850,7 @@
       "status": "unmatched",
       "repository": "timschneeb/awesome-shizuku",
       "last_error": "HTTPError",
-      "checked": 1794907477
+      "checked": 1796290337
     },
     "tugaia56/bootanimation-manager": {
       "kind": "none",
@@ -864,7 +864,7 @@
       "status": "unmatched",
       "repository": "usdogu/awesome-stars",
       "last_error": "HTTPError",
-      "checked": 1794907477
+      "checked": 1796290337
     },
     "spoilsme/sidekey": {
       "kind": "none",
@@ -878,7 +878,7 @@
       "status": "unmatched",
       "repository": "Vaz15k/Cubic-AdBlock",
       "last_error": "HTTPError",
-      "checked": 1794907477
+      "checked": 1796290337
     },
     "vitahaforgame-oss/mmrlapp": {
       "kind": "mmrl",
@@ -943,7 +943,7 @@
       "status": "unmatched",
       "repository": "yudharn/HyperCool",
       "last_error": "HTTPError",
-      "checked": 1794907477
+      "checked": 1796290337
     },
     "droidtop/droidtop-plugin-mmrl": {
       "kind": "none",
@@ -1431,6 +1431,97 @@
       "repository": "ZVKLVDNXY/Samsung-Bluetooth-Ultimate",
       "last_error": "HTTPError",
       "checked": 1796030961
+    },
+    "cybernova2333/swipereaper": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "CyberNova2333/swipereaper",
+      "last_error": "HTTPError",
+      "checked": 1796290337
+    },
+    "0556sagar/stealth-adblock-ksu": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "0556sagar/Stealth-AdBlock-KSU",
+      "last_error": "HTTPError",
+      "checked": 1796290337
+    },
+    "honeywhitecloud/bootvine-for-android": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "HoneyWhiteCloud/Bootvine-for-Android",
+      "last_error": "HTTPError",
+      "checked": 1796290337
+    },
+    "1x0012114-max/adblock-adult-filter": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "1x0012114-max/adblock-adult-filter",
+      "last_error": "HTTPError",
+      "checked": 1796290337
+    },
+    "itswill00/hyperdl": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "itswill00/HyperDL",
+      "last_error": "HTTPError",
+      "checked": 1796290337
+    },
+    "jikocuek/sukisuu": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "jikocuek/SUKISUU",
+      "last_error": "HTTPError",
+      "checked": 1796290337
+    },
+    "hafiezanarman/game-engine-": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "Hafiezanarman/GAME-ENGINE-",
+      "last_error": "HTTPError",
+      "checked": 1796290337
+    },
+    "maozdemir/gki-tether-shield": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "maozdemir/GKI-Tether-Shield",
+      "last_error": "HTTPError",
+      "checked": 1796290337
+    },
+    "vd171/vd-infos": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "VD171/VD-Infos",
+      "last_error": "HTTPError",
+      "checked": 1796290337
+    },
+    "lyravoid/folkpatch": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "LyraVoid/FolkPatch",
+      "last_error": "HTTPError",
+      "checked": 1796290337
+    },
+    "gamer99495/autoapk": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "Gamer99495/AutoAPK",
+      "last_error": "HTTPError",
+      "checked": 1796290337
+    },
+    "saikoc9/modem-recovery-enable": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "SaikoC9/Modem-Recovery-Enable",
+      "last_error": "HTTPError",
+      "checked": 1796290337
+    },
+    "najip/rkp-mfr-auto-match": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "Najip/RKP-Mfr-Auto-Match",
+      "last_error": "HTTPError",
+      "checked": 1796290337
     }
   }
 }
