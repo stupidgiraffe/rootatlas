@@ -55,6 +55,19 @@ KernelSU Next uses a different format. This feed merges our inspected single-ZIP
 > [!IMPORTANT]
 > The **MMRL URL is a folder**, while the **KernelSU Next URL is a JSON file**. The two are not interchangeable.
 
+## 🆕 RootAtlas Fresh — last 30 days
+
+Use this optional smaller feed **instead of** the full RootAtlas feed when you want to browse recent releases quickly. Both are generated daily; the original subscription URLs are unchanged.
+
+| Manager | Fresh subscription URL |
+|---|---|
+| MMRL | `https://raw.githubusercontent.com/stupidgiraffe/rootatlas/main/fresh/` |
+| KernelSU Next | `https://raw.githubusercontent.com/stupidgiraffe/rootatlas/main/fresh/ksu/modules.json` |
+
+Fresh contains only modules with a known release timestamp within the previous 30 days. Unknown dates are excluded. Full feeds retain their existing version history and alphabetical order; Fresh is generated newest-first. Managers may override the feed order. KernelSU Next still fetches GitHub metadata per repository, but Fresh reduces the number of requests.
+
+MMRL categories are normalized across sources using explicit upstream labels, Magisk Hub categories, and conservative name/description matching; unclassified modules are labeled Other. KernelSU Next's manifest does not support these category fields or release-date ordering. Use MMRL's Updated Time sort to see the latest versions first.
+
 ## ✨ What's inside?
 
 | | Collection | What you'll find |
@@ -81,6 +94,7 @@ RootAtlas isn't just a single author's module list. It combines:
 | Source family | Included examples |
 |---|---|
 | **[Best Root Apps for Android](https://github.com/krishna3163/best-root-apps-for-android)** | Complete source catalog; compatible GitHub ZIP releases inspected before indexing |
+| **[Magisk Hub](https://magisk.yssn.tech/)** | Automatically discovered GitHub root ZIP candidates, independently inspected by RootAtlas, and standardized categories |
 | **22 curated MMRL feeds** | [Googlers (GMR)](https://gr.dergoogler.com/gmr/), [Magisk Modules Alt Repo](https://magisk-modules-alt-repo.github.io/json-v2/), [IzzyOnDroid](https://apt.izzysoft.de/magisk/), [ZG-R](https://zguation-projects.github.io/ZG-R/), [ZAMR](https://zelect0r.github.io/zamr/), [JuliaZero](https://juliazero.github.io/mrbj/), [Rikj000](https://rikj000.github.io/Magisk-Modules-Rikj000-Repo/), and more |
 | **Official MMRL repository discovery** | Automatically checks the [MMRL source directory](https://github.com/MMRLApp/Discovery/blob/main/json/remotes.json) for registered module repositories |
 | **KernelSU Next official manifests** | [Open-source module index](https://github.com/KernelSU-Next/KernelSU-Next-Modules-Repo/blob/main/modules.json) and [metamodules](https://github.com/KernelSU-Next/KernelSU-Next-Modules-Repo/blob/main/meta_modules.json) |

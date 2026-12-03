@@ -185,6 +185,7 @@ def gather_feeds(config: dict, get_json):
             notes.append(f"Official MMRL directory unavailable: {type(exc).__name__}")
     self_base = canonical_base("https://raw.githubusercontent.com/stupidgiraffe/rootatlas/main/")
     mmrl.discard(self_base)
+    mmrl.discard(self_base + "fresh/")
     ksu = [entry for entry in config["ksunext"] if entry.get("enabled", False)]
     return sorted(mmrl), ksu, notes
 

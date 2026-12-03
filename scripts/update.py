@@ -22,8 +22,10 @@ from pathlib import Path
 
 try:
     from catalog import build_discovery
+    from catalog_enrichment import add_hub, enrich_categories, release_timestamp, ksu_dates, fresh_views, FRESH_DAYS
 except ModuleNotFoundError:  # when imported from the repository root in unit tests
     from scripts.catalog import build_discovery
+    from scripts.catalog_enrichment import add_hub, enrich_categories, release_timestamp, ksu_dates, fresh_views, FRESH_DAYS
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = "krishna3163/best-root-apps-for-android"
@@ -79,9 +81,10 @@ def json_file(path: Path, default):
         return default
 
 
-def write_json(path: Path, payload):
+def write_json(path: Path, payload, *, compact=False):
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    options = {"separators": (",", ":")} if compact else {"indent": 2}
+    path.write_text(json.dumps(payload, ensure_ascii=False, **options) + "\n", encoding="utf-8")
 
 
 def source_catalog() -> dict:
@@ -140,13 +143,7 @@ def inspect_asset(asset):
 
 
 def timestamp(date: str) -> int:
-    if not date:
-        return int(time.time())
-    try:
-        return int(datetime.fromisoformat(date.replace("Z", "+00:00"))
-                   .astimezone(timezone.utc).timestamp())
-    except (ValueError, TypeError, OverflowError):
-        return int(time.time())
+    return release_timestamp(date)
 
 
 def inspect(item: dict, previous: dict):
@@ -277,9 +274,10 @@ def main():
     discovery = source_catalog()
     now = int(time.time())
     previous_discovery = json_file(ROOT / "discovery.json", {"entries": []})
-    old_total = len(previous_discovery.get("entries", []))
+    old_total = sum(e.get("origin") != "magisk_hub" for e in previous_discovery.get("entries", []))
     if old_total and len(discovery["entries"]) < old_total * 0.75:
         raise RuntimeError("Upstream catalog shrank >25%; retaining last published files")
+    hub_status = add_hub(discovery, previous_discovery, read_json)
     repositories = collect_repositories(discovery["entries"])
     old = json_file(ROOT / "state.json", {"repos": {}}).get("repos", {})
     state = {key: old.get(key, {}) for key in repositories}
@@ -313,6 +311,9 @@ def main():
         ROOT, base_modules, base_ksu,
         lambda url: read_json(url, limit=16 * 1024 * 1024), now
     )
+    category_counts = enrich_categories(modules, discovery)
+    dates = ksu_dates(ksu, modules, state, release)
+    fresh_mmrl, fresh_ksu = fresh_views(modules, ksu, dates, now)
     previous_modules = json_file(ROOT / "json/modules.json", {"modules": []}).get("modules", [])
     if not modules:
         raise RuntimeError("Zero valid modules; refusing to publish empty feeds")
@@ -349,6 +350,11 @@ def main():
         "catalog_mmrl_modules": len(base_modules),
         "catalog_ksu_modules": len(base_ksu),
         "federation": federation_report,
+        "magisk_hub": hub_status,
+        "categories": category_counts,
+        "fresh": {"days": FRESH_DAYS, "mmrl_modules": len(fresh_mmrl),
+                  "kernelsu_next_modules": len(fresh_ksu),
+                  "ksu_unknown_dates": sum(not date for date in dates.values())},
         "exclusions_by_reason": {
             reason: sum(v.get("reason") == reason for v in state.values())
             for reason in sorted({v.get("reason") for v in state.values() if v.get("reason")})
@@ -372,9 +378,18 @@ def main():
         "name": mmrl["name"], "website": mmrl["website"],
         "cover": cover, "description": mmrl["description"],
     }
-    write_json(ROOT / "json/modules.json", mmrl)
-    write_json(ROOT / "json/config.json", config)
-    write_json(ROOT / "ksu/modules.json", ksu)
+    fresh_name = "RootAtlas Fresh — Last 30 Days"
+    fresh_description = "Modules with known upstream releases in the past 30 days; refreshed daily."
+    fresh = {**mmrl, "id": "rootatlas-fresh", "name": fresh_name,
+             "description": fresh_description, "modules": fresh_mmrl}
+    fresh_config = {**config, "name": fresh_name, "description": fresh_description}
+    write_json(ROOT / "json/modules.json", mmrl, compact=True)
+    write_json(ROOT / "json/config.json", config, compact=True)
+    write_json(ROOT / "ksu/modules.json", ksu, compact=True)
+    write_json(ROOT / "fresh/json/modules.json", fresh, compact=True)
+    write_json(ROOT / "fresh/json/config.json", fresh_config, compact=True)
+    write_json(ROOT / "fresh/ksu/modules.json", fresh_ksu, compact=True)
+    write_json(ROOT / "fresh/release-dates.json", dates, compact=True)
     write_json(ROOT / "discovery.json", discovery)
     write_json(ROOT / "report.json", report)
     write_json(ROOT / "federation-state.json", federation_state)

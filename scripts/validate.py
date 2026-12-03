@@ -204,6 +204,28 @@ def validate():
             "base catalog mysteriously shrank")
     require(federation_report.get("base_ksu_modules", 0) >= 100,
             "base KernelSU catalog mysteriously shrank")
+    try:
+        from catalog_enrichment import CATEGORIES, fresh_views, recent
+    except ModuleNotFoundError:
+        from scripts.catalog_enrichment import CATEGORIES, fresh_views, recent
+    for module in mmrl["modules"]:
+        cats = module.get("categories")
+        require(isinstance(cats, list) and bool(cats) and set(cats) <= CATEGORIES,
+                f"{module['id']}: invalid normalized categories")
+    fresh = load("fresh/json/modules.json")
+    fresh_config = load("fresh/json/config.json")
+    fresh_ksu = load("fresh/ksu/modules.json")
+    dates = load("fresh/release-dates.json")
+    require(fresh.get("id") == "rootatlas-fresh" and fresh.get("name") == fresh_config.get("name"),
+            "Fresh MMRL identity/config mismatch")
+    require(set(dates) == {m["repoUrl"] for m in ksu}, "Fresh date coverage mismatch")
+    expected_mmrl, expected_ksu = fresh_views(mmrl["modules"], ksu, dates, report["updated"])
+    require(fresh.get("modules") == expected_mmrl and fresh_ksu == expected_ksu,
+            "Fresh feed must be the exact recent subset of validated full feeds")
+    require(report["fresh"]["mmrl_modules"] == len(expected_mmrl) and
+            report["fresh"]["kernelsu_next_modules"] == len(expected_ksu), "Fresh count mismatch")
+    require(report["magisk_hub"]["candidates"] == sum(e.get("origin") == "magisk_hub" for e in entries),
+            "Magisk Hub candidate count mismatch")
     print(f"Validated federated feeds: {len(mmrl['modules'])} MMRL, "
           f"{len(ksu)} KernelSU Next, {len(entries)} discovery entries, "
           f"{len(federation_state['sources'])} cached upstream sources, "

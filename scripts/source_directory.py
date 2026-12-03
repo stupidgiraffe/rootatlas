@@ -55,18 +55,25 @@ def render_sources(config, search_state, report):
         "",
         "## Live coverage",
         "",
-        "- Best Root Apps catalog: **" + str(report["catalog_entries"]) + "** discovery entries, "
+        "- Combined discovery catalog: **" + str(report["catalog_entries"]) + "** entries, "
         + str(report["github_repositories"]) + " GitHub project candidates.",
         "- MMRL modules after deduplication: **" + str(report["mmrl_modules"]) + "**.",
         "- KernelSU Next entries after deduplication: **" + str(report["kernelsu_next_modules"]) + "**.",
         "- External feeds fetched: **" + str(report["federation"]["fetched"]) + " / "
         + str(report["federation"]["total"]) + "** (some failed sources may retain cached entries).",
         "",
-        "## Original discovery catalog (1)",
+        "## Discovery catalogs",
         "",
         "- [Best Root Apps for Android](https://github.com/krishna3163/best-root-apps-for-android) "
         "— full project catalog, including qualifying root-module ZIPs, apps, and utilities.",
+        "- [Magisk Hub](https://magisk.yssn.tech/) ([source](https://github.com/Yass5002/magisk-hub)) — "
+        + str(report.get("magisk_hub", {}).get("candidates", 0)) + " root ZIP candidates; "
+        + report.get("magisk_hub", {}).get("status", "not yet refreshed") + ". "
+        "Each candidate uses the same ZIP inspection pipeline.",
         "- [Browse each individual catalog entry](discovery.json). Not all catalog items are installable modules.",
+        "- [RootAtlas Fresh MMRL](fresh/json/modules.json) and [Fresh KernelSU Next](fresh/ksu/modules.json): "
+        + str(report.get("fresh", {}).get("mmrl_modules", 0)) + " / "
+        + str(report.get("fresh", {}).get("kernelsu_next_modules", 0)) + " recent entries (30 days).",
         "",
         "## Curated MMRL feeds (" + str(len(config["mmrl"])) + ")",
         "",
