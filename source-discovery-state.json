@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": 1796334618,
+  "generated": 1796376355,
   "repositories": {
     "cabiamdos/my-mmrl-repository": {
       "kind": "mmrl",
@@ -450,7 +450,7 @@
       "status": "unmatched",
       "repository": "dr460nf1r3/awesome-starred",
       "last_error": "HTTPError",
-      "checked": 1794907477
+      "checked": 1796376355
     },
     "d3sox/awesome-stars": {
       "kind": "none",
@@ -929,7 +929,7 @@
       "status": "unmatched",
       "repository": "ZG089/Re-Malwack",
       "last_error": "HTTPError",
-      "checked": 1794907477
+      "checked": 1796376355
     },
     "wollydev24/vertex": {
       "kind": "none",
@@ -1543,6 +1543,34 @@
       "repository": "yadavnikhil03/GameUnlocker",
       "last_error": "HTTPError",
       "checked": 1796334618
+    },
+    "0xprosto/vivo-ota-guard": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "0xPROSTO/Vivo-OTA-Guard",
+      "last_error": "HTTPError",
+      "checked": 1796376355
+    },
+    "escareal/escareal-wechat": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "Escareal/Escareal-WeChat",
+      "last_error": "HTTPError",
+      "checked": 1796376355
+    },
+    "theprimalbreath/primal-bootscript-manager": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "ThePrimalBreath/Primal-Bootscript-Manager",
+      "last_error": "HTTPError",
+      "checked": 1796376355
+    },
+    "m24ih/nothing-essential-sync": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "m24ih/nothing-essential-sync",
+      "last_error": "JSONDecodeError",
+      "checked": 1796376355
     }
   }
 }

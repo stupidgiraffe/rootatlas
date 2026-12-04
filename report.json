@@ -1,5 +1,5 @@
 {
-  "updated": 1796334618,
+  "updated": 1796376355,
   "source": "krishna3163/best-root-apps-for-android",
   "catalog_entries": 2383,
   "catalog_readme_entries": 2150,
@@ -8,7 +8,7 @@
   "github_repositories": 2130,
   "checked_repositories": 2130,
   "pending_repositories": 0,
-  "checked_this_run": 1969,
+  "checked_this_run": 511,
   "verified_module_repositories": 511,
   "mmrl_modules": 955,
   "kernelsu_next_modules": 462,
@@ -70,10 +70,10 @@
     "independent_discovery": {
       "github_queries": 8,
       "github_search_errors": [],
-      "github_search_candidates_this_run": 114,
-      "new_candidates_inspected": 5,
+      "github_search_candidates_this_run": 112,
+      "new_candidates_inspected": 6,
       "remaining_unchecked_candidates": 0,
-      "candidates_ever_checked": 216,
+      "candidates_ever_checked": 220,
       "discovered_feeds": 30,
       "discovered_mmrl_feeds": 30,
       "discovered_ksu_feeds": 0
@@ -99,8 +99,8 @@
   },
   "fresh": {
     "days": 30,
-    "mmrl_modules": 261,
-    "kernelsu_next_modules": 162,
+    "mmrl_modules": 257,
+    "kernelsu_next_modules": 161,
     "ksu_unknown_dates": 0
   },
   "exclusions_by_reason": {

@@ -1310,7 +1310,7 @@
     },
     "proteus": {
       "kind": "catalog",
-      "url": "https://github.com/xposed-modules-repo/net.wowsoftware.hidemyemulator"
+      "url": "https://github.com/Xposed-Modules-Repo/com.wowsoftware.hidemyandroid"
     },
     "py2droid": {
       "kind": "catalog",
