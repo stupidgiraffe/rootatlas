@@ -64,6 +64,10 @@
       "kind": "catalog",
       "url": "https://github.com/iodn/android-kernel-tweaker"
     },
+    "alfa-mt76": {
+      "kind": "catalog",
+      "url": "https://github.com/n3kkod4rk/kernelwifi"
+    },
     "alioth_loud": {
       "kind": "catalog",
       "url": "https://github.com/hrishi2861/alioth-loud"
@@ -83,6 +87,10 @@
     "alya-disable-thermal-universal": {
       "kind": "catalog",
       "url": "https://github.com/wabilzamri1236-wq/alya-disable-thermal"
+    },
+    "aml_hyperion_grabber": {
+      "kind": "catalog",
+      "url": "https://github.com/denswitch/aml-hyperion-vpu-grabber"
     },
     "AnalyticsDisabler": {
       "kind": "catalog",
@@ -487,6 +495,10 @@
     "encore": {
       "kind": "catalog",
       "url": "https://github.com/Rem01Gaming/encore"
+    },
+    "esim_manager": {
+      "kind": "catalog",
+      "url": "https://github.com/hupochun/esim-manager"
     },
     "EvilFont": {
       "kind": "catalog",
@@ -972,6 +984,10 @@
       "kind": "catalog",
       "url": "https://github.com/Kyliekyler/MAGNETAR"
     },
+    "magpie": {
+      "kind": "catalog",
+      "url": "https://github.com/yooshare/magpie-module"
+    },
     "maple_mono_font": {
       "kind": "catalog",
       "url": "https://github.com/duyquang6/maple-mono-android"
@@ -1059,6 +1075,10 @@
     "myuppy_font_a16": {
       "kind": "catalog",
       "url": "https://github.com/tbc0309/myuppy-font-crdroid12"
+    },
+    "nabu_toolbox": {
+      "kind": "catalog",
+      "url": "https://github.com/xinya28/nabu-os3-a16-module"
     },
     "nano-ndk": {
       "kind": "mmrl",
@@ -1159,6 +1179,10 @@
     "oneplus15_bds_guard": {
       "kind": "catalog",
       "url": "https://github.com/christuo-dev/oneplus15-beidou-gnss-guard"
+    },
+    "com.regionunlock.oneplus15": {
+      "kind": "catalog",
+      "url": "https://github.com/chuikoff/oneplus15-module"
     },
     "oneplus-8series-9r-camera-unlocker": {
       "kind": "catalog",
@@ -1365,8 +1389,8 @@
       "url": "https://github.com/thunderkex/revancex"
     },
     "rdes": {
-      "kind": "catalog",
-      "url": "https://github.com/zelect0r/rdes"
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
     },
     "rotation_suggestions_toggle": {
       "kind": "catalog",
@@ -1443,10 +1467,6 @@
     "smoothflow": {
       "kind": "catalog",
       "url": "https://github.com/shuo67713-stack/smoothflow"
-    },
-    "smoothrom-lxx521": {
-      "kind": "catalog",
-      "url": "https://github.com/bigfguy8/lxx521-smoothrom"
     },
     "smsforward": {
       "kind": "catalog",
@@ -1648,6 +1668,10 @@
       "kind": "catalog",
       "url": "https://github.com/hafiezanarman/ultra-performance"
     },
+    "unbound-dns": {
+      "kind": "catalog",
+      "url": "https://github.com/corruptnova/unbound-dns-module"
+    },
     "unicode_font_set": {
       "kind": "catalog",
       "url": "https://github.com/Losketch/UnicodeFontSet-magisk-module"
@@ -1792,6 +1816,10 @@
       "kind": "catalog",
       "url": "https://github.com/cherwing/xiaomi_usb_security_bypass"
     },
+    "AlnIX": {
+      "kind": "catalog",
+      "url": "https://github.com/velbin67/xinlaev"
+    },
     "XtremeBS": {
       "kind": "catalog",
       "url": "https://github.com/DethByte64/Xtreme-Battery-Saver"
@@ -1863,6 +1891,10 @@
     "ZRAM-Module": {
       "kind": "mmrl",
       "url": "https://yukari0201.github.io/mmrl-repo/"
+    },
+    "zuxos_lite": {
+      "kind": "catalog",
+      "url": "https://github.com/ttabouch12/zuxos-lite-lenovo-legion-y700-gen3-tb321fu"
     },
     "zygisk_frida_gadget": {
       "kind": "catalog",
@@ -4138,11 +4170,13 @@
     "https://github.com/bokaroka/generic": "catalog",
     "https://github.com/zafxyra/zafxyragent": "catalog",
     "https://github.com/iodn/android-kernel-tweaker": "catalog",
+    "https://github.com/n3kkod4rk/kernelwifi": "catalog",
     "https://github.com/hrishi2861/alioth-loud": "catalog",
     "https://github.com/dr-tsng/altdb": "catalog",
     "https://github.com/chenxiaolong/alterinstaller": "catalog",
     "https://github.com/nvisosecurity/alwaystrustusercerts": "catalog",
     "https://github.com/wabilzamri1236-wq/alya-disable-thermal": "catalog",
+    "https://github.com/denswitch/aml-hyperion-vpu-grabber": "catalog",
     "https://github.com/ddceka/android-analytics-disabler": "catalog",
     "https://github.com/ravindu644/android-bridge": "catalog",
     "https://github.com/brill594/pppoe_for_android": "catalog",
@@ -4238,6 +4272,7 @@
     "https://github.com/g7755726/dynamic-system-tweaks-magisk-module": "catalog",
     "https://github.com/mizuno-sachiko/easytier-magisk": "catalog",
     "https://github.com/rem01gaming/encore": "catalog",
+    "https://github.com/hupochun/esim-manager": "catalog",
     "https://github.com/dedeadend/evilfont": "catalog",
     "https://github.com/shivrajtode/extradim-magisk": "catalog",
     "https://github.com/shivrajtode/extradim-nightlight-readingmode-magisk": "catalog",
@@ -4351,6 +4386,7 @@
     "https://github.com/chkndrp/magisk-swapspace": "catalog",
     "https://github.com/mrh929/magisk-wifiadb": "catalog",
     "https://github.com/kyliekyler/magnetar": "catalog",
+    "https://github.com/yooshare/magpie-module": "catalog",
     "https://github.com/duyquang6/maple-mono-android": "catalog",
     "https://github.com/nader295/maxmanager": "catalog",
     "https://github.com/qvq9999/memkeep": "catalog",
@@ -4372,6 +4408,7 @@
     "https://github.com/insertx2k/multiuseruienabler": "catalog",
     "https://github.com/mysu-org/meta-overlayfs": "catalog",
     "https://github.com/tbc0309/myuppy-font-crdroid12": "catalog",
+    "https://github.com/xinya28/nabu-os3-a16-module": "catalog",
     "https://github.com/magisk-modules-repo/nano-ndk": "catalog",
     "https://github.com/danglvk/hide-navbar": "catalog",
     "https://github.com/magisk-modules-alt-repo/hidenavbar": "catalog",
@@ -4394,6 +4431,7 @@
     "https://github.com/suspectworkers/omk-pif-suite": "catalog",
     "https://github.com/juanmacasado/oneplus-12-yaap-fod-color-fix": "catalog",
     "https://github.com/christuo-dev/oneplus15-beidou-gnss-guard": "catalog",
+    "https://github.com/chuikoff/oneplus15-module": "catalog",
     "https://github.com/magisk-modules-alt-repo/oneplus-8series-9r-camera-unlocker": "catalog",
     "https://github.com/rahulhingve/oneplus8t-dualband-hotspot-wifi": "catalog",
     "https://github.com/aloozchips/oneuiemojipack": "catalog",
@@ -4462,7 +4500,6 @@
     "https://github.com/leanxmodulostk/smallbattery": "catalog",
     "https://github.com/charlesgool/smb_smart_sync": "catalog",
     "https://github.com/shuo67713-stack/smoothflow": "catalog",
-    "https://github.com/bigfguy8/lxx521-smoothrom": "catalog",
     "https://github.com/maksim-venus/magisk-sms-forward": "catalog",
     "https://github.com/xcaptain09/sortify": "catalog",
     "https://github.com/andresuhensleeby-a11y/sound-universal-update": "catalog",
@@ -4511,6 +4548,7 @@
     "https://github.com/deserthouse/twemoji-resurrection": "catalog",
     "https://github.com/magisk-modules-repo/twrp-keep": "catalog",
     "https://github.com/hafiezanarman/ultra-performance": "catalog",
+    "https://github.com/corruptnova/unbound-dns-module": "catalog",
     "https://github.com/fei-ke/unlock-cn-gms": "catalog",
     "https://github.com/yinwanxi/uperf-game-turbo": "catalog",
     "https://github.com/ravindu644/usb-arsenal": "catalog",
@@ -4540,6 +4578,7 @@
     "https://github.com/nosiybugs/uu-wheel-evdev": "catalog",
     "https://github.com/leapdragon/xiaomiplaystorefix": "catalog",
     "https://github.com/cherwing/xiaomi_usb_security_bypass": "catalog",
+    "https://github.com/velbin67/xinlaev": "catalog",
     "https://github.com/dethbyte64/xtreme-battery-saver": "catalog",
     "https://github.com/yapixel/y700-device-name": "catalog",
     "https://github.com/k3v1991/yandex-dns4magisk-basic": "catalog",
@@ -4553,6 +4592,8 @@
     "https://github.com/sevcator/zapret-pocket": "catalog",
     "https://github.com/soufied/zapret-ksu": "catalog",
     "https://github.com/thesingular/zerotier-root-ksu": "catalog",
+    "https://github.com/verybaaad/znnext": "catalog",
+    "https://github.com/verybaaad/zygisknextnext": "catalog",
     "https://github.com/kahramanedit/redmagic-11-pro-zram-16gb-ramslider": "catalog",
     "https://github.com/2108282/zram-lz4kds-sddc-houji-6.1": "catalog",
     "https://github.com/furlc/zram-module": "catalog",

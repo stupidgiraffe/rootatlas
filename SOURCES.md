@@ -1,13 +1,13 @@
 # RootAtlas — all tracked source repositories
 
 Automatically generated from the actual source configuration and discovery state.
-Last successful feed update: **2026-12-04 09:25 UTC**.
+Last successful feed update: **2026-12-05 09:23 UTC**.
 
 ## Live coverage
 
-- Combined discovery catalog: **2383** entries, 2130 GitHub project candidates.
-- MMRL modules after deduplication: **955**.
-- KernelSU Next entries after deduplication: **462**.
+- Combined discovery catalog: **2411** entries, 2158 GitHub project candidates.
+- MMRL modules after deduplication: **963**.
+- KernelSU Next entries after deduplication: **471**.
 - External feeds fetched: **47 / 53** (some failed sources may retain cached entries).
 
 ## Discovery catalogs
@@ -15,7 +15,7 @@ Last successful feed update: **2026-12-04 09:25 UTC**.
 - [Best Root Apps for Android](https://github.com/krishna3163/best-root-apps-for-android) — full project catalog, including qualifying root-module ZIPs, apps, and utilities.
 - [Magisk Hub](https://magisk.yssn.tech/) ([source](https://github.com/Yass5002/magisk-hub)) — 188 root ZIP candidates; loaded. Each candidate uses the same ZIP inspection pipeline.
 - [Browse each individual catalog entry](discovery.json). Not all catalog items are installable modules.
-- [RootAtlas Fresh MMRL](fresh/json/modules.json) and [Fresh KernelSU Next](fresh/ksu/modules.json): 257 / 161 recent entries (30 days).
+- [RootAtlas Fresh MMRL](fresh/json/modules.json) and [Fresh KernelSU Next](fresh/ksu/modules.json): 258 / 167 recent entries (30 days).
 
 ## Curated MMRL feeds (22)
 

@@ -3,19 +3,19 @@
   "source": "https://github.com/krishna3163/best-root-apps-for-android",
   "upstream_website": "https://krishna3163.github.io/best-root-apps-for-android/",
   "summary": {
-    "total_entries": 2383,
-    "readme_entries": 2150,
+    "total_entries": 2411,
+    "readme_entries": 2178,
     "morphe_entries": 45,
     "tracker_extras": 0,
-    "unique_github_repositories": 2130,
+    "unique_github_repositories": 2158,
     "by_kind": {
       "android_app": 36,
-      "android_tool": 779,
+      "android_tool": 792,
       "lsposed": 194,
-      "lsposed_or_zygisk": 374,
+      "lsposed_or_zygisk": 380,
       "patched_apk": 45,
-      "root_module_candidate": 723,
-      "shizuku": 232
+      "root_module_candidate": 727,
+      "shizuku": 237
     },
     "by_provider": {
       "adguard.com": 1,
@@ -23,7 +23,7 @@
       "blokada.org": 1,
       "codeberg.org": 3,
       "gitea.angry.im": 1,
-      "github.com": 2320,
+      "github.com": 2348,
       "gitlab.com": 6,
       "joycondroid.gitbook.io": 1,
       "lsposed.zip": 1,
@@ -38,14 +38,14 @@
       "xdaforums.com": 2
     },
     "magisk_hub_entries": 188,
-    "repository_candidates": 2130,
-    "checked_repositories": 2130,
+    "repository_candidates": 2158,
+    "checked_repositories": 2158,
     "pending_repositories": 0,
-    "valid_module_repositories": 511,
-    "mmrl_modules": 955,
-    "kernelsu_next_modules": 462,
-    "catalog_mmrl_modules": 483,
-    "catalog_kernelsu_next_modules": 446,
+    "valid_module_repositories": 519,
+    "mmrl_modules": 963,
+    "kernelsu_next_modules": 471,
+    "catalog_mmrl_modules": 491,
+    "catalog_kernelsu_next_modules": 455,
     "federated_mmrl_sources": 51,
     "federated_ksu_sources": 2
   },
@@ -29957,6 +29957,538 @@
       "repository": "thesingular/zerotier-root-ksu"
     },
     {
+      "id": "33886a74754ac439a2",
+      "name": "aml-hyperion-vpu-grabber",
+      "url": "https://github.com/denswitch/aml-hyperion-vpu-grabber",
+      "description": "Hardware VPU (vdin1/amlvideo2) zero-lag 4K60 ambilight grabber for Hyperion on rooted Amlogic Android TV boxes (Magisk module + Web UI)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/denswitch/aml-hyperion-vpu-grabber"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "denswitch/aml-hyperion-vpu-grabber"
+    },
+    {
+      "id": "a756b6d8e2b3313484",
+      "name": "app-cloner",
+      "url": "https://github.com/pissangxyz/app-cloner",
+      "description": "App Cloner — clone aplikasi Android berdampingan dengan aslinya via Work Profile (tanpa root)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/pissangxyz/app-cloner"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "pissangxyz/app-cloner"
+    },
+    {
+      "id": "dd334c1ad311313db1",
+      "name": "BatteryWatch",
+      "url": "https://github.com/foxsoftware-code/batterywatch",
+      "description": "Android app that shows what drains your battery (batterystats diagnosis, charging monitor, reversible fixes). No internet permission.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/foxsoftware-code/batterywatch"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "foxsoftware-code/batterywatch"
+    },
+    {
+      "id": "f41cf1ed4b8bf81320",
+      "name": "Canta-",
+      "url": "https://github.com/kr1shnayadav09/canta-",
+      "description": "Uninstall any Android app without root (with power of Shizuku). Debloat your device as you wish, with Android app or even from your browser!",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/kr1shnayadav09/canta-"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "kr1shnayadav09/canta-"
+    },
+    {
+      "id": "0fd01ef5819d2a74d8",
+      "name": "Esim-Manager",
+      "url": "https://github.com/hupochun/esim-manager",
+      "description": "Universal APatch / KernelSU / Magisk Android module for full OpenEUICC eSIM, SMS, Call control & Remote WebUI",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/hupochun/esim-manager"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "hupochun/esim-manager"
+    },
+    {
+      "id": "9d948b1e7eb34fd305",
+      "name": "gemini-companion-xposed",
+      "url": "https://github.com/nonlog/gemini-companion-xposed",
+      "description": "LSPosed module for Gemini Android: Sidebar Projects, 5h/7d Usage Quota Card, and Chat-only Auto High",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/nonlog/gemini-companion-xposed"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "nonlog/gemini-companion-xposed"
+    },
+    {
+      "id": "293adb3913474ce777",
+      "name": "hoshino-harness-android",
+      "url": "https://github.com/sensei916/hoshino-harness-android",
+      "description": "一部手机就是一台 AI 工作站：AI 在后台屏幕操作 App，手机能力全开放给 Agent，免 root，MIT 开源。",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/sensei916/hoshino-harness-android"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "sensei916/hoshino-harness-android"
+    },
+    {
+      "id": "87544fb27fb58a6e03",
+      "name": "hyperOS-framerate-fix",
+      "url": "https://github.com/passo-polimi/hyperos-framerate-fix",
+      "description": "Android app (Kotlin/Gradle) and Python ADB/Shizuku telemetry toolkit to monitor, diagnose, and manage 120Hz refresh rate behavior on HyperOS devices.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/passo-polimi/hyperos-framerate-fix"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "passo-polimi/hyperos-framerate-fix"
+    },
+    {
+      "id": "63b25f05b0e8ce86d8",
+      "name": "HyperShield",
+      "url": "https://github.com/debnathrahul18182112-lab/hypershield",
+      "description": "Modern Android security, device utility, and zero-root real-time Floating FPS meter built with Kotlin & Jetpack Compose — featuring Storage Cleaner, Battery Telemetry, App Lock, Permission Audit, App Manager, and auto-updating GitHub Releases.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/debnathrahul18182112-lab/hypershield"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "debnathrahul18182112-lab/hypershield"
+    },
+    {
+      "id": "752a67f0e1a69e050d",
+      "name": "joynix-androcord",
+      "url": "https://github.com/joynix28/joynix-androcord",
+      "description": "Recorder Android App (ADB/SHIZUKU)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/joynix28/joynix-androcord"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "joynix28/joynix-androcord"
+    },
+    {
+      "id": "a098c9736212c360b5",
+      "name": "KernelWifi",
+      "url": "https://github.com/n3kkod4rk/kernelwifi",
+      "description": "USB Wi-Fi monitor mode for rooted Android: sniffing, packet capture and injection on the stock kernel. KernelSU module, driver build scripts and step-by-step guides.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/n3kkod4rk/kernelwifi"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "n3kkod4rk/kernelwifi"
+    },
+    {
+      "id": "3b0b7d1aef5bcbad42",
+      "name": "magpie-module",
+      "url": "https://github.com/yooshare/magpie-module",
+      "description": "Magpie Android ARM64 module releases for KernelSU, Magisk and APatch",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/yooshare/magpie-module"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "yooshare/magpie-module"
+    },
+    {
+      "id": "8f0fe93f3cd5b4e9ac",
+      "name": "Monolith-Freeze",
+      "url": "https://github.com/sanowarhossen41-hue/monolith-freeze",
+      "description": "Monolith Freeze — freeze any Android app completely. No root, no Shizuku, no PC.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/sanowarhossen41-hue/monolith-freeze"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "sanowarhossen41-hue/monolith-freeze"
+    },
+    {
+      "id": "46d2303e15ba75ed0f",
+      "name": "Native-LongScreenshot",
+      "url": "https://github.com/liam-hyl/native-longscreenshot",
+      "description": "LSPosed module: a native-looking long-screenshot button in the LineageOS screenshot preview (auto scroll + stitch, no root/Shizuku/accessibility)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/liam-hyl/native-longscreenshot"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "liam-hyl/native-longscreenshot"
+    },
+    {
+      "id": "3810acc3e923bb233a",
+      "name": "nethunter-rootless-app",
+      "url": "https://github.com/itsnnka/nethunter-rootless-app",
+      "description": "A lightweight, rootless Kali Linux (ARM64) container app for Android.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/itsnnka/nethunter-rootless-app"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "itsnnka/nethunter-rootless-app"
+    },
+    {
+      "id": "59ad6c1d9db862f7dc",
+      "name": "NoThreeFinger",
+      "url": "https://github.com/yangqi0408/nothreefinger",
+      "description": "LSPosed module that stops MIUI Home's multi-finger swipe-up from leaving the foreground app",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/yangqi0408/nothreefinger"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "yangqi0408/nothreefinger"
+    },
+    {
+      "id": "538531a8cb0e31aa1d",
+      "name": "oneplus15-module",
+      "url": "https://github.com/chuikoff/oneplus15-module",
+      "description": "Magisk-модуль для OnePlus 15",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/chuikoff/oneplus15-module"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "chuikoff/oneplus15-module"
+    },
+    {
+      "id": "1c2555f96b583aa5f8",
+      "name": "PICO-WinBridge",
+      "url": "https://github.com/misaka18848/pico-winbridge",
+      "description": "LSPosed module that turns standard Android TYPE_APPLICATION_OVERLAY windows into PICO 4 floating panels",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/misaka18848/pico-winbridge"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "misaka18848/pico-winbridge"
+    },
+    {
+      "id": "50ac78f8aa16df2533",
+      "name": "RootFileHider",
+      "url": "https://github.com/0556sagar/rootfilehider",
+      "description": "Android Xposed/LSPosed app to hide selected root dirctory files",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/0556sagar/rootfilehider"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "0556sagar/rootfilehider"
+    },
+    {
+      "id": "35bc079f2abb7cf58d",
+      "name": "s23-ultimate",
+      "url": "https://github.com/foxxoowo/s23-ultimate",
+      "description": "LSPosed module + One UI companion app unlocking 15 locked Galaxy S23 Ultra features (Log Video, 4K60 lens switching, 100% JPEG, shutter sound mute, display profiles, Wi-Fi passwords, FLAG_SECURE bypass, battery details, ...)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/foxxoowo/s23-ultimate"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "foxxoowo/s23-ultimate"
+    },
+    {
+      "id": "3accb41917e8de2ad9",
+      "name": "Sealchest",
+      "url": "https://github.com/henglie/sealchest",
+      "description": "匿匣 Sealchest — 安卓上无 root 加载 VeraCrypt / TrueCrypt 加密容器,纯用户态,明文不落盘。FAT/exFAT/NTFS 全自研读写,桌面 VeraCrypt 字节级互通。No-root Android app to open VeraCrypt/TrueCrypt encrypted containers.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/henglie/sealchest"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "henglie/sealchest"
+    },
+    {
+      "id": "372a650bf704ec2815",
+      "name": "Silent",
+      "url": "https://github.com/dawndream0/silent",
+      "description": "LSPosed module for Android 17 / HyperOS 4: module-level permissions, wake-lock and alarm blocking.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/dawndream0/silent"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "dawndream0/silent"
+    },
+    {
+      "id": "e86757cf4f64a60d57",
+      "name": "uis7870-direct-usb-playback",
+      "url": "https://github.com/dd310/uis7870-direct-usb-playback",
+      "description": "Magisk module for bit-perfect USB audio on Unisoc UIS7870 Android 13 head units",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/dd310/uis7870-direct-usb-playback"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "dd310/uis7870-direct-usb-playback"
+    },
+    {
+      "id": "20f61f546a3e562160",
+      "name": "Unbound-DNS-Module",
+      "url": "https://github.com/corruptnova/unbound-dns-module",
+      "description": "Unbound DNS for rooted Android: recursive resolving with DNSSEC, optional DNS-over-TLS, blocklists and a WebUI.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/corruptnova/unbound-dns-module"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "corruptnova/unbound-dns-module"
+    },
+    {
+      "id": "d74ee865cd8d28bc7f",
+      "name": "WebOS-ATL",
+      "url": "https://github.com/sarahahzub/webos-atl",
+      "description": "Run Android apps on LG webOS TVs without root. Each APK becomes its own webOS app, with hardware video, D-pad focus and the TV's own web engine.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/sarahahzub/webos-atl"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "sarahahzub/webos-atl"
+    },
+    {
+      "id": "bb7c21ed64db6977b3",
+      "name": "wireplug",
+      "url": "https://github.com/ctchickenman/wireplug",
+      "description": "Reach home-network services from Android apps through local ports and an in-app, on-demand WireGuard tunnel. No VpnService, no root.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ctchickenman/wireplug"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "ctchickenman/wireplug"
+    },
+    {
+      "id": "7809a392028e708c8e",
+      "name": "XINLAev",
+      "url": "https://github.com/velbin67/xinlaev",
+      "description": "Native ARM64 tuning engine consolidating Touch Sampling (TSAB), Gyroscope (GSAB), Network Stability (NSAB), Frame Stability (FSAB) and XinTreme into a single daemon with a local WebUI.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/velbin67/xinlaev"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "velbin67/xinlaev"
+    },
+    {
+      "id": "fe355d98b11eb07330",
+      "name": "ZUXOS-Lite-Lenovo-Legion-Y700-Gen3-TB321FU",
+      "url": "https://github.com/ttabouch12/zuxos-lite-lenovo-legion-y700-gen3-tb321fu",
+      "description": "ZUXOS Lite: rooted, debloated and tuned stock ZUXOS 1.5 (Android 16) for the Lenovo Legion Y700 Gen 3 TB321FU - Magisk module + fastboot installer, gaming and PC mode kept",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ttabouch12/zuxos-lite-lenovo-legion-y700-gen3-tb321fu"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "ttabouch12/zuxos-lite-lenovo-legion-y700-gen3-tb321fu"
+    },
+    {
       "id": "cc52f8fa35dcda6edd",
       "name": "⭐ KernelSU",
       "url": "https://github.com/tiann/KernelSU",
@@ -46233,5 +46765,5 @@
       "origin": "magisk_hub"
     }
   ],
-  "updated": 1796376355
+  "updated": 1796462612
 }
