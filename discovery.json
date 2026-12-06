@@ -3,19 +3,19 @@
   "source": "https://github.com/krishna3163/best-root-apps-for-android",
   "upstream_website": "https://krishna3163.github.io/best-root-apps-for-android/",
   "summary": {
-    "total_entries": 2411,
-    "readme_entries": 2178,
+    "total_entries": 2433,
+    "readme_entries": 2201,
     "morphe_entries": 45,
     "tracker_extras": 0,
-    "unique_github_repositories": 2158,
+    "unique_github_repositories": 2181,
     "by_kind": {
       "android_app": 36,
-      "android_tool": 792,
+      "android_tool": 799,
       "lsposed": 194,
-      "lsposed_or_zygisk": 380,
+      "lsposed_or_zygisk": 388,
       "patched_apk": 45,
-      "root_module_candidate": 727,
-      "shizuku": 237
+      "root_module_candidate": 731,
+      "shizuku": 240
     },
     "by_provider": {
       "adguard.com": 1,
@@ -23,7 +23,7 @@
       "blokada.org": 1,
       "codeberg.org": 3,
       "gitea.angry.im": 1,
-      "github.com": 2348,
+      "github.com": 2370,
       "gitlab.com": 6,
       "joycondroid.gitbook.io": 1,
       "lsposed.zip": 1,
@@ -37,15 +37,15 @@
       "revanced.app": 1,
       "xdaforums.com": 2
     },
-    "magisk_hub_entries": 188,
-    "repository_candidates": 2158,
-    "checked_repositories": 2158,
+    "magisk_hub_entries": 187,
+    "repository_candidates": 2181,
+    "checked_repositories": 2181,
     "pending_repositories": 0,
-    "valid_module_repositories": 519,
-    "mmrl_modules": 963,
-    "kernelsu_next_modules": 471,
-    "catalog_mmrl_modules": 491,
-    "catalog_kernelsu_next_modules": 455,
+    "valid_module_repositories": 524,
+    "mmrl_modules": 968,
+    "kernelsu_next_modules": 474,
+    "catalog_mmrl_modules": 496,
+    "catalog_kernelsu_next_modules": 458,
     "federated_mmrl_sources": 51,
     "federated_ksu_sources": 2
   },
@@ -30489,6 +30489,443 @@
       "repository": "ttabouch12/zuxos-lite-lenovo-legion-y700-gen3-tb321fu"
     },
     {
+      "id": "93baf24ee009dc3b53",
+      "name": "Android-ChrootLinux",
+      "url": "https://github.com/alien-et/android-chrootlinux",
+      "description": "Ubuntu 24.04 chroot environment for Android with SSH, WebUI, and KernelSU / APatch / Magisk module support.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/alien-et/android-chrootlinux"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "alien-et/android-chrootlinux"
+    },
+    {
+      "id": "ebcd666f3b31f50e43",
+      "name": "android-headless-vd-automation",
+      "url": "https://github.com/imhub-team/android-headless-vd-automation",
+      "description": "Non-root Android background automation: headless VirtualDisplay (app_process) + Termux/Shizuku task-pool scheduler",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/imhub-team/android-headless-vd-automation"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "imhub-team/android-headless-vd-automation"
+    },
+    {
+      "id": "5132e59c758ab8f352",
+      "name": "android-wifi-24ghz-lock",
+      "url": "https://github.com/buckaroo-pixel/android-wifi-24ghz-lock",
+      "description": "Event-driven APatch / SukiSU Ultra / KernelSU / Magisk module that automatically locks dual-band Wi-Fi networks to 2.4 GHz BSSID for stable Personal Hotspot operation.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/buckaroo-pixel/android-wifi-24ghz-lock"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "buckaroo-pixel/android-wifi-24ghz-lock"
+    },
+    {
+      "id": "d5c1ac2d06743f1e15",
+      "name": "clonebox",
+      "url": "https://github.com/ankit3129/clonebox",
+      "description": "Ad-free app cloner for Android using a managed work profile. No root, no ads, no internet permission.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ankit3129/clonebox"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "ankit3129/clonebox"
+    },
+    {
+      "id": "e1da8d063626ea5d71",
+      "name": "douyin-focus",
+      "url": "https://github.com/hackwoodl/douyin-focus",
+      "description": "抖音自律 (DouyinFocus) - LSPosed module that blacks out and mutes passive Douyin home feeds while keeping Search, DMs, and Profiles usable.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/hackwoodl/douyin-focus"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "hackwoodl/douyin-focus"
+    },
+    {
+      "id": "b3806bd1a1f7b6d69f",
+      "name": "fallback-battery-gauge",
+      "url": "https://github.com/philpav/fallback-battery-gauge",
+      "description": "KernelSU module + app: estimates the battery level from the real PMIC voltage when an aftermarket battery's fuel gauge cannot be read, and shuts down cleanly when empty",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/philpav/fallback-battery-gauge"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "philpav/fallback-battery-gauge"
+    },
+    {
+      "id": "37a45dc95eb0a3a157",
+      "name": "Helium",
+      "url": "https://github.com/evenlrs/helium",
+      "description": "LSPosed module that hides launcher icons/freeze app on Android",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/evenlrs/helium"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "evenlrs/helium"
+    },
+    {
+      "id": "bef35559033cc15701",
+      "name": "Honor_Tooles_in_One",
+      "url": "https://github.com/jegxiao/honor_tooles_in_one",
+      "description": "荣耀工具箱：导航、熄屏、无线调试、性能模式四合一 \\| Honor Toolbox: navigation, screen timeout, wireless debugging and performance mode in one app",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/jegxiao/honor_tooles_in_one"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "jegxiao/honor_tooles_in_one"
+    },
+    {
+      "id": "83e199c1b8a8009a5d",
+      "name": "HyperEdge",
+      "url": "https://github.com/ziadzero0/hyperedge",
+      "description": "Edge swipe gestures LSPosed module for HyperOS",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ziadzero0/hyperedge"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "ziadzero0/hyperedge"
+    },
+    {
+      "id": "fa9aa2cea1dd7a81a5",
+      "name": "iJi",
+      "url": "https://github.com/haloyu01/iji",
+      "description": "为 MIUI / HyperOS 打造的个人记账 App，Android 11 及以上可用。四 tab（账本 / 资产 / 日历 / 统计）加记一笔悬浮面板：多账本、多币种（账本级只换符号）、预算与周期账单、模板、应收垫付、标签附件、应用锁。自动化支持支付通知记账、AI 识票、截图批量导入、无障碍与 Shizuku 识屏、小米超级岛实况提醒。数据本地优先、无账号体系：CSV / JSON 导入导出、AES 加密备份、WebDAV 网盘、自动备份；AI 可一键关闭，关闭后全程本机规则与本地 OCR。Kotlin + Jetpack Compose + Miuix，按 HyperOS 规范重做交互。",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/haloyu01/iji"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "haloyu01/iji"
+    },
+    {
+      "id": "48b09404429091b2aa",
+      "name": "io.github.kabildja.msghost",
+      "url": "https://github.com/xposed-modules-repo/io.github.kabildja.msghost",
+      "description": "MSGhost - privacy module for Messenger (LSPosed): hide seen/typing, anonymous story viewing, unsent-message logger",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/xposed-modules-repo/io.github.kabildja.msghost"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "xposed-modules-repo/io.github.kabildja.msghost"
+    },
+    {
+      "id": "8e8c95ebd0aee0e48b",
+      "name": "jni-proxy",
+      "url": "https://github.com/androidgolab/jni-proxy",
+      "description": "gRPC proxy (APK or Magisk module) for remote 4000+ Android API methods with mTLS authentication and per-service authorization",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/androidgolab/jni-proxy"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "androidgolab/jni-proxy"
+    },
+    {
+      "id": "21b4067888218865d9",
+      "name": "LockscreenScrimFix",
+      "url": "https://github.com/charrayr/lockscreenscrimfix",
+      "description": "去除类原生安卓 16 / 17 锁屏壁纸压暗遮罩 · Remove lockscreen wallpaper dim on near-stock Android 16/17",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/charrayr/lockscreenscrimfix"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "charrayr/lockscreenscrimfix"
+    },
+    {
+      "id": "be8a3d7b14b9181744",
+      "name": "MSGhost",
+      "url": "https://github.com/kabildja/msghost",
+      "description": "MSGhost - privacy module for Messenger (LSPosed): hide seen/typing, anonymous story viewing, unsent-message logger",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/kabildja/msghost"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "kabildja/msghost"
+    },
+    {
+      "id": "5a7d45fde353854d2d",
+      "name": "netlens-android-inspector",
+      "url": "https://github.com/aminechraibi/netlens-android-inspector",
+      "description": "No-root Android VpnService network inspector & packet sniffer with per-app capture switches, local HTTPS/WSS TLS inspection, HTTP/2, DNS & MQTT dissection, PCAP/HAR/JSON export, and an authenticated LAN web dashboard.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/aminechraibi/netlens-android-inspector"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "aminechraibi/netlens-android-inspector"
+    },
+    {
+      "id": "4ddc640a6718772e61",
+      "name": "NothingColorizer",
+      "url": "https://github.com/saneclacibos19/nothingcolorizer",
+      "description": "Xposed module that repaints Nothing OS 4 foregrounds — status bar, battery, quick settings, widgets and notification dots — with your Iconify accent.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/saneclacibos19/nothingcolorizer"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "saneclacibos19/nothingcolorizer"
+    },
+    {
+      "id": "002a22e067f459135f",
+      "name": "old-phone-vps",
+      "url": "https://github.com/bittu-the-coder/old-phone-vps",
+      "description": "Turn a spare Android phone into an always-on Linux home server using Termux — no root required. HTTPS via Caddy, Ubuntu via proot-distro, real SSH brute-force protection, and a one-command way to publish your own apps.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/bittu-the-coder/old-phone-vps"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "bittu-the-coder/old-phone-vps"
+    },
+    {
+      "id": "dd2c2cf605f60b53fb",
+      "name": "open-aa",
+      "url": "https://github.com/thucngv/open-aa",
+      "description": "Run your phone apps on any Android Auto car screen, wired or wireless. No Google Play Services required.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/thucngv/open-aa"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "thucngv/open-aa"
+    },
+    {
+      "id": "a2475d982a41e9c13d",
+      "name": "poco-x6-hyperos-optimizer",
+      "url": "https://github.com/mzerionx/poco-x6-hyperos-optimizer",
+      "description": "Magisk/KernelSU module & companion app for HyperOS 3/4 (Android 16/17) smoothness, 120Hz, CPU Governor, SurfaceFlinger/HWUI & safe debloating on Poco X6 (garnet)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/mzerionx/poco-x6-hyperos-optimizer"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "mzerionx/poco-x6-hyperos-optimizer"
+    },
+    {
+      "id": "7281c274859d3156b5",
+      "name": "SilentSpeakerLock",
+      "url": "https://github.com/sy1lo/silentspeakerlock",
+      "description": "Silent speaker media in silent mode - LSPosed module",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/sy1lo/silentspeakerlock"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "sy1lo/silentspeakerlock"
+    },
+    {
+      "id": "e67234fcd12b36d5d0",
+      "name": "SileoAndroid",
+      "url": "https://github.com/unkrabtop112-rgb/sileoandroid",
+      "description": "LSPosed module store for all!",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/unkrabtop112-rgb/sileoandroid"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "unkrabtop112-rgb/sileoandroid"
+    },
+    {
+      "id": "8b4c5679f0e9c81d44",
+      "name": "TimerRoot-Next",
+      "url": "https://github.com/laobinggunzhao-lab/timerroot-next",
+      "description": "TimerRoot Next · CVE-2026-98260 POSIX timer UAF · 完整源码（native exploit + Android app）· 提权 10 秒内完成",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/laobinggunzhao-lab/timerroot-next"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "laobinggunzhao-lab/timerroot-next"
+    },
+    {
+      "id": "d4f85917da487282fd",
+      "name": "updates",
+      "url": "https://github.com/blockedad/updates",
+      "description": "Free ad blocker for Android – blocks ads, trackers and dangerous sites in all apps and browsers. No root, no account. Download the APK below.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/blockedad/updates"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "blockedad/updates"
+    },
+    {
       "id": "cc52f8fa35dcda6edd",
       "name": "⭐ KernelSU",
       "url": "https://github.com/tiann/KernelSU",
@@ -43853,22 +44290,6 @@
       "origin": "magisk_hub"
     },
     {
-      "id": "fe96a31e1c1114ba98",
-      "name": "Background-App-Slayer",
-      "url": "https://github.com/UNKNUW/Background-App-Slayer",
-      "repository": "UNKNUW/Background-App-Slayer",
-      "description": "Module Magisk/KSU automatic Killing Background apps for BETTER GAMING PERFORMANCE !!",
-      "category": "Performance & Gaming",
-      "provider": "github.com",
-      "frameworks": [
-        "Magisk"
-      ],
-      "license": "Proprietary",
-      "links": [],
-      "kind": "root_module_candidate",
-      "origin": "magisk_hub"
-    },
-    {
       "id": "352944d78ce768fd70",
       "name": "BasicCleaner",
       "url": "https://github.com/WeirdMidas/BasicCleaner",
@@ -46765,5 +47186,5 @@
       "origin": "magisk_hub"
     }
   ],
-  "updated": 1796462612
+  "updated": 1796548999
 }

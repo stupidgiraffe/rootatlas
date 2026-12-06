@@ -64,10 +64,6 @@
       "kind": "catalog",
       "url": "https://github.com/iodn/android-kernel-tweaker"
     },
-    "alfa-mt76": {
-      "kind": "catalog",
-      "url": "https://github.com/n3kkod4rk/kernelwifi"
-    },
     "alioth_loud": {
       "kind": "catalog",
       "url": "https://github.com/hrishi2861/alioth-loud"
@@ -220,6 +216,10 @@
       "kind": "catalog",
       "url": "https://github.com/latifangren/bfr-webui-go"
     },
+    "b1051c-eink-compat": {
+      "kind": "catalog",
+      "url": "https://github.com/matanmi12/bigme-b1051c-android16"
+    },
     "bindhosts": {
       "kind": "mmrl",
       "url": "https://zelect0r.github.io/zamr/"
@@ -291,6 +291,10 @@
     "chroot-distro": {
       "kind": "mmrl",
       "url": "https://zguation-projects.github.io/ZG-R/"
+    },
+    "ChrootLinux": {
+      "kind": "catalog",
+      "url": "https://github.com/alien-et/android-chrootlinux"
     },
     "cj7_game_engine": {
       "kind": "catalog",
@@ -515,6 +519,10 @@
     "falcon_integrity_fix": {
       "kind": "catalog",
       "url": "https://github.com/ahmed2111x/falcon_integrity_fix"
+    },
+    "akkuanzeige": {
+      "kind": "catalog",
+      "url": "https://github.com/philpav/fallback-battery-gauge"
     },
     "fas_rs": {
       "kind": "catalog",
@@ -859,6 +867,10 @@
     "ksu-webui-module-template": {
       "kind": "catalog",
       "url": "https://github.com/barsikus007/ksu-webui-module-template"
+    },
+    "kernelwifi_ath9k_kj6": {
+      "kind": "catalog",
+      "url": "https://github.com/n3kkod4rk/kernelwifi"
     },
     "kp_enhancer": {
       "kind": "catalog",
@@ -1316,6 +1328,10 @@
       "kind": "catalog",
       "url": "https://github.com/mor4land/poco-m5-hyperos3-lockscreen"
     },
+    "poco_x6_hyperos3_smooth": {
+      "kind": "catalog",
+      "url": "https://github.com/mzerionx/poco-x6-hyperos-optimizer"
+    },
     "POP-ZRAM": {
       "kind": "catalog",
       "url": "https://github.com/siimsek/pop-zram"
@@ -1389,8 +1405,8 @@
       "url": "https://github.com/thunderkex/revancex"
     },
     "rdes": {
-      "kind": "mmrl",
-      "url": "https://zelect0r.github.io/zamr/"
+      "kind": "catalog",
+      "url": "https://github.com/zelect0r/rdes"
     },
     "rotation_suggestions_toggle": {
       "kind": "catalog",
@@ -1775,6 +1791,10 @@
     "wg-user": {
       "kind": "catalog",
       "url": "https://github.com/loficore/wg-user"
+    },
+    "wifi_24ghz_prefer": {
+      "kind": "catalog",
+      "url": "https://github.com/buckaroo-pixel/android-wifi-24ghz-lock"
     },
     "wifi_band_preference": {
       "kind": "catalog",
@@ -4170,7 +4190,6 @@
     "https://github.com/bokaroka/generic": "catalog",
     "https://github.com/zafxyra/zafxyragent": "catalog",
     "https://github.com/iodn/android-kernel-tweaker": "catalog",
-    "https://github.com/n3kkod4rk/kernelwifi": "catalog",
     "https://github.com/hrishi2861/alioth-loud": "catalog",
     "https://github.com/dr-tsng/altdb": "catalog",
     "https://github.com/chenxiaolong/alterinstaller": "catalog",
@@ -4278,6 +4297,7 @@
     "https://github.com/shivrajtode/extradim-nightlight-readingmode-magisk": "catalog",
     "https://github.com/skyghost090/extreme-gms-doze": "catalog",
     "https://github.com/ahmed2111x/falcon_integrity_fix": "catalog",
+    "https://github.com/philpav/fallback-battery-gauge": "catalog",
     "https://github.com/shadow3aaa/fas-rs": "catalog",
     "https://github.com/sabbirafat96/fast-animation-stable-fps-": "catalog",
     "https://github.com/dev97633/fastcharge-next": "catalog",
@@ -4359,6 +4379,7 @@
     "https://github.com/chisewaguri/ksu-ssh": "catalog",
     "https://github.com/ylh440104/kernelsu-tuner": "catalog",
     "https://github.com/barsikus007/ksu-webui-module-template": "catalog",
+    "https://github.com/n3kkod4rk/kernelwifi": "catalog",
     "https://github.com/tbc0309/kpa-modules": "catalog",
     "https://github.com/kernelsu-next/kpatch-next-module": "catalog",
     "https://github.com/nikakvo/lan-cloak-arm64": "catalog",
@@ -4462,6 +4483,7 @@
     "https://github.com/lenluxue/plf110-touch-rate-sync": "catalog",
     "https://github.com/naplon74/magisk-pluskey": "catalog",
     "https://github.com/mor4land/poco-m5-hyperos3-lockscreen": "catalog",
+    "https://github.com/mzerionx/poco-x6-hyperos-optimizer": "catalog",
     "https://github.com/siimsek/pop-zram": "catalog",
     "https://github.com/yusuf6411/powerboost": "catalog",
     "https://github.com/ayoubvvch/privapp-systemizer-magisk": "catalog",
@@ -4568,6 +4590,7 @@
     "https://github.com/lusmaysh/webview-optimizer": "catalog",
     "https://github.com/nikakvo/wg-shield-arm64": "catalog",
     "https://github.com/loficore/wg-user": "catalog",
+    "https://github.com/buckaroo-pixel/android-wifi-24ghz-lock": "catalog",
     "https://github.com/trprkkk/magisk-wifi-band-preference": "catalog",
     "https://github.com/mishkarala/wifi-4g-enhanced-mostly-poco-f3": "catalog",
     "https://github.com/hyperramzey/wcg_f946b": "catalog",
