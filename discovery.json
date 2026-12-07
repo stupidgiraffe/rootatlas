@@ -3,19 +3,19 @@
   "source": "https://github.com/krishna3163/best-root-apps-for-android",
   "upstream_website": "https://krishna3163.github.io/best-root-apps-for-android/",
   "summary": {
-    "total_entries": 2433,
-    "readme_entries": 2201,
+    "total_entries": 2456,
+    "readme_entries": 2225,
     "morphe_entries": 45,
     "tracker_extras": 0,
-    "unique_github_repositories": 2181,
+    "unique_github_repositories": 2205,
     "by_kind": {
       "android_app": 36,
-      "android_tool": 799,
+      "android_tool": 806,
       "lsposed": 194,
-      "lsposed_or_zygisk": 388,
+      "lsposed_or_zygisk": 395,
       "patched_apk": 45,
-      "root_module_candidate": 731,
-      "shizuku": 240
+      "root_module_candidate": 737,
+      "shizuku": 243
     },
     "by_provider": {
       "adguard.com": 1,
@@ -23,7 +23,7 @@
       "blokada.org": 1,
       "codeberg.org": 3,
       "gitea.angry.im": 1,
-      "github.com": 2370,
+      "github.com": 2393,
       "gitlab.com": 6,
       "joycondroid.gitbook.io": 1,
       "lsposed.zip": 1,
@@ -37,15 +37,15 @@
       "revanced.app": 1,
       "xdaforums.com": 2
     },
-    "magisk_hub_entries": 187,
-    "repository_candidates": 2181,
-    "checked_repositories": 2181,
+    "magisk_hub_entries": 186,
+    "repository_candidates": 2205,
+    "checked_repositories": 2205,
     "pending_repositories": 0,
-    "valid_module_repositories": 524,
-    "mmrl_modules": 968,
-    "kernelsu_next_modules": 474,
-    "catalog_mmrl_modules": 496,
-    "catalog_kernelsu_next_modules": 458,
+    "valid_module_repositories": 531,
+    "mmrl_modules": 975,
+    "kernelsu_next_modules": 481,
+    "catalog_mmrl_modules": 503,
+    "catalog_kernelsu_next_modules": 465,
     "federated_mmrl_sources": 51,
     "federated_ksu_sources": 2
   },
@@ -30926,6 +30926,462 @@
       "repository": "blockedad/updates"
     },
     {
+      "id": "9b1cb7d5e981549f50",
+      "name": "AdBlock-Pro",
+      "url": "https://github.com/ccmra404/adblock-pro",
+      "description": "AdBlock Pro · Android Root DNS ad blocker powered by AdGuard Home for KernelSU, Magisk & APatch, with per-app filtering, VPN/TUN compatibility, domain observation & AI-assisted rules.｜Android Root 本地 DNS 去广告与规则分析模块",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ccmra404/adblock-pro"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "ccmra404/adblock-pro"
+    },
+    {
+      "id": "1246d3ed3934ba4a53",
+      "name": "android-nonroot-ram-optimizer",
+      "url": "https://github.com/darshil-oswal/android-nonroot-ram-optimizer",
+      "description": "Non-root ADB & Shizuku RAM optimizer for 4GB-6GB Android phones (verified on Vivo & iQOO OriginOS 6 / Funtouch OS 14-16). Fixes lag, ZRAM thrashing & app kills with 3-tier fallback, 1-click rollback, Play Integrity & UPI safety.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/darshil-oswal/android-nonroot-ram-optimizer"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "darshil-oswal/android-nonroot-ram-optimizer"
+    },
+    {
+      "id": "71956c51da5f0bb8d2",
+      "name": "app-vibration-control",
+      "url": "https://github.com/maventra-dev/app-vibration-control",
+      "description": "KernelSU / Magisk / APatch module to mute per-app vibrations via Android AppOps (VIBRATE) + lockscreen hardware haptics toggle, ROM backup/restore, and zero battery drain.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/maventra-dev/app-vibration-control"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "maventra-dev/app-vibration-control"
+    },
+    {
+      "id": "a314736fe3d544f48b",
+      "name": "asifabooasif.github.io",
+      "url": "https://github.com/asifabooasif/asifabooasif.github.io",
+      "description": "Root site: Android app links and redirect to Gem ERP",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/asifabooasif/asifabooasif.github.io"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "asifabooasif/asifabooasif.github.io"
+    },
+    {
+      "id": "68c20091ee57df0786",
+      "name": "Aurora-TV",
+      "url": "https://github.com/archfinder/aurora-tv",
+      "description": "An open-source port of Aurora Store for Android TV & Google TV, combining Google Play, GitHub TV releases, and F-Droid TV apps in a 10-foot Jetpack Compose UI with Shizuku support.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/archfinder/aurora-tv"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "archfinder/aurora-tv"
+    },
+    {
+      "id": "102a5f0a9b0fadb8e0",
+      "name": "Axter",
+      "url": "https://github.com/bufanchen121101/axter",
+      "description": "Axter｜免 Root 的模块化扩展框架。以 Magisk 式模块系统为核心：系统属性注入、开机自启、自定义脚本、运行时模块与数据采集，内置免 Root Xposed 注入引擎与 AI 脚本追踪；设备所有者（DO / PO / DP）为附加能力，提供应用隐藏、挂起、权限管控与一键重启。",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/bufanchen121101/axter"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "bufanchen121101/axter"
+    },
+    {
+      "id": "7e5c74e3e84f130bed",
+      "name": "CloneLauncher",
+      "url": "https://github.com/saaitoo/clonelauncher",
+      "description": "Android 14+ has built-in app cloning, but stock-Android phones like Motorola, Sony and Pixel only allow a few apps, or hide the feature entirely. Clone Launcher unlocks it for any app: run a second Zalo, Messenger or any other app, and pin its icon to your home screen. No root, everything on the phone.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/saaitoo/clonelauncher"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "saaitoo/clonelauncher"
+    },
+    {
+      "id": "d11f5c745acba0c109",
+      "name": "ColorOS17HomeToolkit",
+      "url": "https://github.com/raj601822-debug/coloros17hometoolkit",
+      "description": "Xposed/LSPosed module for ColorOS 17 (OplusLauncher 17.5.5) third-party launchers: floating-window/split-screen swipe-up panel, seamless landscape transitions, Home visibility fix, default-Home pinning, AppStart confirm bypass & Niagara accessibility keep-alive. All fixes always on.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/raj601822-debug/coloros17hometoolkit"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "raj601822-debug/coloros17hometoolkit"
+    },
+    {
+      "id": "5123b0749a0fbf07f8",
+      "name": "Guise",
+      "url": "https://github.com/lecheeel/guise",
+      "description": "Android 分应用伪装与环境回放模块，支持设备画像、隐私控制和虚拟相机 \\| Android Xposed module for per-app device spoofing, privacy controls, environment replay and virtual camera (libxposed API 102)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/lecheeel/guise"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "lecheeel/guise"
+    },
+    {
+      "id": "cea70c9a2f3daee1c9",
+      "name": "HyperOS4-PushAwake",
+      "url": "https://github.com/virgooooox/hyperos4-pushawake",
+      "description": "小米 HyperOS 4 锁屏 FCM 推送延迟修复 \\| LSPosed module for timely FCM notifications during standby and Doze.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/virgooooox/hyperos4-pushawake"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "virgooooox/hyperos4-pushawake"
+    },
+    {
+      "id": "41220438ddeab88c8d",
+      "name": "immo.yamada",
+      "url": "https://github.com/immorgue/immo.yamada",
+      "description": "LSPosed module for resizable ColorOS Control Centre tiles and lock-screen widgets",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/immorgue/immo.yamada"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "immorgue/immo.yamada"
+    },
+    {
+      "id": "b42531256f2801d2d0",
+      "name": "kazexor-patches",
+      "url": "https://github.com/k4z3x0r/kazexor-patches",
+      "description": "Multi-app Android patches compatible with Morphe — 481 non-root patches & live in-app settings for Zalo, Locket, Messenger, Maps, SoundCloud & Netflix.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/k4z3x0r/kazexor-patches"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "k4z3x0r/kazexor-patches"
+    },
+    {
+      "id": "973ce8500e03020da1",
+      "name": "Magisk-Tailscale-XIO",
+      "url": "https://github.com/xiofelix/magisk-tailscale-xio",
+      "description": "Tailscale for rooted Android as a Magisk / KernelSU / APatch module — userspace mode, WebUI, auto-tracks official stable releases",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/xiofelix/magisk-tailscale-xio"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "xiofelix/magisk-tailscale-xio"
+    },
+    {
+      "id": "a03b59f6c179a2ace0",
+      "name": "mohakhi.github.io",
+      "url": "https://github.com/mohakhi/mohakhi.github.io",
+      "description": "Developer root website & app-ads.txt for iOS/Android apps",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/mohakhi/mohakhi.github.io"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "mohakhi/mohakhi.github.io"
+    },
+    {
+      "id": "c040764df9bfedf4b9",
+      "name": "redmi-sunucu",
+      "url": "https://github.com/avsessisozx/redmi-sunucu",
+      "description": "Turn an old rooted Android phone (even with a broken screen) into a 24/7 home server: web dashboard, file server, charge limit, torrent/yt-dlp downloads, Telegram bot, Tailscale. One Magisk module, Rust.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/avsessisozx/redmi-sunucu"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "avsessisozx/redmi-sunucu"
+    },
+    {
+      "id": "3efeeab87462d90cb2",
+      "name": "samsung-a73-defex-incfs-reboot-bug",
+      "url": "https://github.com/itlabsofficial/samsung-a73-defex-incfs-reboot-bug",
+      "description": "Root-cause analysis & deterministic reproducer for Samsung Galaxy A73 5G (SM-A736B, A736BXXSCGZK3 / One UI 8 / Android 16) rebooting during Play Store app downloads due to Knox DEFEX vs IncFS.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/itlabsofficial/samsung-a73-defex-incfs-reboot-bug"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "itlabsofficial/samsung-a73-defex-incfs-reboot-bug"
+    },
+    {
+      "id": "8f958d0a067b981c2b",
+      "name": "shizuku-mcp-server",
+      "url": "https://github.com/pankajpavan5/shizuku-mcp-server",
+      "description": "Shizuku Gateway: Rust MCP server + Shizuku Relay Android app",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/pankajpavan5/shizuku-mcp-server"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "pankajpavan5/shizuku-mcp-server"
+    },
+    {
+      "id": "245bfa3bcf15cc9b34",
+      "name": "tailscale-adb",
+      "url": "https://github.com/maventra-dev/tailscale-adb",
+      "description": "KernelSU / Magisk / APatch module that locks Wireless TCP ADB strictly to Tailscale VPN (tun+/tailscale+) at the netfilter layer with zero battery drain and bilingual WebUI.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/maventra-dev/tailscale-adb"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "maventra-dev/tailscale-adb"
+    },
+    {
+      "id": "9c960a952d97d5e989",
+      "name": "TB710FU-OOS7-AllInOne",
+      "url": "https://github.com/nandang314/tb710fu-oos7-allinone",
+      "description": "All-in-one KernelSU & LSPosed hardware fix module for Lenovo Xiaoxin Pad Pro GT (OriginOS 7 port) \\| 联想小新 Pad Pro GT (TB710FU) OriginOS 7 移植一体修复模块 (酷安@Enki_Ng)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/nandang314/tb710fu-oos7-allinone"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "nandang314/tb710fu-oos7-allinone"
+    },
+    {
+      "id": "bb564704a52b28993e",
+      "name": "Thrawl",
+      "url": "https://github.com/fawrz/thrawl",
+      "description": "Adaptive LMKD, swappiness, ZRAM, and swap optimizer for rooted Android. Magisk module with a single Rust daemon.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/fawrz/thrawl"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "fawrz/thrawl"
+    },
+    {
+      "id": "d2860a8905b93d6a89",
+      "name": "vibrate-ramp",
+      "url": "https://github.com/maventra-dev/vibrate-ramp",
+      "description": "Event-driven (zero-polling, 0.00% idle CPU) Vibrate-First-Then-Gradual-Ringtone KernelSU / Magisk / APatch module for Vibrate Mode, Priority DND, WhatsApp & VoIP CallStyle calls.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/maventra-dev/vibrate-ramp"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "maventra-dev/vibrate-ramp"
+    },
+    {
+      "id": "8f08762214378f918d",
+      "name": "Virexon",
+      "url": "https://github.com/kryvanta/virexon",
+      "description": "Run Windows apps, 3D games (Proton ARM64EC + Turnip + DXVK), and hybrid Root/Non-Root Windows 10/11 ARM64 VMs (QEMU + EDK2 UEFI) on Android.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/kryvanta/virexon"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "kryvanta/virexon"
+    },
+    {
+      "id": "2cb6ff9108a3d34220",
+      "name": "wxkey",
+      "url": "https://github.com/kktwo2923-creator/wxkey",
+      "description": "Android WeChat WCDB key capture & chat export (LSPosed module)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/kktwo2923-creator/wxkey"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "kktwo2923-creator/wxkey"
+    },
+    {
+      "id": "8808ff2a76d2a65efb",
+      "name": "YinZero-Universal",
+      "url": "https://github.com/ditzabcd/yinzero-universal",
+      "description": "Native C11 Android root module for non-destructive verbose log reduction and safe wakelock optimization across SoCs, KernelSU/APatch metamodules, and Magisk.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ditzabcd/yinzero-universal"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "ditzabcd/yinzero-universal"
+    },
+    {
       "id": "cc52f8fa35dcda6edd",
       "name": "⭐ KernelSU",
       "url": "https://github.com/tiann/KernelSU",
@@ -44055,24 +44511,6 @@
       "build_type": "release"
     },
     {
-      "id": "cbb56a7382a824a98d",
-      "name": "Advanced Charging Controller",
-      "url": "https://github.com/VR-25/acc",
-      "repository": "VR-25/acc",
-      "description": "Sophisticated power management daemon by VR25 that manipulates kernel power supply nodes to enforce charging capacity thresholds, current limits, and idle mode.",
-      "category": "Battery & Power",
-      "provider": "github.com",
-      "frameworks": [
-        "Magisk",
-        "KernelSU",
-        "APatch"
-      ],
-      "license": "GPL-3.0",
-      "links": [],
-      "kind": "root_module_candidate",
-      "origin": "magisk_hub"
-    },
-    {
       "id": "b2461e03020be31ef5",
       "name": "adb_root",
       "url": "https://github.com/evdenis/adb_root",
@@ -47186,5 +47624,5 @@
       "origin": "magisk_hub"
     }
   ],
-  "updated": 1796548999
+  "updated": 1796635716
 }

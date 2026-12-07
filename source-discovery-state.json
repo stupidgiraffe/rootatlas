@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": 1796548999,
+  "generated": 1796635716,
   "repositories": {
     "cabiamdos/my-mmrl-repository": {
       "kind": "mmrl",
@@ -751,7 +751,7 @@
       "status": "unmatched",
       "repository": "OnyxZygisk/OnyxZygisk",
       "last_error": "HTTPError",
-      "checked": 1794907477
+      "checked": 1796635716
     },
     "only7rb-coder/ksuprocspoof": {
       "kind": "none",
@@ -808,7 +808,7 @@
       "status": "unmatched",
       "repository": "SagXD/awesome-stars",
       "last_error": "HTTPError",
-      "checked": 1794907477
+      "checked": 1796635716
     },
     "samo1408/nx-zygisk": {
       "kind": "none",
@@ -822,7 +822,7 @@
       "status": "unmatched",
       "repository": "ridhzlabs/thermalcore",
       "last_error": "HTTPError",
-      "checked": 1794907477
+      "checked": 1796635716
     },
     "sandtomatowich-hubexe/hypergsm": {
       "kind": "none",
@@ -985,7 +985,7 @@
       "status": "unmatched",
       "repository": "DivitMittal/awesome",
       "last_error": "HTTPError",
-      "checked": 1795252998
+      "checked": 1796635716
     },
     "hiighbob/sd_mounter": {
       "kind": "none",
@@ -999,7 +999,7 @@
       "status": "unmatched",
       "repository": "huxc573/Agent2API-Magisk",
       "last_error": "HTTPError",
-      "checked": 1795252998
+      "checked": 1796635716
     },
     "foxderin/foxytail": {
       "kind": "none",
@@ -1055,7 +1055,7 @@
       "status": "unmatched",
       "repository": "nikakvo/developer-option-persist",
       "last_error": "HTTPError",
-      "checked": 1795339377
+      "checked": 1796635716
     },
     "nikakvo/dnscrypt-proxy-android-arm64-only": {
       "kind": "none",
@@ -1571,6 +1571,76 @@
       "repository": "m24ih/nothing-essential-sync",
       "last_error": "JSONDecodeError",
       "checked": 1796376355
+    },
+    "0only/disable-logd-enhanced": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "0only/disable-logd-enhanced",
+      "last_error": "HTTPError",
+      "checked": 1796635716
+    },
+    "kazaf080726/usb-mode-controller": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "kazaf080726/usb-mode-controller",
+      "last_error": "HTTPError",
+      "checked": 1796635716
+    },
+    "nerdcuba/aaclean": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "nerdcuba/AAClean",
+      "last_error": "HTTPError",
+      "checked": 1796635716
+    },
+    "mzerionx/poco-x6-hyperos-optimizer": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "MZerionX/poco-x6-hyperos-optimizer",
+      "last_error": "HTTPError",
+      "checked": 1796635716
+    },
+    "hafiezanarman/kernel-performance": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "Hafiezanarman/KERNEL-PERFORMANCE",
+      "last_error": "HTTPError",
+      "checked": 1796635716
+    },
+    "dyokism/skiavk": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "dyokism/SkiaVK",
+      "last_error": "HTTPError",
+      "checked": 1796635716
+    },
+    "nphil/latch": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "nphil/latch",
+      "last_error": "HTTPError",
+      "checked": 1796635716
+    },
+    "leemikepop/droidfacker": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "leemikepop/droidfacker",
+      "last_error": "HTTPError",
+      "checked": 1796635716
+    },
+    "pandaver/xpush": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "Pandaver/xpush",
+      "last_error": "HTTPError",
+      "checked": 1796635716
+    },
+    "ryhandd/ry-optimizer": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "Ryhandd/Ry-Optimizer",
+      "last_error": "HTTPError",
+      "checked": 1796635716
     }
   }
 }

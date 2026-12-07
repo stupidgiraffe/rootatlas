@@ -44,6 +44,10 @@
       "kind": "mmrl",
       "url": "https://apt.izzysoft.de/magisk/"
     },
+    "bindhosts_personal": {
+      "kind": "catalog",
+      "url": "https://github.com/ccmra404/adblock-pro"
+    },
     "AdGuardDNS4Magisk-Family": {
       "kind": "catalog",
       "url": "https://github.com/k3v1991/adguarddns4magisk-family"
@@ -131,6 +135,10 @@
     "system_app_nuker": {
       "kind": "mmrl",
       "url": "https://mmrl.dev/repo/"
+    },
+    "app_vibration_control": {
+      "kind": "catalog",
+      "url": "https://github.com/maventra-dev/app-vibration-control"
     },
     "AppOpt": {
       "kind": "catalog",
@@ -764,7 +772,7 @@
       "kind": "catalog",
       "url": "https://github.com/xe-ark/sbc-xq-hyperos"
     },
-    "hyperos_rust_launcher_mod": {
+    "hos4_flagship_visual_rodin": {
       "kind": "catalog",
       "url": "https://github.com/como-cuando-que/poco-x7-pro-hyperos4-ksu-modules"
     },
@@ -1288,10 +1296,6 @@
       "kind": "catalog",
       "url": "https://github.com/ahmeturesin/magisk-module-android-11-pixel-launcher"
     },
-    "pixel_ru_network_fix": {
-      "kind": "catalog",
-      "url": "https://github.com/silentnode-dev/pixel-8-pro-ru-network-fix"
-    },
     "PixelXpert": {
       "kind": "catalog",
       "url": "https://github.com/siavash79/PixelXpert"
@@ -1584,13 +1588,25 @@
       "kind": "catalog",
       "url": "https://github.com/thewildjames/magisk-tailscaled"
     },
+    "tailscale_adb": {
+      "kind": "catalog",
+      "url": "https://github.com/maventra-dev/tailscale-adb"
+    },
     "tailscale_root": {
       "kind": "catalog",
       "url": "https://github.com/joinchang/tailscale-root"
     },
+    "tailscale_xio": {
+      "kind": "catalog",
+      "url": "https://github.com/xiofelix/magisk-tailscale-xio"
+    },
     "hdrfix_fp16_client_target": {
       "kind": "catalog",
       "url": "https://github.com/wxz2672554287/lenovo-tab-ultrahdr-fix"
+    },
+    "tb710_oos7_hwfix": {
+      "kind": "catalog",
+      "url": "https://github.com/nandang314/tb710fu-oos7-allinone"
     },
     "tcl_power_menu": {
       "kind": "catalog",
@@ -1619,6 +1635,10 @@
     "thor_auto_timezone": {
       "kind": "catalog",
       "url": "https://github.com/darkaxt/thorautotimezone"
+    },
+    "thrawl": {
+      "kind": "catalog",
+      "url": "https://github.com/fawrz/thrawl"
     },
     "tq_autopatch": {
       "kind": "catalog",
@@ -1744,6 +1764,10 @@
       "kind": "catalog",
       "url": "https://github.com/LxyaoX/VexZygisk"
     },
+    "vibrate_ramp": {
+      "kind": "catalog",
+      "url": "https://github.com/maventra-dev/vibrate-ramp"
+    },
     "video-to-bootanimation": {
       "kind": "catalog",
       "url": "https://github.com/Magisk-Modules-Alt-Repo/video-to-bootanimation"
@@ -1867,6 +1891,10 @@
     "yafm": {
       "kind": "catalog",
       "url": "https://github.com/h1nchek/yafm-module"
+    },
+    "yinzero": {
+      "kind": "catalog",
+      "url": "https://github.com/ditzabcd/yinzero-universal"
     },
     "Yurikey": {
       "kind": "mmrl",
@@ -4185,6 +4213,7 @@
     "https://github.com/nightmean/android-adb-over-tcp-at-boot": "catalog",
     "https://github.com/nalbe/shark8-adb-wifi-lan-persistent": "catalog",
     "https://github.com/evdenis/adb_root": "catalog",
+    "https://github.com/ccmra404/adblock-pro": "catalog",
     "https://github.com/k3v1991/adguarddns4magisk-family": "catalog",
     "https://github.com/snowzlmbot/adguardhome-android-module": "catalog",
     "https://github.com/bokaroka/generic": "catalog",
@@ -4206,6 +4235,7 @@
     "https://github.com/rgws-liulai/anykeybox_module": "catalog",
     "https://github.com/mirsella/aod-battery-saver-override": "catalog",
     "https://github.com/chisewaguri/systemapp_nuker": "catalog",
+    "https://github.com/maventra-dev/app-vibration-control": "catalog",
     "https://github.com/cinitdev/appopt": "catalog",
     "https://github.com/ripperhybrid/ashlooper": "catalog",
     "https://github.com/magisk-modules-alt-repo/audio-jitter-silencer": "catalog",
@@ -4473,7 +4503,6 @@
     "https://github.com/elcapitanoe/komodo-build-prop": "catalog",
     "https://github.com/drizzy07x/supercharger_pixel_9_series": "catalog",
     "https://github.com/ahmeturesin/magisk-module-android-11-pixel-launcher": "catalog",
-    "https://github.com/silentnode-dev/pixel-8-pro-ru-network-fix": "catalog",
     "https://github.com/siavash79/pixelxpert": "catalog",
     "https://github.com/pixelupdater/pixelupdater": "catalog",
     "https://github.com/anirudhgupta109/pixelxpert-next": "catalog",
@@ -4545,8 +4574,11 @@
     "https://github.com/magisk-modules-alt-repo/systemless-adblocker": "catalog",
     "https://github.com/symbuzzer/systemless-hosts-kernelsu-module": "catalog",
     "https://github.com/nalbe/shark8-systemui-contacts-fix": "catalog",
+    "https://github.com/maventra-dev/tailscale-adb": "catalog",
     "https://github.com/joinchang/tailscale-root": "catalog",
+    "https://github.com/xiofelix/magisk-tailscale-xio": "catalog",
     "https://github.com/wxz2672554287/lenovo-tab-ultrahdr-fix": "catalog",
+    "https://github.com/nandang314/tb710fu-oos7-allinone": "catalog",
     "https://github.com/philiphall6/tcl-power-menu-r51mt05": "catalog",
     "https://github.com/fatalcoder524/tcp_optimiser_module": "catalog",
     "https://github.com/zhanfg/tcp_optimiser_rs": "catalog",
@@ -4555,6 +4587,7 @@
     "https://github.com/mariayuno/termuxsu-magisk": "catalog",
     "https://github.com/yumamax3/tethys-tailscaled": "catalog",
     "https://github.com/darkaxt/thorautotimezone": "catalog",
+    "https://github.com/fawrz/thrawl": "catalog",
     "https://github.com/slopport/tq-android-perf": "catalog",
     "https://github.com/slopport/tq-traders": "catalog",
     "https://github.com/performanc/treat-wheel-zygisk": "catalog",
@@ -4579,6 +4612,7 @@
     "https://github.com/astoritin/vbmetadisguiser": "catalog",
     "https://github.com/reveny/android-vbmeta-fixer": "catalog",
     "https://github.com/1213015988/verity-guard": "catalog",
+    "https://github.com/maventra-dev/vibrate-ramp": "catalog",
     "https://github.com/justadeayo/viper4-xf": "catalog",
     "https://github.com/soskn/volumesteps": "catalog",
     "https://github.com/portablediag/volumeperapp": "catalog",
@@ -4609,6 +4643,7 @@
     "https://github.com/k3v1991/yandex-dns4magisk-safe": "catalog",
     "https://github.com/magisk-modules-alt-repo/yetanotherbootloopprotector": "catalog",
     "https://github.com/h1nchek/yafm-module": "catalog",
+    "https://github.com/ditzabcd/yinzero-universal": "catalog",
     "https://github.com/yurii0307/yurikey": "catalog",
     "https://github.com/dpejoh/yurikey": "catalog",
     "https://github.com/sevcator/zapret-magisk": "catalog",
