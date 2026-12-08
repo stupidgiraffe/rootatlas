@@ -3,19 +3,19 @@
   "source": "https://github.com/krishna3163/best-root-apps-for-android",
   "upstream_website": "https://krishna3163.github.io/best-root-apps-for-android/",
   "summary": {
-    "total_entries": 2456,
-    "readme_entries": 2225,
+    "total_entries": 2474,
+    "readme_entries": 2243,
     "morphe_entries": 45,
     "tracker_extras": 0,
-    "unique_github_repositories": 2205,
+    "unique_github_repositories": 2223,
     "by_kind": {
       "android_app": 36,
-      "android_tool": 806,
+      "android_tool": 812,
       "lsposed": 194,
-      "lsposed_or_zygisk": 395,
+      "lsposed_or_zygisk": 400,
       "patched_apk": 45,
-      "root_module_candidate": 737,
-      "shizuku": 243
+      "root_module_candidate": 741,
+      "shizuku": 246
     },
     "by_provider": {
       "adguard.com": 1,
@@ -23,7 +23,7 @@
       "blokada.org": 1,
       "codeberg.org": 3,
       "gitea.angry.im": 1,
-      "github.com": 2393,
+      "github.com": 2411,
       "gitlab.com": 6,
       "joycondroid.gitbook.io": 1,
       "lsposed.zip": 1,
@@ -38,14 +38,14 @@
       "xdaforums.com": 2
     },
     "magisk_hub_entries": 186,
-    "repository_candidates": 2205,
-    "checked_repositories": 2205,
+    "repository_candidates": 2223,
+    "checked_repositories": 2223,
     "pending_repositories": 0,
-    "valid_module_repositories": 531,
-    "mmrl_modules": 975,
-    "kernelsu_next_modules": 481,
-    "catalog_mmrl_modules": 503,
-    "catalog_kernelsu_next_modules": 465,
+    "valid_module_repositories": 538,
+    "mmrl_modules": 982,
+    "kernelsu_next_modules": 488,
+    "catalog_mmrl_modules": 510,
+    "catalog_kernelsu_next_modules": 472,
     "federated_mmrl_sources": 51,
     "federated_ksu_sources": 2
   },
@@ -31382,6 +31382,348 @@
       "repository": "ditzabcd/yinzero-universal"
     },
     {
+      "id": "ff1727760b267de15f",
+      "name": "AdGuardSplitProxy",
+      "url": "https://github.com/evil-raider/adguardsplitproxy",
+      "description": "LSPosed module for AdGuard for Android: split Wi-Fi (whitelist) & Mobile (blacklist) outbound proxy app lists, new app quarantine notifications, and automatic proxy switching",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/evil-raider/adguardsplitproxy"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "evil-raider/adguardsplitproxy"
+    },
+    {
+      "id": "e972031b6c83f1bd8d",
+      "name": "android-auto-daynight",
+      "url": "https://github.com/htryban/android-auto-daynight",
+      "description": "KernelSU/Magisk module: switch Android Auto day/night at local sunrise and sunset instead of the car's night signal, and stop the settings page popping up on connect",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/htryban/android-auto-daynight"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "htryban/android-auto-daynight"
+    },
+    {
+      "id": "657f969014e847d534",
+      "name": "aodplus-updates",
+      "url": "https://github.com/yurivarichkin-oss/aodplus-updates",
+      "description": "Always-On Display with music player controls for Nothing Phone (Nothing OS). Custom AOD app for Android, no root.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/yurivarichkin-oss/aodplus-updates"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "yurivarichkin-oss/aodplus-updates"
+    },
+    {
+      "id": "9e47b144aff71b596f",
+      "name": "apkup",
+      "url": "https://github.com/durcheins/apkup",
+      "description": "Material 3 Expressive Android updater in 34 languages for Play Store, F-Droid (Index V2), IzzyOnDroid, APKMirror, GitHub, GitLab & Codeberg — with App Links, Shizuku & Root installs.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/durcheins/apkup"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "durcheins/apkup"
+    },
+    {
+      "id": "ff3ddd012a0156f693",
+      "name": "AshishVivekSukh.github.io",
+      "url": "https://github.com/ashishviveksukh/ashishviveksukh.github.io",
+      "description": "Topper Mode site root and Android app links",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ashishviveksukh/ashishviveksukh.github.io"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "ashishviveksukh/ashishviveksukh.github.io"
+    },
+    {
+      "id": "801f01d6effc783462",
+      "name": "Battery-pulse-",
+      "url": "https://github.com/djm94485-star/battery-pulse-",
+      "description": "BatteryPulse is an Android app that shows what your battery is really doing. It started as a KernelSU module and is now a standalone app with its own launcher icon.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/djm94485-star/battery-pulse-"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "djm94485-star/battery-pulse-"
+    },
+    {
+      "id": "fc8ad3241daf74e79f",
+      "name": "debian-chroot",
+      "url": "https://github.com/htryban/debian-chroot",
+      "description": "KernelSU/Magisk module: Debian chroot with deb and claude commands, plus a bootstrap script, for running Claude Code on a rooted Android phone",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/htryban/debian-chroot"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "htryban/debian-chroot"
+    },
+    {
+      "id": "3f086fe1b577f43218",
+      "name": "FAST-CHARGING",
+      "url": "https://github.com/hafiezanarman/fast-charging",
+      "description": "FAST CHARGING is an advanced Android charging optimization module by CJ7xGAMING. Designed to improve charging efficiency, optimize power management, monitor battery temperature, and support Magisk, KernelSU, and APatch. Features WebUI controls, real-time battery monitoring, and safe charging optimization.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/hafiezanarman/fast-charging"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "hafiezanarman/fast-charging"
+    },
+    {
+      "id": "b804b5a10729751993",
+      "name": "fcm-sleeper",
+      "url": "https://github.com/huimao28/fcm-sleeper",
+      "description": "Shizuku-powered FCM app sleep manager for Android",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/huimao28/fcm-sleeper"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "huimao28/fcm-sleeper"
+    },
+    {
+      "id": "02014a40cd52ee863e",
+      "name": "io.github.imkamaran.hidemydevice",
+      "url": "https://github.com/xposed-modules-repo/io.github.imkamaran.hidemydevice",
+      "description": "Hide My Device is an open-source Xposed module that spoofs your device identifiers, so third-party apps that track users can't see your real ids.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/xposed-modules-repo/io.github.imkamaran.hidemydevice"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "xposed-modules-repo/io.github.imkamaran.hidemydevice"
+    },
+    {
+      "id": "935bb74e420ebe65b9",
+      "name": "MRVL-App-Project",
+      "url": "https://github.com/velbin67/mrvl-app-project",
+      "description": "Lightweight native Android utilities built with pure Android SDK and zero bloat — featuring EvRec (Screen Recorder), EvFPS (Live FPS & Telemetry), EvLog (Logcat & Crash Catcher), and EvBacres (Offline Root Backup & Restore) for Android 11–17.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/velbin67/mrvl-app-project"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "velbin67/mrvl-app-project"
+    },
+    {
+      "id": "f4a5498dbfeac2f97b",
+      "name": "notifix",
+      "url": "https://github.com/faisal3338/notifix",
+      "description": "LSPosed/Vector module for Android 16 AOSP ROMs: dual-row status bar, chronological notification sorting, and newest-only heads-up popups.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/faisal3338/notifix"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "faisal3338/notifix"
+    },
+    {
+      "id": "cc3ecb249b69d9f628",
+      "name": "ProtoSMS",
+      "url": "https://github.com/me-asri/protosms",
+      "description": "Xposed module for sending advanced types of SMS",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/me-asri/protosms"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "me-asri/protosms"
+    },
+    {
+      "id": "13e37d2e7f7a6f1932",
+      "name": "root2privacy",
+      "url": "https://github.com/n3kkod4rk/root2privacy",
+      "description": "The bunker for your Android: camera, mic, GPS, internet, notifications, storage, contacts, calendar, SMS, phone, Bluetooth and body sensors blocked at 3 layers (permissions, system sensor-privacy, SELinux kernel) until you open the app that needs them. KernelSU/Magisk module, Android 12+.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/n3kkod4rk/root2privacy"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "n3kkod4rk/root2privacy"
+    },
+    {
+      "id": "0c95c3351d5bb03ba0",
+      "name": "SpaceLens",
+      "url": "https://github.com/arjncx-lang/spacelens",
+      "description": "SpaceLens is a free, open-source, offline Android storage analyzer and SD Maid SE alternative APK with duplicate file finder, app corpse cleaner, Shizuku cache trim, and occupancy bars.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/arjncx-lang/spacelens"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "arjncx-lang/spacelens"
+    },
+    {
+      "id": "b3e4b51dd85204a11d",
+      "name": "TapAchieveUnlocker",
+      "url": "https://github.com/nothingfumo/tapachieveunlocker",
+      "description": "Android Xposed/LSPosed module to unlock all TapTap SDK achievements in Unity games via runtime hooking",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/nothingfumo/tapachieveunlocker"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "nothingfumo/tapachieveunlocker"
+    },
+    {
+      "id": "181283c166c1d017e5",
+      "name": "usb-logs",
+      "url": "https://github.com/pixelos-17/usb-logs",
+      "description": "Root log capture app for USB / Android Auto debugging",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/pixelos-17/usb-logs"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "pixelos-17/usb-logs"
+    },
+    {
+      "id": "3d74cd06fd66dcd452",
+      "name": "VD-Installer",
+      "url": "https://github.com/vd171/vd-installer",
+      "description": "Frictionless root sideload installer, KernelSU/APatch/Magisk WebUI. Single, batch and split APKs (xapk/apkm/apks), Play Protect verifier toggle, install-source spoof, mount an installed app as system, multi-user.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/vd171/vd-installer"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "vd171/vd-installer"
+    },
+    {
       "id": "cc52f8fa35dcda6edd",
       "name": "⭐ KernelSU",
       "url": "https://github.com/tiann/KernelSU",
@@ -47624,5 +47966,5 @@
       "origin": "magisk_hub"
     }
   ],
-  "updated": 1796635716
+  "updated": 1796721933
 }

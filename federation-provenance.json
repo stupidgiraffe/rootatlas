@@ -96,6 +96,10 @@
       "kind": "catalog",
       "url": "https://github.com/ddceka/android-analytics-disabler"
     },
+    "android-auto-daynight": {
+      "kind": "catalog",
+      "url": "https://github.com/htryban/android-auto-daynight"
+    },
     "android_black_on_pink_boot_qmg": {
       "kind": "catalog",
       "url": "https://github.com/John0n1/SMbootFX"
@@ -207,6 +211,10 @@
     "batteryhoney": {
       "kind": "catalog",
       "url": "https://github.com/kaminarich/BatteryHoney"
+    },
+    "batterypulse": {
+      "kind": "catalog",
+      "url": "https://github.com/djm94485-star/battery-pulse-"
     },
     "com.chiller3.bcr": {
       "kind": "mmrl",
@@ -396,6 +404,10 @@
       "kind": "catalog",
       "url": "https://github.com/NICUP14/DebDroid"
     },
+    "debian-chroot": {
+      "kind": "catalog",
+      "url": "https://github.com/htryban/debian-chroot"
+    },
     "deepdoze_enforcer": {
       "kind": "catalog",
       "url": "https://github.com/azyrn/deepdoze-enforcer"
@@ -540,6 +552,10 @@
       "kind": "catalog",
       "url": "https://github.com/sabbirafat96/fast-animation-stable-fps-"
     },
+    "cj7_fast_charging": {
+      "kind": "catalog",
+      "url": "https://github.com/hafiezanarman/fast-charging"
+    },
     "fastcharge-next": {
       "kind": "mmrl",
       "url": "https://apt.izzysoft.de/magisk/"
@@ -583,10 +599,6 @@
     "force_skiavk": {
       "kind": "catalog",
       "url": "https://github.com/silvertax/force-skiavk"
-    },
-    "FOXXD_A67L_CallFix": {
-      "kind": "catalog",
-      "url": "https://github.com/1ndevelopment/unisoc_gsi_callfix"
     },
     "turnip-mesa-gcc": {
       "kind": "catalog",
@@ -1354,7 +1366,7 @@
     },
     "proteus": {
       "kind": "catalog",
-      "url": "https://github.com/Xposed-Modules-Repo/com.wowsoftware.hidemyandroid"
+      "url": "https://github.com/xposed-modules-repo/net.wowsoftware.hidemyemulator"
     },
     "py2droid": {
       "kind": "catalog",
@@ -1411,6 +1423,10 @@
     "rdes": {
       "kind": "catalog",
       "url": "https://github.com/zelect0r/rdes"
+    },
+    "root2privacy": {
+      "kind": "catalog",
+      "url": "https://github.com/n3kkod4rk/root2privacy"
     },
     "rotation_suggestions_toggle": {
       "kind": "catalog",
@@ -1555,6 +1571,10 @@
     "sub-store-runsv": {
       "kind": "catalog",
       "url": "https://github.com/sorubedo/sub-store-magisk-runsv"
+    },
+    "Surfing": {
+      "kind": "catalog",
+      "url": "https://github.com/GitMetaio/Surfing"
     },
     "susfs_lkm_x64": {
       "kind": "catalog",
@@ -1712,6 +1732,10 @@
       "kind": "catalog",
       "url": "https://github.com/Losketch/UnicodeFontSet-magisk-module"
     },
+    "UNISOC_CALL_FIX": {
+      "kind": "catalog",
+      "url": "https://github.com/1ndevelopment/unisoc_gsi_callfix"
+    },
     "universal-gms-doze": {
       "kind": "catalog",
       "url": "https://github.com/MarsPatrick/universal-gms-doze"
@@ -1751,6 +1775,10 @@
     "vdbackup": {
       "kind": "catalog",
       "url": "https://github.com/vd171/vd-backup"
+    },
+    "vdinstaller": {
+      "kind": "catalog",
+      "url": "https://github.com/vd171/vd-installer"
     },
     "zygisk_vector": {
       "kind": "mmrl",
@@ -3456,10 +3484,6 @@
       "kind": "mmrl",
       "url": "https://mmrl.dev/repo/ksu/"
     },
-    "vdinstaller": {
-      "kind": "mmrl",
-      "url": "https://mmrl.dev/repo/ksu/"
-    },
     "vivo-xfold-frame-interpolation": {
       "kind": "mmrl",
       "url": "https://mmrl.dev/repo/ksu/"
@@ -3697,6 +3721,10 @@
       "url": "https://zelect0r.github.io/zamr/"
     },
     "opcamera_8t_9r": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "nyazygoisk": {
       "kind": "mmrl",
       "url": "https://zelect0r.github.io/zamr/"
     },
@@ -4028,6 +4056,7 @@
     "ReSuSFS": 1,
     "unityfix": 2,
     "vdbackup": 2,
+    "vdinstaller": 2,
     "wipe_cache": 1,
     "zygisknextsu": 1,
     "zygisk_shamiko": 9,
@@ -4139,7 +4168,6 @@
     "aa4mg": 1,
     "vddropbear": 1,
     "vdgoogle": 1,
-    "vdinstaller": 1,
     "hostsredirect": 1,
     "magisk_custompinyindictionary_fcitx": 1,
     "meta-hybrid": 1,
@@ -4200,7 +4228,8 @@
     "alwaysstrong-inject": 1,
     "alwaysstrong-nopif": 1,
     "ashlooper": 1,
-    "opcamera_8t_9r": 1
+    "opcamera_8t_9r": 1,
+    "nyazygoisk": 1
   },
   "ksu_origins": {
     "https://github.com/rrr333nnn333/brene": "catalog",
@@ -4226,6 +4255,7 @@
     "https://github.com/wabilzamri1236-wq/alya-disable-thermal": "catalog",
     "https://github.com/denswitch/aml-hyperion-vpu-grabber": "catalog",
     "https://github.com/ddceka/android-analytics-disabler": "catalog",
+    "https://github.com/htryban/android-auto-daynight": "catalog",
     "https://github.com/ravindu644/android-bridge": "catalog",
     "https://github.com/brill594/pppoe_for_android": "catalog",
     "https://github.com/aethermagee/android-sshd": "catalog",
@@ -4251,6 +4281,7 @@
     "https://github.com/cpufreestyle/bg-keepalive": "catalog",
     "https://github.com/weirdmidas/basiccleaner": "catalog",
     "https://github.com/kaminarich/batteryhoney": "catalog",
+    "https://github.com/djm94485-star/battery-pulse-": "catalog",
     "https://github.com/chenxiaolong/bcr": "catalog",
     "https://github.com/lordarrin/beszel-agent-magisk": "catalog",
     "https://github.com/pixel-props/betterknowninstalled": "catalog",
@@ -4293,6 +4324,7 @@
     "https://github.com/ritikthakur22/brightnesscontrol": "catalog",
     "https://github.com/xocio/czero": "catalog",
     "https://github.com/nalbe/shark8-damon-reclaim-off": "catalog",
+    "https://github.com/htryban/debian-chroot": "catalog",
     "https://github.com/azyrn/deepdoze-enforcer": "catalog",
     "https://github.com/aurora-nasa-1/deepsuppressor": "catalog",
     "https://github.com/seyud/device_faker": "catalog",
@@ -4330,6 +4362,7 @@
     "https://github.com/philpav/fallback-battery-gauge": "catalog",
     "https://github.com/shadow3aaa/fas-rs": "catalog",
     "https://github.com/sabbirafat96/fast-animation-stable-fps-": "catalog",
+    "https://github.com/hafiezanarman/fast-charging": "catalog",
     "https://github.com/dev97633/fastcharge-next": "catalog",
     "https://github.com/xhamon1/fix-netflix-l1": "catalog",
     "https://github.com/j-hc/flagsecurepatcher": "catalog",
@@ -4340,7 +4373,6 @@
     "https://github.com/ripperhybrid/fontcraft": "catalog",
     "https://github.com/luferos/forcedns_magisk-kernelsu": "catalog",
     "https://github.com/silvertax/force-skiavk": "catalog",
-    "https://github.com/1ndevelopment/unisoc_gsi_callfix": "catalog",
     "https://github.com/seyud/freepps": "catalog",
     "https://github.com/ayusmannanda/fridamanager": "catalog",
     "https://github.com/drsexo/frosty": "catalog",
@@ -4531,6 +4563,7 @@
     "https://github.com/xeloria/resonancefx": "catalog",
     "https://github.com/ahmed-alnassif/resusfs": "catalog",
     "https://github.com/zelect0r/rdes": "catalog",
+    "https://github.com/n3kkod4rk/root2privacy": "catalog",
     "https://github.com/astoritin/rotationsuggestionsclosed": "catalog",
     "https://github.com/astoritin/rotationsuggestionstoggle": "catalog",
     "https://github.com/adalynastatine/rsync-magisk": "catalog",
@@ -4567,6 +4600,7 @@
     "https://github.com/wannenqingnian/storage-isolation": "catalog",
     "https://github.com/evdenis/strace": "catalog",
     "https://github.com/jas0n1ee0315/strongbox-oplimit-unlocker": "catalog",
+    "https://github.com/gitmetaio/surfing": "catalog",
     "https://github.com/ymuuuu/susfs4ksu-lkm-x64": "catalog",
     "https://github.com/sidex15/susfs4ksu-module": "catalog",
     "https://github.com/rompelhd/swap-disabler": "catalog",
@@ -4604,6 +4638,7 @@
     "https://github.com/magisk-modules-repo/twrp-keep": "catalog",
     "https://github.com/hafiezanarman/ultra-performance": "catalog",
     "https://github.com/corruptnova/unbound-dns-module": "catalog",
+    "https://github.com/1ndevelopment/unisoc_gsi_callfix": "catalog",
     "https://github.com/fei-ke/unlock-cn-gms": "catalog",
     "https://github.com/yinwanxi/uperf-game-turbo": "catalog",
     "https://github.com/ravindu644/usb-arsenal": "catalog",
@@ -4611,6 +4646,7 @@
     "https://github.com/nonebaiano/vanadium-webviewbrowser": "catalog",
     "https://github.com/astoritin/vbmetadisguiser": "catalog",
     "https://github.com/reveny/android-vbmeta-fixer": "catalog",
+    "https://github.com/vd171/vd-installer": "catalog",
     "https://github.com/1213015988/verity-guard": "catalog",
     "https://github.com/maventra-dev/vibrate-ramp": "catalog",
     "https://github.com/justadeayo/viper4-xf": "catalog",
