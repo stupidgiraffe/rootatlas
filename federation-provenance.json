@@ -8,6 +8,10 @@
       "kind": "catalog",
       "url": "https://github.com/n4bi10p/Ios-emoji"
     },
+    "arm32_enabler": {
+      "kind": "catalog",
+      "url": "https://github.com/dllhostexe/32bitandroid16enabler"
+    },
     "mffm_runtime": {
       "kind": "catalog",
       "url": "https://github.com/mistu01/mffmv14"
@@ -480,10 +484,6 @@
       "kind": "catalog",
       "url": "https://github.com/draumaz/dozedisabler"
     },
-    "drc-remover": {
-      "kind": "catalog",
-      "url": "https://github.com/Magisk-Modules-Alt-Repo/drc-remover"
-    },
     "noadbroot": {
       "kind": "catalog",
       "url": "https://github.com/kaixenberg/noadbroot"
@@ -719,6 +719,10 @@
     "hackerboot": {
       "kind": "catalog",
       "url": "https://github.com/adhiraj36/hackerboot"
+    },
+    "harnessgeek": {
+      "kind": "catalog",
+      "url": "https://github.com/zephyr7030/harnessgeek"
     },
     "HDAudio": {
       "kind": "catalog",
@@ -1060,10 +1064,6 @@
       "kind": "catalog",
       "url": "https://github.com/DethByte64/Magisk-Minecraft-Font"
     },
-    "miracast-sink-root": {
-      "kind": "catalog",
-      "url": "https://github.com/foxlost/universal-miracast-sink"
-    },
     "mirafix": {
       "kind": "catalog",
       "url": "https://github.com/petittux1/mirafix"
@@ -1284,6 +1284,14 @@
       "kind": "catalog",
       "url": "https://github.com/thoitiettxl-cyber/pi-sing"
     },
+    "piano_multiboot": {
+      "kind": "catalog",
+      "url": "https://github.com/ski-night/piano-multiboot"
+    },
+    "pianomax": {
+      "kind": "catalog",
+      "url": "https://github.com/ylx9000/pianomax"
+    },
     "pico4-steamlink-velfix": {
       "kind": "catalog",
       "url": "https://github.com/ubootvrc/pico4-steamlink-velfix"
@@ -1503,6 +1511,10 @@
     "smoothflow": {
       "kind": "catalog",
       "url": "https://github.com/shuo67713-stack/smoothflow"
+    },
+    "smoothrom300-allinone": {
+      "kind": "catalog",
+      "url": "https://github.com/bigfguy8/lxx521-smoothrom"
     },
     "smsforward": {
       "kind": "catalog",
@@ -2321,6 +2333,10 @@
       "url": "https://apt.izzysoft.de/magisk/"
     },
     "documentsui_replacer": {
+      "kind": "mmrl",
+      "url": "https://apt.izzysoft.de/magisk/"
+    },
+    "drc-remover": {
       "kind": "mmrl",
       "url": "https://apt.izzysoft.de/magisk/"
     },
@@ -3947,7 +3963,6 @@
     "box_for_root": 1,
     "com.chiller3.alterinstaller": 1,
     "disable-low-ram": 3,
-    "drc-remover": 3,
     "fastcharge-next": 1,
     "hifi-maximizer-mod": 1,
     "high_perf_dac": 1,
@@ -4014,6 +4029,7 @@
     "data_backup": 2,
     "data_isolation_support": 2,
     "data_restore_Courier": 2,
+    "drc-remover": 2,
     "enable-blurs": 2,
     "ezme-dex-space": 2,
     "isodrive": 2,
@@ -4234,6 +4250,7 @@
   "ksu_origins": {
     "https://github.com/rrr333nnn333/brene": "catalog",
     "https://github.com/n4bi10p/ios-emoji": "catalog",
+    "https://github.com/dllhostexe/32bitandroid16enabler": "catalog",
     "https://github.com/magisk-modules-alt-repo/supl-replacer": "catalog",
     "https://github.com/nakixii/magisk_asoulopt": "catalog",
     "https://github.com/raafi-abir/acc-automatic-cache-cleaner": "catalog",
@@ -4342,7 +4359,6 @@
     "https://github.com/andrielc/doppid": "catalog",
     "https://github.com/xpasha/dozeaodwallpaper": "catalog",
     "https://github.com/draumaz/dozedisabler": "catalog",
-    "https://github.com/magisk-modules-alt-repo/drc-remover": "catalog",
     "https://github.com/kaixenberg/noadbroot": "catalog",
     "https://github.com/ayoubvvch/sshserver-magisk": "catalog",
     "https://github.com/2ertwo6/dropbear-ssh-android-module": "catalog",
@@ -4401,6 +4417,7 @@
     "https://github.com/drsexo/greenify4magisk-ksu-reborn": "catalog",
     "https://github.com/zhangdunlong/groupguard-magisk": "catalog",
     "https://github.com/adhiraj36/hackerboot": "catalog",
+    "https://github.com/zephyr7030/harnessgeek": "catalog",
     "https://github.com/mikary29/hdaudio-magisk-module": "catalog",
     "https://github.com/dat-hoangnguyentuandat/hermesandroid": "catalog",
     "https://github.com/kelexine/hid-gadget-module": "catalog",
@@ -4479,7 +4496,6 @@
     "https://github.com/mben25/micloud-a16": "catalog",
     "https://github.com/easleyclaymore/module": "catalog",
     "https://github.com/dethbyte64/magisk-minecraft-font": "catalog",
-    "https://github.com/foxlost/universal-miracast-sink": "catalog",
     "https://github.com/petittux1/mirafix": "catalog",
     "https://github.com/colorxi/mithermaltuner": "catalog",
     "https://github.com/bapirex/mitm-ca-system": "catalog",
@@ -4529,6 +4545,7 @@
     "https://github.com/silvertax/phhims-volte-o2": "catalog",
     "https://github.com/kailoinf/phoneserver": "catalog",
     "https://github.com/thoitiettxl-cyber/pi-sing": "catalog",
+    "https://github.com/ylx9000/pianomax": "catalog",
     "https://github.com/ubootvrc/pico4-steamlink-velfix": "catalog",
     "https://github.com/orev7s/pillarbox": "catalog",
     "https://github.com/bennybrit/pixel-5g-enabler": "catalog",
@@ -4584,6 +4601,7 @@
     "https://github.com/leanxmodulostk/smallbattery": "catalog",
     "https://github.com/charlesgool/smb_smart_sync": "catalog",
     "https://github.com/shuo67713-stack/smoothflow": "catalog",
+    "https://github.com/bigfguy8/lxx521-smoothrom": "catalog",
     "https://github.com/maksim-venus/magisk-sms-forward": "catalog",
     "https://github.com/xcaptain09/sortify": "catalog",
     "https://github.com/andresuhensleeby-a11y/sound-universal-update": "catalog",

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated": 1796721933,
+  "generated": 1796808580,
   "repos": {
     "badaccuracyid/a2dpforce": {
       "checked": 1796721966,
@@ -8,7 +8,7 @@
       "valid": false
     },
     "zombodotcom/android-malware-remover": {
-      "checked": 1796549049,
+      "checked": 1796808605,
       "release_id": 374631457,
       "valid": false,
       "reason": "no_valid_module_zip"
@@ -61,7 +61,7 @@
       "reason": "no_valid_module_zip"
     },
     "latifangren/bfr-webui-go": {
-      "checked": 1796721944,
+      "checked": 1796808591,
       "release_id": 462395953,
       "valid": true,
       "prop": {
@@ -81,7 +81,7 @@
       "reason": "verified_zip_metadata"
     },
     "readonlynux/bootanimation-module": {
-      "checked": 1796721951,
+      "checked": 1796808598,
       "release_id": 415905749,
       "valid": true,
       "prop": {
@@ -114,7 +114,7 @@
       "reason": "no_valid_module_zip"
     },
     "as-tsaqib/cliproxyapi-module": {
-      "checked": 1796721938,
+      "checked": 1796808584,
       "release_id": 473103289,
       "valid": true,
       "prop": {
@@ -176,7 +176,7 @@
       "reason": "no_valid_module_zip"
     },
     "serkenn/hide-virt-apex-su": {
-      "checked": 1796721952,
+      "checked": 1796808599,
       "release_id": 374359911,
       "valid": true,
       "prop": {
@@ -197,13 +197,13 @@
       "last_error": "HTTPError"
     },
     "zilewang7/hyperos4smallwindowinputfilter": {
-      "checked": 1796549049,
+      "checked": 1796808605,
       "release_id": 427055283,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "nikakvo/ipset-arm64": {
-      "checked": 1796721949,
+      "checked": 1796808595,
       "release_id": 454283776,
       "valid": true,
       "prop": {
@@ -241,7 +241,7 @@
       "reason": "no_latest_release"
     },
     "zazaulola/lsposed-ringconn-notification-vibrator": {
-      "checked": 1796549049,
+      "checked": 1796808604,
       "release_id": 374506656,
       "valid": false,
       "reason": "no_valid_module_zip"
@@ -271,7 +271,7 @@
       "reason": "no_latest_release"
     },
     "chandr1000/nm-compat-scanner": {
-      "checked": 1796721939,
+      "checked": 1796808585,
       "release_id": 374143799,
       "valid": true,
       "prop": {
@@ -306,7 +306,7 @@
       "reason": "no_latest_release"
     },
     "lanrhyme/patch-inline-trackmotion": {
-      "checked": 1796721944,
+      "checked": 1796808591,
       "release_id": 374213492,
       "valid": true,
       "prop": {
@@ -428,7 +428,7 @@
       "reason": "no_valid_module_zip"
     },
     "zelect0r/zamr": {
-      "checked": 1796549049,
+      "checked": 1796808604,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
@@ -476,7 +476,7 @@
       "reason": "no_latest_release"
     },
     "danish3311/disable-fuse-bpf": {
-      "checked": 1796721940,
+      "checked": 1796808586,
       "release_id": 375057355,
       "valid": true,
       "prop": {
@@ -559,7 +559,7 @@
       "reason": "no_valid_module_zip"
     },
     "xpasha/dozeaodwallpaper": {
-      "checked": 1796721952,
+      "checked": 1796808599,
       "release_id": 375482683,
       "valid": true,
       "prop": {
@@ -604,7 +604,7 @@
       "reason": "no_latest_release"
     },
     "guocheng1378/miclaw-api": {
-      "checked": 1796721942,
+      "checked": 1796808588,
       "release_id": 364616925,
       "valid": true,
       "prop": {
@@ -680,7 +680,7 @@
       "reason": "no_valid_module_zip"
     },
     "darkaxt/thorautotimezone": {
-      "checked": 1796721940,
+      "checked": 1796808586,
       "release_id": 375322440,
       "valid": true,
       "prop": {
@@ -698,7 +698,7 @@
       "last_error": "HTTPError"
     },
     "sevcator/zapret-pocket": {
-      "checked": 1796721943,
+      "checked": 1796808590,
       "release_id": 453982121,
       "valid": true,
       "prop": {
@@ -730,7 +730,7 @@
       "reason": "no_latest_release"
     },
     "jiyin004-jpg/ommega": {
-      "checked": 1796635745,
+      "checked": 1796808608,
       "release_id": 470596867,
       "valid": false,
       "reason": "ambiguous_multiple_module_ids"
@@ -771,7 +771,7 @@
       "valid": false
     },
     "arimacose/keep_default_assistant_as_gemini": {
-      "checked": 1796721938,
+      "checked": 1796808584,
       "release_id": 376909494,
       "valid": true,
       "prop": {
@@ -842,7 +842,7 @@
       "reason": "no_valid_module_zip"
     },
     "portablediag/volumeperapp": {
-      "checked": 1796721950,
+      "checked": 1796808597,
       "release_id": 458409679,
       "valid": true,
       "prop": {
@@ -903,7 +903,7 @@
       "reason": "no_valid_module_zip"
     },
     "2ertwo6/dropbear-ssh-android-module": {
-      "checked": 1796721937,
+      "checked": 1796808583,
       "release_id": 433540023,
       "valid": true,
       "prop": {
@@ -942,7 +942,7 @@
       "valid": false
     },
     "xrz324/mbox-ksu": {
-      "checked": 1796721952,
+      "checked": 1796808599,
       "release_id": 442548734,
       "valid": true,
       "prop": {
@@ -1004,7 +1004,7 @@
       "reason": "no_latest_release"
     },
     "thoitiettxl-cyber/cli-proxy-api": {
-      "checked": 1796721947,
+      "checked": 1796808594,
       "release_id": 378326173,
       "valid": true,
       "prop": {
@@ -1057,7 +1057,7 @@
       "valid": false
     },
     "christuo-dev/oneplus15-beidou-gnss-guard": {
-      "checked": 1796721939,
+      "checked": 1796808585,
       "release_id": 378175886,
       "valid": true,
       "prop": {
@@ -1091,7 +1091,7 @@
       "valid": false
     },
     "philiphall6/tcl-power-menu-r51mt05": {
-      "checked": 1796721950,
+      "checked": 1796808597,
       "release_id": 378959406,
       "valid": true,
       "prop": {
@@ -1112,7 +1112,7 @@
       "last_error": "HTTPError"
     },
     "hyperramzey/wcg_f946b": {
-      "checked": 1796721942,
+      "checked": 1796808588,
       "release_id": 378266568,
       "valid": true,
       "prop": {
@@ -1142,8 +1142,8 @@
       "reason": "no_latest_release"
     },
     "zyy0106/calculator": {
-      "checked": 1796635742,
-      "release_id": 457873003,
+      "checked": 1796808606,
+      "release_id": 473463540,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
@@ -1164,7 +1164,7 @@
       "valid": false
     },
     "enddream-zm/lowlife": {
-      "checked": 1796721941,
+      "checked": 1796808587,
       "release_id": 430087598,
       "valid": true,
       "prop": {
@@ -1182,7 +1182,7 @@
       "last_error": "HTTPError"
     },
     "zhu-junwei/magisk-openlist": {
-      "checked": 1796721955,
+      "checked": 1796808602,
       "release_id": 456616284,
       "valid": true,
       "prop": {
@@ -1267,7 +1267,7 @@
       "reason": "no_latest_release"
     },
     "yzy806806/meshdesk-android": {
-      "checked": 1796549048,
+      "checked": 1796808604,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
@@ -1284,7 +1284,7 @@
       "reason": "no_valid_module_zip"
     },
     "bouteillepleine/nomount-suite": {
-      "checked": 1796721939,
+      "checked": 1796808585,
       "release_id": 468432125,
       "valid": true,
       "prop": {
@@ -1334,7 +1334,7 @@
       "reason": "no_valid_module_zip"
     },
     "joinchang/tailscale-root": {
-      "checked": 1796721942,
+      "checked": 1796808589,
       "release_id": 434911889,
       "valid": true,
       "prop": {
@@ -1352,7 +1352,7 @@
       "last_error": "HTTPError"
     },
     "mishkarala/wifi-4g-enhanced-mostly-poco-f3": {
-      "checked": 1796721947,
+      "checked": 1796808593,
       "release_id": 390281553,
       "valid": true,
       "prop": {
@@ -1373,13 +1373,13 @@
       "last_error": "HTTPError"
     },
     "zhangbaoshengrio/android-picker-sort": {
-      "checked": 1796549049,
+      "checked": 1796808604,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "gjr787878/auto-create-app-storage": {
-      "checked": 1796721942,
+      "checked": 1796808588,
       "release_id": 398540750,
       "valid": true,
       "prop": {
@@ -1415,7 +1415,7 @@
       "reason": "no_valid_module_zip"
     },
     "siimsek/pop-zram": {
-      "checked": 1796721945,
+      "checked": 1796808592,
       "release_id": 61711316,
       "valid": true,
       "prop": {
@@ -1436,7 +1436,7 @@
       "last_error": "HTTPError"
     },
     "yusuf6411/powerboost": {
-      "checked": 1796721954,
+      "checked": 1796808601,
       "release_id": 379782634,
       "valid": true,
       "prop": {
@@ -1457,7 +1457,7 @@
       "last_error": "HTTPError"
     },
     "ahmed-alnassif/resusfs": {
-      "checked": 1796721937,
+      "checked": 1796808583,
       "release_id": 421706714,
       "valid": true,
       "prop": {
@@ -1541,7 +1541,7 @@
       "reason": "ambiguous_multiple_module_ids"
     },
     "drizzy07x/supercharger_pixel_9_series": {
-      "checked": 1796721940,
+      "checked": 1796808586,
       "release_id": 362754227,
       "valid": true,
       "prop": {
@@ -1595,7 +1595,7 @@
       "reason": "ambiguous_multiple_module_ids"
     },
     "nalbe/blackview-shark8-vulkan-hwui-patch": {
-      "checked": 1796721948,
+      "checked": 1796808595,
       "release_id": 382425788,
       "valid": true,
       "prop": {
@@ -1634,7 +1634,7 @@
       "reason": "no_latest_release"
     },
     "moloo4ni/fod-fix-obsidian": {
-      "checked": 1796721947,
+      "checked": 1796808593,
       "release_id": 381445169,
       "valid": true,
       "prop": {
@@ -1672,7 +1672,7 @@
       "valid": false
     },
     "anirudhgupta109/pixelxpert-next": {
-      "checked": 1796721938,
+      "checked": 1796808584,
       "release_id": 471530513,
       "valid": true,
       "prop": {
@@ -1698,7 +1698,7 @@
       "reason": "no_latest_release"
     },
     "moloo4ni/statusbar-fix-obsidian": {
-      "checked": 1796721947,
+      "checked": 1796808593,
       "release_id": 380690911,
       "valid": true,
       "prop": {
@@ -1790,7 +1790,7 @@
       "reason": "no_latest_release"
     },
     "disc0nnctd/tvremoteweb": {
-      "checked": 1796721940,
+      "checked": 1796808586,
       "release_id": 454669190,
       "valid": true,
       "prop": {
@@ -1822,7 +1822,7 @@
       "reason": "ambiguous_multiple_module_ids"
     },
     "hrishi2861/alioth-loud": {
-      "checked": 1796721942,
+      "checked": 1796808588,
       "release_id": 382596703,
       "valid": true,
       "prop": {
@@ -1840,7 +1840,7 @@
       "last_error": "HTTPError"
     },
     "zjz-beiming/donottryaccessibility-reborn": {
-      "checked": 1796549049,
+      "checked": 1796808605,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
@@ -1852,7 +1852,7 @@
       "reason": "no_latest_release"
     },
     "zhu-junwei/magisk-alist": {
-      "checked": 1796721955,
+      "checked": 1796808602,
       "release_id": 420304798,
       "valid": true,
       "prop": {
@@ -1891,7 +1891,7 @@
       "reason": "no_latest_release"
     },
     "lusmaysh/webview-optimizer": {
-      "checked": 1796721945,
+      "checked": 1796808591,
       "release_id": 382456562,
       "valid": true,
       "prop": {
@@ -1924,7 +1924,7 @@
       "reason": "no_valid_module_zip"
     },
     "alexdev404/cloudflared-magisk": {
-      "checked": 1796721938,
+      "checked": 1796808583,
       "release_id": 382877886,
       "valid": true,
       "prop": {
@@ -1953,7 +1953,7 @@
       "reason": "no_latest_release"
     },
     "wxz2672554287/lenovo-tab-ultrahdr-fix": {
-      "checked": 1796721951,
+      "checked": 1796808598,
       "release_id": 383150148,
       "valid": true,
       "prop": {
@@ -2015,7 +2015,7 @@
       "reason": "no_valid_module_zip"
     },
     "1ndevelopment/foxxd_a67l_touch_backlight_disabler": {
-      "checked": 1796721937,
+      "checked": 1796808583,
       "release_id": 383319532,
       "valid": true,
       "prop": {
@@ -2063,7 +2063,7 @@
       "reason": "no_latest_release"
     },
     "mistu01/mffmv14": {
-      "checked": 1796721947,
+      "checked": 1796808593,
       "release_id": 412166873,
       "valid": true,
       "prop": {
@@ -2102,7 +2102,7 @@
       "reason": "no_valid_module_zip"
     },
     "1ndevelopment/unisoc_gsi_callfix": {
-      "checked": 1796721937,
+      "checked": 1796808583,
       "release_id": 473157228,
       "valid": true,
       "prop": {
@@ -2122,24 +2122,10 @@
       "reason": "verified_zip_metadata"
     },
     "foxlost/universal-miracast-sink": {
-      "checked": 1796721941,
-      "release_id": 449552986,
-      "valid": true,
-      "prop": {
-        "id": "miracast-sink-root",
-        "name": "Miracast Sink (On-Demand Root)",
-        "version": "v1.22",
-        "versionCode": "23",
-        "author": "foxlost",
-        "description": "Optional normal-app installer; Miracast Sink requests narrow root access only during sink sessions. No system overlay or boot service."
-      },
-      "zip": "https://github.com/FoxLost/universal-miracast-sink/releases/download/v1.22/magisk-miracast-sink-v1.22-root.zip",
-      "zip_count": 1,
-      "valid_zip_count": 1,
-      "timestamp": 1794978860,
-      "size": 8582335,
-      "asset_name": "magisk-miracast-sink-v1.22-root.zip",
-      "reason": "verified_zip_metadata"
+      "checked": 1796808587,
+      "release_id": 474796045,
+      "valid": false,
+      "reason": "no_valid_module_zip"
     },
     "cmyfqwq/webauthn-for-webview-shells": {
       "checked": 1796721969,
@@ -2147,7 +2133,7 @@
       "valid": false
     },
     "jevcje0-gif/arabic-and-english-ios-fonts-magisk-module": {
-      "checked": 1796721942,
+      "checked": 1796808589,
       "release_id": 383767849,
       "valid": true,
       "prop": {
@@ -2204,7 +2190,7 @@
       "valid": false
     },
     "ruyisio/vpn-share-proxy": {
-      "checked": 1796721952,
+      "checked": 1796808599,
       "release_id": 383616834,
       "valid": true,
       "prop": {
@@ -2237,7 +2223,7 @@
       "reason": "no_latest_release"
     },
     "iodn/android-kernel-tweaker": {
-      "checked": 1796721942,
+      "checked": 1796808588,
       "release_id": 384286064,
       "valid": true,
       "prop": {
@@ -2384,7 +2370,7 @@
       "valid": false
     },
     "cherwing/xiaomi_usb_security_bypass": {
-      "checked": 1796721939,
+      "checked": 1796808585,
       "release_id": 384895539,
       "valid": true,
       "prop": {
@@ -2436,7 +2422,7 @@
       "reason": "no_valid_module_zip"
     },
     "v3kt0r-87/mesa-turnip-builder": {
-      "checked": 1796721949,
+      "checked": 1796808596,
       "release_id": 469075226,
       "valid": true,
       "prop": {
@@ -2468,7 +2454,7 @@
       "reason": "no_latest_release"
     },
     "jojobear691/termuxrootmods-ksu-toolkit": {
-      "checked": 1796721943,
+      "checked": 1796808589,
       "release_id": 385818511,
       "valid": true,
       "prop": {
@@ -2492,7 +2478,7 @@
       "reason": "no_valid_module_zip"
     },
     "leolovenet/zygisk-fridagadget": {
-      "checked": 1796721944,
+      "checked": 1796808591,
       "release_id": 385850941,
       "valid": true,
       "prop": {
@@ -2524,7 +2510,7 @@
       "reason": "no_valid_module_zip"
     },
     "zarkentroska/crdroid-a16-skip-lockscreen": {
-      "checked": 1796721954,
+      "checked": 1796808601,
       "release_id": 386644236,
       "valid": true,
       "prop": {
@@ -2575,22 +2561,22 @@
       "reason": "no_latest_release"
     },
     "thunderkex/revancex": {
-      "checked": 1796721952,
-      "release_id": 471794752,
+      "checked": 1796808599,
+      "release_id": 474812627,
       "valid": true,
       "prop": {
         "id": "revancex-tools",
         "name": "ReVanceX Tools Bundle",
-        "version": "auto-v1.2.0-2026.12.07-b207",
-        "versionCode": "2026120701",
+        "version": "auto-v1.2.0-2026.12.09-b209",
+        "versionCode": "2026120901",
         "author": "Thunderkex",
         "description": "Patched module for ReVanceX Tools Bundle via ReVanceX"
       },
-      "zip": "https://github.com/thunderkex/revancex/releases/download/auto-v1.2.0-2026.12.07-b207/revancex-bundle-tools.zip",
-      "zip_count": 3,
+      "zip": "https://github.com/thunderkex/revancex/releases/download/auto-v1.2.0-2026.12.09-b209/revancex-bundle-tools.zip",
+      "zip_count": 2,
       "valid_zip_count": 1,
-      "timestamp": 1796616096,
-      "size": 50276121,
+      "timestamp": 1796800942,
+      "size": 50276226,
       "asset_name": "revancex-bundle-tools.zip",
       "reason": "verified_zip_metadata"
     },
@@ -2612,7 +2598,7 @@
       "reason": "no_latest_release"
     },
     "gegedevs/dnsresolve-termux": {
-      "checked": 1796721942,
+      "checked": 1796808588,
       "release_id": 387452184,
       "valid": true,
       "prop": {
@@ -2671,7 +2657,7 @@
       "reason": "no_latest_release"
     },
     "charlesgool/smb_smart_sync": {
-      "checked": 1796721939,
+      "checked": 1796808585,
       "release_id": 387047139,
       "valid": true,
       "prop": {
@@ -2712,7 +2698,7 @@
       "reason": "no_latest_release"
     },
     "dr-tsng/altdb": {
-      "checked": 1796721940,
+      "checked": 1796808586,
       "release_id": 470899322,
       "valid": true,
       "prop": {
@@ -2744,7 +2730,7 @@
       "reason": "no_latest_release"
     },
     "jun430/g750-boost": {
-      "checked": 1796721943,
+      "checked": 1796808589,
       "release_id": 395031917,
       "valid": true,
       "prop": {
@@ -2834,7 +2820,7 @@
       "valid": false
     },
     "dat-hoangnguyentuandat/hermesandroid": {
-      "checked": 1796721940,
+      "checked": 1796808586,
       "release_id": 432462549,
       "valid": true,
       "prop": {
@@ -2864,7 +2850,7 @@
       "reason": "no_valid_module_zip"
     },
     "xposed-modules-repo/net.wowsoftware.hidemyemulator": {
-      "checked": 1796721952,
+      "checked": 1796808599,
       "release_id": 473392818,
       "valid": true,
       "prop": {
@@ -2890,7 +2876,7 @@
       "reason": "no_latest_release"
     },
     "zorrobyte/razr-fold-2026-display": {
-      "checked": 1796549049,
+      "checked": 1796808605,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
@@ -2919,7 +2905,7 @@
       "reason": "no_valid_module_zip"
     },
     "cameleonnbss/galaxyhz": {
-      "checked": 1796721939,
+      "checked": 1796808585,
       "release_id": 388595327,
       "valid": true,
       "prop": {
@@ -2937,7 +2923,7 @@
       "last_error": "HTTPError"
     },
     "mengwuzhuanshou/honorlsposedfix": {
-      "checked": 1796721946,
+      "checked": 1796808592,
       "release_id": 404197597,
       "valid": true,
       "prop": {
@@ -3006,7 +2992,7 @@
       "reason": "no_latest_release"
     },
     "maksim-venus/magisk-sms-forward": {
-      "checked": 1796721945,
+      "checked": 1796808592,
       "release_id": 389755440,
       "valid": true,
       "prop": {
@@ -3071,7 +3057,7 @@
       "reason": "no_valid_module_zip"
     },
     "ethanm6/google-sans-flex-magisk": {
-      "checked": 1796721941,
+      "checked": 1796808587,
       "release_id": 421281673,
       "valid": true,
       "prop": {
@@ -3148,7 +3134,7 @@
       "reason": "no_latest_release"
     },
     "makuro-arisaka/android17-lhdc-a2dp-universal": {
-      "checked": 1796721945,
+      "checked": 1796808592,
       "release_id": 464036092,
       "valid": true,
       "prop": {
@@ -3203,7 +3189,7 @@
       "reason": "no_valid_module_zip"
     },
     "nalbe/shark8-systemui-contacts-fix": {
-      "checked": 1796721948,
+      "checked": 1796808595,
       "release_id": 391155331,
       "valid": true,
       "prop": {
@@ -3224,7 +3210,7 @@
       "last_error": "HTTPError"
     },
     "nalbe/shark8-treble-su-fix": {
-      "checked": 1796721948,
+      "checked": 1796808595,
       "release_id": 391122650,
       "valid": true,
       "prop": {
@@ -3251,7 +3237,7 @@
       "reason": "no_valid_module_zip"
     },
     "snowzlmbot/adguardhome-android-module": {
-      "checked": 1796721946,
+      "checked": 1796808593,
       "release_id": 400959730,
       "valid": true,
       "prop": {
@@ -3272,7 +3258,7 @@
       "last_error": "HTTPError"
     },
     "ovehbe/duraspeed-off": {
-      "checked": 1796721950,
+      "checked": 1796808596,
       "release_id": 391866162,
       "valid": true,
       "prop": {
@@ -3305,7 +3291,7 @@
       "reason": "no_valid_module_zip"
     },
     "kiran-embedded/micfix-magisk-module": {
-      "checked": 1796721944,
+      "checked": 1796808590,
       "release_id": 393875013,
       "valid": true,
       "prop": {
@@ -3326,7 +3312,7 @@
       "last_error": "HTTPError"
     },
     "bapirex/mitm-ca-system": {
-      "checked": 1796721938,
+      "checked": 1796808584,
       "release_id": 391911718,
       "valid": true,
       "prop": {
@@ -3434,7 +3420,7 @@
       "reason": "no_valid_module_zip"
     },
     "uraniam9/lune-bridge": {
-      "checked": 1796721949,
+      "checked": 1796808596,
       "release_id": 400808918,
       "valid": true,
       "prop": {
@@ -3461,7 +3447,7 @@
       "reason": "no_valid_module_zip"
     },
     "nadelacruz-00/status-bar-guard": {
-      "checked": 1796721947,
+      "checked": 1796808593,
       "release_id": 392776406,
       "valid": true,
       "prop": {
@@ -3500,7 +3486,7 @@
       "reason": "no_latest_release"
     },
     "mirsella/aod-battery-saver-override": {
-      "checked": 1796721946,
+      "checked": 1796808592,
       "release_id": 395017697,
       "valid": true,
       "prop": {
@@ -3533,13 +3519,13 @@
       "reason": "no_latest_release"
     },
     "zeninxop/blackbox": {
-      "checked": 1796549049,
+      "checked": 1796808604,
       "release_id": 362439091,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "ctrl-mietze/cathook-multitask-launcher": {
-      "checked": 1796721940,
+      "checked": 1796808586,
       "release_id": 394330046,
       "valid": true,
       "prop": {
@@ -3581,7 +3567,7 @@
       "reason": "no_valid_module_zip"
     },
     "nalbe/shark8-gamemode-gsi": {
-      "checked": 1796721948,
+      "checked": 1796808595,
       "release_id": 393405898,
       "valid": true,
       "prop": {
@@ -3602,7 +3588,7 @@
       "last_error": "HTTPError"
     },
     "nalbe/shark8-smartrefresh-gsi": {
-      "checked": 1796721948,
+      "checked": 1796808595,
       "release_id": 402519780,
       "valid": true,
       "prop": {
@@ -3641,7 +3627,7 @@
       "reason": "no_valid_module_zip"
     },
     "yapixel/y700-device-name": {
-      "checked": 1796721952,
+      "checked": 1796808599,
       "release_id": 393438648,
       "valid": true,
       "prop": {
@@ -3662,7 +3648,7 @@
       "last_error": "HTTPError"
     },
     "kyubiez96/zram-turbo": {
-      "checked": 1796721944,
+      "checked": 1796808591,
       "release_id": 393341115,
       "valid": true,
       "prop": {
@@ -3731,7 +3717,7 @@
       "reason": "no_valid_module_zip"
     },
     "yumamax3/tethys-tailscaled": {
-      "checked": 1796721954,
+      "checked": 1796808601,
       "release_id": 394092603,
       "valid": true,
       "prop": {
@@ -3803,7 +3789,7 @@
       "reason": "no_latest_release"
     },
     "baimacao/sl8541e-heshuicheng-device-optimization-module": {
-      "checked": 1796721938,
+      "checked": 1796808584,
       "release_id": 449906894,
       "valid": true,
       "prop": {
@@ -3840,7 +3826,7 @@
       "valid": false
     },
     "gasciljh/dnscrypt-proxy-webui": {
-      "checked": 1796721942,
+      "checked": 1796808587,
       "release_id": 444175103,
       "valid": true,
       "prop": {
@@ -3875,7 +3861,7 @@
       "valid": false
     },
     "literallyaxo/quest2-touch-on-quest3": {
-      "checked": 1796721944,
+      "checked": 1796808591,
       "release_id": 395942016,
       "valid": true,
       "prop": {
@@ -3902,7 +3888,7 @@
       "reason": "no_latest_release"
     },
     "e3n-glotm/wifi7-lab-safe": {
-      "checked": 1796721941,
+      "checked": 1796808586,
       "release_id": 464456575,
       "valid": true,
       "prop": {
@@ -3922,7 +3908,7 @@
       "reason": "verified_zip_metadata"
     },
     "ddceka/android-analytics-disabler": {
-      "checked": 1796721940,
+      "checked": 1796808586,
       "release_id": 472962068,
       "valid": true,
       "prop": {
@@ -3953,7 +3939,7 @@
       "reason": "no_latest_release"
     },
     "tsaqb/cliproxyapi-android": {
-      "checked": 1796721947,
+      "checked": 1796808594,
       "release_id": 473103289,
       "valid": true,
       "prop": {
@@ -3985,7 +3971,7 @@
       "reason": "no_latest_release"
     },
     "tbc0309/kpa-modules": {
-      "checked": 1796721947,
+      "checked": 1796808594,
       "release_id": 401838131,
       "valid": true,
       "prop": {
@@ -4006,7 +3992,7 @@
       "last_error": "HTTPError"
     },
     "zy0x/lynx": {
-      "checked": 1796721955,
+      "checked": 1796808603,
       "release_id": 163391265,
       "valid": true,
       "prop": {
@@ -4056,7 +4042,7 @@
       "reason": "no_latest_release"
     },
     "lordarrin/beszel-agent-magisk": {
-      "checked": 1796721945,
+      "checked": 1796808591,
       "release_id": 398781159,
       "valid": true,
       "prop": {
@@ -4077,7 +4063,7 @@
       "last_error": "HTTPError"
     },
     "talgorhythmic/dirac-universal-magisk-module": {
-      "checked": 1796721947,
+      "checked": 1796808594,
       "release_id": 449301924,
       "valid": true,
       "prop": {
@@ -4102,7 +4088,7 @@
       "valid": false
     },
     "bouteillepleine/duckmock": {
-      "checked": 1796721939,
+      "checked": 1796808585,
       "release_id": 397598832,
       "valid": true,
       "prop": {
@@ -4126,7 +4112,7 @@
       "reason": "no_valid_module_zip"
     },
     "scozzadroid-cpu/lockjaw-magisk-ksu": {
-      "checked": 1796721952,
+      "checked": 1796808599,
       "release_id": 397440357,
       "valid": true,
       "prop": {
@@ -4165,7 +4151,7 @@
       "reason": "no_valid_module_zip"
     },
     "petittux1/xiaomiautomation": {
-      "checked": 1796721950,
+      "checked": 1796808597,
       "release_id": 410256975,
       "valid": true,
       "prop": {
@@ -4186,7 +4172,7 @@
       "last_error": "HTTPError"
     },
     "verybaaad/zygisknextnext": {
-      "checked": 1796721949,
+      "checked": 1796808596,
       "release_id": 470205135,
       "valid": true,
       "prop": {
@@ -4206,7 +4192,7 @@
       "reason": "verified_zip_metadata"
     },
     "zjns/adbstayawake": {
-      "checked": 1796549049,
+      "checked": 1796808605,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
@@ -4242,7 +4228,7 @@
       "reason": "no_latest_release"
     },
     "mariayuno/termuxsu-magisk": {
-      "checked": 1796721945,
+      "checked": 1796808592,
       "release_id": 402536872,
       "valid": true,
       "prop": {
@@ -4337,7 +4323,7 @@
       "reason": "no_latest_release"
     },
     "llp2333/netproxy-xtls-kernelsu": {
-      "checked": 1796721944,
+      "checked": 1796808591,
       "release_id": 446716886,
       "valid": true,
       "prop": {
@@ -4373,7 +4359,7 @@
       "valid": false
     },
     "zhanfg/tcp_optimiser_rs": {
-      "checked": 1796721954,
+      "checked": 1796808601,
       "release_id": 356469402,
       "valid": true,
       "prop": {
@@ -4429,7 +4415,7 @@
       "reason": "no_valid_module_zip"
     },
     "petittux1/mirafix": {
-      "checked": 1796721950,
+      "checked": 1796808596,
       "release_id": 399981384,
       "valid": true,
       "prop": {
@@ -4461,7 +4447,7 @@
       "valid": false
     },
     "saadnahid7/smalipatcherreborn": {
-      "checked": 1796721952,
+      "checked": 1796808599,
       "release_id": 447881092,
       "valid": true,
       "prop": {
@@ -4492,7 +4478,7 @@
       "reason": "no_valid_module_zip"
     },
     "l3fel/axionrecents": {
-      "checked": 1796721944,
+      "checked": 1796808591,
       "release_id": 419842543,
       "valid": true,
       "prop": {
@@ -4519,7 +4505,7 @@
       "reason": "no_valid_module_zip"
     },
     "sakthibalank-f/marble-poco-f5-black-glow-fix": {
-      "checked": 1796721952,
+      "checked": 1796808599,
       "release_id": 401127787,
       "valid": true,
       "prop": {
@@ -4540,7 +4526,7 @@
       "last_error": "HTTPError"
     },
     "tbc0309/myuppy-font-crdroid12": {
-      "checked": 1796721947,
+      "checked": 1796808594,
       "release_id": 400684148,
       "valid": true,
       "prop": {
@@ -4612,7 +4598,7 @@
       "valid": false
     },
     "nikakvo/wg-shield-arm64": {
-      "checked": 1796721949,
+      "checked": 1796808595,
       "release_id": 462149942,
       "valid": true,
       "prop": {
@@ -4674,7 +4660,7 @@
       "reason": "no_valid_module_zip"
     },
     "fouc3-mirror/hyperos-flclash-vpn-fix": {
-      "checked": 1796721941,
+      "checked": 1796808587,
       "release_id": 401198592,
       "valid": true,
       "prop": {
@@ -4709,7 +4695,7 @@
       "valid": false
     },
     "exloud/render-switcher": {
-      "checked": 1796721941,
+      "checked": 1796808587,
       "release_id": 404336499,
       "valid": true,
       "prop": {
@@ -4773,7 +4759,7 @@
       "reason": "no_valid_module_zip"
     },
     "youtiaoll1745055735-afk/gameshield": {
-      "checked": 1796721953,
+      "checked": 1796808600,
       "release_id": 402356323,
       "valid": true,
       "prop": {
@@ -4812,7 +4798,7 @@
       "reason": "no_valid_module_zip"
     },
     "ethanm6/noto-emoji-magisk": {
-      "checked": 1796721941,
+      "checked": 1796808587,
       "release_id": 401575267,
       "valid": true,
       "prop": {
@@ -4830,7 +4816,7 @@
       "last_error": "HTTPError"
     },
     "akswap/poco-f7-crdroid17-wifi7-dualsta": {
-      "checked": 1796721937,
+      "checked": 1796808583,
       "release_id": 402353719,
       "valid": true,
       "prop": {
@@ -4922,7 +4908,7 @@
       "reason": "no_valid_module_zip"
     },
     "brill594/pppoe_for_android": {
-      "checked": 1796721939,
+      "checked": 1796808585,
       "release_id": 260812554,
       "valid": true,
       "prop": {
@@ -4976,7 +4962,7 @@
       "reason": "no_valid_module_zip"
     },
     "elvex10/galaxy-multiuser": {
-      "checked": 1796721941,
+      "checked": 1796808587,
       "release_id": 404429869,
       "valid": true,
       "prop": {
@@ -5006,7 +4992,7 @@
       "reason": "no_valid_module_zip"
     },
     "tsangasuna/hoshitele-dns-module": {
-      "checked": 1796721947,
+      "checked": 1796808594,
       "release_id": 403733348,
       "valid": true,
       "prop": {
@@ -5039,7 +5025,7 @@
       "reason": "no_valid_module_zip"
     },
     "mben25/micloud-a16": {
-      "checked": 1796721946,
+      "checked": 1796808592,
       "release_id": 403762705,
       "valid": true,
       "prop": {
@@ -5101,7 +5087,7 @@
       "reason": "no_latest_release"
     },
     "mizuno-sachiko/easytier-magisk": {
-      "checked": 1796721947,
+      "checked": 1796808593,
       "release_id": 404816860,
       "valid": true,
       "prop": {
@@ -5146,7 +5132,7 @@
       "reason": "no_latest_release"
     },
     "barsikus007/ksu-webui-module-template": {
-      "checked": 1796721939,
+      "checked": 1796808584,
       "release_id": 271490841,
       "valid": true,
       "prop": {
@@ -5170,7 +5156,7 @@
       "reason": "no_latest_release"
     },
     "nalbe/shark8-adb-wifi-lan-persistent": {
-      "checked": 1796721948,
+      "checked": 1796808595,
       "release_id": 404879391,
       "valid": true,
       "prop": {
@@ -5191,7 +5177,7 @@
       "last_error": "HTTPError"
     },
     "nalbe/shark8-damon-reclaim-off": {
-      "checked": 1796721948,
+      "checked": 1796808595,
       "release_id": 404038945,
       "valid": true,
       "prop": {
@@ -5264,7 +5250,7 @@
       "reason": "no_valid_module_zip"
     },
     "zephyr7030/droidbridge": {
-      "checked": 1796549049,
+      "checked": 1796808604,
       "release_id": 445899636,
       "valid": false,
       "reason": "no_valid_module_zip"
@@ -5294,7 +5280,7 @@
       "reason": "no_latest_release"
     },
     "zar-manah/opencode-android-apk": {
-      "checked": 1796549049,
+      "checked": 1796808604,
       "release_id": 467131260,
       "valid": false,
       "reason": "no_valid_module_zip"
@@ -5334,7 +5320,7 @@
       "valid": false
     },
     "cinitdev/appopt": {
-      "checked": 1796721940,
+      "checked": 1796808585,
       "release_id": 362328325,
       "valid": true,
       "prop": {
@@ -5370,7 +5356,7 @@
       "reason": "no_latest_release"
     },
     "ayusmannanda/fridamanager": {
-      "checked": 1796721938,
+      "checked": 1796808584,
       "release_id": 405943803,
       "valid": true,
       "prop": {
@@ -5400,7 +5386,7 @@
       "reason": "no_valid_module_zip"
     },
     "aleopho/nx789j-autobrightness": {
-      "checked": 1796721938,
+      "checked": 1796808583,
       "release_id": 406838455,
       "valid": true,
       "prop": {
@@ -5441,7 +5427,7 @@
       "valid": false
     },
     "radito/watchdog": {
-      "checked": 1796721950,
+      "checked": 1796808597,
       "release_id": 406412028,
       "valid": true,
       "prop": {
@@ -5485,7 +5471,7 @@
       "reason": "no_valid_module_zip"
     },
     "sabbirafat96/fast-animation-stable-fps-": {
-      "checked": 1796721952,
+      "checked": 1796808599,
       "release_id": 408099704,
       "valid": true,
       "prop": {
@@ -5529,7 +5515,7 @@
       "reason": "no_latest_release"
     },
     "sabbirafat96/spoof-gt-50-pro": {
-      "checked": 1796721952,
+      "checked": 1796808599,
       "release_id": 407208130,
       "valid": true,
       "prop": {
@@ -5562,7 +5548,7 @@
       "reason": "no_latest_release"
     },
     "zproot/zproot-android": {
-      "checked": 1796549049,
+      "checked": 1796808605,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
@@ -5589,7 +5575,7 @@
       "valid": false
     },
     "masitankitavim-ux/codex-android": {
-      "checked": 1796721946,
+      "checked": 1796808592,
       "release_id": 409759769,
       "valid": true,
       "prop": {
@@ -5674,7 +5660,7 @@
       "reason": "no_valid_module_zip"
     },
     "soufied/zapret-ksu": {
-      "checked": 1796721946,
+      "checked": 1796808593,
       "release_id": 473110591,
       "valid": true,
       "prop": {
@@ -5712,7 +5698,7 @@
       "reason": "no_valid_module_zip"
     },
     "ahmedyasir2023/ay-lightning-pro": {
-      "checked": 1796721937,
+      "checked": 1796808583,
       "release_id": 422458420,
       "valid": true,
       "prop": {
@@ -5748,7 +5734,7 @@
       "reason": "no_valid_module_zip"
     },
     "xjoker/frida-magisk": {
-      "checked": 1796721952,
+      "checked": 1796808599,
       "release_id": 470072911,
       "valid": true,
       "prop": {
@@ -5768,25 +5754,24 @@
       "reason": "verified_zip_metadata"
     },
     "ylh440104/kernelsu-tuner": {
-      "checked": 1796721953,
-      "release_id": 439809941,
+      "checked": 1796808600,
+      "release_id": 473735069,
       "valid": true,
       "prop": {
         "id": "KernelSU-Tuner",
         "name": "KernelSU Tuner",
-        "version": "v3.6.0",
-        "versionCode": "30060",
+        "version": "v3.6.1",
+        "versionCode": "30061",
         "author": "ylh440104",
         "description": "内核调优全家桶：四档预设、CPU/GPU/devfreq 频率控制、IO/VM/LMK/ZRAM/网络/DNS/显示调优、KSM/THP/schedtune/TCP/boost/fs 扩展调优、温控分区解锁、智能驾驶(省电+电量+定时联动)、电池守护、应用待机管理、per-app 策略与参数、自定义参数与预设、配置导入导出、变更预览、守护看门狗、防砖回滚、防格机三模式，全部可逆"
       },
-      "zip": "https://github.com/ylh440104/KernelSU-Tuner/releases/download/v3.6.0/KernelSU-Tuner-30060-v3.6.0.zip",
+      "zip": "https://github.com/ylh440104/KernelSU-Tuner/releases/download/v3.6.1/KernelSU-Tuner-30061-v3.6.1.zip",
       "zip_count": 1,
       "valid_zip_count": 1,
-      "timestamp": 1794271059,
-      "size": 107758,
-      "asset_name": "KernelSU-Tuner-30060-v3.6.0.zip",
-      "reason": "verified_zip_metadata",
-      "last_error": "HTTPError"
+      "timestamp": 1796734529,
+      "size": 108142,
+      "asset_name": "KernelSU-Tuner-30061-v3.6.1.zip",
+      "reason": "verified_zip_metadata"
     },
     "chazpounder78/keylightkeeper": {
       "checked": 1796721968,
@@ -5795,7 +5780,7 @@
       "reason": "no_latest_release"
     },
     "naplon74/magisk-pluskey": {
-      "checked": 1796721948,
+      "checked": 1796808595,
       "release_id": 420612844,
       "valid": true,
       "prop": {
@@ -5882,7 +5867,7 @@
       "reason": "no_latest_release"
     },
     "mikary29/hdaudio-magisk-module": {
-      "checked": 1796721946,
+      "checked": 1796808592,
       "release_id": 468222908,
       "valid": true,
       "prop": {
@@ -5956,7 +5941,7 @@
       "reason": "no_latest_release"
     },
     "atrejokm301/hilightlink": {
-      "checked": 1796721938,
+      "checked": 1796808584,
       "release_id": 411212536,
       "valid": true,
       "prop": {
@@ -5974,7 +5959,7 @@
       "last_error": "HTTPError"
     },
     "leohearts/i-dont-want-to-catch-up": {
-      "checked": 1796721944,
+      "checked": 1796808591,
       "release_id": 411716003,
       "valid": true,
       "prop": {
@@ -6012,7 +5997,7 @@
       "valid": false
     },
     "kahramanedit/redmagic-11-pro-zram-16gb-ramslider": {
-      "checked": 1796721943,
+      "checked": 1796808590,
       "release_id": 411581277,
       "valid": true,
       "prop": {
@@ -6125,7 +6110,7 @@
       "valid": false
     },
     "zafxyra/zafxyragent": {
-      "checked": 1796721954,
+      "checked": 1796808601,
       "release_id": 411993172,
       "valid": true,
       "prop": {
@@ -6192,7 +6177,7 @@
       "reason": "no_valid_module_zip"
     },
     "azyrn/deepdoze-enforcer": {
-      "checked": 1796721938,
+      "checked": 1796808584,
       "release_id": 413167431,
       "valid": true,
       "prop": {
@@ -6212,7 +6197,7 @@
       "reason": "verified_zip_metadata"
     },
     "ziyuw-plank/gboard-gloss": {
-      "checked": 1796549049,
+      "checked": 1796808605,
       "release_id": 425172976,
       "valid": false,
       "reason": "no_valid_module_zip"
@@ -6241,7 +6226,7 @@
       "valid": false
     },
     "ymuuuu/susfs4ksu-lkm-x64": {
-      "checked": 1796721953,
+      "checked": 1796808600,
       "release_id": 445395880,
       "valid": true,
       "prop": {
@@ -6268,7 +6253,7 @@
       "reason": "no_valid_module_zip"
     },
     "vip-svip/sy": {
-      "checked": 1796721949,
+      "checked": 1796808596,
       "release_id": 429449251,
       "valid": true,
       "prop": {
@@ -6322,7 +6307,7 @@
       "valid": false
     },
     "zhangdunlong/droidvm-module": {
-      "checked": 1796549049,
+      "checked": 1796808605,
       "release_id": 417182491,
       "valid": false,
       "reason": "no_valid_module_zip"
@@ -6340,7 +6325,7 @@
       "reason": "no_latest_release"
     },
     "zhangdunlong/groupguard-magisk": {
-      "checked": 1796721955,
+      "checked": 1796808602,
       "release_id": 414623209,
       "valid": true,
       "prop": {
@@ -6367,7 +6352,7 @@
       "reason": "no_latest_release"
     },
     "thewildjames/magisk-tailscaled": {
-      "checked": 1796721947,
+      "checked": 1796808594,
       "release_id": 434959932,
       "valid": true,
       "prop": {
@@ -6406,7 +6391,7 @@
       "reason": "no_latest_release"
     },
     "liyw0205/sidekeyplus": {
-      "checked": 1796721944,
+      "checked": 1796808591,
       "release_id": 415077971,
       "valid": true,
       "prop": {
@@ -6427,27 +6412,27 @@
       "last_error": "HTTPError"
     },
     "sorubedo/sub-store-magisk-runsv": {
-      "checked": 1796721946,
-      "release_id": 471903701,
+      "checked": 1796808593,
+      "release_id": 473538365,
       "valid": true,
       "prop": {
         "id": "sub-store-runsv",
         "name": "Sub-Store (runsv)",
-        "version": "2.44.41-r3.8ce7dedf6acf",
-        "versionCode": "218788975",
+        "version": "2.44.43-r3.44982242f01a",
+        "versionCode": "218887591",
         "author": "sorubedo(github)",
         "description": "Sub-Store frontend and backend in merged mode, with Android Node.js LTS. Requires runsvdir-magisk. No http-meta."
       },
-      "zip": "https://github.com/sorubedo/sub-store-magisk-runsv/releases/download/v2.44.41-r3.8ce7dedf6acf/sub-store-runsv-2.44.41-r3.8ce7dedf6acf-arm64-v8a.zip",
+      "zip": "https://github.com/sorubedo/sub-store-magisk-runsv/releases/download/v2.44.43-r3.44982242f01a/sub-store-runsv-2.44.43-r3.44982242f01a-arm64-v8a.zip",
       "zip_count": 4,
       "valid_zip_count": 4,
-      "timestamp": 1796625798,
-      "size": 38094643,
-      "asset_name": "sub-store-runsv-2.44.41-r3.8ce7dedf6acf-arm64-v8a.zip",
+      "timestamp": 1796724414,
+      "size": 38094892,
+      "asset_name": "sub-store-runsv-2.44.43-r3.44982242f01a-arm64-v8a.zip",
       "reason": "verified_zip_metadata"
     },
     "konanguyen/trustmycert": {
-      "checked": 1796721944,
+      "checked": 1796808590,
       "release_id": 444786902,
       "valid": true,
       "prop": {
@@ -6468,7 +6453,7 @@
       "last_error": "HTTPError"
     },
     "soskn/volumesteps": {
-      "checked": 1796721946,
+      "checked": 1796808593,
       "release_id": 414828083,
       "valid": true,
       "prop": {
@@ -6550,7 +6535,7 @@
       "reason": "no_valid_module_zip"
     },
     "matanmi12/bigme-b1051c-android16": {
-      "checked": 1796721955,
+      "checked": 1796808602,
       "release_id": 471005272,
       "valid": true,
       "prop": {
@@ -6617,7 +6602,7 @@
       "valid": false
     },
     "duyquang6/maple-mono-android": {
-      "checked": 1796721941,
+      "checked": 1796808586,
       "release_id": 416406720,
       "valid": true,
       "prop": {
@@ -6635,7 +6620,7 @@
       "last_error": "HTTPError"
     },
     "nikitos4683/nzapret": {
-      "checked": 1796721949,
+      "checked": 1796808596,
       "release_id": 416367130,
       "valid": true,
       "prop": {
@@ -6668,7 +6653,7 @@
       "reason": "no_valid_module_zip"
     },
     "andresuhensleeby-a11y/sound-universal-update": {
-      "checked": 1796721938,
+      "checked": 1796808584,
       "release_id": 416431032,
       "valid": true,
       "prop": {
@@ -6686,7 +6671,7 @@
       "last_error": "HTTPError"
     },
     "andresuhensleeby-a11y/sound-universal-update-5.1.4": {
-      "checked": 1796721938,
+      "checked": 1796808584,
       "release_id": 416435445,
       "valid": true,
       "prop": {
@@ -6779,7 +6764,7 @@
       "reason": "no_latest_release"
     },
     "chengdong-yu/imei-privacy": {
-      "checked": 1796721939,
+      "checked": 1796808585,
       "release_id": 417430045,
       "valid": true,
       "prop": {
@@ -6803,7 +6788,7 @@
       "reason": "no_valid_module_zip"
     },
     "cyanmint/lkm4ctr": {
-      "checked": 1796721940,
+      "checked": 1796808586,
       "release_id": 415938124,
       "valid": true,
       "prop": {
@@ -6839,7 +6824,7 @@
       "reason": "no_valid_module_zip"
     },
     "xeloria/resonancefx": {
-      "checked": 1796721951,
+      "checked": 1796808598,
       "release_id": 470711527,
       "valid": true,
       "prop": {
@@ -6889,7 +6874,7 @@
       "reason": "no_latest_release"
     },
     "verybaaad/znnext": {
-      "checked": 1796721949,
+      "checked": 1796808596,
       "release_id": 470205135,
       "valid": true,
       "prop": {
@@ -6909,7 +6894,7 @@
       "reason": "verified_zip_metadata"
     },
     "k3v1991/adguarddns4magisk-family": {
-      "checked": 1796721943,
+      "checked": 1796808589,
       "release_id": 131434657,
       "valid": true,
       "prop": {
@@ -6947,7 +6932,7 @@
       "valid": false
     },
     "k3v1991/comodo-securedns4magisk": {
-      "checked": 1796721943,
+      "checked": 1796808589,
       "release_id": 67537579,
       "valid": true,
       "prop": {
@@ -6968,7 +6953,7 @@
       "last_error": "HTTPError"
     },
     "k3v1991/dns.watch4magisk": {
-      "checked": 1796721943,
+      "checked": 1796808589,
       "release_id": 67538193,
       "valid": true,
       "prop": {
@@ -6989,7 +6974,7 @@
       "last_error": "HTTPError"
     },
     "bluescorpiovr/galaxyxr-modules": {
-      "checked": 1796721939,
+      "checked": 1796808585,
       "release_id": 424928335,
       "valid": true,
       "prop": {
@@ -7007,7 +6992,7 @@
       "last_error": "HTTPError"
     },
     "k3v1991/green2priv": {
-      "checked": 1796721943,
+      "checked": 1796808589,
       "release_id": 67533100,
       "valid": true,
       "prop": {
@@ -7028,7 +7013,7 @@
       "last_error": "HTTPError"
     },
     "k3v1991/green2priv-beta": {
-      "checked": 1796721943,
+      "checked": 1796808589,
       "release_id": 96935914,
       "valid": true,
       "prop": {
@@ -7071,7 +7056,7 @@
       "valid": false
     },
     "k3v1991/level3dns4magisk": {
-      "checked": 1796721943,
+      "checked": 1796808589,
       "release_id": 67537333,
       "valid": true,
       "prop": {
@@ -7097,7 +7082,7 @@
       "valid": false
     },
     "qvq9999/memkeep": {
-      "checked": 1796721950,
+      "checked": 1796808597,
       "release_id": 419115434,
       "valid": true,
       "prop": {
@@ -7118,7 +7103,7 @@
       "last_error": "HTTPError"
     },
     "colorxi/mithermaltuner": {
-      "checked": 1796721940,
+      "checked": 1796808585,
       "release_id": 418349813,
       "valid": true,
       "prop": {
@@ -7147,7 +7132,7 @@
       "reason": "no_valid_module_zip"
     },
     "ayoubvvch/privapp-systemizer-magisk": {
-      "checked": 1796721938,
+      "checked": 1796808584,
       "release_id": 418167721,
       "valid": true,
       "prop": {
@@ -7170,7 +7155,7 @@
       "valid": false
     },
     "k3v1991/quad9dns4magisk": {
-      "checked": 1796721943,
+      "checked": 1796808589,
       "release_id": 67531926,
       "valid": true,
       "prop": {
@@ -7208,7 +7193,7 @@
       "reason": "no_valid_module_zip"
     },
     "ayoubvvch/sshserver-magisk": {
-      "checked": 1796721938,
+      "checked": 1796808584,
       "release_id": 418220012,
       "valid": true,
       "prop": {
@@ -7226,7 +7211,7 @@
       "last_error": "HTTPError"
     },
     "k3v1991/yandex-dns4magisk-basic": {
-      "checked": 1796721943,
+      "checked": 1796808590,
       "release_id": 67534345,
       "valid": true,
       "prop": {
@@ -7247,7 +7232,7 @@
       "last_error": "HTTPError"
     },
     "k3v1991/yandex-dns4magisk-family": {
-      "checked": 1796721943,
+      "checked": 1796808590,
       "release_id": 67534090,
       "valid": true,
       "prop": {
@@ -7268,7 +7253,7 @@
       "last_error": "HTTPError"
     },
     "k3v1991/yandex-dns4magisk-safe": {
-      "checked": 1796721943,
+      "checked": 1796808590,
       "release_id": 67533806,
       "valid": true,
       "prop": {
@@ -7331,7 +7316,7 @@
       "reason": "no_valid_module_zip"
     },
     "ymuuuu/noemulator": {
-      "checked": 1796721953,
+      "checked": 1796808600,
       "release_id": 437512556,
       "valid": true,
       "prop": {
@@ -7352,7 +7337,7 @@
       "last_error": "HTTPError"
     },
     "kailoinf/phoneserver": {
-      "checked": 1796721943,
+      "checked": 1796808590,
       "release_id": 419237908,
       "valid": true,
       "prop": {
@@ -7373,7 +7358,7 @@
       "last_error": "HTTPError"
     },
     "orev7s/pillarbox": {
-      "checked": 1796721949,
+      "checked": 1796808596,
       "release_id": 418869597,
       "valid": true,
       "prop": {
@@ -7400,7 +7385,7 @@
       "reason": "no_latest_release"
     },
     "zubairehmad/shizuku_installer": {
-      "checked": 1796549049,
+      "checked": 1796808605,
       "release_id": 419279176,
       "valid": false,
       "reason": "no_valid_module_zip"
@@ -7429,7 +7414,7 @@
       "valid": false
     },
     "deserthouse/twemoji-resurrection": {
-      "checked": 1796721940,
+      "checked": 1796808586,
       "release_id": 387468267,
       "valid": true,
       "prop": {
@@ -7482,7 +7467,7 @@
       "reason": "no_valid_module_zip"
     },
     "shivrajtode/extradim-magisk": {
-      "checked": 1796721944,
+      "checked": 1796808591,
       "release_id": 449555483,
       "valid": true,
       "prop": {
@@ -7514,7 +7499,7 @@
       "reason": "no_latest_release"
     },
     "privshell/forge-git": {
-      "checked": 1796635743,
+      "checked": 1796808607,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
@@ -7567,7 +7552,7 @@
       "reason": "no_latest_release"
     },
     "orev7s/split": {
-      "checked": 1796721949,
+      "checked": 1796808596,
       "release_id": 419820866,
       "valid": true,
       "prop": {
@@ -7588,7 +7573,7 @@
       "last_error": "HTTPError"
     },
     "andresuhensleeby-a11y/thermal-fire-universal-v1.4.0": {
-      "checked": 1796721938,
+      "checked": 1796808584,
       "release_id": 420100416,
       "valid": true,
       "prop": {
@@ -7612,7 +7597,7 @@
       "reason": "no_latest_release"
     },
     "thewildjames/wild_tailscale": {
-      "checked": 1796721947,
+      "checked": 1796808594,
       "release_id": 434959932,
       "valid": true,
       "prop": {
@@ -7656,7 +7641,7 @@
       "reason": "no_valid_module_zip"
     },
     "privshell/gitmigrator-ksu": {
-      "checked": 1796635743,
+      "checked": 1796808607,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
@@ -7668,7 +7653,7 @@
       "reason": "no_latest_release"
     },
     "rchrdariza/moto-g15-raw": {
-      "checked": 1796721950,
+      "checked": 1796808597,
       "release_id": 421113718,
       "valid": true,
       "prop": {
@@ -7700,7 +7685,7 @@
       "reason": "no_valid_module_zip"
     },
     "alpha-liu-01/stylusctrl": {
-      "checked": 1796721938,
+      "checked": 1796808584,
       "release_id": 437279552,
       "valid": true,
       "prop": {
@@ -7724,7 +7709,7 @@
       "reason": "no_valid_module_zip"
     },
     "slopport/tq-android-perf": {
-      "checked": 1796721946,
+      "checked": 1796808593,
       "release_id": 436761148,
       "valid": true,
       "prop": {
@@ -7745,23 +7730,23 @@
       "last_error": "HTTPError"
     },
     "de4869/tunclash": {
-      "checked": 1796721940,
-      "release_id": 471726463,
+      "checked": 1796808586,
+      "release_id": 474645845,
       "valid": true,
       "prop": {
         "id": "mihomo_tproxy",
         "name": "TunClash 内核",
-        "version": "v1.6.1",
-        "versionCode": "22",
+        "version": "v1.6.3",
+        "versionCode": "24",
         "author": "TunClash",
         "description": "Root 级 mihomo 透明代理（TUN 全局接管，不占用 VPN 入口）。内置 WebUI，可脱离 App 独立使用；配合 TunClash App 体验更佳。"
       },
-      "zip": "https://github.com/De4869/tunclash/releases/download/v1.6.1/TunClash-Module-v1.6.1.zip",
+      "zip": "https://github.com/De4869/tunclash/releases/download/v1.6.3/TunClash-Module-v1.6.3.zip",
       "zip_count": 1,
       "valid_zip_count": 1,
-      "timestamp": 1796609655,
-      "size": 27547547,
-      "asset_name": "TunClash-Module-v1.6.1.zip",
+      "timestamp": 1796787355,
+      "size": 27548477,
+      "asset_name": "TunClash-Module-v1.6.3.zip",
       "reason": "verified_zip_metadata"
     },
     "kepsilent/appstart-confirm-module": {
@@ -7809,7 +7794,7 @@
       "valid": false
     },
     "vaccreate/glyphkeeper": {
-      "checked": 1796721949,
+      "checked": 1796808596,
       "release_id": 423288757,
       "valid": true,
       "prop": {
@@ -7841,7 +7826,7 @@
       "reason": "no_valid_module_zip"
     },
     "teamjcd/joycondroidcompanion": {
-      "checked": 1796721947,
+      "checked": 1796808594,
       "release_id": 447471906,
       "valid": true,
       "prop": {
@@ -7867,7 +7852,7 @@
       "reason": "no_valid_module_zip"
     },
     "lenluxue/plf110-touch-rate-sync": {
-      "checked": 1796721944,
+      "checked": 1796808591,
       "release_id": 430417797,
       "valid": true,
       "prop": {
@@ -7900,7 +7885,7 @@
       "reason": "no_valid_module_zip"
     },
     "z83208477-boop/secureguard-app": {
-      "checked": 1796549048,
+      "checked": 1796808604,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
@@ -7922,7 +7907,7 @@
       "valid": false
     },
     "rgws-liulai/anykeybox_module": {
-      "checked": 1796721951,
+      "checked": 1796808598,
       "release_id": 427457037,
       "valid": true,
       "prop": {
@@ -7943,13 +7928,13 @@
       "last_error": "HTTPError"
     },
     "privshell/apex-apps": {
-      "checked": 1796635743,
+      "checked": 1796808607,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "moscow146/callbridge": {
-      "checked": 1796721947,
+      "checked": 1796808593,
       "release_id": 438311903,
       "valid": true,
       "prop": {
@@ -7976,7 +7961,7 @@
       "reason": "no_valid_module_zip"
     },
     "nikakvo/gps-locker": {
-      "checked": 1796721949,
+      "checked": 1796808595,
       "release_id": 454268381,
       "valid": true,
       "prop": {
@@ -8008,7 +7993,7 @@
       "reason": "no_latest_release"
     },
     "ahmeturesin/magisk-module-android-11-pixel-launcher": {
-      "checked": 1796721937,
+      "checked": 1796808583,
       "release_id": 423403595,
       "valid": true,
       "prop": {
@@ -8026,7 +8011,7 @@
       "last_error": "HTTPError"
     },
     "narakai/magisk-vpn-tether": {
-      "checked": 1796721948,
+      "checked": 1796808595,
       "release_id": 430553703,
       "valid": true,
       "prop": {
@@ -8059,7 +8044,7 @@
       "reason": "no_valid_module_zip"
     },
     "slopport/tq-traders": {
-      "checked": 1796721946,
+      "checked": 1796808593,
       "release_id": 436781504,
       "valid": true,
       "prop": {
@@ -8080,7 +8065,7 @@
       "last_error": "HTTPError"
     },
     "ravindu644/usb-arsenal": {
-      "checked": 1796721950,
+      "checked": 1796808597,
       "release_id": 425538450,
       "valid": true,
       "prop": {
@@ -8119,7 +8104,7 @@
       "reason": "no_valid_module_zip"
     },
     "justmlc4real/disable-default-game-frame-rate": {
-      "checked": 1796721943,
+      "checked": 1796808589,
       "release_id": 424014062,
       "valid": true,
       "prop": {
@@ -8203,7 +8188,7 @@
       "reason": "no_latest_release"
     },
     "rgws-liulai/any_ca": {
-      "checked": 1796721951,
+      "checked": 1796808598,
       "release_id": 430540176,
       "valid": true,
       "prop": {
@@ -8254,7 +8239,7 @@
       "reason": "no_latest_release"
     },
     "kahramanedit/magisk-gifboot": {
-      "checked": 1796721943,
+      "checked": 1796808590,
       "release_id": 424819124,
       "valid": true,
       "prop": {
@@ -8287,7 +8272,7 @@
       "reason": "no_valid_module_zip"
     },
     "adrianageng7/projectx-webui": {
-      "checked": 1796721937,
+      "checked": 1796808583,
       "release_id": 425213500,
       "valid": true,
       "prop": {
@@ -8334,7 +8319,7 @@
       "valid": false
     },
     "leapdragon/xiaomiplaystorefix": {
-      "checked": 1796721944,
+      "checked": 1796808591,
       "release_id": 425178752,
       "valid": true,
       "prop": {
@@ -8367,7 +8352,7 @@
       "reason": "no_valid_module_zip"
     },
     "raafi-abir/acc-automatic-cache-cleaner": {
-      "checked": 1796721950,
+      "checked": 1796808597,
       "release_id": 445440961,
       "valid": true,
       "prop": {
@@ -8406,7 +8391,7 @@
       "reason": "no_valid_module_zip"
     },
     "ajfiles/call-of-duty-mobile-120fps-magisk": {
-      "checked": 1796721937,
+      "checked": 1796808583,
       "release_id": 426327012,
       "valid": true,
       "prop": {
@@ -8454,7 +8439,7 @@
       "reason": "no_latest_release"
     },
     "nikakvo/lan-cloak-arm64": {
-      "checked": 1796721949,
+      "checked": 1796808595,
       "release_id": 454268829,
       "valid": true,
       "prop": {
@@ -8556,7 +8541,7 @@
       "reason": "no_latest_release"
     },
     "zhanfg/kernelpatch-public": {
-      "checked": 1796549049,
+      "checked": 1796808604,
       "release_id": 332105893,
       "valid": false,
       "reason": "no_valid_module_zip"
@@ -8585,7 +8570,7 @@
       "valid": false
     },
     "2108282/zram-lz4kds-sddc-houji-6.1": {
-      "checked": 1796721937,
+      "checked": 1796808583,
       "release_id": 427429608,
       "valid": true,
       "prop": {
@@ -8644,7 +8629,7 @@
       "valid": false
     },
     "ravindu644/android-bridge": {
-      "checked": 1796721950,
+      "checked": 1796808597,
       "release_id": 432555904,
       "valid": true,
       "prop": {
@@ -8810,7 +8795,7 @@
       "valid": false
     },
     "nosiybugs/uu-wheel-evdev": {
-      "checked": 1796721949,
+      "checked": 1796808596,
       "release_id": 438182446,
       "valid": true,
       "prop": {
@@ -8843,7 +8828,7 @@
       "reason": "no_latest_release"
     },
     "kailashrs/camx-fullsize": {
-      "checked": 1796721943,
+      "checked": 1796808590,
       "release_id": 461795675,
       "valid": true,
       "prop": {
@@ -8923,7 +8908,7 @@
       "reason": "no_valid_module_zip"
     },
     "bennybrit/pixel-5g-enabler": {
-      "checked": 1796721939,
+      "checked": 1796808585,
       "release_id": 431343574,
       "valid": true,
       "prop": {
@@ -8941,7 +8926,7 @@
       "last_error": "HTTPError"
     },
     "mor4land/poco-m5-hyperos3-lockscreen": {
-      "checked": 1796721947,
+      "checked": 1796808593,
       "release_id": 431234343,
       "valid": true,
       "prop": {
@@ -9070,7 +9055,7 @@
       "reason": "no_valid_module_zip"
     },
     "dr-essence/cmf-true-stereo": {
-      "checked": 1796721940,
+      "checked": 1796808586,
       "release_id": 438369970,
       "valid": true,
       "prop": {
@@ -9117,7 +9102,7 @@
       "reason": "no_latest_release"
     },
     "thoitiettxl-cyber/pi-sing": {
-      "checked": 1796721947,
+      "checked": 1796808594,
       "release_id": 454388052,
       "valid": true,
       "prop": {
@@ -9196,7 +9181,7 @@
       "reason": "no_latest_release"
     },
     "nangongjing1/misans-module-for-magisk": {
-      "checked": 1796721948,
+      "checked": 1796808595,
       "release_id": 435238660,
       "valid": true,
       "prop": {
@@ -9311,7 +9296,7 @@
       "valid": false
     },
     "yudharn/hypercool": {
-      "checked": 1796721953,
+      "checked": 1796808600,
       "release_id": 472576682,
       "valid": true,
       "prop": {
@@ -9337,7 +9322,7 @@
       "reason": "no_valid_module_zip"
     },
     "albatrossmicrosystems/lazarus-xposed": {
-      "checked": 1796721938,
+      "checked": 1796808583,
       "release_id": 443162162,
       "valid": true,
       "prop": {
@@ -9399,7 +9384,7 @@
       "reason": "no_valid_module_zip"
     },
     "skypin969/clear-by-skypin": {
-      "checked": 1796721946,
+      "checked": 1796808593,
       "release_id": 437123037,
       "valid": true,
       "prop": {
@@ -9431,7 +9416,7 @@
       "reason": "no_latest_release"
     },
     "ahmed2111x/falcon_integrity_fix": {
-      "checked": 1796721937,
+      "checked": 1796808583,
       "release_id": 470030663,
       "valid": true,
       "prop": {
@@ -9451,7 +9436,7 @@
       "reason": "verified_zip_metadata"
     },
     "zanoshky/firewall-app": {
-      "checked": 1796549049,
+      "checked": 1796808604,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
@@ -9616,7 +9601,7 @@
       "valid": false
     },
     "silvertax/force-skiavk": {
-      "checked": 1796721946,
+      "checked": 1796808592,
       "release_id": 441460878,
       "valid": true,
       "prop": {
@@ -9685,7 +9670,7 @@
       "reason": "no_latest_release"
     },
     "silvertax/phhims-volte-o2": {
-      "checked": 1796721946,
+      "checked": 1796808593,
       "release_id": 473465702,
       "valid": true,
       "prop": {
@@ -9746,7 +9731,7 @@
       "reason": "no_latest_release"
     },
     "nightmean/android-adb-over-tcp-at-boot": {
-      "checked": 1796721949,
+      "checked": 1796808595,
       "release_id": 438426841,
       "valid": true,
       "prop": {
@@ -9779,7 +9764,7 @@
       "reason": "no_latest_release"
     },
     "andyching168/gwallet-cardart": {
-      "checked": 1796721938,
+      "checked": 1796808584,
       "release_id": 440075743,
       "valid": true,
       "prop": {
@@ -9845,7 +9830,7 @@
       "reason": "no_valid_module_zip"
     },
     "shuo67713-stack/smoothflow": {
-      "checked": 1796721944,
+      "checked": 1796808591,
       "release_id": 440030905,
       "valid": true,
       "prop": {
@@ -9872,8 +9857,8 @@
       "reason": "no_valid_module_zip"
     },
     "zakariaadem/unbloat-releases": {
-      "checked": 1796549049,
-      "release_id": 454066433,
+      "checked": 1796808604,
+      "release_id": 471241826,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
@@ -9884,7 +9869,7 @@
       "reason": "no_valid_module_zip"
     },
     "aethermagee/android-sshd": {
-      "checked": 1796721937,
+      "checked": 1796808583,
       "release_id": 441931749,
       "valid": true,
       "prop": {
@@ -9902,7 +9887,7 @@
       "last_error": "HTTPError"
     },
     "hafiezanarman/cj7x-mlbb-boost-universal-v1.1.0": {
-      "checked": 1796721942,
+      "checked": 1796808588,
       "release_id": 441385989,
       "valid": true,
       "prop": {
@@ -9961,7 +9946,7 @@
       "reason": "no_valid_module_zip"
     },
     "idklelpigeon/liveboot-enhanced": {
-      "checked": 1796721942,
+      "checked": 1796808588,
       "release_id": 441813995,
       "valid": true,
       "prop": {
@@ -9995,7 +9980,7 @@
       "valid": false
     },
     "vd171/vd-backup": {
-      "checked": 1796721955,
+      "checked": 1796808602,
       "release_id": 472835824,
       "valid": true,
       "prop": {
@@ -10015,7 +10000,7 @@
       "reason": "verified_zip_metadata"
     },
     "wfire06100/wallet-card-audit": {
-      "checked": 1796721951,
+      "checked": 1796808598,
       "release_id": 450443958,
       "valid": true,
       "prop": {
@@ -10035,7 +10020,7 @@
       "reason": "verified_zip_metadata"
     },
     "meetox80/zflip3": {
-      "checked": 1796721946,
+      "checked": 1796808592,
       "release_id": 441670075,
       "valid": true,
       "prop": {
@@ -10062,7 +10047,7 @@
       "reason": "no_valid_module_zip"
     },
     "hafiezanarman/bootloop-protection-v1.1": {
-      "checked": 1796721942,
+      "checked": 1796808588,
       "release_id": 443207980,
       "valid": true,
       "prop": {
@@ -10086,7 +10071,7 @@
       "reason": "no_valid_module_zip"
     },
     "zycalone/dsh-termux-oneclick": {
-      "checked": 1796549049,
+      "checked": 1796808605,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
@@ -10098,7 +10083,7 @@
       "reason": "no_latest_release"
     },
     "mods-center/hyperos-rust-launcher-mod": {
-      "checked": 1796635747,
+      "checked": 1796808610,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
@@ -10134,7 +10119,7 @@
       "reason": "no_valid_module_zip"
     },
     "luoyi0914/thermocharge": {
-      "checked": 1796721945,
+      "checked": 1796808591,
       "release_id": 453660429,
       "valid": true,
       "prop": {
@@ -10165,7 +10150,7 @@
       "reason": "no_valid_module_zip"
     },
     "cpufreestyle/bg-keepalive": {
-      "checked": 1796721940,
+      "checked": 1796808586,
       "release_id": 446516265,
       "valid": true,
       "prop": {
@@ -10185,7 +10170,7 @@
       "reason": "verified_zip_metadata"
     },
     "ritikthakur22/brightnesscontrol": {
-      "checked": 1796721951,
+      "checked": 1796808598,
       "release_id": 347806249,
       "valid": true,
       "prop": {
@@ -10217,7 +10202,7 @@
       "valid": false
     },
     "lan13443/google-photo-on-xringo1": {
-      "checked": 1796721949,
+      "checked": 1796808595,
       "release_id": 460557596,
       "valid": true,
       "prop": {
@@ -10237,7 +10222,7 @@
       "reason": "verified_zip_metadata"
     },
     "caullenomdahl/grab-netprinter": {
-      "checked": 1796721939,
+      "checked": 1796808585,
       "release_id": 444257977,
       "valid": true,
       "prop": {
@@ -10255,7 +10240,7 @@
       "last_error": "HTTPError"
     },
     "blueokanna/oneplus_beast": {
-      "checked": 1796721939,
+      "checked": 1796808585,
       "release_id": 444199371,
       "valid": true,
       "prop": {
@@ -10273,7 +10258,7 @@
       "last_error": "HTTPError"
     },
     "ban-sky/openeuicc_for_magisk": {
-      "checked": 1796721938,
+      "checked": 1796808584,
       "release_id": 444378158,
       "valid": true,
       "prop": {
@@ -10315,23 +10300,23 @@
       "reason": "no_latest_release"
     },
     "justadeayo/viper4-xf": {
-      "checked": 1796721943,
-      "release_id": 470735844,
+      "checked": 1796808589,
+      "release_id": 474392206,
       "valid": true,
       "prop": {
         "id": "Viper4-XF",
         "name": "Viper4-XF",
-        "version": "v2.2.1",
-        "versionCode": "20261205",
+        "version": "v2.2.2",
+        "versionCode": "20261208",
         "author": "Justus26",
         "description": "Viper4-XF: ViPER4Android DSP with a KernelSU WebUI. Built on the reverse-engineered ViPER4Android driver."
       },
-      "zip": "https://github.com/Justadeayo/Viper4-XF/releases/download/v2.2.1/Viper4-XF-v2.2.1.zip",
+      "zip": "https://github.com/Justadeayo/Viper4-XF/releases/download/v2.2.2/Viper4-XF-v2.2.2.zip",
       "zip_count": 1,
       "valid_zip_count": 1,
-      "timestamp": 1796513157,
-      "size": 1584999,
-      "asset_name": "Viper4-XF-v2.2.1.zip",
+      "timestamp": 1796767346,
+      "size": 1585559,
+      "asset_name": "Viper4-XF-v2.2.2.zip",
       "reason": "verified_zip_metadata"
     },
     "ritikthakur22/wifi_analyzer_app": {
@@ -10364,7 +10349,7 @@
       "reason": "no_valid_module_zip"
     },
     "doezer/caros-profile-switcher": {
-      "checked": 1796721940,
+      "checked": 1796808586,
       "release_id": 463894350,
       "valid": true,
       "prop": {
@@ -10413,7 +10398,7 @@
       "valid": false
     },
     "hiruko-puppetmaster/infinix-loading-bootanimation": {
-      "checked": 1796721942,
+      "checked": 1796808588,
       "release_id": 445376316,
       "valid": true,
       "prop": {
@@ -10490,7 +10475,7 @@
       "reason": "no_latest_release"
     },
     "1213015988/verity-guard": {
-      "checked": 1796721937,
+      "checked": 1796808583,
       "release_id": 445109198,
       "valid": true,
       "prop": {
@@ -10508,7 +10493,7 @@
       "last_error": "HTTPError"
     },
     "loficore/wg-user": {
-      "checked": 1796721944,
+      "checked": 1796808591,
       "release_id": 446015054,
       "valid": true,
       "prop": {
@@ -10529,7 +10514,7 @@
       "last_error": "HTTPError"
     },
     "wanyoou/adbenable": {
-      "checked": 1796721953,
+      "checked": 1796808600,
       "release_id": 446931285,
       "valid": true,
       "prop": {
@@ -10549,121 +10534,121 @@
       "reason": "verified_zip_metadata"
     },
     "lightjunction/alilogincompat": {
-      "checked": 1796635745,
+      "checked": 1796808609,
       "release_id": 445850772,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "flmueller/andborg": {
-      "checked": 1796635745,
+      "checked": 1796808608,
       "release_id": 453487434,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "behrooz140/behi-kernel-sm-a145p": {
-      "checked": 1796635743,
+      "checked": 1796808606,
       "release_id": 460127847,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "paulfremfrem-cmyk/dockflow": {
-      "checked": 1796635746,
+      "checked": 1796808610,
       "release_id": 445574007,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "misaka5202/droidspaces-lkm": {
-      "checked": 1796635746,
+      "checked": 1796808609,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "sharl210/dsh-go-shell-policy": {
-      "checked": 1796635748,
+      "checked": 1796808611,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "wcx888/fackwatch": {
-      "checked": 1796635748,
+      "checked": 1796808611,
       "release_id": 456779896,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "carlengoss/galaxy-tab-s10-fe-root-temporal": {
-      "checked": 1796635744,
+      "checked": 1796808607,
       "release_id": 445824692,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "hinzdc/hyperbatteryinfo": {
-      "checked": 1796635745,
+      "checked": 1796808608,
       "release_id": 445848296,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "mods-center/hyperos-launcher-mod-lite": {
-      "checked": 1796635747,
+      "checked": 1796808610,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "mods-center/ios-control-center-hyperos": {
-      "checked": 1796635748,
+      "checked": 1796808611,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "shivam01anand/just-the-apps": {
-      "checked": 1796635748,
+      "checked": 1796808611,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "mods-center/lawnchair_mod": {
-      "checked": 1796635748,
+      "checked": 1796808611,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "mods-center/miui_launcher_mod": {
-      "checked": 1796635748,
+      "checked": 1796808611,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "mods-center/miui_plugin": {
-      "checked": 1796635748,
+      "checked": 1796808611,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "mods-center/monet-picker": {
-      "checked": 1796635748,
+      "checked": 1796808611,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "jaba-script/mousemanager": {
-      "checked": 1796635745,
+      "checked": 1796808608,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "mods-center/package-installer": {
-      "checked": 1796635748,
+      "checked": 1796808611,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "jamal2362/reboot-to-coreelec": {
-      "checked": 1796635745,
+      "checked": 1796808608,
       "release_id": 450287072,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "stupidgiraffe/rootatlas": {
-      "checked": 1796635748,
+      "checked": 1796808611,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
@@ -10675,7 +10660,7 @@
       "reason": "no_valid_module_zip"
     },
     "mods-center/apk-signature-verification-patch": {
-      "checked": 1796635747,
+      "checked": 1796808610,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
@@ -10693,7 +10678,7 @@
       "reason": "no_valid_module_zip"
     },
     "isac12345/hsin": {
-      "checked": 1796721942,
+      "checked": 1796808588,
       "release_id": 445819723,
       "valid": true,
       "prop": {
@@ -10713,7 +10698,7 @@
       "reason": "verified_zip_metadata"
     },
     "nader295/maxmanager": {
-      "checked": 1796721948,
+      "checked": 1796808595,
       "release_id": 455566827,
       "valid": true,
       "prop": {
@@ -10733,7 +10718,7 @@
       "reason": "verified_zip_metadata"
     },
     "immalware/meow-icon-shape-magisk": {
-      "checked": 1796721942,
+      "checked": 1796808588,
       "release_id": 447344746,
       "valid": true,
       "prop": {
@@ -10759,7 +10744,7 @@
       "reason": "no_latest_release"
     },
     "mieaiiii/oplus-antidizzy-module": {
-      "checked": 1796721946,
+      "checked": 1796808592,
       "release_id": 448763508,
       "valid": true,
       "prop": {
@@ -10791,7 +10776,7 @@
       "reason": "no_latest_release"
     },
     "leanxmodulostk/smallbattery": {
-      "checked": 1796721944,
+      "checked": 1796808591,
       "release_id": 447216501,
       "valid": true,
       "prop": {
@@ -10811,7 +10796,7 @@
       "reason": "verified_zip_metadata"
     },
     "reinanbr/uburoot": {
-      "checked": 1796721951,
+      "checked": 1796808598,
       "release_id": 454107698,
       "valid": true,
       "prop": {
@@ -10849,7 +10834,7 @@
       "reason": "no_latest_release"
     },
     "d3sox/adb-tcp-toggle": {
-      "checked": 1796721940,
+      "checked": 1796808586,
       "release_id": 450250714,
       "valid": true,
       "prop": {
@@ -10869,73 +10854,73 @@
       "reason": "verified_zip_metadata"
     },
     "cjsalute/android-iphone-duo-statusbar": {
-      "checked": 1796635745,
+      "checked": 1796808608,
       "release_id": 450225247,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "decadentcoffee/clean-decent-tablet": {
-      "checked": 1796635745,
+      "checked": 1796808608,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "olippo/console-switcher": {
-      "checked": 1796635746,
+      "checked": 1796808609,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "cubsync/cubclone": {
-      "checked": 1796635745,
+      "checked": 1796808608,
       "release_id": 462444901,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "yyyyyyyan/droid-atlas": {
-      "checked": 1796635748,
+      "checked": 1796808611,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "opc007/esp32-phone-agent": {
-      "checked": 1796635746,
+      "checked": 1796808609,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "candidohernandez148-spec/firewalldns": {
-      "checked": 1796635744,
+      "checked": 1796808607,
       "release_id": 448106635,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "samantha-fd/freezer": {
-      "checked": 1796635747,
+      "checked": 1796808610,
       "release_id": 449641963,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "orynnx/hicreate-regulated": {
-      "checked": 1796635746,
+      "checked": 1796808610,
       "release_id": 449748263,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "ivanmaspa/hypernowbar": {
-      "checked": 1796635745,
+      "checked": 1796808608,
       "release_id": 450218872,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "ybblab/jiumi": {
-      "checked": 1796635748,
+      "checked": 1796808611,
       "release_id": 471344681,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "nanhe-ovo/nanhe_ovo-module": {
-      "checked": 1796721948,
+      "checked": 1796808595,
       "release_id": 458342557,
       "valid": true,
       "prop": {
@@ -10955,7 +10940,7 @@
       "reason": "verified_zip_metadata"
     },
     "wuyands/oatforge": {
-      "checked": 1796635748,
+      "checked": 1796808611,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
@@ -10967,23 +10952,23 @@
       "reason": "no_valid_module_zip"
     },
     "incognito-coder/passwall-android": {
-      "checked": 1796721942,
-      "release_id": 472001539,
+      "checked": 1796808588,
+      "release_id": 474838366,
       "valid": true,
       "prop": {
         "id": "passwall-android",
         "name": "Passwall Transparent Proxy (Xray)",
-        "version": "v1.2.7",
-        "versionCode": "127",
+        "version": "v1.2.8",
+        "versionCode": "128",
         "author": "Incognito-Coder",
         "description": "OpenWrt Passwall-style transparent proxy for wlan, hotspot & NAT with Web UI (Android 6-16, ARMv7/ARM64)."
       },
-      "zip": "https://github.com/Incognito-Coder/passwall-android/releases/download/v1.2.7/passwall-android-v1.2.7-universal.zip",
+      "zip": "https://github.com/Incognito-Coder/passwall-android/releases/download/v1.2.8/passwall-android-v1.2.8-universal.zip",
       "zip_count": 3,
       "valid_zip_count": 3,
-      "timestamp": 1796632441,
-      "size": 36766559,
-      "asset_name": "passwall-android-v1.2.7-universal.zip",
+      "timestamp": 1796802625,
+      "size": 36919909,
+      "asset_name": "passwall-android-v1.2.8-universal.zip",
       "reason": "verified_zip_metadata"
     },
     "pecaboo/pc-engine-xring-o1": {
@@ -10993,31 +10978,31 @@
       "reason": "no_latest_release"
     },
     "rmofficial/phoenixrecover": {
-      "checked": 1796635747,
+      "checked": 1796808610,
       "release_id": 455327207,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "sanjoyingti/rebuildtheapkrootfilesjaiho777-261118-2252": {
-      "checked": 1796635747,
+      "checked": 1796808610,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "nerix-labs/tikmod": {
-      "checked": 1796635746,
+      "checked": 1796808609,
       "release_id": 455866378,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "blockman3063/totpull": {
-      "checked": 1796635743,
+      "checked": 1796808607,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "seimodev/xiaoaiswitch": {
-      "checked": 1796635747,
+      "checked": 1796808610,
       "release_id": 456879930,
       "valid": false,
       "reason": "no_valid_module_zip"
@@ -11041,7 +11026,7 @@
       "reason": "no_valid_module_zip"
     },
     "zephyr7030/fakescreen-lite": {
-      "checked": 1796721954,
+      "checked": 1796808601,
       "release_id": 470850949,
       "valid": true,
       "prop": {
@@ -11073,7 +11058,7 @@
       "reason": "no_valid_module_zip"
     },
     "cheems-boop/nortc-leak": {
-      "checked": 1796721943,
+      "checked": 1796808589,
       "release_id": 451597460,
       "valid": true,
       "prop": {
@@ -11105,13 +11090,13 @@
       "reason": "no_valid_module_zip"
     },
     "silentnode-dev/pixel-8-pro-ru-network-fix": {
-      "checked": 1796635737,
+      "checked": 1796808605,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "xe-ark/sbc-xq-hyperos": {
-      "checked": 1796721953,
+      "checked": 1796808600,
       "release_id": 446787465,
       "valid": true,
       "prop": {
@@ -11173,7 +11158,7 @@
       "reason": "no_valid_module_zip"
     },
     "wabilzamri1236-wq/alya-disable-thermal": {
-      "checked": 1796721953,
+      "checked": 1796808600,
       "release_id": 452552235,
       "valid": true,
       "prop": {
@@ -11229,7 +11214,7 @@
       "reason": "no_valid_module_zip"
     },
     "fleshoo/phonelink-aosp-module": {
-      "checked": 1796721944,
+      "checked": 1796808590,
       "release_id": 452609446,
       "valid": true,
       "prop": {
@@ -11291,55 +11276,55 @@
       "reason": "no_latest_release"
     },
     "rushiranpise/aa-next": {
-      "checked": 1796635747,
+      "checked": 1796808610,
       "release_id": 463836352,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "gaoyilun/adbswitch": {
-      "checked": 1796635745,
+      "checked": 1796808608,
       "release_id": 465156279,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "knowamit/android-doctor-app": {
-      "checked": 1796635745,
+      "checked": 1796808609,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "mtyf9/android-touch-block-module": {
-      "checked": 1796635746,
+      "checked": 1796808609,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "deshan555/andromon-android": {
-      "checked": 1796635745,
+      "checked": 1796808608,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "godswisdomv1/auto-clicker-nega": {
-      "checked": 1796635745,
+      "checked": 1796808608,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "varmaleena/deadzone": {
-      "checked": 1796635748,
+      "checked": 1796808611,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "iiscshuttlers/iiscshuttlers.github.io": {
-      "checked": 1796635745,
+      "checked": 1796808608,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "mengalpratik/matrixmodule": {
-      "checked": 1796721946,
+      "checked": 1796808592,
       "release_id": 459029859,
       "valid": true,
       "prop": {
@@ -11359,25 +11344,25 @@
       "reason": "verified_zip_metadata"
     },
     "kakashi-1v1/neoglass": {
-      "checked": 1796635745,
+      "checked": 1796808608,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "jminn0/offscreen-android": {
-      "checked": 1796635745,
+      "checked": 1796808608,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "heimi51168/planyourtv": {
-      "checked": 1796635745,
+      "checked": 1796808608,
       "release_id": 468875267,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "solomag/tidalconnecttailscale": {
-      "checked": 1796635748,
+      "checked": 1796808611,
       "release_id": 453637075,
       "valid": false,
       "reason": "no_valid_module_zip"
@@ -11431,7 +11416,7 @@
       "reason": "no_valid_module_zip"
     },
     "jeoor/kayro-secureguard-lite": {
-      "checked": 1796721944,
+      "checked": 1796808590,
       "release_id": 454346051,
       "valid": true,
       "prop": {
@@ -11457,7 +11442,7 @@
       "reason": "no_latest_release"
     },
     "suspectworkers/omk-pif-suite": {
-      "checked": 1796721952,
+      "checked": 1796808599,
       "release_id": 467716292,
       "valid": true,
       "prop": {
@@ -11495,55 +11480,55 @@
       "reason": "no_valid_module_zip"
     },
     "jminn0/ai-background-screen": {
-      "checked": 1796635745,
+      "checked": 1796808608,
       "release_id": 456448510,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "bunthoeurndim/aionlink-open-x": {
-      "checked": 1796635743,
+      "checked": 1796808607,
       "release_id": 471040967,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "airytwist/airytwist.github.io": {
-      "checked": 1796635743,
+      "checked": 1796808606,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "cihat-aslan/appnetblocker": {
-      "checked": 1796635744,
+      "checked": 1796808607,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "nguyenthanhan12062001/chatbot": {
-      "checked": 1796635746,
+      "checked": 1796808609,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "vexselene/cloak": {
-      "checked": 1796635748,
+      "checked": 1796808611,
       "release_id": 455967883,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "dreamydimka/dreamydimka.github.io": {
-      "checked": 1796635745,
+      "checked": 1796808608,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "deepakpal25/flutter_security_suite": {
-      "checked": 1796635745,
+      "checked": 1796808608,
       "release_id": 290379807,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "fawpie/galaxy-tab-s9-fe-plus-gsi-autobrightness": {
-      "checked": 1796721943,
+      "checked": 1796808589,
       "release_id": 455298446,
       "valid": true,
       "prop": {
@@ -11563,31 +11548,31 @@
       "reason": "verified_zip_metadata"
     },
     "diaoshabu-coder/icon-workshop": {
-      "checked": 1796635745,
+      "checked": 1796808608,
       "release_id": 456370113,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "theoverthinkerdev/lyra-hasremote-fix": {
-      "checked": 1796635748,
+      "checked": 1796808611,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "jasirvoriya/miaocast-releases": {
-      "checked": 1796635745,
+      "checked": 1796808608,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "sarat03/monomode": {
-      "checked": 1796635747,
+      "checked": 1796808610,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "aaronmurniadi/morphe-autodetach": {
-      "checked": 1796721942,
+      "checked": 1796808587,
       "release_id": 455907957,
       "valid": true,
       "prop": {
@@ -11607,13 +11592,13 @@
       "reason": "verified_zip_metadata"
     },
     "ak1o-t/nothingbluricons": {
-      "checked": 1796635743,
+      "checked": 1796808606,
       "release_id": 460603766,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "ak1o-t/nothingphone3-display-120hz-unlocker": {
-      "checked": 1796721943,
+      "checked": 1796808589,
       "release_id": 461024371,
       "valid": true,
       "prop": {
@@ -11633,7 +11618,7 @@
       "reason": "verified_zip_metadata"
     },
     "zzyyyds88/sextant": {
-      "checked": 1796721955,
+      "checked": 1796808603,
       "release_id": 456425465,
       "valid": true,
       "prop": {
@@ -11653,7 +11638,7 @@
       "reason": "verified_zip_metadata"
     },
     "5jona/sideveil-proxy": {
-      "checked": 1796721942,
+      "checked": 1796808587,
       "release_id": 471737179,
       "valid": true,
       "prop": {
@@ -11673,49 +11658,49 @@
       "reason": "verified_zip_metadata"
     },
     "vladivostok1017/vangogh-kernel-ksu": {
-      "checked": 1796635748,
+      "checked": 1796808611,
       "release_id": 455599303,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "mateusseiboth/android_packages_apps_pcinstaller": {
-      "checked": 1796635747,
+      "checked": 1796808610,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "sdex/androidideditorv2": {
-      "checked": 1796635748,
+      "checked": 1796808611,
       "release_id": 453918216,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "jasirvoriya/cozyting": {
-      "checked": 1796635747,
+      "checked": 1796808610,
       "release_id": 464338059,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "martin-atanasov123/deskhub-a10": {
-      "checked": 1796635747,
+      "checked": 1796808610,
       "release_id": 466934985,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "snzlabs/device-mask": {
-      "checked": 1796635748,
+      "checked": 1796808611,
       "release_id": 467318205,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "spizganed/fastroot": {
-      "checked": 1796635748,
+      "checked": 1796808611,
       "release_id": 457230301,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "xhamon1/fix-netflix-l1": {
-      "checked": 1796721953,
+      "checked": 1796808600,
       "release_id": 457389969,
       "valid": true,
       "prop": {
@@ -11735,7 +11720,7 @@
       "reason": "verified_zip_metadata"
     },
     "denniswung/gamepaddex": {
-      "checked": 1796721948,
+      "checked": 1796808594,
       "release_id": 460242150,
       "valid": true,
       "prop": {
@@ -11755,37 +11740,37 @@
       "reason": "verified_zip_metadata"
     },
     "jacwhylj004-sketch/jacwhylj004-sketch.github.io": {
-      "checked": 1796635747,
+      "checked": 1796808610,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "e2168708352-web/kihan-esp-legacy": {
-      "checked": 1796635747,
+      "checked": 1796808610,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "mekhontsev/magicdesk": {
-      "checked": 1796635747,
-      "release_id": 471348347,
+      "checked": 1796808610,
+      "release_id": 474610661,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "ikoctya/mifarerill": {
-      "checked": 1796635747,
+      "checked": 1796808610,
       "release_id": 459170737,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "fishyorkcity67/netzsperre": {
-      "checked": 1796635747,
+      "checked": 1796808610,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "codertcy/nomount-user-certs": {
-      "checked": 1796721947,
+      "checked": 1796808593,
       "release_id": 456770088,
       "valid": true,
       "prop": {
@@ -11805,38 +11790,38 @@
       "reason": "verified_zip_metadata"
     },
     "ak1o-t/nothingblurshortcuts": {
-      "checked": 1796635747,
+      "checked": 1796808610,
       "release_id": 463193251,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "sabinaya-404/pixelmm-lsposed": {
-      "checked": 1796635748,
+      "checked": 1796808611,
       "release_id": 470485061,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "subcast/subcast": {
-      "checked": 1796635748,
+      "checked": 1796808611,
       "release_id": 458852680,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "yorudev-ryland/tandem": {
-      "checked": 1796635748,
+      "checked": 1796808611,
       "release_id": 457208661,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "dunxuan/tgfastviewer": {
-      "checked": 1796635747,
+      "checked": 1796808610,
       "release_id": 457490394,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "aarcnoa/zhiyou": {
-      "checked": 1796635746,
-      "release_id": 460372140,
+      "checked": 1796808609,
+      "release_id": 473849189,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
@@ -11847,7 +11832,7 @@
       "reason": "no_latest_release"
     },
     "bokaroka/generic": {
-      "checked": 1796721947,
+      "checked": 1796808593,
       "release_id": 187489295,
       "valid": true,
       "prop": {
@@ -11873,7 +11858,7 @@
       "reason": "no_latest_release"
     },
     "chisewaguri/ksu-ssh": {
-      "checked": 1796721949,
+      "checked": 1796808595,
       "release_id": 462078103,
       "valid": true,
       "prop": {
@@ -11899,7 +11884,7 @@
       "reason": "no_latest_release"
     },
     "trprkkk/magisk-wifi-band-preference": {
-      "checked": 1796721952,
+      "checked": 1796808599,
       "release_id": 457809419,
       "valid": true,
       "prop": {
@@ -12015,25 +12000,25 @@
       "reason": "no_valid_module_zip"
     },
     "narish611/apple-music-fix": {
-      "checked": 1796635746,
+      "checked": 1796808609,
       "release_id": 459689259,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "lonlsme/auroraapp": {
-      "checked": 1796635746,
+      "checked": 1796808609,
       "release_id": 461461501,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "killersparrow1/clash-trackers": {
-      "checked": 1796635745,
+      "checked": 1796808609,
       "release_id": 471736485,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "ilkygul/dex-display-control": {
-      "checked": 1796721948,
+      "checked": 1796808594,
       "release_id": 449317863,
       "valid": true,
       "prop": {
@@ -12053,49 +12038,49 @@
       "reason": "verified_zip_metadata"
     },
     "xposed-modules-repo/io.github.dszsu.smapix": {
-      "checked": 1796635747,
+      "checked": 1796808610,
       "release_id": 462158955,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "liam-hyl/kdeautoclip": {
-      "checked": 1796635745,
+      "checked": 1796808609,
       "release_id": 459575615,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "berkwe/open-vcam": {
-      "checked": 1796635743,
+      "checked": 1796808607,
       "release_id": 459434572,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "matthew777777/perfoverlay": {
-      "checked": 1796635746,
+      "checked": 1796808609,
       "release_id": 410475140,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "aman-khan-786/pro-logcat": {
-      "checked": 1796635743,
+      "checked": 1796808606,
       "release_id": 459638742,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "yusrkalaj-create/samsung-multiuser-enablement": {
-      "checked": 1796635747,
+      "checked": 1796808611,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "dszsu/smapix": {
-      "checked": 1796635744,
+      "checked": 1796808607,
       "release_id": 462155573,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "alfnnnnyy/ssh-ksu": {
-      "checked": 1796721947,
+      "checked": 1796808593,
       "release_id": 461356890,
       "valid": true,
       "prop": {
@@ -12115,7 +12100,7 @@
       "reason": "verified_zip_metadata"
     },
     "jas0n1ee0315/strongbox-oplimit-unlocker": {
-      "checked": 1796721948,
+      "checked": 1796808594,
       "release_id": 458925423,
       "valid": true,
       "prop": {
@@ -12135,43 +12120,43 @@
       "reason": "verified_zip_metadata"
     },
     "ravihalajole/veristaller": {
-      "checked": 1796635746,
+      "checked": 1796808610,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "maixuanfeng1/vigil": {
-      "checked": 1796635746,
-      "release_id": 469185651,
+      "checked": 1796808609,
+      "release_id": 473833847,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "kerenpandi71-collab/virtual-external-display": {
-      "checked": 1796635745,
+      "checked": 1796808609,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "ykl03/vpntether": {
-      "checked": 1796635747,
+      "checked": 1796808611,
       "release_id": 459194078,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "zz5644934-design/almazoom": {
-      "checked": 1796635749,
+      "checked": 1796808611,
       "release_id": 454703100,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "mrrininfo/android-linux-mt5": {
-      "checked": 1796635747,
+      "checked": 1796808610,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "prithic05/android17-lhdc-v5-universal": {
-      "checked": 1796721950,
+      "checked": 1796808597,
       "release_id": 460653495,
       "valid": true,
       "prop": {
@@ -12191,19 +12176,19 @@
       "reason": "verified_zip_metadata"
     },
     "lwtdzh/appdesk": {
-      "checked": 1796635747,
+      "checked": 1796808610,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "hotaro26/brik": {
-      "checked": 1796635746,
+      "checked": 1796808609,
       "release_id": 464285961,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "f1owkang/crecordevolution": {
-      "checked": 1796721948,
+      "checked": 1796808594,
       "release_id": 467682081,
       "valid": true,
       "prop": {
@@ -12223,67 +12208,67 @@
       "reason": "verified_zip_metadata"
     },
     "hehe15855/dshgoxpandh": {
-      "checked": 1796635746,
+      "checked": 1796808609,
       "release_id": 467225835,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "somilkhan/eclipse-2": {
-      "checked": 1796635748,
+      "checked": 1796808611,
       "release_id": 461455858,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "10268697/gkd-xap": {
-      "checked": 1796635745,
+      "checked": 1796808608,
       "release_id": 463253279,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "ksrujankanth/longlapse": {
-      "checked": 1796635746,
+      "checked": 1796808609,
       "release_id": 470629912,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "al3nkboot/mi5g-debloat": {
-      "checked": 1796635746,
+      "checked": 1796808609,
       "release_id": 460557104,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "duskstarxiao/multispace": {
-      "checked": 1796635746,
+      "checked": 1796808609,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "3056810551/mumu-android15-modules": {
-      "checked": 1796635746,
+      "checked": 1796808609,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "dopoil/phonemicguard": {
-      "checked": 1796635746,
+      "checked": 1796808609,
       "release_id": 460588875,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "jsocarras975-hub/privacyscreen": {
-      "checked": 1796635746,
+      "checked": 1796808609,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "noobie3dprinting/root-cellar": {
-      "checked": 1796635747,
+      "checked": 1796808610,
       "release_id": 460889273,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "earlchen945/secondspacehotspotguard": {
-      "checked": 1796721948,
+      "checked": 1796808594,
       "release_id": 460628387,
       "valid": true,
       "prop": {
@@ -12303,7 +12288,7 @@
       "reason": "verified_zip_metadata"
     },
     "yassernull/skia-motion-blur": {
-      "checked": 1796721953,
+      "checked": 1796808600,
       "release_id": 460420880,
       "valid": true,
       "prop": {
@@ -12323,25 +12308,25 @@
       "reason": "verified_zip_metadata"
     },
     "realmoai/spotify-multipoint-guard": {
-      "checked": 1796635748,
+      "checked": 1796808611,
       "release_id": 462362317,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "xyzovo/timeleak": {
-      "checked": 1796635748,
+      "checked": 1796808611,
       "release_id": 467036885,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "nxdyy/wallpaperengineplus": {
-      "checked": 1796635748,
+      "checked": 1796808611,
       "release_id": 461481521,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "hongphong5115/zygote-heap-scrub": {
-      "checked": 1796721948,
+      "checked": 1796808594,
       "release_id": 460315380,
       "valid": true,
       "prop": {
@@ -12373,7 +12358,7 @@
       "reason": "no_latest_release"
     },
     "poliipietro-cmd/galaxy-a57-highend-animations": {
-      "checked": 1796721950,
+      "checked": 1796808597,
       "release_id": 461623407,
       "valid": true,
       "prop": {
@@ -12399,7 +12384,7 @@
       "reason": "no_valid_module_zip"
     },
     "inverx/lysis": {
-      "checked": 1796721948,
+      "checked": 1796808594,
       "release_id": 462049344,
       "valid": true,
       "prop": {
@@ -12431,7 +12416,7 @@
       "reason": "no_valid_module_zip"
     },
     "kaixenberg/nidhiwakelockblocker": {
-      "checked": 1796721948,
+      "checked": 1796808595,
       "release_id": 461557181,
       "valid": true,
       "prop": {
@@ -12451,7 +12436,7 @@
       "reason": "verified_zip_metadata"
     },
     "kaixenberg/noadbroot": {
-      "checked": 1796721948,
+      "checked": 1796808595,
       "release_id": 461557222,
       "valid": true,
       "prop": {
@@ -12477,7 +12462,7 @@
       "reason": "ambiguous_multiple_module_ids"
     },
     "rahulhingve/oneplus8t-dualband-hotspot-wifi": {
-      "checked": 1796721950,
+      "checked": 1796808597,
       "release_id": 464823353,
       "valid": true,
       "prop": {
@@ -12515,7 +12500,7 @@
       "reason": "no_valid_module_zip"
     },
     "wannenqingnian/storage-isolation": {
-      "checked": 1796721953,
+      "checked": 1796808600,
       "release_id": 467262465,
       "valid": true,
       "prop": {
@@ -12553,37 +12538,37 @@
       "reason": "no_valid_module_zip"
     },
     "picazsoo/airplay-cast-bridge": {
-      "checked": 1796635744,
+      "checked": 1796808608,
       "release_id": 462458036,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "kizaki-r/alibi-mock-location": {
-      "checked": 1796635744,
+      "checked": 1796808608,
       "release_id": 462480365,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "seregaosm66pon/asl": {
-      "checked": 1796635745,
+      "checked": 1796808609,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "sabin-poudel-46/battery-cutoff-android": {
-      "checked": 1796635744,
+      "checked": 1796808608,
       "release_id": 462295915,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "coppskaho/bilihd-portrait": {
-      "checked": 1796635744,
+      "checked": 1796808607,
       "release_id": 469335848,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "andrielc/doppid": {
-      "checked": 1796721948,
+      "checked": 1796808594,
       "release_id": 460973358,
       "valid": true,
       "prop": {
@@ -12603,19 +12588,19 @@
       "reason": "verified_zip_metadata"
     },
     "arbdevai/drxtool": {
-      "checked": 1796635743,
+      "checked": 1796808606,
       "release_id": 470360736,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "nnti3n/foldwifi": {
-      "checked": 1796635744,
+      "checked": 1796808608,
       "release_id": 462498908,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "adhiraj36/hackerboot": {
-      "checked": 1796721948,
+      "checked": 1796808594,
       "release_id": 462309875,
       "valid": true,
       "prop": {
@@ -12635,19 +12620,19 @@
       "reason": "verified_zip_metadata"
     },
     "hamziboos/hidden-android-settings": {
-      "checked": 1796635744,
+      "checked": 1796808607,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "h1ddenadm1n/keep-music-playing": {
-      "checked": 1796635744,
+      "checked": 1796808607,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "ricklou2/logd-disable": {
-      "checked": 1796721951,
+      "checked": 1796808598,
       "release_id": 462452805,
       "valid": true,
       "prop": {
@@ -12667,13 +12652,13 @@
       "reason": "verified_zip_metadata"
     },
     "cadmin1/lsposed-tls-unpin": {
-      "checked": 1796635744,
+      "checked": 1796808607,
       "release_id": 462313543,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "zelect0r/mmfu": {
-      "checked": 1796721954,
+      "checked": 1796808601,
       "release_id": 469973191,
       "valid": true,
       "prop": {
@@ -12693,13 +12678,13 @@
       "reason": "verified_zip_metadata"
     },
     "modavd/modavdkernelsu": {
-      "checked": 1796635744,
+      "checked": 1796808608,
       "release_id": 469466817,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "zelect0r/rdes": {
-      "checked": 1796721954,
+      "checked": 1796808601,
       "release_id": 473451756,
       "valid": true,
       "prop": {
@@ -12719,7 +12704,7 @@
       "reason": "verified_zip_metadata"
     },
     "maoyuna0w0/redreply-kernelsu-module": {
-      "checked": 1796721949,
+      "checked": 1796808595,
       "release_id": 462897316,
       "valid": true,
       "prop": {
@@ -12739,31 +12724,31 @@
       "reason": "verified_zip_metadata"
     },
     "supersu1103/ringerhider": {
-      "checked": 1796635745,
-      "release_id": 466501615,
+      "checked": 1796808609,
+      "release_id": 474582665,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "yashkumar024/rootinerary-prototype": {
-      "checked": 1796635745,
+      "checked": 1796808609,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "caraxces/vs-for-tablet": {
-      "checked": 1796635744,
+      "checked": 1796808607,
       "release_id": 462510121,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "799953468/wearbrigde": {
-      "checked": 1796635743,
+      "checked": 1796808606,
       "release_id": 466530519,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "h1nchek/yafm-module": {
-      "checked": 1796721949,
+      "checked": 1796808595,
       "release_id": 463405351,
       "valid": true,
       "prop": {
@@ -12795,23 +12780,23 @@
       "reason": "no_latest_release"
     },
     "kapiushoni/ark-modloader": {
-      "checked": 1796721950,
-      "release_id": 466926652,
+      "checked": 1796808596,
+      "release_id": 474466238,
       "valid": true,
       "prop": {
         "id": "arkmodloader",
         "name": "ArkModLoader",
-        "version": "v1.1.4",
-        "versionCode": "10104",
+        "version": "v1.3.0",
+        "versionCode": "10300",
         "author": "ArkModLoader",
         "description": "Загрузчик модов для ARK Mobile 2.0.29 (нужен Zygisk). Моды: Android/data/com.studiowildcard.wardrumstudios.ark/files/ArkMods"
       },
-      "zip": "https://github.com/Kapiushoni/ark-modloader/releases/download/v1.1.4/ArkModLoader-1.1.4-magisk.zip",
-      "zip_count": 2,
+      "zip": "https://github.com/Kapiushoni/ark-modloader/releases/download/v1.3.0/ArkModLoader-1.3.0-magisk.zip",
+      "zip_count": 3,
       "valid_zip_count": 1,
-      "timestamp": 1796247450,
-      "size": 1566828,
-      "asset_name": "ArkModLoader-1.1.4-magisk.zip",
+      "timestamp": 1796772375,
+      "size": 2076003,
+      "asset_name": "ArkModLoader-1.3.0-magisk.zip",
       "reason": "verified_zip_metadata"
     },
     "juancamilocastaneda85/camara-nativa-aosp-s20fe": {
@@ -12827,7 +12812,7 @@
       "reason": "no_valid_module_zip"
     },
     "hafiezanarman/gaming-tweak-v1.0.0": {
-      "checked": 1796721950,
+      "checked": 1796808596,
       "release_id": 463548478,
       "valid": true,
       "prop": {
@@ -12859,7 +12844,7 @@
       "reason": "no_valid_module_zip"
     },
     "shibry88-netizen/luciferveil": {
-      "checked": 1796721952,
+      "checked": 1796808599,
       "release_id": 466233034,
       "valid": true,
       "prop": {
@@ -12885,7 +12870,7 @@
       "reason": "no_latest_release"
     },
     "xinya28/nabu-os3-a16-module": {
-      "checked": 1796721955,
+      "checked": 1796808602,
       "release_id": 469424649,
       "valid": true,
       "prop": {
@@ -12905,7 +12890,7 @@
       "reason": "verified_zip_metadata"
     },
     "zelect0r/ospl-fix": {
-      "checked": 1796721954,
+      "checked": 1796808601,
       "release_id": 469964730,
       "valid": true,
       "prop": {
@@ -12925,7 +12910,7 @@
       "reason": "verified_zip_metadata"
     },
     "ubootvrc/pico4-steamlink-velfix": {
-      "checked": 1796721952,
+      "checked": 1796808599,
       "release_id": 443674383,
       "valid": true,
       "prop": {
@@ -12945,7 +12930,7 @@
       "reason": "verified_zip_metadata"
     },
     "como-cuando-que/poco-x7-pro-hyperos4-ksu-modules": {
-      "checked": 1796721950,
+      "checked": 1796808596,
       "release_id": 471778011,
       "valid": true,
       "prop": {
@@ -13019,55 +13004,55 @@
       "reason": "no_valid_module_zip"
     },
     "huyzxr/about-phone-video": {
-      "checked": 1796635744,
+      "checked": 1796808607,
       "release_id": 467383818,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "aswadhkrishna22-prog/air-force": {
-      "checked": 1796635743,
+      "checked": 1796808606,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "imcode249/automator": {
-      "checked": 1796635744,
+      "checked": 1796808608,
       "release_id": 464411432,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "bytejuno/coloros-mihomebridge": {
-      "checked": 1796635743,
+      "checked": 1796808607,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "picqueanthony-arch/dante-os-full": {
-      "checked": 1796635744,
-      "release_id": 470256242,
+      "checked": 1796808608,
+      "release_id": 473954536,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "elkin151123/elkingtech-blurui-temproot": {
-      "checked": 1796635743,
+      "checked": 1796808607,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "elkin151123/elkingtech-stackrecents-temproot": {
-      "checked": 1796635744,
+      "checked": 1796808607,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "enz1m/enzimos-mobile-host": {
-      "checked": 1796635744,
+      "checked": 1796808607,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "shivrajtode/extradim-nightlight-readingmode-magisk": {
-      "checked": 1796721952,
+      "checked": 1796808599,
       "release_id": 467327542,
       "valid": true,
       "prop": {
@@ -13087,51 +13072,65 @@
       "reason": "verified_zip_metadata"
     },
     "bytejuno/fcmfix-coloros": {
-      "checked": 1796635743,
+      "checked": 1796808607,
       "release_id": 462133753,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "nani201992/fflag-studio": {
-      "checked": 1796635744,
+      "checked": 1796808608,
       "release_id": 470158128,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "chitogetsundere-sys/fpsmatters-apps": {
-      "checked": 1796635743,
+      "checked": 1796808607,
       "release_id": 470288741,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "zephyr7030/harnessgeek": {
-      "checked": 1796635745,
-      "release_id": null,
-      "valid": false,
-      "reason": "no_latest_release"
+      "checked": 1796808609,
+      "release_id": 473388924,
+      "valid": true,
+      "prop": {
+        "id": "harnessgeek",
+        "name": "HarnessGeek",
+        "version": "0.1.1",
+        "versionCode": "1001",
+        "author": "HarnessGeek",
+        "description": "HarnessGeek root backend; installs the HarnessGeek app"
+      },
+      "zip": "https://github.com/zephyr7030/HarnessGeek/releases/download/v0.1.1/harnessgeek-stable-magisk.zip",
+      "zip_count": 1,
+      "valid_zip_count": 1,
+      "timestamp": 1796716028,
+      "size": 8570043,
+      "asset_name": "harnessgeek-stable-magisk.zip",
+      "reason": "verified_zip_metadata"
     },
     "ash-iir/ihateads": {
-      "checked": 1796721951,
-      "release_id": 468939216,
+      "checked": 1796808598,
+      "release_id": 474333234,
       "valid": true,
       "prop": {
         "id": "ihateads",
         "name": "IHateAds",
-        "version": "v1.0.98",
-        "versionCode": "198",
+        "version": "v1.0.101",
+        "versionCode": "201",
         "author": "ihateads",
         "description": "[⚡ Ready] Ultra-lightweight Rust DNS + HTTPS AdBlocker with WebUI"
       },
-      "zip": "https://github.com/ash-iir/ihateads/releases/download/v1.0.98/ihateads-v1.0.98-universal.zip",
+      "zip": "https://github.com/ash-iir/ihateads/releases/download/v1.0.101/ihateads-v1.0.101-universal.zip",
       "zip_count": 1,
       "valid_zip_count": 1,
-      "timestamp": 1796376715,
-      "size": 6643429,
-      "asset_name": "ihateads-v1.0.98-universal.zip",
+      "timestamp": 1796763896,
+      "size": 6645238,
+      "asset_name": "ihateads-v1.0.101-universal.zip",
       "reason": "verified_zip_metadata"
     },
     "vigneshvijayk/infinix-xl422-android-audio-fix": {
-      "checked": 1796721953,
+      "checked": 1796808600,
       "release_id": 464928029,
       "valid": true,
       "prop": {
@@ -13151,39 +13150,39 @@
       "reason": "verified_zip_metadata"
     },
     "bytejuno/installerx-revived-aosp-module": {
-      "checked": 1796635743,
+      "checked": 1796808607,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "sahilb69/jio-fixes": {
-      "checked": 1796721952,
-      "release_id": 473449160,
+      "checked": 1796808599,
+      "release_id": 473891210,
       "valid": true,
       "prop": {
         "id": "jio-fixes",
         "name": "Jio STB Fixes (JMSK200A / JMSB200A)",
-        "version": "v1.22-jmsk200a",
-        "versionCode": "24",
+        "version": "v1.29-jmsk200a",
+        "versionCode": "31",
         "author": "community",
         "description": "Core Android TV fixes, Cast/Widevine signRSA fix, debloat, telemetry cleanup, ATV11 bootanim, HDMI-CEC, BT audio helper (Jio BLE + Airtel Omni remote IR/BT auto-switch), and keylayouts for Jio JMSK200A / JMSB200A"
       },
-      "zip": "https://github.com/SahilB69/jio-fixes/releases/download/v1.22-jmsk200a/jio-fixes.zip",
+      "zip": "https://github.com/SahilB69/jio-fixes/releases/download/v1.29-jmsk200a/jio-fixes.zip",
       "zip_count": 1,
       "valid_zip_count": 1,
-      "timestamp": 1796719669,
-      "size": 41186370,
+      "timestamp": 1796741617,
+      "size": 41186581,
       "asset_name": "jio-fixes.zip",
       "reason": "verified_zip_metadata"
     },
     "1992ade/launcher-injector": {
-      "checked": 1796635742,
+      "checked": 1796808605,
       "release_id": 465476833,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "lu-jiejie/localsend-daemon": {
-      "checked": 1796721952,
+      "checked": 1796808599,
       "release_id": 465220450,
       "valid": true,
       "prop": {
@@ -13203,31 +13202,31 @@
       "reason": "verified_zip_metadata"
     },
     "hi-jiajun/mt6639-wifi7-dijun": {
-      "checked": 1796635744,
+      "checked": 1796808607,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "sora-apps/netveil": {
-      "checked": 1796635744,
+      "checked": 1796808608,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "k-ttymane/notifyeverything": {
-      "checked": 1796635744,
+      "checked": 1796808608,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "amitkhairnar44/root_access": {
-      "checked": 1796635742,
+      "checked": 1796808606,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "kmou424/taildroid": {
-      "checked": 1796635744,
+      "checked": 1796808608,
       "release_id": 465924029,
       "valid": false,
       "reason": "no_valid_module_zip"
@@ -13263,7 +13262,7 @@
       "reason": "no_valid_module_zip"
     },
     "hafiezanarman/game-engine-": {
-      "checked": 1796721953,
+      "checked": 1796808600,
       "release_id": 467246579,
       "valid": true,
       "prop": {
@@ -13283,7 +13282,7 @@
       "reason": "verified_zip_metadata"
     },
     "dioedh/google-accelerator": {
-      "checked": 1796721953,
+      "checked": 1796808600,
       "release_id": 467157214,
       "valid": true,
       "prop": {
@@ -13315,7 +13314,7 @@
       "reason": "no_latest_release"
     },
     "juanmacasado/instagram-amoled-black": {
-      "checked": 1796721953,
+      "checked": 1796808600,
       "release_id": 466977751,
       "valid": true,
       "prop": {
@@ -13347,13 +13346,27 @@
       "reason": "no_valid_module_zip"
     },
     "bigfguy8/lxx521-smoothrom": {
-      "checked": 1796635742,
-      "release_id": null,
-      "valid": false,
-      "reason": "no_latest_release"
+      "checked": 1796808606,
+      "release_id": 472134349,
+      "valid": true,
+      "prop": {
+        "id": "smoothrom300-allinone",
+        "name": "SmoothROM v3.0.0 ALL-IN-ONE (Liquid Glass Pro)",
+        "version": "v3.0.0",
+        "versionCode": "3000",
+        "author": "bigfguy8",
+        "description": "SmoothROM v3.0.0 Liquid Glass Pro ALL-IN-ONE: runtime RRO colour tints for the framework palette and SystemUI surfaces (status bar, Quick Settings, notifications, lock screen, volume, power, dialogs, navigation), five corner/height dimension overrides, eight palettes, 6 wallpapers, 5 tones, and a boot animation. Systemless, EROFS safe, no firmware writes."
+      },
+      "zip": "https://github.com/bigfguy8/LXX521-SmoothROM/releases/download/v3.0.0/LXX521_SmoothROM_v3.0.0_ALL_IN_ONE_KSU.zip",
+      "zip_count": 1,
+      "valid_zip_count": 1,
+      "timestamp": 1796639644,
+      "size": 2023434,
+      "asset_name": "LXX521_SmoothROM_v3.0.0_ALL_IN_ONE_KSU.zip",
+      "reason": "verified_zip_metadata"
     },
     "easleyclaymore/module": {
-      "checked": 1796721953,
+      "checked": 1796808600,
       "release_id": 467406887,
       "valid": true,
       "prop": {
@@ -13373,7 +13386,7 @@
       "reason": "verified_zip_metadata"
     },
     "juanmacasado/oneplus-12-yaap-fod-color-fix": {
-      "checked": 1796721953,
+      "checked": 1796808600,
       "release_id": 354544465,
       "valid": true,
       "prop": {
@@ -13411,7 +13424,7 @@
       "reason": "no_valid_module_zip"
     },
     "hafiezanarman/ultra-performance": {
-      "checked": 1796721953,
+      "checked": 1796808600,
       "release_id": 467260919,
       "valid": true,
       "prop": {
@@ -13443,7 +13456,7 @@
       "reason": "no_latest_release"
     },
     "thesingular/zerotier-root-ksu": {
-      "checked": 1796721955,
+      "checked": 1796808602,
       "release_id": 466823707,
       "valid": true,
       "prop": {
@@ -13463,7 +13476,7 @@
       "reason": "verified_zip_metadata"
     },
     "denswitch/aml-hyperion-vpu-grabber": {
-      "checked": 1796721955,
+      "checked": 1796808602,
       "release_id": 469432985,
       "valid": true,
       "prop": {
@@ -13483,25 +13496,25 @@
       "reason": "verified_zip_metadata"
     },
     "pissangxyz/app-cloner": {
-      "checked": 1796635743,
+      "checked": 1796808607,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "foxsoftware-code/batterywatch": {
-      "checked": 1796635742,
-      "release_id": 468925348,
+      "checked": 1796808606,
+      "release_id": 473516874,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "kr1shnayadav09/canta-": {
-      "checked": 1796635742,
+      "checked": 1796808606,
       "release_id": 469254843,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "hupochun/esim-manager": {
-      "checked": 1796721955,
+      "checked": 1796808602,
       "release_id": 468230051,
       "valid": true,
       "prop": {
@@ -13521,37 +13534,37 @@
       "reason": "verified_zip_metadata"
     },
     "nonlog/gemini-companion-xposed": {
-      "checked": 1796635742,
+      "checked": 1796808606,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "sensei916/hoshino-harness-android": {
-      "checked": 1796635743,
+      "checked": 1796808607,
       "release_id": 470810754,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "passo-polimi/hyperos-framerate-fix": {
-      "checked": 1796635743,
+      "checked": 1796808607,
       "release_id": 469263153,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "debnathrahul18182112-lab/hypershield": {
-      "checked": 1796635742,
+      "checked": 1796808606,
       "release_id": 471492807,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "joynix28/joynix-androcord": {
-      "checked": 1796635742,
+      "checked": 1796808606,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "n3kkod4rk/kernelwifi": {
-      "checked": 1796721955,
+      "checked": 1796808602,
       "release_id": 470596226,
       "valid": true,
       "prop": {
@@ -13571,51 +13584,51 @@
       "reason": "verified_zip_metadata"
     },
     "yooshare/magpie-module": {
-      "checked": 1796721955,
-      "release_id": 472786123,
+      "checked": 1796808602,
+      "release_id": 474066682,
       "valid": true,
       "prop": {
         "id": "magpie",
         "name": "Magpie",
-        "version": "2.0.8",
-        "versionCode": "20008",
+        "version": "2.0.9",
+        "versionCode": "20009",
         "author": "Yoo",
-        "description": "Magpie 模块版（核心 0.1.5910）"
+        "description": "Magpie 模块版（核心 0.1.5954）"
       },
-      "zip": "https://github.com/YooShare/magpie-module/releases/download/v2.0.8/magpie-2.0.8-core-0.1.5910.zip",
+      "zip": "https://github.com/YooShare/magpie-module/releases/download/v2.0.9/magpie-2.0.9-core-0.1.5954.zip",
       "zip_count": 1,
       "valid_zip_count": 1,
-      "timestamp": 1796671413,
-      "size": 65239547,
-      "asset_name": "magpie-2.0.8-core-0.1.5910.zip",
+      "timestamp": 1796749874,
+      "size": 65415562,
+      "asset_name": "magpie-2.0.9-core-0.1.5954.zip",
       "reason": "verified_zip_metadata"
     },
     "sanowarhossen41-hue/monolith-freeze": {
-      "checked": 1796635743,
+      "checked": 1796808607,
       "release_id": 469134305,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "liam-hyl/native-longscreenshot": {
-      "checked": 1796635742,
+      "checked": 1796808606,
       "release_id": 470115417,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "itsnnka/nethunter-rootless-app": {
-      "checked": 1796635742,
+      "checked": 1796808606,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "yangqi0408/nothreefinger": {
-      "checked": 1796635743,
+      "checked": 1796808607,
       "release_id": 468742485,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "chuikoff/oneplus15-module": {
-      "checked": 1796721953,
+      "checked": 1796808599,
       "release_id": 358045601,
       "valid": true,
       "prop": {
@@ -13635,75 +13648,75 @@
       "reason": "verified_zip_metadata"
     },
     "misaka18848/pico-winbridge": {
-      "checked": 1796635742,
+      "checked": 1796808606,
       "release_id": 469023935,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "0556sagar/rootfilehider": {
-      "checked": 1796635742,
+      "checked": 1796808605,
       "release_id": 468662416,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "foxxoowo/s23-ultimate": {
-      "checked": 1796635742,
-      "release_id": 471015259,
+      "checked": 1796808606,
+      "release_id": 473422779,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "henglie/sealchest": {
-      "checked": 1796635742,
+      "checked": 1796808606,
       "release_id": 469262818,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "dawndream0/silent": {
-      "checked": 1796635742,
-      "release_id": 470437407,
+      "checked": 1796808606,
+      "release_id": 472116643,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "dd310/uis7870-direct-usb-playback": {
-      "checked": 1796635742,
+      "checked": 1796808606,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "corruptnova/unbound-dns-module": {
-      "checked": 1796721954,
-      "release_id": 472302376,
+      "checked": 1796808600,
+      "release_id": 473814644,
       "valid": true,
       "prop": {
         "id": "unbound-dns",
         "name": "Unbound DNS",
-        "version": "v1.26.2-r17",
-        "versionCode": "1260217",
+        "version": "v1.26.2-r18",
+        "versionCode": "1260218",
         "author": "corruptnova",
         "description": "Private, DNSSEC-validating recursive resolver (Unbound 1.26.2) for every app on the phone, with blocklists. Open the WebUI to manage it."
       },
-      "zip": "https://github.com/corruptnova/Unbound-DNS-Module/releases/download/v1.26.2-r17/unbound-dns-v1.26.2-r17.zip",
+      "zip": "https://github.com/corruptnova/Unbound-DNS-Module/releases/download/v1.26.2-r18/unbound-dns-v1.26.2-r18.zip",
       "zip_count": 1,
       "valid_zip_count": 1,
-      "timestamp": 1796648350,
-      "size": 21204105,
-      "asset_name": "unbound-dns-v1.26.2-r17.zip",
+      "timestamp": 1796738276,
+      "size": 21212494,
+      "asset_name": "unbound-dns-v1.26.2-r18.zip",
       "reason": "verified_zip_metadata"
     },
     "sarahahzub/webos-atl": {
-      "checked": 1796635743,
-      "release_id": 471250163,
+      "checked": 1796808607,
+      "release_id": 474669566,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "ctchickenman/wireplug": {
-      "checked": 1796635742,
+      "checked": 1796808606,
       "release_id": 469312496,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "velbin67/xinlaev": {
-      "checked": 1796721955,
+      "checked": 1796808602,
       "release_id": 469387408,
       "valid": true,
       "prop": {
@@ -13723,7 +13736,7 @@
       "reason": "verified_zip_metadata"
     },
     "ttabouch12/zuxos-lite-lenovo-legion-y700-gen3-tb321fu": {
-      "checked": 1796721955,
+      "checked": 1796808602,
       "release_id": 444625748,
       "valid": true,
       "prop": {
@@ -13743,7 +13756,7 @@
       "reason": "verified_zip_metadata"
     },
     "alien-et/android-chrootlinux": {
-      "checked": 1796721954,
+      "checked": 1796808600,
       "release_id": 470325541,
       "valid": true,
       "prop": {
@@ -13769,7 +13782,7 @@
       "reason": "no_latest_release"
     },
     "buckaroo-pixel/android-wifi-24ghz-lock": {
-      "checked": 1796721954,
+      "checked": 1796808600,
       "release_id": 470420386,
       "valid": true,
       "prop": {
@@ -13801,7 +13814,7 @@
       "reason": "no_valid_module_zip"
     },
     "philpav/fallback-battery-gauge": {
-      "checked": 1796721955,
+      "checked": 1796808602,
       "release_id": 470459386,
       "valid": true,
       "prop": {
@@ -13893,7 +13906,7 @@
       "reason": "no_valid_module_zip"
     },
     "mzerionx/poco-x6-hyperos-optimizer": {
-      "checked": 1796721955,
+      "checked": 1796808602,
       "release_id": 470191033,
       "valid": true,
       "prop": {
@@ -13937,7 +13950,7 @@
       "reason": "no_valid_module_zip"
     },
     "ccmra404/adblock-pro": {
-      "checked": 1796721955,
+      "checked": 1796808602,
       "release_id": 471107897,
       "valid": true,
       "prop": {
@@ -13957,13 +13970,13 @@
       "reason": "verified_zip_metadata"
     },
     "darshil-oswal/android-nonroot-ram-optimizer": {
-      "checked": 1796635741,
+      "checked": 1796808605,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "maventra-dev/app-vibration-control": {
-      "checked": 1796721956,
+      "checked": 1796808603,
       "release_id": 471163368,
       "valid": true,
       "prop": {
@@ -13983,61 +13996,61 @@
       "reason": "verified_zip_metadata"
     },
     "asifabooasif/asifabooasif.github.io": {
-      "checked": 1796635740,
+      "checked": 1796808605,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "archfinder/aurora-tv": {
-      "checked": 1796635740,
+      "checked": 1796808605,
       "release_id": 471394920,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "bufanchen121101/axter": {
-      "checked": 1796635741,
+      "checked": 1796808605,
       "release_id": 445948988,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "saaitoo/clonelauncher": {
-      "checked": 1796635742,
+      "checked": 1796808606,
       "release_id": 471326201,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "raj601822-debug/coloros17hometoolkit": {
-      "checked": 1796635742,
+      "checked": 1796808606,
       "release_id": 471222096,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "lecheeel/guise": {
-      "checked": 1796635741,
-      "release_id": 471967323,
+      "checked": 1796808605,
+      "release_id": 472203985,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "virgooooox/hyperos4-pushawake": {
-      "checked": 1796635742,
+      "checked": 1796808606,
       "release_id": 471140500,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "immorgue/immo.yamada": {
-      "checked": 1796635741,
+      "checked": 1796808605,
       "release_id": 469548126,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "k4z3x0r/kazexor-patches": {
-      "checked": 1796635741,
-      "release_id": 471907307,
+      "checked": 1796808605,
+      "release_id": 474727766,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "xiofelix/magisk-tailscale-xio": {
-      "checked": 1796721956,
+      "checked": 1796808603,
       "release_id": 471596753,
       "valid": true,
       "prop": {
@@ -14057,31 +14070,31 @@
       "reason": "verified_zip_metadata"
     },
     "mohakhi/mohakhi.github.io": {
-      "checked": 1796635741,
+      "checked": 1796808605,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "avsessisozx/redmi-sunucu": {
-      "checked": 1796635740,
+      "checked": 1796808605,
       "release_id": 471480926,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "itlabsofficial/samsung-a73-defex-incfs-reboot-bug": {
-      "checked": 1796635741,
+      "checked": 1796808605,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "pankajpavan5/shizuku-mcp-server": {
-      "checked": 1796635741,
+      "checked": 1796808605,
       "release_id": 471178363,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "maventra-dev/tailscale-adb": {
-      "checked": 1796721956,
+      "checked": 1796808603,
       "release_id": 471192817,
       "valid": true,
       "prop": {
@@ -14101,7 +14114,7 @@
       "reason": "verified_zip_metadata"
     },
     "nandang314/tb710fu-oos7-allinone": {
-      "checked": 1796721956,
+      "checked": 1796808603,
       "release_id": 471820675,
       "valid": true,
       "prop": {
@@ -14121,7 +14134,7 @@
       "reason": "verified_zip_metadata"
     },
     "fawrz/thrawl": {
-      "checked": 1796721956,
+      "checked": 1796808603,
       "release_id": 342433981,
       "valid": true,
       "prop": {
@@ -14141,7 +14154,7 @@
       "reason": "verified_zip_metadata"
     },
     "maventra-dev/vibrate-ramp": {
-      "checked": 1796721956,
+      "checked": 1796808603,
       "release_id": 471163499,
       "valid": true,
       "prop": {
@@ -14161,19 +14174,19 @@
       "reason": "verified_zip_metadata"
     },
     "kryvanta/virexon": {
-      "checked": 1796635741,
-      "release_id": 471332468,
+      "checked": 1796808605,
+      "release_id": 474695855,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "kktwo2923-creator/wxkey": {
-      "checked": 1796635741,
+      "checked": 1796808605,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "ditzabcd/yinzero-universal": {
-      "checked": 1796721956,
+      "checked": 1796808603,
       "release_id": 471153755,
       "valid": true,
       "prop": {
@@ -14199,7 +14212,7 @@
       "reason": "no_valid_module_zip"
     },
     "htryban/android-auto-daynight": {
-      "checked": 1796721956,
+      "checked": 1796808603,
       "release_id": 456282287,
       "valid": true,
       "prop": {
@@ -14237,7 +14250,7 @@
       "reason": "no_latest_release"
     },
     "djm94485-star/battery-pulse-": {
-      "checked": 1796721956,
+      "checked": 1796808603,
       "release_id": 472232788,
       "valid": true,
       "prop": {
@@ -14257,7 +14270,7 @@
       "reason": "verified_zip_metadata"
     },
     "htryban/debian-chroot": {
-      "checked": 1796721956,
+      "checked": 1796808603,
       "release_id": 456287177,
       "valid": true,
       "prop": {
@@ -14277,7 +14290,7 @@
       "reason": "verified_zip_metadata"
     },
     "hafiezanarman/fast-charging": {
-      "checked": 1796721956,
+      "checked": 1796808603,
       "release_id": 472671902,
       "valid": true,
       "prop": {
@@ -14327,7 +14340,7 @@
       "reason": "no_valid_module_zip"
     },
     "n3kkod4rk/root2privacy": {
-      "checked": 1796721956,
+      "checked": 1796808603,
       "release_id": 472238422,
       "valid": true,
       "prop": {
@@ -14365,24 +14378,186 @@
       "reason": "no_valid_module_zip"
     },
     "vd171/vd-installer": {
-      "checked": 1796721957,
-      "release_id": 472847464,
+      "checked": 1796808603,
+      "release_id": 474712800,
       "valid": true,
       "prop": {
         "id": "vdinstaller",
         "name": "VDInstaller",
-        "version": "v1.08",
-        "versionCode": "100800",
+        "version": "v1.09",
+        "versionCode": "100900",
         "author": "VD171",
         "description": "Frictionless root sideload installer: single, batch and split APKs (xapk/apkm/apks), Play Protect verifier toggle, Play install-source spoof. KernelSU/APatch/Magisk WebUI."
       },
-      "zip": "https://github.com/VD171/VD-Installer/releases/download/v1.08/VD-Installer-v1.08-universal.zip",
+      "zip": "https://github.com/VD171/VD-Installer/releases/download/v1.09/VD-Installer-v1.09-universal.zip",
       "zip_count": 1,
       "valid_zip_count": 1,
-      "timestamp": 1796675251,
-      "size": 4101783,
-      "asset_name": "VD-Installer-v1.08-universal.zip",
+      "timestamp": 1796793100,
+      "size": 4102365,
+      "asset_name": "VD-Installer-v1.09-universal.zip",
       "reason": "verified_zip_metadata"
+    },
+    "dllhostexe/32bitandroid16enabler": {
+      "checked": 1796808604,
+      "release_id": 473576699,
+      "valid": true,
+      "prop": {
+        "id": "arm32_enabler",
+        "name": "32BitEnabler (ARM32 Runtime & Zygote)",
+        "version": "v2.0-isolated",
+        "versionCode": "200",
+        "author": "dllhost",
+        "description": "Isolated 32-bit ART runtime and zygote_secondary for Android 16 via mount namespace"
+      },
+      "zip": "https://github.com/DLLHostExe/32BitAndroid16Enabler/releases/download/1.1/32BitEnabler-Android16-KSU.zip",
+      "zip_count": 1,
+      "valid_zip_count": 1,
+      "timestamp": 1796726348,
+      "size": 32117254,
+      "asset_name": "32BitEnabler-Android16-KSU.zip",
+      "reason": "verified_zip_metadata"
+    },
+    "bayraminadresi/app-mixer": {
+      "checked": 1796808603,
+      "release_id": 474218917,
+      "valid": false,
+      "reason": "no_valid_module_zip"
+    },
+    "aci825223/douyinliquiddock": {
+      "checked": 1796808603,
+      "release_id": 474129236,
+      "valid": false,
+      "reason": "no_valid_module_zip"
+    },
+    "better-patched/enhanced-morphe-patches": {
+      "checked": 1796808603,
+      "release_id": 474440595,
+      "valid": false,
+      "reason": "no_valid_module_zip"
+    },
+    "gyfps/gyfps.github.io": {
+      "checked": 1796808604,
+      "release_id": null,
+      "valid": false,
+      "reason": "no_latest_release"
+    },
+    "caixianyu/hermes-agent-on-android": {
+      "checked": 1796808603,
+      "release_id": 355606714,
+      "valid": false,
+      "reason": "no_valid_module_zip"
+    },
+    "jiwangyihao/ledger-capture-android": {
+      "checked": 1796808604,
+      "release_id": 473292746,
+      "valid": false,
+      "reason": "no_valid_module_zip"
+    },
+    "chendx-github/macdesk": {
+      "checked": 1796808603,
+      "release_id": null,
+      "valid": false,
+      "reason": "no_latest_release"
+    },
+    "aclaniakea/md3iconforge": {
+      "checked": 1796808603,
+      "release_id": 474066306,
+      "valid": false,
+      "reason": "no_valid_module_zip"
+    },
+    "hutaoze177/obsidian-prism-lsposed": {
+      "checked": 1796808604,
+      "release_id": 473353525,
+      "valid": false,
+      "reason": "no_valid_module_zip"
+    },
+    "ski-night/piano-multiboot": {
+      "checked": 1796808604,
+      "release_id": 473793781,
+      "valid": true,
+      "prop": {
+        "id": "piano_multiboot",
+        "name": "Piano 多系统引导助手 (Lite: 纯开源框架 + 自定义 UEFI)",
+        "version": "1.1.0",
+        "versionCode": "2",
+        "author": "PianoWoa",
+        "description": "Xiaomi Pad 8 Pro (piano) 统一多系统 Pre-UEFI 引导 v2（纯开源精简版，不含第三方系统载荷，请在 WebUI 中自行导入 .uefi / AuxiliaryOS / SunUEFI / UniXNU / UEFI .fd；支持 1-6 条目、OTA 在线重装、无损还原）。"
+      },
+      "zip": "https://github.com/SKI-NIGHT/piano-multiboot/releases/download/v1.1.0/Piano-MultiBoot-Lite-v1.1.0.zip",
+      "zip_count": 2,
+      "valid_zip_count": 1,
+      "timestamp": 1796737293,
+      "size": 766961,
+      "asset_name": "Piano-MultiBoot-Lite-v1.1.0.zip",
+      "reason": "verified_zip_metadata"
+    },
+    "ylx9000/pianomax": {
+      "checked": 1796808604,
+      "release_id": 451664795,
+      "valid": true,
+      "prop": {
+        "id": "pianomax",
+        "name": "PianoMax",
+        "version": "v1.0.0-beta.6",
+        "versionCode": "7",
+        "author": "夜",
+        "description": "小米平板 8 Pro（piano / SM8750P）频率调度模块。CPU 3532800/4320000、GPU 1100MHz、DDR 4761000、LLCC 1211000，均取 SoC 规格上限；守护进程实时顶回被温控压下的频率，越过档位温度绊线自动分级降档并自愈。不停 mi_thermald，硬件保护温区不碰。四档预设（省电/均衡/性能/极限），附带内存回收、默认关闭的四档温度伪装与可调 WebUI。"
+      },
+      "zip": "https://github.com/ylx9000/PianoMax/releases/download/v1.0.0-beta.6/PianoMax-v1.0.0-beta.6.zip",
+      "zip_count": 1,
+      "valid_zip_count": 1,
+      "timestamp": 1795108315,
+      "size": 134248,
+      "asset_name": "PianoMax-v1.0.0-beta.6.zip",
+      "reason": "verified_zip_metadata"
+    },
+    "zenzer0s/pin-hide-ads": {
+      "checked": 1796808604,
+      "release_id": 473537831,
+      "valid": false,
+      "reason": "no_valid_module_zip"
+    },
+    "codeevry/proc": {
+      "checked": 1796808603,
+      "release_id": 474837740,
+      "valid": false,
+      "reason": "no_valid_module_zip"
+    },
+    "ykl03/proxytether": {
+      "checked": 1796808604,
+      "release_id": 473472921,
+      "valid": false,
+      "reason": "no_valid_module_zip"
+    },
+    "felipeschwartz/smartwifi": {
+      "checked": 1796808604,
+      "release_id": 474161120,
+      "valid": false,
+      "reason": "no_valid_module_zip"
+    },
+    "mematibas42/swiftkey-whisper": {
+      "checked": 1796808604,
+      "release_id": 430573328,
+      "valid": false,
+      "reason": "no_valid_module_zip"
+    },
+    "temir4ik/systemkiller": {
+      "checked": 1796808604,
+      "release_id": 474193495,
+      "valid": false,
+      "reason": "no_valid_module_zip"
+    },
+    "tesoro9216/telemetrydisabler": {
+      "checked": 1796808604,
+      "release_id": 474788374,
+      "valid": false,
+      "reason": "no_valid_module_zip"
+    },
+    "mahirushinna/triguard-vscreen": {
+      "checked": 1796808604,
+      "release_id": 474723411,
+      "valid": false,
+      "reason": "no_valid_module_zip"
     },
     "tiann/kernelsu": {
       "checked": 1796722000,
@@ -14442,7 +14617,7 @@
       "valid": false
     },
     "kernelsu-next/kpatch-next-module": {
-      "checked": 1796721944,
+      "checked": 1796808590,
       "release_id": 278188079,
       "valid": true,
       "prop": {
@@ -14463,7 +14638,7 @@
       "last_error": "HTTPError"
     },
     "rikj000/magisk-manager-for-recovery-mode": {
-      "checked": 1796721951,
+      "checked": 1796808598,
       "release_id": 291643590,
       "valid": true,
       "prop": {
@@ -14484,7 +14659,7 @@
       "last_error": "HTTPError"
     },
     "kernelsu-modules-repo/meta-overlayfs": {
-      "checked": 1796721944,
+      "checked": 1796808590,
       "release_id": 266718219,
       "valid": true,
       "prop": {
@@ -14505,13 +14680,13 @@
       "last_error": "HTTPError"
     },
     "backslashxx/mountify": {
-      "checked": 1796635746,
+      "checked": 1796808609,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "yuzakikokuban/meta-hybrid_mount": {
-      "checked": 1796721954,
+      "checked": 1796808601,
       "release_id": 445252757,
       "valid": true,
       "prop": {
@@ -14532,7 +14707,7 @@
       "last_error": "HTTPError"
     },
     "kernelsu-modules-repo/meta-mm": {
-      "checked": 1796721944,
+      "checked": 1796808590,
       "release_id": 275808944,
       "valid": true,
       "prop": {
@@ -14558,7 +14733,7 @@
       "valid": false
     },
     "jingmatrix/vector": {
-      "checked": 1796721942,
+      "checked": 1796808589,
       "release_id": 364754868,
       "valid": true,
       "prop": {
@@ -14576,7 +14751,7 @@
       "last_error": "HTTPError"
     },
     "dr-tsng/zygisknext": {
-      "checked": 1796721940,
+      "checked": 1796808586,
       "release_id": 437695261,
       "valid": true,
       "prop": {
@@ -14594,7 +14769,7 @@
       "last_error": "HTTPError"
     },
     "jingmatrix/neozygisk": {
-      "checked": 1796721942,
+      "checked": 1796808589,
       "release_id": 367279392,
       "valid": true,
       "prop": {
@@ -14612,7 +14787,7 @@
       "last_error": "HTTPError"
     },
     "performanc/rezygisk": {
-      "checked": 1796721950,
+      "checked": 1796808596,
       "release_id": 320195646,
       "valid": true,
       "prop": {
@@ -14633,7 +14808,7 @@
       "last_error": "HTTPError"
     },
     "rrr333nnn333/brene": {
-      "checked": 1796721951,
+      "checked": 1796808598,
       "release_id": 454895589,
       "valid": true,
       "prop": {
@@ -14653,7 +14828,7 @@
       "reason": "verified_zip_metadata"
     },
     "frknkrc44/hma-oss": {
-      "checked": 1796721941,
+      "checked": 1796808587,
       "release_id": 450530700,
       "valid": true,
       "prop": {
@@ -14673,7 +14848,7 @@
       "reason": "verified_zip_metadata"
     },
     "jingmatrix/teesimulator": {
-      "checked": 1796721942,
+      "checked": 1796808589,
       "release_id": 368439339,
       "valid": true,
       "prop": {
@@ -14691,7 +14866,7 @@
       "last_error": "HTTPError"
     },
     "sidex15/susfs4ksu-module": {
-      "checked": 1796721945,
+      "checked": 1796808592,
       "release_id": 359969440,
       "valid": true,
       "prop": {
@@ -14724,7 +14899,7 @@
       "reason": "no_latest_release"
     },
     "flipphoneguy/dirtysepolicy_bypass": {
-      "checked": 1796721941,
+      "checked": 1796808587,
       "release_id": 332043651,
       "valid": true,
       "prop": {
@@ -14747,7 +14922,7 @@
       "valid": false
     },
     "elcapitanoe/komodo-build-prop": {
-      "checked": 1796721941,
+      "checked": 1796808586,
       "release_id": 470323937,
       "valid": true,
       "prop": {
@@ -14767,7 +14942,7 @@
       "reason": "verified_zip_metadata"
     },
     "mhmrdd/nohello": {
-      "checked": 1796721946,
+      "checked": 1796808592,
       "release_id": 222195186,
       "valid": true,
       "prop": {
@@ -14788,7 +14963,7 @@
       "last_error": "HTTPError"
     },
     "qwq233/ohmykeymint": {
-      "checked": 1796721950,
+      "checked": 1796808597,
       "release_id": 453666378,
       "valid": true,
       "prop": {
@@ -14808,7 +14983,7 @@
       "reason": "verified_zip_metadata"
     },
     "kowx712/playintegrityfix": {
-      "checked": 1796721944,
+      "checked": 1796808590,
       "release_id": 413890831,
       "valid": true,
       "prop": {
@@ -14829,7 +15004,7 @@
       "last_error": "HTTPError"
     },
     "osm0sis/playintegrityfork": {
-      "checked": 1796721949,
+      "checked": 1796808596,
       "release_id": 432187980,
       "valid": true,
       "prop": {
@@ -14850,7 +15025,7 @@
       "last_error": "HTTPError"
     },
     "daboynb/playcurlnext": {
-      "checked": 1796721940,
+      "checked": 1796808586,
       "release_id": 279353795,
       "valid": true,
       "prop": {
@@ -14868,7 +15043,7 @@
       "last_error": "HTTPError"
     },
     "performanc/treat-wheel-zygisk": {
-      "checked": 1796721950,
+      "checked": 1796808596,
       "release_id": 388705800,
       "valid": true,
       "prop": {
@@ -14895,7 +15070,7 @@
       "reason": "no_latest_release"
     },
     "dpejoh/specter": {
-      "checked": 1796721940,
+      "checked": 1796808586,
       "release_id": 440095742,
       "valid": true,
       "prop": {
@@ -14913,7 +15088,7 @@
       "last_error": "HTTPError"
     },
     "enginex0/teesimulator-rs": {
-      "checked": 1796721941,
+      "checked": 1796808587,
       "release_id": 342022599,
       "valid": true,
       "prop": {
@@ -14931,7 +15106,7 @@
       "last_error": "HTTPError"
     },
     "kowx712/tricky-addon-update-target-list": {
-      "checked": 1796721944,
+      "checked": 1796808590,
       "release_id": 342482467,
       "valid": true,
       "prop": {
@@ -14952,7 +15127,7 @@
       "last_error": "HTTPError"
     },
     "5ec1cff/trickystore": {
-      "checked": 1796721937,
+      "checked": 1796808583,
       "release_id": 259064898,
       "valid": true,
       "prop": {
@@ -14970,7 +15145,7 @@
       "last_error": "HTTPError"
     },
     "beakthoven/trickystoreoss": {
-      "checked": 1796721939,
+      "checked": 1796808585,
       "release_id": 376711143,
       "valid": true,
       "prop": {
@@ -14988,7 +15163,7 @@
       "last_error": "HTTPError"
     },
     "dpejoh/yurikey": {
-      "checked": 1796721940,
+      "checked": 1796808586,
       "release_id": 333484921,
       "valid": true,
       "prop": {
@@ -15006,7 +15181,7 @@
       "last_error": "HTTPError"
     },
     "snake-4/zygisk-assistant": {
-      "checked": 1796721946,
+      "checked": 1796808593,
       "release_id": 201870114,
       "valid": true,
       "prop": {
@@ -15027,7 +15202,7 @@
       "last_error": "HTTPError"
     },
     "magisk-modules-alt-repo/abootloop": {
-      "checked": 1796721945,
+      "checked": 1796808591,
       "release_id": 204652885,
       "valid": true,
       "prop": {
@@ -15048,7 +15223,7 @@
       "last_error": "HTTPError"
     },
     "ripperhybrid/ashlooper": {
-      "checked": 1796721951,
+      "checked": 1796808598,
       "release_id": 434859217,
       "valid": true,
       "prop": {
@@ -15069,7 +15244,7 @@
       "last_error": "HTTPError"
     },
     "magisk-modules-alt-repo/yetanotherbootloopprotector": {
-      "checked": 1796721945,
+      "checked": 1796808592,
       "release_id": 305959968,
       "valid": true,
       "prop": {
@@ -15143,7 +15318,7 @@
       "valid": false
     },
     "magisk-modules-alt-repo/disable-low-ram": {
-      "checked": 1796721945,
+      "checked": 1796808592,
       "release_id": 226838483,
       "valid": true,
       "prop": {
@@ -15164,7 +15339,7 @@
       "last_error": "HTTPError"
     },
     "chickendrop89/hyperos-accessibility-fix": {
-      "checked": 1796721939,
+      "checked": 1796808585,
       "release_id": 453614595,
       "valid": true,
       "prop": {
@@ -15184,13 +15359,13 @@
       "reason": "verified_zip_metadata"
     },
     "mods-center/hyperos-security-center": {
-      "checked": 1796635747,
+      "checked": 1796808610,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "insertx2k/multiuseruienabler": {
-      "checked": 1796721942,
+      "checked": 1796808588,
       "release_id": 201288643,
       "valid": true,
       "prop": {
@@ -15208,7 +15383,7 @@
       "last_error": "HTTPError"
     },
     "selfref/noogle-magisk": {
-      "checked": 1796721952,
+      "checked": 1796808599,
       "release_id": 443768024,
       "valid": true,
       "prop": {
@@ -15235,7 +15410,7 @@
       "reason": "no_valid_module_zip"
     },
     "magisk-modules-repo/twrp-keep": {
-      "checked": 1796721945,
+      "checked": 1796808592,
       "release_id": 367201729,
       "valid": true,
       "prop": {
@@ -15256,7 +15431,7 @@
       "last_error": "HTTPError"
     },
     "reveny/android-vbmeta-fixer": {
-      "checked": 1796721951,
+      "checked": 1796808598,
       "release_id": 217767297,
       "valid": true,
       "prop": {
@@ -15277,7 +15452,7 @@
       "last_error": "HTTPError"
     },
     "astoritin/vbmetadisguiser": {
-      "checked": 1796721938,
+      "checked": 1796808584,
       "release_id": 258375373,
       "valid": true,
       "prop": {
@@ -15295,7 +15470,7 @@
       "last_error": "HTTPError"
     },
     "siavash79/pixelxpert": {
-      "checked": 1796721945,
+      "checked": 1796808592,
       "release_id": 271066612,
       "valid": true,
       "prop": {
@@ -15321,7 +15496,7 @@
       "valid": false
     },
     "pixelupdater/pixelupdater": {
-      "checked": 1796721950,
+      "checked": 1796808597,
       "release_id": 279015455,
       "valid": true,
       "prop": {
@@ -15342,7 +15517,7 @@
       "last_error": "HTTPError"
     },
     "zacharee/tweaker": {
-      "checked": 1796549048,
+      "checked": 1796808604,
       "release_id": 142427727,
       "valid": false,
       "reason": "no_valid_module_zip"
@@ -15400,7 +15575,7 @@
       "valid": false
     },
     "mods-center/coloros_control_center": {
-      "checked": 1796635747,
+      "checked": 1796808610,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
@@ -15416,7 +15591,7 @@
       "valid": false
     },
     "ukriu/hyperunlocked": {
-      "checked": 1796721947,
+      "checked": 1796808594,
       "release_id": 413075839,
       "valid": true,
       "prop": {
@@ -15455,7 +15630,7 @@
       "reason": "no_valid_module_zip"
     },
     "salvogiangri/knoxpatch": {
-      "checked": 1796721952,
+      "checked": 1796808599,
       "release_id": 344301347,
       "valid": true,
       "prop": {
@@ -15494,7 +15669,7 @@
       "reason": "no_valid_module_zip"
     },
     "supermarsx/magisk-samsung-dex-standalone-mode": {
-      "checked": 1796721946,
+      "checked": 1796808593,
       "release_id": 309588092,
       "valid": true,
       "prop": {
@@ -15544,7 +15719,7 @@
       "reason": "no_valid_module_zip"
     },
     "symbuzzer/livebootmodule": {
-      "checked": 1796721947,
+      "checked": 1796808593,
       "release_id": 381909910,
       "valid": true,
       "prop": {
@@ -15565,7 +15740,7 @@
       "last_error": "HTTPError"
     },
     "john0n1/smbootfx": {
-      "checked": 1796721942,
+      "checked": 1796808589,
       "release_id": 379138211,
       "valid": true,
       "prop": {
@@ -15583,7 +15758,7 @@
       "last_error": "HTTPError"
     },
     "magisk-modules-alt-repo/video-to-bootanimation": {
-      "checked": 1796721945,
+      "checked": 1796808592,
       "release_id": 260928445,
       "valid": true,
       "prop": {
@@ -15616,7 +15791,7 @@
       "reason": "no_valid_module_zip"
     },
     "enginex0/scalpel": {
-      "checked": 1796721941,
+      "checked": 1796808587,
       "release_id": 300018651,
       "valid": true,
       "prop": {
@@ -15634,7 +15809,7 @@
       "last_error": "HTTPError"
     },
     "chisewaguri/systemapp_nuker": {
-      "checked": 1796721939,
+      "checked": 1796808585,
       "release_id": 402328550,
       "valid": true,
       "prop": {
@@ -15673,7 +15848,7 @@
       "valid": false
     },
     "j-hc/zygisk-detach": {
-      "checked": 1796721942,
+      "checked": 1796808588,
       "release_id": 392564652,
       "valid": true,
       "prop": {
@@ -15691,7 +15866,7 @@
       "last_error": "HTTPError"
     },
     "chenxiaolong/alterinstaller": {
-      "checked": 1796721939,
+      "checked": 1796808585,
       "release_id": 345567761,
       "valid": true,
       "prop": {
@@ -15727,7 +15902,7 @@
       "reason": "no_valid_module_zip"
     },
     "pixel-props/betterknowninstalled": {
-      "checked": 1796721950,
+      "checked": 1796808597,
       "release_id": 386701291,
       "valid": true,
       "prop": {
@@ -15829,7 +16004,7 @@
       "reason": "no_valid_module_zip"
     },
     "infamousmick/infamick-script": {
-      "checked": 1796721942,
+      "checked": 1796808588,
       "release_id": 309369832,
       "valid": true,
       "prop": {
@@ -15852,7 +16027,7 @@
       "valid": false
     },
     "liliya2727/azenith": {
-      "checked": 1796721944,
+      "checked": 1796808591,
       "release_id": 421959908,
       "valid": true,
       "prop": {
@@ -15873,7 +16048,7 @@
       "last_error": "HTTPError"
     },
     "alirezaparsi/copg": {
-      "checked": 1796721938,
+      "checked": 1796808583,
       "release_id": 453733102,
       "valid": true,
       "prop": {
@@ -15893,7 +16068,7 @@
       "reason": "verified_zip_metadata"
     },
     "vd171/copg-vd": {
-      "checked": 1796721949,
+      "checked": 1796808596,
       "release_id": 465610978,
       "valid": true,
       "prop": {
@@ -15913,7 +16088,7 @@
       "reason": "verified_zip_metadata"
     },
     "ps2classicsvault/dynamic-system-tweaks-magisk-module": {
-      "checked": 1796721950,
+      "checked": 1796808597,
       "release_id": 426368982,
       "valid": true,
       "prop": {
@@ -15940,7 +16115,7 @@
       "reason": "no_valid_module_zip"
     },
     "aestasbritannia/hydro-br-leur": {
-      "checked": 1796721937,
+      "checked": 1796808583,
       "release_id": 310469070,
       "valid": true,
       "prop": {
@@ -15958,7 +16133,7 @@
       "last_error": "HTTPError"
     },
     "kyliekyler/magnetar": {
-      "checked": 1796721944,
+      "checked": 1796808590,
       "release_id": 243620312,
       "valid": true,
       "prop": {
@@ -15979,7 +16154,7 @@
       "last_error": "HTTPError"
     },
     "llucs/speedcool-magisk-module": {
-      "checked": 1796721944,
+      "checked": 1796808591,
       "release_id": 329350490,
       "valid": true,
       "prop": {
@@ -16000,7 +16175,7 @@
       "last_error": "HTTPError"
     },
     "kanaodnd/stellar-tweaks": {
-      "checked": 1796721943,
+      "checked": 1796808590,
       "release_id": 392099516,
       "valid": true,
       "prop": {
@@ -16027,7 +16202,7 @@
       "reason": "no_valid_module_zip"
     },
     "i-taylo/iunlockergl": {
-      "checked": 1796721942,
+      "checked": 1796808588,
       "release_id": 273285264,
       "valid": true,
       "prop": {
@@ -16045,7 +16220,7 @@
       "last_error": "HTTPError"
     },
     "raajk20pro/kernelenhancer": {
-      "checked": 1796721950,
+      "checked": 1796808597,
       "release_id": 438828883,
       "valid": true,
       "prop": {
@@ -16089,7 +16264,7 @@
       "reason": "no_valid_module_zip"
     },
     "juaniman/perfmtk": {
-      "checked": 1796721943,
+      "checked": 1796808589,
       "release_id": 457379353,
       "valid": true,
       "prop": {
@@ -16115,13 +16290,13 @@
       "reason": "no_valid_module_zip"
     },
     "zuanvfx01/zkm": {
-      "checked": 1796549049,
+      "checked": 1796808605,
       "release_id": 288935718,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "chickendrop89/magisk-swapspace": {
-      "checked": 1796721939,
+      "checked": 1796808585,
       "release_id": 259030177,
       "valid": true,
       "prop": {
@@ -16139,7 +16314,7 @@
       "last_error": "HTTPError"
     },
     "weirdmidas/skysceneaddon": {
-      "checked": 1796721950,
+      "checked": 1796808597,
       "release_id": 405271732,
       "valid": true,
       "prop": {
@@ -16160,7 +16335,7 @@
       "last_error": "HTTPError"
     },
     "rompelhd/swap-disabler": {
-      "checked": 1796721951,
+      "checked": 1796808598,
       "release_id": 195479067,
       "valid": true,
       "prop": {
@@ -16181,7 +16356,7 @@
       "last_error": "HTTPError"
     },
     "yadavnikhil03/swapboost-pro": {
-      "checked": 1796721952,
+      "checked": 1796808599,
       "release_id": 340103048,
       "valid": true,
       "prop": {
@@ -16202,7 +16377,7 @@
       "last_error": "HTTPError"
     },
     "furlc/zram-module": {
-      "checked": 1796721941,
+      "checked": 1796808587,
       "release_id": 222215093,
       "valid": true,
       "prop": {
@@ -16220,7 +16395,7 @@
       "last_error": "HTTPError"
     },
     "drsexo/frosty": {
-      "checked": 1796721941,
+      "checked": 1796808586,
       "release_id": 441047767,
       "valid": true,
       "prop": {
@@ -16250,7 +16425,7 @@
       "reason": "no_valid_module_zip"
     },
     "kaminarich/batteryhoney": {
-      "checked": 1796721943,
+      "checked": 1796808590,
       "release_id": 279602449,
       "valid": true,
       "prop": {
@@ -16271,7 +16446,7 @@
       "last_error": "HTTPError"
     },
     "draumaz/dozedisabler": {
-      "checked": 1796721940,
+      "checked": 1796808586,
       "release_id": 234419307,
       "valid": true,
       "prop": {
@@ -16295,7 +16470,7 @@
       "reason": "no_valid_module_zip"
     },
     "skyghost090/extreme-gms-doze": {
-      "checked": 1796721946,
+      "checked": 1796808593,
       "release_id": 232087512,
       "valid": true,
       "prop": {
@@ -16322,7 +16497,7 @@
       "reason": "ambiguous_multiple_module_ids"
     },
     "tatshsiow/hyperoptimize": {
-      "checked": 1796721947,
+      "checked": 1796808594,
       "release_id": 361040067,
       "valid": true,
       "prop": {
@@ -16355,7 +16530,7 @@
       "reason": "no_valid_module_zip"
     },
     "epicmann24/oosgms-optimiser": {
-      "checked": 1796721941,
+      "checked": 1796808587,
       "release_id": 253903786,
       "valid": true,
       "prop": {
@@ -16378,7 +16553,7 @@
       "valid": false
     },
     "quantom2/realme-gt3-neo5-cpu-limiter": {
-      "checked": 1796721950,
+      "checked": 1796808597,
       "release_id": 242491699,
       "valid": true,
       "prop": {
@@ -16399,7 +16574,7 @@
       "last_error": "HTTPError"
     },
     "marspatrick/universal-gms-doze": {
-      "checked": 1796721946,
+      "checked": 1796808592,
       "release_id": 371964576,
       "valid": true,
       "prop": {
@@ -16426,7 +16601,7 @@
       "reason": "no_latest_release"
     },
     "vr-25/acc": {
-      "checked": 1796721949,
+      "checked": 1796808596,
       "release_id": 125305170,
       "valid": true,
       "prop": {
@@ -16447,7 +16622,7 @@
       "last_error": "HTTPError"
     },
     "abhishektor55/charging-bypass-magisk": {
-      "checked": 1796721937,
+      "checked": 1796808583,
       "release_id": 227640501,
       "valid": true,
       "prop": {
@@ -16465,7 +16640,7 @@
       "last_error": "HTTPError"
     },
     "dev97633/fastcharge-next": {
-      "checked": 1796721940,
+      "checked": 1796808586,
       "release_id": 308001234,
       "valid": true,
       "prop": {
@@ -16489,7 +16664,7 @@
       "reason": "no_valid_module_zip"
     },
     "unknuw/background-app-slayer": {
-      "checked": 1796721948,
+      "checked": 1796808595,
       "release_id": 223240170,
       "valid": true,
       "prop": {
@@ -16510,7 +16685,7 @@
       "last_error": "HTTPError"
     },
     "aurora-nasa-1/deepsuppressor": {
-      "checked": 1796721938,
+      "checked": 1796808584,
       "release_id": 222264286,
       "valid": true,
       "prop": {
@@ -16528,7 +16703,7 @@
       "last_error": "HTTPError"
     },
     "drsexo/greenify4magisk-ksu-reborn": {
-      "checked": 1796721941,
+      "checked": 1796808586,
       "release_id": 286880474,
       "valid": true,
       "prop": {
@@ -16573,7 +16748,7 @@
       "valid": false
     },
     "bindhosts/bindhosts": {
-      "checked": 1796721939,
+      "checked": 1796808585,
       "release_id": 375389916,
       "valid": true,
       "prop": {
@@ -16609,7 +16784,7 @@
       "reason": "no_valid_module_zip"
     },
     "pantsufan/blockads": {
-      "checked": 1796721950,
+      "checked": 1796808596,
       "release_id": 465857257,
       "valid": true,
       "prop": {
@@ -16629,7 +16804,7 @@
       "reason": "verified_zip_metadata"
     },
     "vaz15k/cubic-adblock": {
-      "checked": 1796721949,
+      "checked": 1796808596,
       "release_id": 473089430,
       "valid": true,
       "prop": {
@@ -16660,7 +16835,7 @@
       "valid": false
     },
     "programminghoch10/magicalprotection": {
-      "checked": 1796721950,
+      "checked": 1796808597,
       "release_id": 385174428,
       "valid": true,
       "prop": {
@@ -16681,7 +16856,7 @@
       "last_error": "HTTPError"
     },
     "pantsufan/magisk-ad-blocking-module": {
-      "checked": 1796721950,
+      "checked": 1796808596,
       "release_id": 465857824,
       "valid": true,
       "prop": {
@@ -16707,7 +16882,7 @@
       "reason": "no_valid_module_zip"
     },
     "zg089/re-malwack": {
-      "checked": 1796721954,
+      "checked": 1796808601,
       "release_id": 304332791,
       "valid": true,
       "prop": {
@@ -16728,7 +16903,7 @@
       "last_error": "HTTPError"
     },
     "mikropsoft/stevenblock": {
-      "checked": 1796721946,
+      "checked": 1796808592,
       "release_id": 441366342,
       "valid": true,
       "prop": {
@@ -16749,7 +16924,7 @@
       "last_error": "HTTPError"
     },
     "symbuzzer/systemless-hosts-kernelsu-module": {
-      "checked": 1796721947,
+      "checked": 1796808594,
       "release_id": 250197026,
       "valid": true,
       "prop": {
@@ -16770,7 +16945,7 @@
       "last_error": "HTTPError"
     },
     "magisk-modules-alt-repo/systemless-adblocker": {
-      "checked": 1796721945,
+      "checked": 1796808592,
       "release_id": 201847465,
       "valid": true,
       "prop": {
@@ -16815,7 +16990,7 @@
       "reason": "no_valid_module_zip"
     },
     "rem01gaming/net-switch": {
-      "checked": 1796721951,
+      "checked": 1796808598,
       "release_id": 198736063,
       "valid": true,
       "prop": {
@@ -16876,7 +17051,7 @@
       "reason": "no_valid_module_zip"
     },
     "cookieof/imagecopyhide": {
-      "checked": 1796721940,
+      "checked": 1796808585,
       "release_id": 220784802,
       "valid": true,
       "prop": {
@@ -16922,7 +17097,7 @@
       "valid": false
     },
     "katelynthestargazer/turnoffsensors-magisk": {
-      "checked": 1796721943,
+      "checked": 1796808590,
       "release_id": 302733925,
       "valid": true,
       "prop": {
@@ -16949,7 +17124,7 @@
       "reason": "no_valid_module_zip"
     },
     "j-hc/flagsecurepatcher": {
-      "checked": 1796721942,
+      "checked": 1796808588,
       "release_id": 253161948,
       "valid": true,
       "prop": {
@@ -16967,7 +17142,7 @@
       "last_error": "HTTPError"
     },
     "ys1231/movecertificate": {
-      "checked": 1796721953,
+      "checked": 1796808600,
       "release_id": 381280520,
       "valid": true,
       "prop": {
@@ -17000,7 +17175,7 @@
       "reason": "no_valid_module_zip"
     },
     "nvisosecurity/alwaystrustusercerts": {
-      "checked": 1796721949,
+      "checked": 1796808596,
       "release_id": 219985165,
       "valid": true,
       "prop": {
@@ -17043,7 +17218,7 @@
       "reason": "no_valid_module_zip"
     },
     "pwnlogs/cert-fixer": {
-      "checked": 1796721950,
+      "checked": 1796808597,
       "release_id": 189262541,
       "valid": true,
       "prop": {
@@ -17064,7 +17239,7 @@
       "last_error": "HTTPError"
     },
     "magisk-modules-alt-repo/custom-certificate-authorities": {
-      "checked": 1796721945,
+      "checked": 1796808592,
       "release_id": 339346882,
       "valid": true,
       "prop": {
@@ -17085,7 +17260,7 @@
       "last_error": "HTTPError"
     },
     "yujiacheng1996/custom-certificates": {
-      "checked": 1796721954,
+      "checked": 1796808601,
       "release_id": 425085640,
       "valid": true,
       "prop": {
@@ -17111,13 +17286,13 @@
       "valid": false
     },
     "zeltnamizake/drificrack": {
-      "checked": 1796549049,
+      "checked": 1796808604,
       "release_id": 233855495,
       "valid": false,
       "reason": "no_valid_module_zip"
     },
     "j-hc/ih8securelock": {
-      "checked": 1796721942,
+      "checked": 1796808588,
       "release_id": 416059406,
       "valid": true,
       "prop": {
@@ -17164,7 +17339,7 @@
       "reason": "no_valid_module_zip"
     },
     "seyud/device_faker": {
-      "checked": 1796721943,
+      "checked": 1796808590,
       "release_id": 438960844,
       "valid": true,
       "prop": {
@@ -17185,7 +17360,7 @@
       "last_error": "HTTPError"
     },
     "sidex15/deviceidchanger": {
-      "checked": 1796721945,
+      "checked": 1796808592,
       "release_id": 266214438,
       "valid": true,
       "prop": {
@@ -17212,7 +17387,7 @@
       "reason": "no_valid_module_zip"
     },
     "xposed-modules-repo/com.wowsoftware.hidemyandroid": {
-      "checked": 1796721952,
+      "checked": 1796808599,
       "release_id": 470483938,
       "valid": true,
       "prop": {
@@ -17259,7 +17434,7 @@
       "reason": "no_valid_module_zip"
     },
     "rev4n1/gphotosunlimited": {
-      "checked": 1796721951,
+      "checked": 1796808598,
       "release_id": 390616282,
       "valid": true,
       "prop": {
@@ -17313,7 +17488,7 @@
       "reason": "no_valid_module_zip"
     },
     "eritpchy/fingerprintpay": {
-      "checked": 1796721941,
+      "checked": 1796808587,
       "release_id": 466579109,
       "valid": true,
       "prop": {
@@ -17333,7 +17508,7 @@
       "reason": "verified_zip_metadata"
     },
     "mango0oo/g-news-control": {
-      "checked": 1796721945,
+      "checked": 1796808592,
       "release_id": 248739683,
       "valid": true,
       "prop": {
@@ -17673,7 +17848,7 @@
       "reason": "no_valid_module_zip"
     },
     "magisk-modules-alt-repo/oneplus-8series-9r-camera-unlocker": {
-      "checked": 1796721945,
+      "checked": 1796808592,
       "release_id": 226962362,
       "valid": true,
       "prop": {
@@ -17751,7 +17926,7 @@
       "reason": "no_valid_module_zip"
     },
     "zhanghai/materialfiles": {
-      "checked": 1796549049,
+      "checked": 1796808605,
       "release_id": 392329662,
       "valid": false,
       "reason": "no_valid_module_zip"
@@ -17768,7 +17943,7 @@
       "valid": false
     },
     "xcaptain09/sortify": {
-      "checked": 1796721951,
+      "checked": 1796808598,
       "release_id": 446083506,
       "valid": true,
       "prop": {
@@ -17813,7 +17988,7 @@
       "reason": "no_valid_module_zip"
     },
     "s123123sd/smartclear": {
-      "checked": 1796721952,
+      "checked": 1796808599,
       "release_id": 203153974,
       "valid": true,
       "prop": {
@@ -17834,7 +18009,7 @@
       "last_error": "HTTPError"
     },
     "weirdmidas/basiccleaner": {
-      "checked": 1796721949,
+      "checked": 1796808596,
       "release_id": 247139402,
       "valid": true,
       "prop": {
@@ -17860,7 +18035,7 @@
       "valid": false
     },
     "flycom-e/clearbox": {
-      "checked": 1796721941,
+      "checked": 1796808587,
       "release_id": 446490682,
       "valid": true,
       "prop": {
@@ -17880,7 +18055,7 @@
       "reason": "verified_zip_metadata"
     },
     "rhythmcache/partition-backup": {
-      "checked": 1796721951,
+      "checked": 1796808598,
       "release_id": 229104002,
       "valid": true,
       "prop": {
@@ -17907,7 +18082,7 @@
       "reason": "no_valid_module_zip"
     },
     "enginex0/usbmassstorage": {
-      "checked": 1796721941,
+      "checked": 1796808587,
       "release_id": 304731556,
       "valid": true,
       "prop": {
@@ -17943,7 +18118,7 @@
       "reason": "no_valid_module_zip"
     },
     "mods-center/hyperos-theme-manager": {
-      "checked": 1796635747,
+      "checked": 1796808610,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
@@ -17955,7 +18130,7 @@
       "reason": "no_valid_module_zip"
     },
     "fakerieh/lite-blur-control-center-for-hyperos2": {
-      "checked": 1796721941,
+      "checked": 1796808587,
       "release_id": 323645900,
       "valid": true,
       "prop": {
@@ -17997,13 +18172,13 @@
       "reason": "no_valid_module_zip"
     },
     "mods-center/hyperos-app-vault": {
-      "checked": 1796635747,
+      "checked": 1796808610,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
     },
     "mods-center/hyperos-launcher": {
-      "checked": 1796635747,
+      "checked": 1796808610,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
@@ -18014,7 +18189,7 @@
       "valid": false
     },
     "minionguyjpro/novainstaller": {
-      "checked": 1796721946,
+      "checked": 1796808592,
       "release_id": 114675195,
       "valid": true,
       "prop": {
@@ -18053,7 +18228,7 @@
       "reason": "no_valid_module_zip"
     },
     "unknuw/hide-navbar-keyboard": {
-      "checked": 1796721949,
+      "checked": 1796808596,
       "release_id": 214546318,
       "valid": true,
       "prop": {
@@ -18091,7 +18266,7 @@
       "valid": false
     },
     "magisk-modules-alt-repo/hidenavbar": {
-      "checked": 1796721945,
+      "checked": 1796808592,
       "release_id": 343270998,
       "valid": true,
       "prop": {
@@ -18161,7 +18336,7 @@
       "valid": false
     },
     "dedeadend/evilfont": {
-      "checked": 1796721955,
+      "checked": 1796808602,
       "release_id": 468162479,
       "valid": true,
       "prop": {
@@ -18181,7 +18356,7 @@
       "reason": "verified_zip_metadata"
     },
     "ripperhybrid/fontcraft": {
-      "checked": 1796721951,
+      "checked": 1796808598,
       "release_id": 369780950,
       "valid": true,
       "prop": {
@@ -18202,7 +18377,7 @@
       "last_error": "HTTPError"
     },
     "jingmatrix/fontloader": {
-      "checked": 1796721942,
+      "checked": 1796808589,
       "release_id": 234549158,
       "valid": true,
       "prop": {
@@ -18220,7 +18395,7 @@
       "last_error": "HTTPError"
     },
     "mars-wave/jetbrains-font-magisk-module": {
-      "checked": 1796721946,
+      "checked": 1796808592,
       "release_id": 459161961,
       "valid": true,
       "prop": {
@@ -18240,7 +18415,7 @@
       "reason": "verified_zip_metadata"
     },
     "n4bi10p/ios-emoji": {
-      "checked": 1796721947,
+      "checked": 1796808593,
       "release_id": 353442693,
       "valid": true,
       "prop": {
@@ -18267,7 +18442,7 @@
       "reason": "no_latest_release"
     },
     "keinta15/magisk-ios-emoji": {
-      "checked": 1796721944,
+      "checked": 1796808590,
       "release_id": 344914478,
       "valid": true,
       "prop": {
@@ -18288,7 +18463,7 @@
       "last_error": "HTTPError"
     },
     "dethbyte64/magisk-minecraft-font": {
-      "checked": 1796721940,
+      "checked": 1796808586,
       "release_id": 217685961,
       "valid": true,
       "prop": {
@@ -18317,7 +18492,7 @@
       "valid": false
     },
     "aloozchips/oneuiemojipack": {
-      "checked": 1796721938,
+      "checked": 1796808583,
       "release_id": 225335697,
       "valid": true,
       "prop": {
@@ -18335,7 +18510,7 @@
       "last_error": "HTTPError"
     },
     "losketch/unicodefontset-magisk-module": {
-      "checked": 1796721945,
+      "checked": 1796808591,
       "release_id": 372432783,
       "valid": true,
       "prop": {
@@ -18396,7 +18571,7 @@
       "reason": "no_valid_module_zip"
     },
     "mods-center/hyperos-aod": {
-      "checked": 1796635747,
+      "checked": 1796808610,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
@@ -18436,7 +18611,7 @@
       "reason": "no_valid_module_zip"
     },
     "astoritin/rotationsuggestionsclosed": {
-      "checked": 1796721938,
+      "checked": 1796808584,
       "release_id": 263519537,
       "valid": true,
       "prop": {
@@ -18466,7 +18641,7 @@
       "reason": "no_latest_release"
     },
     "james34602/jamesdspmanager": {
-      "checked": 1796721942,
+      "checked": 1796808589,
       "release_id": 132377566,
       "valid": true,
       "prop": {
@@ -18484,7 +18659,7 @@
       "last_error": "HTTPError"
     },
     "briclyaz/nlsound_module_qcom": {
-      "checked": 1796721939,
+      "checked": 1796808585,
       "release_id": 397758968,
       "valid": true,
       "prop": {
@@ -18508,7 +18683,7 @@
       "reason": "no_valid_module_zip"
     },
     "magisk-modules-alt-repo/audio-jitter-silencer": {
-      "checked": 1796721945,
+      "checked": 1796808591,
       "release_id": 462409484,
       "valid": true,
       "prop": {
@@ -18551,7 +18726,7 @@
       "reason": "no_valid_module_zip"
     },
     "magisk-modules-alt-repo/audio-misc-settings": {
-      "checked": 1796721945,
+      "checked": 1796808591,
       "release_id": 424369003,
       "valid": true,
       "prop": {
@@ -18572,7 +18747,7 @@
       "last_error": "HTTPError"
     },
     "magisk-modules-alt-repo/audio-samplerate-changer": {
-      "checked": 1796721945,
+      "checked": 1796808591,
       "release_id": 319874264,
       "valid": true,
       "prop": {
@@ -18593,7 +18768,7 @@
       "last_error": "HTTPError"
     },
     "ahmed-alnassif/dsp-audiofix": {
-      "checked": 1796721937,
+      "checked": 1796808583,
       "release_id": 291677707,
       "valid": true,
       "prop": {
@@ -18617,7 +18792,7 @@
       "reason": "no_latest_release"
     },
     "yzyhk904/hifi-maximizer-mod": {
-      "checked": 1796721954,
+      "checked": 1796808601,
       "release_id": 379325914,
       "valid": true,
       "prop": {
@@ -18638,7 +18813,7 @@
       "last_error": "HTTPError"
     },
     "ahkehra/high_perf_dac": {
-      "checked": 1796721937,
+      "checked": 1796808583,
       "release_id": 275047335,
       "valid": true,
       "prop": {
@@ -18656,7 +18831,7 @@
       "last_error": "HTTPError"
     },
     "twoone-3/adguardhomeforroot": {
-      "checked": 1796721947,
+      "checked": 1796808594,
       "release_id": 470386481,
       "valid": true,
       "prop": {
@@ -18682,7 +18857,7 @@
       "reason": "no_valid_module_zip"
     },
     "luferos/forcedns_magisk-kernelsu": {
-      "checked": 1796721945,
+      "checked": 1796808591,
       "release_id": 388667054,
       "valid": true,
       "prop": {
@@ -18713,7 +18888,7 @@
       "valid": false
     },
     "tkocean/aurora": {
-      "checked": 1796721947,
+      "checked": 1796808594,
       "release_id": 267021480,
       "valid": true,
       "prop": {
@@ -18734,7 +18909,7 @@
       "last_error": "HTTPError"
     },
     "taamarin/box_for_magisk": {
-      "checked": 1796721947,
+      "checked": 1796808594,
       "release_id": 245064425,
       "valid": true,
       "prop": {
@@ -18755,7 +18930,7 @@
       "last_error": "HTTPError"
     },
     "chizi-0618/box4magisk": {
-      "checked": 1796721939,
+      "checked": 1796808585,
       "release_id": 175161730,
       "valid": true,
       "prop": {
@@ -18779,7 +18954,7 @@
       "reason": "no_valid_module_zip"
     },
     "fanju6/netproxy-magisk": {
-      "checked": 1796721941,
+      "checked": 1796808587,
       "release_id": 460022011,
       "valid": true,
       "prop": {
@@ -18816,7 +18991,7 @@
       "valid": false
     },
     "gitmetaio/surfing": {
-      "checked": 1796721975,
+      "checked": 1796808603,
       "release_id": 472624187,
       "valid": true,
       "prop": {
@@ -18848,7 +19023,7 @@
       "reason": "no_valid_module_zip"
     },
     "sevcator/zapret-magisk": {
-      "checked": 1796721943,
+      "checked": 1796808590,
       "release_id": 453982121,
       "valid": true,
       "prop": {
@@ -18874,7 +19049,7 @@
       "reason": "no_valid_module_zip"
     },
     "eventlowop/zerotier-magisk": {
-      "checked": 1796721941,
+      "checked": 1796808587,
       "release_id": 211743732,
       "valid": true,
       "prop": {
@@ -18892,7 +19067,7 @@
       "last_error": "HTTPError"
     },
     "lightjunction/magicnet": {
-      "checked": 1796721944,
+      "checked": 1796808591,
       "release_id": 467914091,
       "valid": true,
       "prop": {
@@ -18923,7 +19098,7 @@
       "valid": false
     },
     "fatalcoder524/tcp_optimiser_module": {
-      "checked": 1796721941,
+      "checked": 1796808587,
       "release_id": 347245792,
       "valid": true,
       "prop": {
@@ -18952,7 +19127,7 @@
       "valid": false
     },
     "reindex-ot/nothing-euicc": {
-      "checked": 1796721951,
+      "checked": 1796808598,
       "release_id": 233465465,
       "valid": true,
       "prop": {
@@ -18985,7 +19160,7 @@
       "reason": "no_valid_module_zip"
     },
     "googlers-repo/wpd": {
-      "checked": 1796721942,
+      "checked": 1796808588,
       "release_id": 409041068,
       "valid": true,
       "prop": {
@@ -19070,7 +19245,7 @@
       "reason": "no_valid_module_zip"
     },
     "nakixii/magisk_asoulopt": {
-      "checked": 1796721948,
+      "checked": 1796808595,
       "release_id": 391764285,
       "valid": true,
       "prop": {
@@ -19091,7 +19266,7 @@
       "last_error": "HTTPError"
     },
     "rem01gaming/encore": {
-      "checked": 1796721951,
+      "checked": 1796808598,
       "release_id": 404157719,
       "valid": true,
       "prop": {
@@ -19118,7 +19293,7 @@
       "reason": "no_valid_module_zip"
     },
     "mods-center/fps-limitation-patcher": {
-      "checked": 1796635747,
+      "checked": 1796808610,
       "release_id": null,
       "valid": false,
       "reason": "no_latest_release"
@@ -19142,7 +19317,7 @@
       "reason": "no_valid_module_zip"
     },
     "adivenxnataly/perfgame": {
-      "checked": 1796721937,
+      "checked": 1796808583,
       "release_id": 217908954,
       "valid": true,
       "prop": {
@@ -19160,7 +19335,7 @@
       "last_error": "HTTPError"
     },
     "yinwanxi/uperf-game-turbo": {
-      "checked": 1796721952,
+      "checked": 1796808599,
       "release_id": 362956640,
       "valid": true,
       "prop": {
@@ -19211,7 +19386,7 @@
       "reason": "no_latest_release"
     },
     "rompelhd/termuxrootmods": {
-      "checked": 1796721951,
+      "checked": 1796808598,
       "release_id": 318100777,
       "valid": true,
       "prop": {
@@ -19232,7 +19407,7 @@
       "last_error": "HTTPError"
     },
     "evdenis/adb_root": {
-      "checked": 1796721941,
+      "checked": 1796808587,
       "release_id": 291298847,
       "valid": true,
       "prop": {
@@ -19273,7 +19448,7 @@
       "reason": "no_latest_release"
     },
     "hxreborn/log-catcher": {
-      "checked": 1796721942,
+      "checked": 1796808588,
       "release_id": 297086946,
       "valid": true,
       "prop": {
@@ -19291,7 +19466,7 @@
       "last_error": "HTTPError"
     },
     "mrh929/magisk-wifiadb": {
-      "checked": 1796721947,
+      "checked": 1796808593,
       "release_id": 200533517,
       "valid": true,
       "prop": {
@@ -19352,7 +19527,7 @@
       "reason": "no_latest_release"
     },
     "mrakorez/py2droid": {
-      "checked": 1796721947,
+      "checked": 1796808593,
       "release_id": 458525863,
       "valid": true,
       "prop": {
@@ -19372,7 +19547,7 @@
       "reason": "verified_zip_metadata"
     },
     "evdenis/selinux_permissive": {
-      "checked": 1796721941,
+      "checked": 1796808587,
       "release_id": 294274209,
       "valid": true,
       "prop": {
@@ -19425,7 +19600,7 @@
       "valid": false
     },
     "magisk-modules-alt-repo/chroot-distro": {
-      "checked": 1796721945,
+      "checked": 1796808591,
       "release_id": 224529444,
       "valid": true,
       "prop": {
@@ -19446,7 +19621,7 @@
       "last_error": "HTTPError"
     },
     "nicup14/debdroid": {
-      "checked": 1796721948,
+      "checked": 1796808595,
       "release_id": 445481852,
       "valid": true,
       "prop": {
@@ -19467,7 +19642,7 @@
       "last_error": "HTTPError"
     },
     "mgksu/dockerd": {
-      "checked": 1796721946,
+      "checked": 1796808592,
       "release_id": 221770018,
       "valid": true,
       "prop": {
@@ -19494,7 +19669,7 @@
       "reason": "no_valid_module_zip"
     },
     "ravindu644/ubuntu-chroot": {
-      "checked": 1796721950,
+      "checked": 1796808597,
       "release_id": 300311220,
       "valid": true,
       "prop": {
@@ -19515,7 +19690,7 @@
       "last_error": "HTTPError"
     },
     "poweran2020/crond4android": {
-      "checked": 1796721950,
+      "checked": 1796808597,
       "release_id": 366663418,
       "valid": true,
       "prop": {
@@ -19541,7 +19716,7 @@
       "valid": false
     },
     "kelexine/hid-gadget-module": {
-      "checked": 1796721944,
+      "checked": 1796808590,
       "release_id": 278207026,
       "valid": true,
       "prop": {
@@ -19572,7 +19747,7 @@
       "valid": false
     },
     "newfuture/rclone-fuse3-magisk": {
-      "checked": 1796721948,
+      "checked": 1796808595,
       "release_id": 438242605,
       "valid": true,
       "prop": {
@@ -19593,7 +19768,7 @@
       "last_error": "HTTPError"
     },
     "katelynthestargazer/rsync-magisk": {
-      "checked": 1796721943,
+      "checked": 1796808590,
       "release_id": 258391318,
       "valid": true,
       "prop": {
@@ -19642,7 +19817,7 @@
       "reason": "no_valid_module_zip"
     },
     "chenxiaolong/bcr": {
-      "checked": 1796721939,
+      "checked": 1796808585,
       "release_id": 450772235,
       "valid": true,
       "prop": {
@@ -19674,7 +19849,7 @@
       "reason": "no_valid_module_zip"
     },
     "lzghzr/apatch_kpm": {
-      "checked": 1796721945,
+      "checked": 1796808591,
       "release_id": 453678453,
       "valid": true,
       "prop": {
@@ -19694,7 +19869,7 @@
       "reason": "verified_zip_metadata"
     },
     "nativestar/kernelsugranttoast": {
-      "checked": 1796721948,
+      "checked": 1796808595,
       "release_id": 453680474,
       "valid": true,
       "prop": {
@@ -19726,7 +19901,7 @@
       "reason": "no_valid_module_zip"
     },
     "xiaotong6666/sui": {
-      "checked": 1796721951,
+      "checked": 1796808598,
       "release_id": 283616030,
       "valid": true,
       "prop": {
@@ -19747,7 +19922,7 @@
       "last_error": "HTTPError"
     },
     "astoritin/antisafetycore": {
-      "checked": 1796721951,
+      "checked": 1796808598,
       "release_id": 281559152,
       "valid": true,
       "prop": {
@@ -19767,7 +19942,7 @@
       "reason": "verified_zip_metadata"
     },
     "silvzr/auditpatch": {
-      "checked": 1796721955,
+      "checked": 1796808602,
       "release_id": 315899897,
       "valid": true,
       "prop": {
@@ -19787,7 +19962,7 @@
       "reason": "verified_zip_metadata"
     },
     "astoritin/blurclosed": {
-      "checked": 1796721951,
+      "checked": 1796808598,
       "release_id": 282602966,
       "valid": true,
       "prop": {
@@ -19807,7 +19982,7 @@
       "reason": "verified_zip_metadata"
     },
     "magisk-modules-repo/busybox-ndk": {
-      "checked": 1796721954,
+      "checked": 1796808601,
       "release_id": 367205963,
       "valid": true,
       "prop": {
@@ -19833,7 +20008,7 @@
       "reason": "no_valid_module_zip"
     },
     "xocio/czero": {
-      "checked": 1796721955,
+      "checked": 1796808602,
       "release_id": 467889979,
       "valid": true,
       "prop": {
@@ -19852,28 +20027,8 @@
       "asset_name": "CZero_v1.3.4.zip",
       "reason": "verified_zip_metadata"
     },
-    "magisk-modules-alt-repo/drc-remover": {
-      "checked": 1796721953,
-      "release_id": 223799687,
-      "valid": true,
-      "prop": {
-        "id": "drc-remover",
-        "name": "DRC remover",
-        "version": "v1.2.5",
-        "versionCode": "1205",
-        "author": "zyhk",
-        "description": "A remover of DRC (Dynamic Range Control, i.e., compression) sticking to all audio outputs on some major devices."
-      },
-      "zip": "https://github.com/Magisk-Modules-Alt-Repo/drc-remover/releases/download/v1.2.5/magisk-module-drc-remover-v1.2.5.zip",
-      "zip_count": 1,
-      "valid_zip_count": 1,
-      "timestamp": 1749308216,
-      "size": 19209,
-      "asset_name": "magisk-module-drc-remover-v1.2.5.zip",
-      "reason": "verified_zip_metadata"
-    },
     "g7755726/dynamic-system-tweaks-magisk-module": {
-      "checked": 1796721953,
+      "checked": 1796808600,
       "release_id": 426368982,
       "valid": true,
       "prop": {
@@ -19893,7 +20048,7 @@
       "reason": "verified_zip_metadata"
     },
     "magisk-modules-alt-repo/ezme-dex-space": {
-      "checked": 1796721954,
+      "checked": 1796808600,
       "release_id": 230997994,
       "valid": true,
       "prop": {
@@ -19913,7 +20068,7 @@
       "reason": "verified_zip_metadata"
     },
     "shadow3aaa/fas-rs": {
-      "checked": 1796721955,
+      "checked": 1796808602,
       "release_id": 253604467,
       "valid": true,
       "prop": {
@@ -19933,7 +20088,7 @@
       "reason": "verified_zip_metadata"
     },
     "seyud/freepps": {
-      "checked": 1796721955,
+      "checked": 1796808602,
       "release_id": 374335609,
       "valid": true,
       "prop": {
@@ -19953,7 +20108,7 @@
       "reason": "verified_zip_metadata"
     },
     "danglvk/hide-navbar": {
-      "checked": 1796721952,
+      "checked": 1796808599,
       "release_id": 343270998,
       "valid": true,
       "prop": {
@@ -19973,7 +20128,7 @@
       "reason": "verified_zip_metadata"
     },
     "chkndrp/hyperos-accessibility-fix": {
-      "checked": 1796721951,
+      "checked": 1796808598,
       "release_id": 453614595,
       "valid": true,
       "prop": {
@@ -19999,7 +20154,7 @@
       "reason": "ambiguous_multiple_module_ids"
     },
     "ferrdishx/lmk-controller": {
-      "checked": 1796721953,
+      "checked": 1796808600,
       "release_id": 351249600,
       "valid": true,
       "prop": {
@@ -20031,7 +20186,7 @@
       "reason": "no_valid_module_zip"
     },
     "chkndrp/magisk-swapspace": {
-      "checked": 1796721952,
+      "checked": 1796808599,
       "release_id": 259030177,
       "valid": true,
       "prop": {
@@ -20051,7 +20206,7 @@
       "reason": "verified_zip_metadata"
     },
     "anasfanani/magisk-tailscaled": {
-      "checked": 1796721951,
+      "checked": 1796808598,
       "release_id": 259518479,
       "valid": true,
       "prop": {
@@ -20071,7 +20226,7 @@
       "reason": "verified_zip_metadata"
     },
     "tools-cx-app/meta-magic_mount-rs": {
-      "checked": 1796721955,
+      "checked": 1796808602,
       "release_id": 461421652,
       "valid": true,
       "prop": {
@@ -20091,7 +20246,7 @@
       "reason": "verified_zip_metadata"
     },
     "mysu-org/meta-overlayfs": {
-      "checked": 1796721954,
+      "checked": 1796808601,
       "release_id": 454736119,
       "valid": true,
       "prop": {
@@ -20111,7 +20266,7 @@
       "reason": "verified_zip_metadata"
     },
     "magisk-modules-repo/nano-ndk": {
-      "checked": 1796721954,
+      "checked": 1796808601,
       "release_id": 423768924,
       "valid": true,
       "prop": {
@@ -20131,7 +20286,7 @@
       "reason": "verified_zip_metadata"
     },
     "briclyaz/nlsound": {
-      "checked": 1796721951,
+      "checked": 1796808598,
       "release_id": 397758968,
       "valid": true,
       "prop": {
@@ -20151,7 +20306,7 @@
       "reason": "verified_zip_metadata"
     },
     "onyxzygisk/onyxzygisk": {
-      "checked": 1796721954,
+      "checked": 1796808601,
       "release_id": 392996395,
       "valid": true,
       "prop": {
@@ -20171,7 +20326,7 @@
       "reason": "verified_zip_metadata"
     },
     "magisk-modules-alt-repo/resampling-for-cheapies": {
-      "checked": 1796721954,
+      "checked": 1796808600,
       "release_id": 273554370,
       "valid": true,
       "prop": {
@@ -20197,7 +20352,7 @@
       "reason": "ambiguous_multiple_module_ids"
     },
     "astoritin/rotationsuggestionstoggle": {
-      "checked": 1796721951,
+      "checked": 1796808598,
       "release_id": 263519537,
       "valid": true,
       "prop": {
@@ -20217,7 +20372,7 @@
       "reason": "verified_zip_metadata"
     },
     "adalynastatine/rsync-magisk": {
-      "checked": 1796721951,
+      "checked": 1796808598,
       "release_id": 258391318,
       "valid": true,
       "prop": {
@@ -20237,7 +20392,7 @@
       "reason": "verified_zip_metadata"
     },
     "magisk-modules-alt-repo/simple_bootloopsaver": {
-      "checked": 1796721954,
+      "checked": 1796808600,
       "release_id": 225376585,
       "valid": true,
       "prop": {
@@ -20257,7 +20412,7 @@
       "reason": "verified_zip_metadata"
     },
     "rojenzaman/sqlite3-magisk-module": {
-      "checked": 1796721955,
+      "checked": 1796808602,
       "release_id": 354397983,
       "valid": true,
       "prop": {
@@ -20277,7 +20432,7 @@
       "reason": "verified_zip_metadata"
     },
     "evdenis/strace": {
-      "checked": 1796721953,
+      "checked": 1796808600,
       "release_id": 300647644,
       "valid": true,
       "prop": {
@@ -20297,7 +20452,7 @@
       "reason": "verified_zip_metadata"
     },
     "magisk-modules-alt-repo/supl-replacer": {
-      "checked": 1796721954,
+      "checked": 1796808601,
       "release_id": 260212405,
       "valid": true,
       "prop": {
@@ -20317,7 +20472,7 @@
       "reason": "verified_zip_metadata"
     },
     "enginex0/tricky-addon-enhanced": {
-      "checked": 1796721953,
+      "checked": 1796808600,
       "release_id": 316448384,
       "valid": true,
       "prop": {
@@ -20337,7 +20492,7 @@
       "reason": "verified_zip_metadata"
     },
     "magisk-modules-alt-repo/ttf-twemoji": {
-      "checked": 1796721954,
+      "checked": 1796808601,
       "release_id": 299850159,
       "valid": true,
       "prop": {
@@ -20357,7 +20512,7 @@
       "reason": "verified_zip_metadata"
     },
     "adalynastatine/turnoffsensors-magisk": {
-      "checked": 1796721951,
+      "checked": 1796808598,
       "release_id": 302733925,
       "valid": true,
       "prop": {
@@ -20377,7 +20532,7 @@
       "reason": "verified_zip_metadata"
     },
     "fei-ke/unlock-cn-gms": {
-      "checked": 1796721953,
+      "checked": 1796808600,
       "release_id": 447014598,
       "valid": true,
       "prop": {
@@ -20397,7 +20552,7 @@
       "reason": "verified_zip_metadata"
     },
     "magisk-modules-alt-repo/usb-samplerate-unlocker": {
-      "checked": 1796721954,
+      "checked": 1796808601,
       "release_id": 305067030,
       "valid": true,
       "prop": {
@@ -20417,7 +20572,7 @@
       "reason": "verified_zip_metadata"
     },
     "nonebaiano/vanadium-webviewbrowser": {
-      "checked": 1796721954,
+      "checked": 1796808601,
       "release_id": 427497916,
       "valid": true,
       "prop": {
@@ -20437,7 +20592,7 @@
       "reason": "verified_zip_metadata"
     },
     "lxyaox/vexzygisk": {
-      "checked": 1796721953,
+      "checked": 1796808600,
       "release_id": 398076781,
       "valid": true,
       "prop": {
@@ -20457,7 +20612,7 @@
       "reason": "verified_zip_metadata"
     },
     "magisk-modules-alt-repo/wadbd": {
-      "checked": 1796721954,
+      "checked": 1796808601,
       "release_id": 305971660,
       "valid": true,
       "prop": {
@@ -20477,7 +20632,7 @@
       "reason": "verified_zip_metadata"
     },
     "magisk-modules-alt-repo/xhhttp": {
-      "checked": 1796721954,
+      "checked": 1796808601,
       "release_id": 286747608,
       "valid": true,
       "prop": {
@@ -20497,7 +20652,7 @@
       "reason": "verified_zip_metadata"
     },
     "dethbyte64/xtreme-battery-saver": {
-      "checked": 1796721953,
+      "checked": 1796808599,
       "release_id": 239778057,
       "valid": true,
       "prop": {
@@ -20517,7 +20672,7 @@
       "reason": "verified_zip_metadata"
     },
     "yurii0307/yurikey": {
-      "checked": 1796721955,
+      "checked": 1796808602,
       "release_id": 333484921,
       "valid": true,
       "prop": {
@@ -20537,7 +20692,7 @@
       "reason": "verified_zip_metadata"
     },
     "vvb2060/zygisk_cacerts": {
-      "checked": 1796721955,
+      "checked": 1796808602,
       "release_id": 276659443,
       "valid": true,
       "prop": {
@@ -20557,7 +20712,7 @@
       "reason": "verified_zip_metadata"
     },
     "lico-n/zygiskfrida": {
-      "checked": 1796721953,
+      "checked": 1796808600,
       "release_id": 255543026,
       "valid": true,
       "prop": {

@@ -3,19 +3,19 @@
   "source": "https://github.com/krishna3163/best-root-apps-for-android",
   "upstream_website": "https://krishna3163.github.io/best-root-apps-for-android/",
   "summary": {
-    "total_entries": 2474,
-    "readme_entries": 2243,
+    "total_entries": 2493,
+    "readme_entries": 2263,
     "morphe_entries": 45,
     "tracker_extras": 0,
-    "unique_github_repositories": 2223,
+    "unique_github_repositories": 2242,
     "by_kind": {
       "android_app": 36,
-      "android_tool": 812,
+      "android_tool": 819,
       "lsposed": 194,
-      "lsposed_or_zygisk": 400,
+      "lsposed_or_zygisk": 408,
       "patched_apk": 45,
       "root_module_candidate": 741,
-      "shizuku": 246
+      "shizuku": 250
     },
     "by_provider": {
       "adguard.com": 1,
@@ -23,7 +23,7 @@
       "blokada.org": 1,
       "codeberg.org": 3,
       "gitea.angry.im": 1,
-      "github.com": 2411,
+      "github.com": 2430,
       "gitlab.com": 6,
       "joycondroid.gitbook.io": 1,
       "lsposed.zip": 1,
@@ -37,15 +37,15 @@
       "revanced.app": 1,
       "xdaforums.com": 2
     },
-    "magisk_hub_entries": 186,
-    "repository_candidates": 2223,
-    "checked_repositories": 2223,
+    "magisk_hub_entries": 185,
+    "repository_candidates": 2242,
+    "checked_repositories": 2242,
     "pending_repositories": 0,
-    "valid_module_repositories": 538,
-    "mmrl_modules": 982,
-    "kernelsu_next_modules": 488,
-    "catalog_mmrl_modules": 510,
-    "catalog_kernelsu_next_modules": 472,
+    "valid_module_repositories": 541,
+    "mmrl_modules": 986,
+    "kernelsu_next_modules": 490,
+    "catalog_mmrl_modules": 513,
+    "catalog_kernelsu_next_modules": 474,
     "federated_mmrl_sources": 51,
     "federated_ksu_sources": 2
   },
@@ -31724,6 +31724,386 @@
       "repository": "vd171/vd-installer"
     },
     {
+      "id": "c48f71427f5f15ff4a",
+      "name": "32BitAndroid16Enabler",
+      "url": "https://github.com/dllhostexe/32bitandroid16enabler",
+      "description": "KernelSU module bringing back native 32-bit (ARM32) userspace & Zygote on Android 16  (tested on Pixel 7)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/dllhostexe/32bitandroid16enabler"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "dllhostexe/32bitandroid16enabler"
+    },
+    {
+      "id": "08c2f17aac7c6ba426",
+      "name": "app-mixer",
+      "url": "https://github.com/bayraminadresi/app-mixer",
+      "description": "Set a separate volume for every app on Android. No root.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/bayraminadresi/app-mixer"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "bayraminadresi/app-mixer"
+    },
+    {
+      "id": "dd6b34754c4a6d9737",
+      "name": "DouyinLiquidDock",
+      "url": "https://github.com/aci825223/douyinliquiddock",
+      "description": "Liquid Glass navigation & top bar LSPosed module for Douyin, with Miuix + AndroidLiquidGlass companion app",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/aci825223/douyinliquiddock"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "aci825223/douyinliquiddock"
+    },
+    {
+      "id": "885a6d05501f637579",
+      "name": "enhanced-morphe-patches",
+      "url": "https://github.com/better-patched/enhanced-morphe-patches",
+      "description": "Adding functionality to apps that I use.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/better-patched/enhanced-morphe-patches"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "better-patched/enhanced-morphe-patches"
+    },
+    {
+      "id": "f0d3e2f3048345c6ca",
+      "name": "gyfps.github.io",
+      "url": "https://github.com/gyfps/gyfps.github.io",
+      "description": "Site root: Digital Asset Links for Spotted (Android) so wallets can verify the app.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/gyfps/gyfps.github.io"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "gyfps/gyfps.github.io"
+    },
+    {
+      "id": "a7a5c7ca5ebb0b80b2",
+      "name": "hermes-agent-on-android",
+      "url": "https://github.com/caixianyu/hermes-agent-on-android",
+      "description": "Run Hermes Agent on your Android phone in one tap. No root, no Termux, no command line,no api need. Unofficial app, on Google Play.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/caixianyu/hermes-agent-on-android"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "caixianyu/hermes-agent-on-android"
+    },
+    {
+      "id": "1b77e40ab4046451ef",
+      "name": "ledger-capture-android",
+      "url": "https://github.com/jiwangyihao/ledger-capture-android",
+      "description": "Minimal lossless raw-event LSPosed capture module for personal-ledger (git submodule over AutoAccounting, GPL-3.0)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/jiwangyihao/ledger-capture-android"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "jiwangyihao/ledger-capture-android"
+    },
+    {
+      "id": "f6d1b0154f2b7dc213",
+      "name": "macdesk",
+      "url": "https://github.com/chendx-github/macdesk",
+      "description": "把第三方 Android App 装进自绘窗口的桌面：每窗口一块 TRUSTED 虚拟屏，Surface 直连合成，零第三方依赖（Shizuku / priv-app）",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/chendx-github/macdesk"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "chendx-github/macdesk"
+    },
+    {
+      "id": "c0ebb8e28b587ce344",
+      "name": "MD3IconForge",
+      "url": "https://github.com/aclaniakea/md3iconforge",
+      "description": "Material You (Android 13+) LSPosed monochrome icon redraw & sync module (AI SVG, local conversion, icon packs, WebDAV sync)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/aclaniakea/md3iconforge"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "aclaniakea/md3iconforge"
+    },
+    {
+      "id": "7c537eced4918f2ebf",
+      "name": "obsidian-prism-lsposed",
+      "url": "https://github.com/hutaoze177/obsidian-prism-lsposed",
+      "description": "Lightweight Android LSPosed module injecting Obsidian Prism UI & Chinese localization into Android Google Antigravity",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/hutaoze177/obsidian-prism-lsposed"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "hutaoze177/obsidian-prism-lsposed"
+    },
+    {
+      "id": "6219e553d9e6495e1b",
+      "name": "piano-multiboot",
+      "url": "https://github.com/ski-night/piano-multiboot",
+      "description": "Unified Pre-UEFI MultiBoot v2, Android WebUI module, and pure-Python offline BOOT manager for Xiaomi Pad 8 Pro (piano / SM8750) — built upon Project SunUEFI's Combined BOOT architecture.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ski-night/piano-multiboot"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "ski-night/piano-multiboot"
+    },
+    {
+      "id": "dae0a12fc1f2b794cd",
+      "name": "PianoMax",
+      "url": "https://github.com/ylx9000/pianomax",
+      "description": "Xiaomi Pad 8 Pro (piano / SM8750P) frequency scaling module for KernelSU, with a first-party WebUI.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ylx9000/pianomax"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "ylx9000/pianomax"
+    },
+    {
+      "id": "3004e04e3bab670316",
+      "name": "pin-hide-ads",
+      "url": "https://github.com/zenzer0s/pin-hide-ads",
+      "description": "LSPosed/Vector module to remove ads from Pinterest on Android",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/zenzer0s/pin-hide-ads"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "zenzer0s/pin-hide-ads"
+    },
+    {
+      "id": "62dbf37ad38b684ac8",
+      "name": "Proc",
+      "url": "https://github.com/codeevry/proc",
+      "description": "一个  Proc.sh  就是整套 Android 进程监视器：在 MT 终端跑  sh Proc.sh ，它自己找 adb、连无线调试、把 awk 引擎下发到设备，再靠外源时钟每 0.5 秒刷新一屏 Top 20 进程（CPU / MEM / SCORE + 完整命令行）；连不上自动降级到  su / rish  直采。单文件、免 root、免装 App。",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/codeevry/proc"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "codeevry/proc"
+    },
+    {
+      "id": "d620c8b6ef2f0e3566",
+      "name": "ProxyTether",
+      "url": "https://github.com/ykl03/proxytether",
+      "description": "Share an Android system tunnel over your hotspot. LSPosed module and Quick Settings tile for OriginOS.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ykl03/proxytether"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "ykl03/proxytether"
+    },
+    {
+      "id": "5bc753d11b004917a9",
+      "name": "smartwifi",
+      "url": "https://github.com/felipeschwartz/smartwifi",
+      "description": "Android app that automatically switches between your home's 5 GHz and 2.4 GHz Wi-Fi networks: it moves to 2.4 GHz when the 5 GHz signal gets weak and returns to 5 GHz near the router. No root, no internet permission, encrypted passwords and self-suggested tuning. Tested on Samsung Galaxy, Android 12+.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/felipeschwartz/smartwifi"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "felipeschwartz/smartwifi"
+    },
+    {
+      "id": "d5d1e70de1cf0ebefb",
+      "name": "swiftkey-whisper",
+      "url": "https://github.com/mematibas42/swiftkey-whisper",
+      "description": "Native Whisper voice typing redirect LSPosed module for Microsoft SwiftKey with full Fluency Engine and Lottie animation integration",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/mematibas42/swiftkey-whisper"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "mematibas42/swiftkey-whisper"
+    },
+    {
+      "id": "a58f4e6b119b688687",
+      "name": "SystemKiller",
+      "url": "https://github.com/temir4ik/systemkiller",
+      "description": "SystemKiller is a power tool for Android with Shizuku or Root-access: disable or enable apps, run ADB shell commands, browse system folders and stop processes. Material 3 UI, English and Russian localization",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/temir4ik/systemkiller"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "temir4ik/systemkiller"
+    },
+    {
+      "id": "da7aed0c5c01d4aef3",
+      "name": "TelemetryDisabler",
+      "url": "https://github.com/tesoro9216/telemetrydisabler",
+      "description": "LSPosed 模块：按目标拦截、伪装或隐藏运营商遥测上报（应用列表/使用时长/流量），默认关闭。 \\| An LSPosed module to block, spoof, or hide carrier telemetry per target.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/tesoro9216/telemetrydisabler"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "tesoro9216/telemetrydisabler"
+    },
+    {
+      "id": "e3c4ccc4fa8bfb1516",
+      "name": "TriGuard-VScreen",
+      "url": "https://github.com/mahirushinna/triguard-vscreen",
+      "description": "3x Virtual Display for Android (No-Root) — Keep 3 apps & games running TOP simultaneously with Shizuku/ADB & Immortal WakeLock",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/mahirushinna/triguard-vscreen"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "mahirushinna/triguard-vscreen"
+    },
+    {
       "id": "cc52f8fa35dcda6edd",
       "name": "⭐ KernelSU",
       "url": "https://github.com/tiann/KernelSU",
@@ -45491,22 +45871,6 @@
       "origin": "magisk_hub"
     },
     {
-      "id": "bf20d9d49cf918dfeb",
-      "name": "drc-remover",
-      "url": "https://github.com/Magisk-Modules-Alt-Repo/drc-remover",
-      "repository": "Magisk-Modules-Alt-Repo/drc-remover",
-      "description": "A remover of DRC (Dynamic Range Control, i.e., compression) sticking to all audio outputs on some major devices",
-      "category": "System Utilities",
-      "provider": "github.com",
-      "frameworks": [
-        "Magisk"
-      ],
-      "license": "AGPL-3.0",
-      "links": [],
-      "kind": "root_module_candidate",
-      "origin": "magisk_hub"
-    },
-    {
       "id": "8a880a88081463c9e6",
       "name": "DSP-AudioFix",
       "url": "https://github.com/ahmed-alnassif/DSP-AudioFix",
@@ -47966,5 +48330,5 @@
       "origin": "magisk_hub"
     }
   ],
-  "updated": 1796721933
+  "updated": 1796808580
 }

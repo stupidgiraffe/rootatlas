@@ -1,19 +1,19 @@
 {
-  "updated": 1796721933,
+  "updated": 1796808580,
   "source": "krishna3163/best-root-apps-for-android",
-  "catalog_entries": 2474,
-  "catalog_readme_entries": 2243,
+  "catalog_entries": 2493,
+  "catalog_readme_entries": 2263,
   "morphe_apks": 45,
   "tracked_extras": 0,
-  "github_repositories": 2223,
-  "checked_repositories": 2223,
+  "github_repositories": 2242,
+  "checked_repositories": 2242,
   "pending_repositories": 0,
-  "checked_this_run": 2000,
-  "verified_module_repositories": 538,
-  "mmrl_modules": 982,
-  "kernelsu_next_modules": 488,
-  "catalog_mmrl_modules": 510,
-  "catalog_ksu_modules": 472,
+  "checked_this_run": 780,
+  "verified_module_repositories": 541,
+  "mmrl_modules": 986,
+  "kernelsu_next_modules": 490,
+  "catalog_mmrl_modules": 513,
+  "catalog_ksu_modules": 474,
   "federation": {
     "fetched": 47,
     "failed": 6,
@@ -33,14 +33,14 @@
       },
       {
         "kind": "mmrl",
-        "source": "https://misak10.github.io/mmrl-repo/",
-        "status": "excluded",
+        "source": "https://privshell.github.io/privshell-repo/",
+        "status": "stale",
         "error": "HTTPError"
       },
       {
         "kind": "mmrl",
-        "source": "https://privshell.github.io/privshell-repo/",
-        "status": "stale",
+        "source": "https://misak10.github.io/mmrl-repo/",
+        "status": "excluded",
         "error": "HTTPError"
       },
       {
@@ -59,19 +59,19 @@
     "total": 53,
     "mmrl_upstream_sources": 51,
     "ksu_upstream_sources": 2,
-    "base_mmrl_modules": 510,
-    "base_ksu_modules": 472,
-    "unified_mmrl_modules": 982,
-    "unified_ksu_modules": 488,
-    "mmrl_external_selected": 520,
+    "base_mmrl_modules": 513,
+    "base_ksu_modules": 474,
+    "unified_mmrl_modules": 986,
+    "unified_ksu_modules": 490,
+    "mmrl_external_selected": 521,
     "ksu_external_selected": 16,
     "duplicate_ids_resolved": 300,
     "directory_notes": [],
     "independent_discovery": {
       "github_queries": 8,
       "github_search_errors": [],
-      "github_search_candidates_this_run": 112,
-      "new_candidates_inspected": 8,
+      "github_search_candidates_this_run": 48,
+      "new_candidates_inspected": 0,
       "remaining_unchecked_candidates": 0,
       "candidates_ever_checked": 236,
       "discovered_feeds": 30,
@@ -81,31 +81,31 @@
   },
   "magisk_hub": {
     "status": "loaded",
-    "records": 266,
-    "candidates": 186,
-    "additional_repositories": 45
+    "records": 265,
+    "candidates": 185,
+    "additional_repositories": 44
   },
   "categories": {
-    "Audio": 23,
+    "Audio": 24,
     "Battery & Power": 29,
-    "Customization": 165,
+    "Customization": 166,
     "Development": 58,
     "Frameworks & Metamodules": 100,
     "Networking & DNS": 86,
-    "Other": 260,
-    "Performance & Gaming": 91,
+    "Other": 262,
+    "Performance & Gaming": 92,
     "Root & Security": 54,
     "System Utilities": 212
   },
   "fresh": {
     "days": 30,
-    "mmrl_modules": 271,
-    "kernelsu_next_modules": 181,
+    "mmrl_modules": 268,
+    "kernelsu_next_modules": 180,
     "ksu_unknown_dates": 0
   },
   "exclusions_by_reason": {
     "ambiguous_multiple_module_ids": 20,
     "no_latest_release": 573,
-    "no_valid_module_zip": 835
+    "no_valid_module_zip": 851
   }
 }
