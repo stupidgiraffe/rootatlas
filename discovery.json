@@ -3,19 +3,19 @@
   "source": "https://github.com/krishna3163/best-root-apps-for-android",
   "upstream_website": "https://krishna3163.github.io/best-root-apps-for-android/",
   "summary": {
-    "total_entries": 2493,
-    "readme_entries": 2263,
+    "total_entries": 2513,
+    "readme_entries": 2283,
     "morphe_entries": 45,
     "tracker_extras": 0,
-    "unique_github_repositories": 2242,
+    "unique_github_repositories": 2262,
     "by_kind": {
       "android_app": 36,
-      "android_tool": 819,
+      "android_tool": 825,
       "lsposed": 194,
-      "lsposed_or_zygisk": 408,
+      "lsposed_or_zygisk": 414,
       "patched_apk": 45,
-      "root_module_candidate": 741,
-      "shizuku": 250
+      "root_module_candidate": 747,
+      "shizuku": 252
     },
     "by_provider": {
       "adguard.com": 1,
@@ -23,7 +23,7 @@
       "blokada.org": 1,
       "codeberg.org": 3,
       "gitea.angry.im": 1,
-      "github.com": 2430,
+      "github.com": 2450,
       "gitlab.com": 6,
       "joycondroid.gitbook.io": 1,
       "lsposed.zip": 1,
@@ -38,14 +38,14 @@
       "xdaforums.com": 2
     },
     "magisk_hub_entries": 185,
-    "repository_candidates": 2242,
-    "checked_repositories": 2242,
+    "repository_candidates": 2262,
+    "checked_repositories": 2262,
     "pending_repositories": 0,
-    "valid_module_repositories": 541,
-    "mmrl_modules": 986,
-    "kernelsu_next_modules": 490,
-    "catalog_mmrl_modules": 513,
-    "catalog_kernelsu_next_modules": 474,
+    "valid_module_repositories": 547,
+    "mmrl_modules": 990,
+    "kernelsu_next_modules": 495,
+    "catalog_mmrl_modules": 517,
+    "catalog_kernelsu_next_modules": 479,
     "federated_mmrl_sources": 51,
     "federated_ksu_sources": 2
   },
@@ -32104,6 +32104,386 @@
       "repository": "mahirushinna/triguard-vscreen"
     },
     {
+      "id": "0e3c3b7c008066bded",
+      "name": "a2dp-sink-yunluo",
+      "url": "https://github.com/ayankarmakar913/a2dp-sink-yunluo",
+      "description": "A2DP Sink/Source switcher module for Redmi Pad (yunluo, 22081283G) on HyperOS 2 and 4 (MTK, Android 15 and 17). SukiSU/KernelSU/Magisk/APatch.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ayankarmakar913/a2dp-sink-yunluo"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "ayankarmakar913/a2dp-sink-yunluo"
+    },
+    {
+      "id": "e40295c86497685d4b",
+      "name": "About-Phone",
+      "url": "https://github.com/huyzxr/about-phone",
+      "description": "Unified LSPosed module for OriginOS 5 & 6 — Video & Photo About Phone banner + full-screen background with real-time Crop & Rotate, live module status, 1-tap Force Stop, and EN/VI UI.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/huyzxr/about-phone"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "huyzxr/about-phone"
+    },
+    {
+      "id": "3ba00b837f138ebd94",
+      "name": "AppForensix",
+      "url": "https://github.com/dernikiausd/appforensix",
+      "description": "Android Performance Intelligence – Monitor, analyze and understand your device. No root required. Shizuku supported.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/dernikiausd/appforensix"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "dernikiausd/appforensix"
+    },
+    {
+      "id": "0df2b88f5493642a5d",
+      "name": "Device-Spoofer",
+      "url": "https://github.com/huyzxr/device-spoofer",
+      "description": "Native libxposed API 102 module to spoof Device, SoC/CPU, GPU, RAM, Storage & Battery (Global & Per-App + 1-Tap Scope Manager) by @huyzxr",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/huyzxr/device-spoofer"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "huyzxr/device-spoofer"
+    },
+    {
+      "id": "726e4cb0ebbae7ff45",
+      "name": "GalaxyWatch-OneUI9.0-MediaCrashFix",
+      "url": "https://github.com/alroy214/galaxywatch-oneui9.0-mediacrashfix",
+      "description": "Magisk module to fix Galaxy Watch One UI 9.0 media control crashes on non-Samsung Android devices by restoring the required Bluetooth permission.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/alroy214/galaxywatch-oneui9.0-mediacrashfix"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "alroy214/galaxywatch-oneui9.0-mediacrashfix"
+    },
+    {
+      "id": "da7ac6f91f380ac634",
+      "name": "HA-Pocket",
+      "url": "https://github.com/drsilv/ha-pocket",
+      "description": "Home Assistant server as an Android app – no root. Turns an old phone or tablet into a smart home hub. Zigbee via a low-cost ESP32-C6, flashed straight from the app and linked over encrypted Bluetooth.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/drsilv/ha-pocket"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "drsilv/ha-pocket"
+    },
+    {
+      "id": "5799219bedd3104857",
+      "name": "HarpyAndroid",
+      "url": "https://github.com/vishal6i9/harpyandroid",
+      "description": "HarpyAndroid - Network monitoring and control app for rooted Android devices. Discover devices, block/unblock network access, DNS/DHCP spoofing. Built with Kotlin & Jetpack Compose.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/vishal6i9/harpyandroid"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "vishal6i9/harpyandroid"
+    },
+    {
+      "id": "7f2b4624978e7a70aa",
+      "name": "hyperos-dolby-headtrack-fix",
+      "url": "https://github.com/konayame774/hyperos-dolby-headtrack-fix",
+      "description": "Universal Magisk/KernelSU/APatch module enabling Android native HID head tracking on HyperOS and fixing Dolby Spatializer convertRvToYpr rotation axes.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/konayame774/hyperos-dolby-headtrack-fix"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "konayame774/hyperos-dolby-headtrack-fix"
+    },
+    {
+      "id": "86669ab8c586afc569",
+      "name": "hyperosunfcker",
+      "url": "https://github.com/enki013/hyperosunfcker",
+      "description": "HyperOS Optimizer Android app (Shizuku-based HyperOS tuning and debloat)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/enki013/hyperosunfcker"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "enki013/hyperosunfcker"
+    },
+    {
+      "id": "3b59e514527835678f",
+      "name": "magpie-ksu",
+      "url": "https://github.com/hacksynth/magpie-ksu",
+      "description": "KernelSU module that runs the magpie LLM gateway (prebuilt Android binary) as a boot service",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/hacksynth/magpie-ksu"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "hacksynth/magpie-ksu"
+    },
+    {
+      "id": "4777abc6e5ad5f295c",
+      "name": "miuicamera-tanzanite",
+      "url": "https://github.com/itswill00/miuicamera-tanzanite",
+      "description": "Port of the stock HyperOS MiuiCamera (com.android.camera) to AOSP on Redmi Note 14 4G (tanzanite/MT6789) as a KernelSU/Magisk module.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/itswill00/miuicamera-tanzanite"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "itswill00/miuicamera-tanzanite"
+    },
+    {
+      "id": "13187f42c802de63e9",
+      "name": "Modules-Magisk",
+      "url": "https://github.com/pro228099/modules-magisk",
+      "description": "Три модуля в одном с WebUI (KsuWebUI): Hosts — блокировка доменов и перенаправление; Уведомления — тихий режим/DND по расписанию; Private DNS — авто-отключение при VPN. RU+EN, автообновление.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/pro228099/modules-magisk"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "pro228099/modules-magisk"
+    },
+    {
+      "id": "499390d95d237d9ca0",
+      "name": "NothingPhone3-120Hz-SmoothUI",
+      "url": "https://github.com/ak1o-t/nothingphone3-120hz-smoothui",
+      "description": "Force 120Hz refresh rate across all apps (Twitch, Telegram, Chrome) on Nothing Phone (3) with native LTPO. KernelSU / Magisk / APatch module.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ak1o-t/nothingphone3-120hz-smoothui"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "ak1o-t/nothingphone3-120hz-smoothui"
+    },
+    {
+      "id": "5426e7ef534afa213a",
+      "name": "Real-AMOLED-Dark",
+      "url": "https://github.com/darkozof/real-amoled-dark",
+      "description": "Real AMOLED Pitch Black (#000000) dark mode LSPosed/Vector module for Android 12-17",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/darkozof/real-amoled-dark"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "darkozof/real-amoled-dark"
+    },
+    {
+      "id": "e055d5c74230518ff9",
+      "name": "remove_external_display_confirmation",
+      "url": "https://github.com/cyanide-zh/remove_external_display_confirmation",
+      "description": "a magisk module to automatically allow the external display on Android (Android external display)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/cyanide-zh/remove_external_display_confirmation"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "cyanide-zh/remove_external_display_confirmation"
+    },
+    {
+      "id": "2c8c1cbf4e075ed903",
+      "name": "Stylus-Pen-Hover-Pointer-by-RK",
+      "url": "https://github.com/rkprojectlab68/stylus-pen-hover-pointer-by-rk",
+      "description": "Stylus Hover Pointer by RK (@reyxx_fgg) is an LSPosed module-based utility app for Android designed to enhance the stylus experience—especially on tablets—by providing a floating hover pointer and an Air Command-style quick shortcut menu.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/rkprojectlab68/stylus-pen-hover-pointer-by-rk"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "rkprojectlab68/stylus-pen-hover-pointer-by-rk"
+    },
+    {
+      "id": "cbba61b13af565c743",
+      "name": "SystemDownloadAccelerator",
+      "url": "https://github.com/zhanfg/systemdownloadaccelerator",
+      "description": "LSPosed module that adds segmented downloads, confirmation, destination rules, and history to Android DownloadProvider.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/zhanfg/systemdownloadaccelerator"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "zhanfg/systemdownloadaccelerator"
+    },
+    {
+      "id": "5b5eef6f5bc67c8e3e",
+      "name": "TapFlow",
+      "url": "https://github.com/vitortsouza/tapflow",
+      "description": "App Android (sem root, offline) que grava toques e gestos em qualquer app, edita os passos e reproduz com o mesmo timing.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/vitortsouza/tapflow"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "vitortsouza/tapflow"
+    },
+    {
+      "id": "9433afad94c7119ac5",
+      "name": "TelegramTweaks",
+      "url": "https://github.com/bardelyne/telegramtweaks",
+      "description": "Anti-delete, edit history, ghost mode, hidden ads and seconds in message times for Telegram (LSPosed module)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/bardelyne/telegramtweaks"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "bardelyne/telegramtweaks"
+    },
+    {
+      "id": "7b50bd4c5fd67692b5",
+      "name": "UniTweaks",
+      "url": "https://github.com/ric89925/unitweaks",
+      "description": "Univesal power and thermal tuning modules for rooted Android (KernelSU/Magisk): battery-temperature throttling, charge bypass, WALT tuning, with a user-friendly WebUI interface.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ric89925/unitweaks"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "ric89925/unitweaks"
+    },
+    {
       "id": "cc52f8fa35dcda6edd",
       "name": "⭐ KernelSU",
       "url": "https://github.com/tiann/KernelSU",
@@ -48330,5 +48710,5 @@
       "origin": "magisk_hub"
     }
   ],
-  "updated": 1796808580
+  "updated": 1796894968
 }

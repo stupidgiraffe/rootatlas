@@ -24,6 +24,10 @@
       "kind": "catalog",
       "url": "https://github.com/nakixii/Magisk_AsoulOpt"
     },
+    "a2dp_sink_yunluo": {
+      "kind": "catalog",
+      "url": "https://github.com/ayankarmakar913/a2dp-sink-yunluo"
+    },
     "auto_cache_cleaner": {
       "kind": "catalog",
       "url": "https://github.com/raafi-abir/acc-automatic-cache-cleaner"
@@ -242,7 +246,7 @@
     },
     "bindhosts": {
       "kind": "mmrl",
-      "url": "https://zelect0r.github.io/zamr/"
+      "url": "https://mmrl.dev/repo/"
     },
     "BlackGlowFixMarble": {
       "kind": "catalog",
@@ -560,6 +564,10 @@
       "kind": "mmrl",
       "url": "https://apt.izzysoft.de/magisk/"
     },
+    "fix_dolby_headtrack_dir": {
+      "kind": "catalog",
+      "url": "https://github.com/konayame774/hyperos-dolby-headtrack-fix"
+    },
     "fix_netflix_l1": {
       "kind": "catalog",
       "url": "https://github.com/xhamon1/fix-netflix-l1"
@@ -639,10 +647,6 @@
     "galaxy-multiuser": {
       "kind": "catalog",
       "url": "https://github.com/elvex10/galaxy-multiuser"
-    },
-    "fawpie_adaptive_brightness": {
-      "kind": "catalog",
-      "url": "https://github.com/fawpie/galaxy-tab-s9-fe-plus-gsi-autobrightness"
     },
     "gxr_window_curvature": {
       "kind": "catalog",
@@ -1022,7 +1026,7 @@
     },
     "magpie": {
       "kind": "catalog",
-      "url": "https://github.com/yooshare/magpie-module"
+      "url": "https://github.com/hacksynth/magpie-ksu"
     },
     "maple_mono_font": {
       "kind": "catalog",
@@ -1079,6 +1083,10 @@
     "MIUI_Font_Patch": {
       "kind": "catalog",
       "url": "https://github.com/nangongjing1/misans-module-for-magisk"
+    },
+    "modules_magisk": {
+      "kind": "catalog",
+      "url": "https://github.com/pro228099/modules-magisk"
     },
     "morphe-autodetach": {
       "kind": "catalog",
@@ -1174,7 +1182,7 @@
     },
     "nt_display_refresh": {
       "kind": "catalog",
-      "url": "https://github.com/ak1o-t/nothingphone3-display-120hz-unlocker"
+      "url": "https://github.com/ak1o-t/nothingphone3-120hz-smoothui"
     },
     "nothing-euicc": {
       "kind": "catalog",
@@ -1374,7 +1382,7 @@
     },
     "proteus": {
       "kind": "catalog",
-      "url": "https://github.com/xposed-modules-repo/net.wowsoftware.hidemyemulator"
+      "url": "https://github.com/Xposed-Modules-Repo/com.wowsoftware.hidemyandroid"
     },
     "py2droid": {
       "kind": "catalog",
@@ -1407,6 +1415,10 @@
     "remotesh": {
       "kind": "catalog",
       "url": "https://github.com/alfnnnnyy/ssh-ksu"
+    },
+    "remove_external_display_confirmation": {
+      "kind": "catalog",
+      "url": "https://github.com/cyanide-zh/remove_external_display_confirmation"
     },
     "render_switcher": {
       "kind": "catalog",
@@ -2003,6 +2015,10 @@
     "zygisksu": {
       "kind": "mmrl",
       "url": "https://mystster.github.io/module-repo/"
+    },
+    "zygisk_tcqt": {
+      "kind": "catalog",
+      "url": "https://github.com/callng/TCQT"
     },
     "zygisk-detach": {
       "kind": "mmrl",
@@ -4380,6 +4396,7 @@
     "https://github.com/sabbirafat96/fast-animation-stable-fps-": "catalog",
     "https://github.com/hafiezanarman/fast-charging": "catalog",
     "https://github.com/dev97633/fastcharge-next": "catalog",
+    "https://github.com/konayame774/hyperos-dolby-headtrack-fix": "catalog",
     "https://github.com/xhamon1/fix-netflix-l1": "catalog",
     "https://github.com/j-hc/flagsecurepatcher": "catalog",
     "https://github.com/fouc3-mirror/hyperos-flclash-vpn-fix": "catalog",
@@ -4397,7 +4414,6 @@
     "https://github.com/jun430/g750-boost": "catalog",
     "https://github.com/poliipietro-cmd/galaxy-a57-highend-animations": "catalog",
     "https://github.com/elvex10/galaxy-multiuser": "catalog",
-    "https://github.com/fawpie/galaxy-tab-s9-fe-plus-gsi-autobrightness": "catalog",
     "https://github.com/bluescorpiovr/galaxyxr-modules": "catalog",
     "https://github.com/cameleonnbss/galaxyhz": "catalog",
     "https://github.com/lan13443/google-photo-on-xringo1": "catalog",
@@ -4486,6 +4502,7 @@
     "https://github.com/chkndrp/magisk-swapspace": "catalog",
     "https://github.com/mrh929/magisk-wifiadb": "catalog",
     "https://github.com/kyliekyler/magnetar": "catalog",
+    "https://github.com/hacksynth/magpie-ksu": "catalog",
     "https://github.com/yooshare/magpie-module": "catalog",
     "https://github.com/duyquang6/maple-mono-android": "catalog",
     "https://github.com/nader295/maxmanager": "catalog",
@@ -4500,6 +4517,7 @@
     "https://github.com/colorxi/mithermaltuner": "catalog",
     "https://github.com/bapirex/mitm-ca-system": "catalog",
     "https://github.com/nangongjing1/misans-module-for-magisk": "catalog",
+    "https://github.com/pro228099/modules-magisk": "catalog",
     "https://github.com/aaronmurniadi/morphe-autodetach": "catalog",
     "https://github.com/rchrdariza/moto-g15-raw": "catalog",
     "https://github.com/zelect0r/mmfu": "catalog",
@@ -4521,6 +4539,7 @@
     "https://github.com/codertcy/nomount-user-certs": "catalog",
     "https://github.com/lzghzr/apatch_kpm": "catalog",
     "https://github.com/cheems-boop/nortc-leak": "catalog",
+    "https://github.com/ak1o-t/nothingphone3-120hz-smoothui": "catalog",
     "https://github.com/ak1o-t/nothingphone3-display-120hz-unlocker": "catalog",
     "https://github.com/reindex-ot/nothing-euicc": "catalog",
     "https://github.com/ethanm6/noto-emoji-magisk": "catalog",
@@ -4575,6 +4594,7 @@
     "https://github.com/moloo4ni/statusbar-fix-obsidian": "catalog",
     "https://github.com/maoyuna0w0/redreply-kernelsu-module": "catalog",
     "https://github.com/alfnnnnyy/ssh-ksu": "catalog",
+    "https://github.com/cyanide-zh/remove_external_display_confirmation": "catalog",
     "https://github.com/exloud/render-switcher": "catalog",
     "https://github.com/magisk-modules-alt-repo/resampling-for-cheapies": "catalog",
     "https://github.com/xeloria/resonancefx": "catalog",
@@ -4712,6 +4732,7 @@
     "https://github.com/leolovenet/zygisk-fridagadget": "catalog",
     "https://github.com/eritpchy/fingerprintpay": "catalog",
     "https://github.com/dr-tsng/zygisknext": "catalog",
+    "https://github.com/callng/tcqt": "catalog",
     "https://github.com/j-hc/zygisk-detach": "catalog",
     "https://github.com/hongphong5115/zygote-heap-scrub": "catalog",
     "https://github.com/alirezaparsi/copg": "catalog",
