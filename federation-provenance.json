@@ -124,6 +124,10 @@
       "kind": "catalog",
       "url": "https://github.com/aethermagee/android-sshd"
     },
+    "animation-scale-off": {
+      "kind": "catalog",
+      "url": "https://github.com/kurokayuzu13/animation-scale-off"
+    },
     "abootloop": {
       "kind": "mmrl",
       "url": "https://shamratrh-web.github.io/mmrl-repo/"
@@ -1382,7 +1386,7 @@
     },
     "proteus": {
       "kind": "catalog",
-      "url": "https://github.com/Xposed-Modules-Repo/com.wowsoftware.hidemyandroid"
+      "url": "https://github.com/xposed-modules-repo/net.wowsoftware.hidemyemulator"
     },
     "py2droid": {
       "kind": "catalog",
@@ -1439,6 +1443,10 @@
     "revancex-tools": {
       "kind": "catalog",
       "url": "https://github.com/thunderkex/revancex"
+    },
+    "rezygisk": {
+      "kind": "mmrl",
+      "url": "https://apt.izzysoft.de/magisk/"
     },
     "rdes": {
       "kind": "catalog",
@@ -1720,6 +1728,10 @@
       "kind": "catalog",
       "url": "https://github.com/AdalynAstatine/TurnOffSensors-Magisk"
     },
+    "turnip": {
+      "kind": "catalog",
+      "url": "https://github.com/ilhan-athn7/freedreno_turnip-ci"
+    },
     "tvremoteweb": {
       "kind": "catalog",
       "url": "https://github.com/disc0nnctd/tvremoteweb"
@@ -1811,10 +1823,6 @@
     "vgd": {
       "kind": "catalog",
       "url": "https://github.com/1213015988/verity-guard"
-    },
-    "rezygisk": {
-      "kind": "catalog",
-      "url": "https://github.com/LxyaoX/VexZygisk"
     },
     "vibrate_ramp": {
       "kind": "catalog",
@@ -4292,6 +4300,7 @@
     "https://github.com/ravindu644/android-bridge": "catalog",
     "https://github.com/brill594/pppoe_for_android": "catalog",
     "https://github.com/aethermagee/android-sshd": "catalog",
+    "https://github.com/kurokayuzu13/animation-scale-off": "catalog",
     "https://github.com/magisk-modules-alt-repo/abootloop": "catalog",
     "https://github.com/astoritin/antisafetycore": "catalog",
     "https://github.com/rgws-liulai/any_ca": "catalog",
@@ -4556,6 +4565,7 @@
     "https://github.com/onyxzygisk/onyxzygisk": "catalog",
     "https://github.com/zelect0r/ospl-fix": "catalog",
     "https://github.com/kernelsu-modules-repo/meta-overlayfs": "catalog",
+    "https://github.com/nickypearson/oosgms-optimiser": "catalog",
     "https://github.com/epicmann24/oosgms-optimiser": "catalog",
     "https://github.com/rhythmcache/partition-backup": "catalog",
     "https://github.com/lanrhyme/patch-inline-trackmotion": "catalog",
