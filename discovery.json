@@ -3,19 +3,19 @@
   "source": "https://github.com/krishna3163/best-root-apps-for-android",
   "upstream_website": "https://krishna3163.github.io/best-root-apps-for-android/",
   "summary": {
-    "total_entries": 2536,
-    "readme_entries": 2307,
+    "total_entries": 2556,
+    "readme_entries": 2327,
     "morphe_entries": 45,
     "tracker_extras": 0,
-    "unique_github_repositories": 2285,
+    "unique_github_repositories": 2305,
     "by_kind": {
       "android_app": 36,
-      "android_tool": 834,
+      "android_tool": 841,
       "lsposed": 194,
-      "lsposed_or_zygisk": 420,
+      "lsposed_or_zygisk": 428,
       "patched_apk": 45,
-      "root_module_candidate": 750,
-      "shizuku": 257
+      "root_module_candidate": 751,
+      "shizuku": 261
     },
     "by_provider": {
       "adguard.com": 1,
@@ -23,7 +23,7 @@
       "blokada.org": 1,
       "codeberg.org": 3,
       "gitea.angry.im": 1,
-      "github.com": 2473,
+      "github.com": 2493,
       "gitlab.com": 6,
       "joycondroid.gitbook.io": 1,
       "lsposed.zip": 1,
@@ -38,14 +38,14 @@
       "xdaforums.com": 2
     },
     "magisk_hub_entries": 184,
-    "repository_candidates": 2285,
-    "checked_repositories": 2285,
+    "repository_candidates": 2305,
+    "checked_repositories": 2305,
     "pending_repositories": 0,
-    "valid_module_repositories": 549,
-    "mmrl_modules": 992,
-    "kernelsu_next_modules": 497,
-    "catalog_mmrl_modules": 519,
-    "catalog_kernelsu_next_modules": 481,
+    "valid_module_repositories": 552,
+    "mmrl_modules": 995,
+    "kernelsu_next_modules": 500,
+    "catalog_mmrl_modules": 522,
+    "catalog_kernelsu_next_modules": 484,
     "federated_mmrl_sources": 51,
     "federated_ksu_sources": 2
   },
@@ -32940,6 +32940,386 @@
       "repository": "zelect0r/zamr-app"
     },
     {
+      "id": "f0475df5e148dffee7",
+      "name": "AetherPak",
+      "url": "https://github.com/luciftias/aetherpak",
+      "description": "Full-portable Android app + data backup and migration — APK, OBB, private /data/data packed into streaming .ark archives. Root + Shizuku backends, Rust JNI compression (zstd/zip/7z). GPL v3.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/luciftias/aetherpak"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "luciftias/aetherpak"
+    },
+    {
+      "id": "e7653764ad14294992",
+      "name": "alpdroid",
+      "url": "https://github.com/anamorsyai/alpdroid",
+      "description": "Real Alpine Linux on your phone, no root required. Android app with releases and CI.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/anamorsyai/alpdroid"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "anamorsyai/alpdroid"
+    },
+    {
+      "id": "e1f0c9a883e5bb8ef0",
+      "name": "aurora-dock",
+      "url": "https://github.com/x59420/aurora-dock",
+      "description": "Aurora Dock：把底部导航栏换成液态玻璃 Dock 的 LSPosed 模块。支持微信 / QQ / YouTube / 小红书 / 闲鱼 / 淘宝 / 拼多多 / 得物 / 贴吧 / 阿里云盘 / 腾讯先锋 / 番茄小说 / 抖音 / 快手。",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/x59420/aurora-dock"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "x59420/aurora-dock"
+    },
+    {
+      "id": "299dee4d2adab094f2",
+      "name": "cellos",
+      "url": "https://github.com/meyvison05/cellos",
+      "description": "Painel web e loja de apps para transformar um celular Android em servidor caseiro (UserLAnd, sem root e sem Docker)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/meyvison05/cellos"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "meyvison05/cellos"
+    },
+    {
+      "id": "3e4ee637e54e30634c",
+      "name": "ClaudeRegion",
+      "url": "https://github.com/shintokosei/clauderegion",
+      "description": "面向 Android 的 LSPosed (API 102) 设备地区与环境伪装模块 \\| Device Region & Environment Guard Module for Android",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/shintokosei/clauderegion"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "shintokosei/clauderegion"
+    },
+    {
+      "id": "e512f82f2e9d025a43",
+      "name": "default-camera-override",
+      "url": "https://github.com/andrewchqng/default-camera-override",
+      "description": "Universal Android LSPosed module to override the default Back/Front Camera2 ID globally or per-app",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/andrewchqng/default-camera-override"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "andrewchqng/default-camera-override"
+    },
+    {
+      "id": "7667e0c5b2b51a57fa",
+      "name": "FlowCap",
+      "url": "https://github.com/ali-ahmed-14/flowcap",
+      "description": "Free, open-source Android internet speed limiter & per-app data monitor (No Root). Built with Flutter & Kotlin using a 100% local on-device VpnService + Token Bucket traffic shaper. Zero servers, zero ads, full privacy.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ali-ahmed-14/flowcap"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "ali-ahmed-14/flowcap"
+    },
+    {
+      "id": "90996cd1dbba33514a",
+      "name": "geminifix",
+      "url": "https://github.com/octoberayours/geminifix",
+      "description": "LSPosed module that stops the Gemini UI from infinitely recreating itself on MIUI / devices without per-app locale support. MIT.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/octoberayours/geminifix"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "octoberayours/geminifix"
+    },
+    {
+      "id": "a9447fe252e86b1c04",
+      "name": "HideSU",
+      "url": "https://github.com/uamind/hidesu",
+      "description": "KernelSU/Magisk 模块：一键接管 root 隐藏全栈——SUSFS 路径遮蔽 + 挂载隔离 + 属性清洗 + 应用可见性 + 完整性伪装，自带依赖自动投递（sha256 固定校验）、62 项分层自检与三主题 WebUI 控制台，全程只走软重启",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/uamind/hidesu"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "uamind/hidesu"
+    },
+    {
+      "id": "d9178c1add8f264d63",
+      "name": "HVcam",
+      "url": "https://github.com/hirakoxv/hvcam",
+      "description": "HVcam — modernized LSPosed virtual camera module (fork of android_virtual_cam) by hirakox",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/hirakoxv/hvcam"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "hirakoxv/hvcam"
+    },
+    {
+      "id": "6904194fd3d9721098",
+      "name": "internet-tile",
+      "url": "https://github.com/hilorioze/internet-tile",
+      "description": "Xposed module that brings back the combined Internet quick settings tile on Android 17",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/hilorioze/internet-tile"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "hilorioze/internet-tile"
+    },
+    {
+      "id": "30d5b1ded85ea0a4c1",
+      "name": "ktask",
+      "url": "https://github.com/ceejvfx/ktask",
+      "description": "K-Task by CJVFX — put background apps to sleep and keep your phone fast. Root, Shizuku, or no root.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ceejvfx/ktask"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "ceejvfx/ktask"
+    },
+    {
+      "id": "24c33947f49fe9a69f",
+      "name": "MIUI-Back-Gesture-Width",
+      "url": "https://github.com/sksalapur/miui-back-gesture-width",
+      "description": "Lightweight Java LSPosed module for MIUI/HyperOS customizing side back gesture trigger width & flick sensitivity, built with a custom Python APK toolchain",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/sksalapur/miui-back-gesture-width"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "sksalapur/miui-back-gesture-width"
+    },
+    {
+      "id": "aa96873db6d42edee2",
+      "name": "MIUI-Home-DT2S",
+      "url": "https://github.com/sksalapur/miui-home-dt2s",
+      "description": "Single-purpose Java LSPosed module enabling native Double Tap to Sleep on empty MIUI/HyperOS launcher workspace areas",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/sksalapur/miui-home-dt2s"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "sksalapur/miui-home-dt2s"
+    },
+    {
+      "id": "bd8a39e16a0bf11127",
+      "name": "NV-lucid-dream",
+      "url": "https://github.com/nimitt710/nv-lucid-dream",
+      "description": "Your Android phone apps as floating, rock-steady 3D windows in XREAL glasses. Phone = trackpad. 3D movies, 3D models, live worlds, 5 themes. Needs Shizuku.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/nimitt710/nv-lucid-dream"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "nimitt710/nv-lucid-dream"
+    },
+    {
+      "id": "22fd70fe9ab16e368e",
+      "name": "pack",
+      "url": "https://github.com/ceejvfx/pack",
+      "description": "Pack by CJVFX — Android app that packs game Android/data and Android/obb folders into one compressed archive with a SHA-256 manifest, with verified restore. Root/Shizuku/SAF modes.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ceejvfx/pack"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "ceejvfx/pack"
+    },
+    {
+      "id": "003b30a3130bbd170d",
+      "name": "reda-hello-school.github.io",
+      "url": "https://github.com/reda-hello-school/reda-hello-school.github.io",
+      "description": "Hello, School! - site root (assetlinks for the Android app)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/reda-hello-school/reda-hello-school.github.io"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "reda-hello-school/reda-hello-school.github.io"
+    },
+    {
+      "id": "67856deb78a1bf416f",
+      "name": "shade-term",
+      "url": "https://github.com/wahfffff/shade-term",
+      "description": "A terminal for Android that never becomes an app: one .sh, no APK, no launcher entry.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/wahfffff/shade-term"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "wahfffff/shade-term"
+    },
+    {
+      "id": "49c69efe39bf4bb4d2",
+      "name": "SYDZRamS",
+      "url": "https://github.com/rovarcore/sydzrams",
+      "description": "\"Set Your Desired Zram Size\" is a simple magisk module designed to let users be able to change android zram size simply and effectively.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/rovarcore/sydzrams"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "rovarcore/sydzrams"
+    },
+    {
+      "id": "fd42e27af1cbea16bf",
+      "name": "TURBOxENGINE_PERFORMANCE",
+      "url": "https://github.com/hafiezanarman/turboxengine_performance",
+      "description": "TURBOxENGINE_PERFORMANCE  Advanced Android performance optimization module for Magisk, KernelSU, and APatch. Features intelligent CPU, GPU, RAM, I/O, scheduler, and system optimization with real-time monitoring, automatic device detection, reversible tweaks, and premium Dark Purple Glass WebUI. Developed by CJ7xGAMING.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/hafiezanarman/turboxengine_performance"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "hafiezanarman/turboxengine_performance"
+    },
+    {
       "id": "cc52f8fa35dcda6edd",
       "name": "⭐ KernelSU",
       "url": "https://github.com/tiann/KernelSU",
@@ -48155,7 +48535,7 @@
         "KernelSU",
         "APatch"
       ],
-      "license": "GPL-3.0",
+      "license": "AGPL-3.0",
       "links": [],
       "kind": "root_module_candidate",
       "origin": "magisk_hub"
@@ -49148,5 +49528,5 @@
       "origin": "magisk_hub"
     }
   ],
-  "updated": 1796981347
+  "updated": 1797067589
 }

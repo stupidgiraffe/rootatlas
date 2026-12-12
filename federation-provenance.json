@@ -752,6 +752,10 @@
       "kind": "catalog",
       "url": "https://github.com/serkenn/hide-virt-apex-su"
     },
+    "hidesu_oneshot": {
+      "kind": "catalog",
+      "url": "https://github.com/uamind/hidesu"
+    },
     "hifi-maximizer-mod": {
       "kind": "mmrl",
       "url": "https://apt.izzysoft.de/magisk/"
@@ -953,8 +957,8 @@
       "url": "https://github.com/cyanmint/lkm4ctr"
     },
     "lmk_controller_feerd": {
-      "kind": "mmrl",
-      "url": "https://apt.izzysoft.de/magisk/"
+      "kind": "catalog",
+      "url": "https://github.com/ferrdishx/lmk-controller"
     },
     "localsend_daemon": {
       "kind": "catalog",
@@ -1386,7 +1390,7 @@
     },
     "proteus": {
       "kind": "catalog",
-      "url": "https://github.com/xposed-modules-repo/net.wowsoftware.hidemyemulator"
+      "url": "https://github.com/Xposed-Modules-Repo/com.wowsoftware.hidemyandroid"
     },
     "py2droid": {
       "kind": "catalog",
@@ -1483,6 +1487,10 @@
     "selinux_permissive": {
       "kind": "catalog",
       "url": "https://github.com/evdenis/selinux_permissive"
+    },
+    "SYDZramS": {
+      "kind": "catalog",
+      "url": "https://github.com/rovarcore/sydzrams"
     },
     "sextant-core": {
       "kind": "catalog",
@@ -1724,6 +1732,10 @@
       "kind": "catalog",
       "url": "https://github.com/de4869/tunclash"
     },
+    "TURBOxENGINE_PERFORMANCE": {
+      "kind": "catalog",
+      "url": "https://github.com/hafiezanarman/turboxengine_performance"
+    },
     "TurnOffSensors": {
       "kind": "catalog",
       "url": "https://github.com/AdalynAstatine/TurnOffSensors-Magisk"
@@ -1781,8 +1793,8 @@
       "url": "https://github.com/fei-ke/unlock-cn-gms"
     },
     "uperf": {
-      "kind": "mmrl",
-      "url": "https://yukari0201.github.io/mmrl-repo/"
+      "kind": "catalog",
+      "url": "https://github.com/yinwanxi/Uperf-Game-Turbo"
     },
     "usb-arsenal": {
       "kind": "catalog",
@@ -4111,6 +4123,7 @@
     "ospl-fix": 2,
     "mmfu": 2,
     "rdes": 2,
+    "specter": 2,
     "Malwack": 2,
     "MiXplorer": 2,
     "Xtreme-Battery-Saver": 2,
@@ -4448,6 +4461,7 @@
     "https://github.com/kelexine/hid-gadget-module": "catalog",
     "https://github.com/unknuw/hide-navbar-keyboard": "catalog",
     "https://github.com/serkenn/hide-virt-apex-su": "catalog",
+    "https://github.com/uamind/hidesu": "catalog",
     "https://github.com/yzyhk904/hifi-maximizer-mod": "catalog",
     "https://github.com/ahkehra/high_perf_dac": "catalog",
     "https://github.com/atrejokm301/hilightlink": "catalog",
@@ -4619,6 +4633,7 @@
     "https://github.com/supermarsx/magisk-samsung-dex-standalone-mode": "catalog",
     "https://github.com/fleshoo/phonelink-aosp-module": "catalog",
     "https://github.com/evdenis/selinux_permissive": "catalog",
+    "https://github.com/rovarcore/sydzrams": "catalog",
     "https://github.com/zzyyyds88/sextant": "catalog",
     "https://github.com/nalbe/shark8-gamemode-gsi": "catalog",
     "https://github.com/nalbe/shark8-smartrefresh-gsi": "catalog",
@@ -4678,6 +4693,7 @@
     "https://github.com/5ec1cff/trickystore": "catalog",
     "https://github.com/beakthoven/trickystoreoss": "catalog",
     "https://github.com/de4869/tunclash": "catalog",
+    "https://github.com/hafiezanarman/turboxengine_performance": "catalog",
     "https://github.com/adalynastatine/turnoffsensors-magisk": "catalog",
     "https://github.com/katelynthestargazer/turnoffsensors-magisk": "catalog",
     "https://github.com/disc0nnctd/tvremoteweb": "catalog",
