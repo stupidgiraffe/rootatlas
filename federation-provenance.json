@@ -12,6 +12,10 @@
       "kind": "catalog",
       "url": "https://github.com/dllhostexe/32bitandroid16enabler"
     },
+    "sweet_5ghz_unlock": {
+      "kind": "catalog",
+      "url": "https://github.com/elcapitanoe/5ghz-unlocker"
+    },
     "mffm_runtime": {
       "kind": "catalog",
       "url": "https://github.com/mistu01/mffmv14"
@@ -1288,6 +1292,10 @@
       "kind": "catalog",
       "url": "https://github.com/JUANIMAN/PerfMTK"
     },
+    "petit_planet_fps_unlocker": {
+      "kind": "catalog",
+      "url": "https://github.com/17for26/petit-planet-mobile-fps-unlocker"
+    },
     "phhims_volte": {
       "kind": "catalog",
       "url": "https://github.com/silvertax/phhims-volte-o2"
@@ -1523,6 +1531,10 @@
     "scenethesky": {
       "kind": "catalog",
       "url": "https://github.com/WeirdMidas/SkySceneAddon"
+    },
+    "fawpie_smx610_toolkit": {
+      "kind": "catalog",
+      "url": "https://github.com/fawpie/galaxy-tab-s9-fe-plus-gsi-autobrightness"
     },
     "smalipatcher_reborn": {
       "kind": "catalog",
@@ -2290,7 +2302,7 @@
     },
     "auriya": {
       "kind": "mmrl",
-      "url": "https://mmrl.dev/repo/ksu/"
+      "url": "https://zelect0r.github.io/zamr/"
     },
     "backtap": {
       "kind": "mmrl",
@@ -3450,7 +3462,7 @@
     },
     "kernelsu-tailscaled": {
       "kind": "mmrl",
-      "url": "https://mmrl.dev/repo/ksu/"
+      "url": "https://zelect0r.github.io/zamr/"
     },
     "ksuwebui_demo": {
       "kind": "mmrl",
@@ -3502,7 +3514,7 @@
     },
     "sidewire": {
       "kind": "mmrl",
-      "url": "https://mmrl.dev/repo/ksu/"
+      "url": "https://zelect0r.github.io/zamr/"
     },
     "smart_bypass_charging": {
       "kind": "mmrl",
@@ -3777,6 +3789,34 @@
       "url": "https://zelect0r.github.io/zamr/"
     },
     "nyazygoisk": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "asb": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "resusfs": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "rkp-mfr-auto": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "smart-bypass-charging": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "ssmcp-magisk": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "fusehide": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "sui": {
       "kind": "mmrl",
       "url": "https://zelect0r.github.io/zamr/"
     },
@@ -4087,18 +4127,18 @@
     "COPG": 6,
     "encore": 6,
     "altdb": 1,
-    "auriya": 1,
+    "auriya": 3,
     "Clear_Rubbish": 1,
     "COPG-VD": 2,
     "CRecordEvolution": 1,
     "device_faker": 1,
     "duck-toolbox": 2,
     "FreePPS": 1,
-    "hypercool": 1,
+    "hypercool": 3,
     "hyperos-accessibility-fix": 1,
     "KernelSU-Tuner": 1,
     "ksuGrantToast": 1,
-    "lkm4ctr": 1,
+    "lkm4ctr": 3,
     "MagicNet": 1,
     "motion_cues_port": 1,
     "MoveCertificate": 1,
@@ -4124,6 +4164,13 @@
     "mmfu": 2,
     "rdes": 2,
     "specter": 2,
+    "adblocker": 2,
+    "big_brother": 2,
+    "shellscaled": 2,
+    "kernelsu-tailscaled": 2,
+    "sidewire": 2,
+    "tailscale-bindhosts": 2,
+    "yukizygisk": 2,
     "Malwack": 2,
     "MiXplorer": 2,
     "Xtreme-Battery-Saver": 2,
@@ -4282,12 +4329,20 @@
     "alwaysstrong-nopif": 1,
     "ashlooper": 1,
     "opcamera_8t_9r": 1,
-    "nyazygoisk": 1
+    "nyazygoisk": 1,
+    "asb": 1,
+    "resusfs": 1,
+    "rkp-mfr-auto": 1,
+    "smart-bypass-charging": 1,
+    "ssmcp-magisk": 1,
+    "fusehide": 1,
+    "sui": 1
   },
   "ksu_origins": {
     "https://github.com/rrr333nnn333/brene": "catalog",
     "https://github.com/n4bi10p/ios-emoji": "catalog",
     "https://github.com/dllhostexe/32bitandroid16enabler": "catalog",
+    "https://github.com/elcapitanoe/5ghz-unlocker": "catalog",
     "https://github.com/magisk-modules-alt-repo/supl-replacer": "catalog",
     "https://github.com/nakixii/magisk_asoulopt": "catalog",
     "https://github.com/raafi-abir/acc-automatic-cache-cleaner": "catalog",
@@ -4585,6 +4640,7 @@
     "https://github.com/lanrhyme/patch-inline-trackmotion": "catalog",
     "https://github.com/adivenxnataly/perfgame": "catalog",
     "https://github.com/juaniman/perfmtk": "catalog",
+    "https://github.com/17for26/petit-planet-mobile-fps-unlocker": "catalog",
     "https://github.com/silvertax/phhims-volte-o2": "catalog",
     "https://github.com/kailoinf/phoneserver": "catalog",
     "https://github.com/thoitiettxl-cyber/pi-sing": "catalog",
@@ -4642,6 +4698,7 @@
     "https://github.com/magisk-modules-alt-repo/simple_bootloopsaver": "catalog",
     "https://github.com/yassernull/skia-motion-blur": "catalog",
     "https://github.com/weirdmidas/skysceneaddon": "catalog",
+    "https://github.com/fawpie/galaxy-tab-s9-fe-plus-gsi-autobrightness": "catalog",
     "https://github.com/saadnahid7/smalipatcherreborn": "catalog",
     "https://github.com/leanxmodulostk/smallbattery": "catalog",
     "https://github.com/charlesgool/smb_smart_sync": "catalog",

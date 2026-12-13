@@ -3,19 +3,19 @@
   "source": "https://github.com/krishna3163/best-root-apps-for-android",
   "upstream_website": "https://krishna3163.github.io/best-root-apps-for-android/",
   "summary": {
-    "total_entries": 2556,
-    "readme_entries": 2327,
+    "total_entries": 2581,
+    "readme_entries": 2352,
     "morphe_entries": 45,
     "tracker_extras": 0,
-    "unique_github_repositories": 2305,
+    "unique_github_repositories": 2330,
     "by_kind": {
       "android_app": 36,
-      "android_tool": 841,
+      "android_tool": 847,
       "lsposed": 194,
-      "lsposed_or_zygisk": 428,
+      "lsposed_or_zygisk": 439,
       "patched_apk": 45,
-      "root_module_candidate": 751,
-      "shizuku": 261
+      "root_module_candidate": 756,
+      "shizuku": 264
     },
     "by_provider": {
       "adguard.com": 1,
@@ -23,7 +23,7 @@
       "blokada.org": 1,
       "codeberg.org": 3,
       "gitea.angry.im": 1,
-      "github.com": 2493,
+      "github.com": 2518,
       "gitlab.com": 6,
       "joycondroid.gitbook.io": 1,
       "lsposed.zip": 1,
@@ -38,14 +38,14 @@
       "xdaforums.com": 2
     },
     "magisk_hub_entries": 184,
-    "repository_candidates": 2305,
-    "checked_repositories": 2305,
+    "repository_candidates": 2330,
+    "checked_repositories": 2330,
     "pending_repositories": 0,
-    "valid_module_repositories": 552,
-    "mmrl_modules": 995,
-    "kernelsu_next_modules": 500,
-    "catalog_mmrl_modules": 522,
-    "catalog_kernelsu_next_modules": 484,
+    "valid_module_repositories": 555,
+    "mmrl_modules": 1005,
+    "kernelsu_next_modules": 503,
+    "catalog_mmrl_modules": 525,
+    "catalog_kernelsu_next_modules": 487,
     "federated_mmrl_sources": 51,
     "federated_ksu_sources": 2
   },
@@ -33320,6 +33320,481 @@
       "repository": "hafiezanarman/turboxengine_performance"
     },
     {
+      "id": "2444120e05aa4a20d1",
+      "name": "5ghz-unlocker",
+      "url": "https://github.com/elcapitanoe/5ghz-unlocker",
+      "description": "Magisk/KernelSU module to unlock 5 GHz 80 MHz Wi-Fi on Redmi Note 10 Pro (sweet).",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/elcapitanoe/5ghz-unlocker"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "elcapitanoe/5ghz-unlocker"
+    },
+    {
+      "id": "6dcb465dba07493df7",
+      "name": "aegis-ring-r12",
+      "url": "https://github.com/logix727/aegis-ring-r12",
+      "description": "Zero-trust offline Material 3 Expressive Android companion, SQLCipher health vault, BLE defense suite, and opt-in KernelSU Next module for COLMI R12 smart rings.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/logix727/aegis-ring-r12"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "logix727/aegis-ring-r12"
+    },
+    {
+      "id": "b7784bdf74b4d84d54",
+      "name": "Apket",
+      "url": "https://github.com/nimakiani/apket",
+      "description": "Flutter utility for inspecting installed Android apps and extracting and sharing APK files without root.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/nimakiani/apket"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "nimakiani/apket"
+    },
+    {
+      "id": "3a5532486b8ea8e363",
+      "name": "app-inspector",
+      "url": "https://github.com/lordmacu/app-inspector",
+      "description": "App Inspector: inspección dinámica de apps Android con root (MCP + CLI + agente JVMTI/nativo). No modifica ni re-firma el APK.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/lordmacu/app-inspector"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "lordmacu/app-inspector"
+    },
+    {
+      "id": "9824961fa111575468",
+      "name": "AutoConfirmProjection",
+      "url": "https://github.com/watsonism/autoconfirmprojection",
+      "description": "Oplus/OxygenOS Xposed module for automatically confirming Microsoft Phone Link screen-sharing requests",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/watsonism/autoconfirmprojection"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "watsonism/autoconfirmprojection"
+    },
+    {
+      "id": "7a2f3196d13547e4ff",
+      "name": "dotfilter",
+      "url": "https://github.com/hddq/dotfilter",
+      "description": "XPosed module that lets you selectively hide Location, Camera, and Microphone status bar privacy indicators per app.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/hddq/dotfilter"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "hddq/dotfilter"
+    },
+    {
+      "id": "8941ce7e250b3aa9cf",
+      "name": "doubao-ime-tweaks",
+      "url": "https://github.com/comicchang/doubao-ime-tweaks",
+      "description": "Xposed / Vector enhancement module for Doubao IME: EN direct commit, raw CN-to-EN commit, 1234 IME switch, smart top-bar hiding/shrinking & 83 tweaks/hidden settings",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/comicchang/doubao-ime-tweaks"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "comicchang/doubao-ime-tweaks"
+    },
+    {
+      "id": "b639a785e6b5444d58",
+      "name": "DouyinSurfaceFix",
+      "url": "https://github.com/fuxi1013/douyinsurfacefix",
+      "description": "LSPosed module: fix Douyin (com.ss.android.ugc.aweme) endless spinner and black screen after resume",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/fuxi1013/douyinsurfacefix"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "fuxi1013/douyinsurfacefix"
+    },
+    {
+      "id": "06773c1b6020b1a1f9",
+      "name": "Foldate",
+      "url": "https://github.com/wasimahin/foldate",
+      "description": "Smooths the rough edges of the Galaxy Z Fold 8: a fold and unfold animation that follows the hinge, an inner-screen app fit checker, and an optional Shizuku boost.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/wasimahin/foldate"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "wasimahin/foldate"
+    },
+    {
+      "id": "b9a553e16668bb3136",
+      "name": "HyperOS4_FCM_Live",
+      "url": "https://github.com/1264433803a-alt/hyperos4_fcm_live",
+      "description": "国行 HyperOS 4 的 Google FCM 重连、按应用唤醒与运行诊断 \\| LSPosed module for FCM reconnection, selective app wake-ups and diagnostics on HyperOS 4",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/1264433803a-alt/hyperos4_fcm_live"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "1264433803a-alt/hyperos4_fcm_live"
+    },
+    {
+      "id": "7b6d968476589c2b96",
+      "name": "jm21-dolby-atmos-pro",
+      "url": "https://github.com/chichay031322/jm21-dolby-atmos-pro",
+      "description": "Full-featured Dolby Atmos (DAX3 UI + DMS 2.0 HIDL service + 10-band EQ) Magisk module tailored for the FiiO JM21 (Snapdragon 680 / Android 13).",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/chichay031322/jm21-dolby-atmos-pro"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "chichay031322/jm21-dolby-atmos-pro"
+    },
+    {
+      "id": "a3a4507234b68d9d96",
+      "name": "Kam",
+      "url": "https://github.com/memdeco-wg/kam",
+      "description": "CLI toolkit for scaffolding, building, packaging and publishing Android root modules for KernelSU, APatch, Magisk and AnyKernel3.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/memdeco-wg/kam"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "memdeco-wg/kam"
+    },
+    {
+      "id": "ac367bba0aaea9276b",
+      "name": "LocalizeAI",
+      "url": "https://github.com/hhbm3368-svg/localizeai",
+      "description": "Open-source AI-powered Android app localization tool. No root or PC required.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/hhbm3368-svg/localizeai"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "hhbm3368-svg/localizeai"
+    },
+    {
+      "id": "46b8b221e47a88be9e",
+      "name": "NyxLock",
+      "url": "https://github.com/arthurrr-x7/nyxlock",
+      "description": "Lock screen customization for HyperOS 3 (Android 15+): move, resize and restyle your clock. An LSPosed module with iOS-style Liquid Glass Clock Style.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/arthurrr-x7/nyxlock"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "arthurrr-x7/nyxlock"
+    },
+    {
+      "id": "a3f88dcb1fab761218",
+      "name": "One-Store",
+      "url": "https://github.com/archfinder/one-store",
+      "description": "An open-source port of Aurora Store for Android TV & Google TV, combining Google Play, GitHub TV releases, and F-Droid TV apps in a 10-foot Jetpack Compose UI with Shizuku support.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/archfinder/one-store"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "archfinder/one-store"
+    },
+    {
+      "id": "cd34f7ec37b82b2e6f",
+      "name": "Opusetta",
+      "url": "https://github.com/shintokosei/opusetta",
+      "description": "LSPosed (API 102) Device Region & Environment Guard Module for Android",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/shintokosei/opusetta"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "shintokosei/opusetta"
+    },
+    {
+      "id": "8bddb5c1c846dd8422",
+      "name": "Petit-Planet-Mobile-FPS-Unlocker",
+      "url": "https://github.com/17for26/petit-planet-mobile-fps-unlocker",
+      "description": "Zygisk module for Magisk, KernelSU, and APatch to unlock 60 FPS in Petit Planet on Android",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/17for26/petit-planet-mobile-fps-unlocker"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "17for26/petit-planet-mobile-fps-unlocker"
+    },
+    {
+      "id": "70d54887b2038a1265",
+      "name": "pgyvpn",
+      "url": "https://github.com/magiskmodulemaybeuseful/pgyvpn",
+      "description": "Run the Oray PgyVisitor SD-WAN SDK as a root app_process host on Android: own TUN, no VpnService slot, KernelSU/APatch WebUI.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/magiskmodulemaybeuseful/pgyvpn"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "magiskmodulemaybeuseful/pgyvpn"
+    },
+    {
+      "id": "014f1259c71982e3ee",
+      "name": "RightArrow",
+      "url": "https://github.com/andresorianomx/rightarrow",
+      "description": "LSPosed pilot module: moves Gboard hide-keyboard arrow to the right on a verified Android 14 gesture layout.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/andresorianomx/rightarrow"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "andresorianomx/rightarrow"
+    },
+    {
+      "id": "cfffc8851f198ecc59",
+      "name": "SpoofingCollection",
+      "url": "https://github.com/mrx7014/spoofingcollection",
+      "description": "A collection of Magisk root modules and LSPosed (Xposed) modules for spoofing Android device fingerprints (manufacturer, model, build props, etc.) to appear as different devices.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/mrx7014/spoofingcollection"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "mrx7014/spoofingcollection"
+    },
+    {
+      "id": "e10857795b95e05e23",
+      "name": "suci-check",
+      "url": "https://github.com/jason5545/suci-check",
+      "description": "檢查 SIM 卡或 eSIM 在 5G SA 上會不會把 IMSI 加密成 SUCI。Android App，透過 Shizuku 讀卡，只送讀取指令。",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/jason5545/suci-check"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "jason5545/suci-check"
+    },
+    {
+      "id": "1758292ececaa9f65b",
+      "name": "XHermes",
+      "url": "https://github.com/gokturka1/xhermes",
+      "description": "A code injection XPosed Module for React Native's Hermes JavaScript engine.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/gokturka1/xhermes"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "gokturka1/xhermes"
+    },
+    {
+      "id": "1813c04aa8b2c6a8ca",
+      "name": "yamako",
+      "url": "https://github.com/xacnio/yamako",
+      "description": "Android app that downloads, patches and installs apps with Morphe patch bundles, and keeps them up to date automatically.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/xacnio/yamako"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "xacnio/yamako"
+    },
+    {
+      "id": "81a5cc46f18e79eeb5",
+      "name": "zamrm",
+      "url": "https://github.com/zelect0r/zamrm",
+      "description": "The companion app for the zamr - zelect0r's Android Modules Repository: manage your Android root modules directly from your phone.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/zelect0r/zamrm"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "zelect0r/zamrm"
+    },
+    {
+      "id": "f57e6763fb69804031",
+      "name": "zram-swap-manager",
+      "url": "https://github.com/kazbekschool/zram-swap-manager",
+      "description": "Magisk module + Android dashboard for zram/swap status on Redmi Note 8 Pro (read-only M3)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/kazbekschool/zram-swap-manager"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "kazbekschool/zram-swap-manager"
+    },
+    {
       "id": "cc52f8fa35dcda6edd",
       "name": "⭐ KernelSU",
       "url": "https://github.com/tiann/KernelSU",
@@ -49528,5 +50003,5 @@
       "origin": "magisk_hub"
     }
   ],
-  "updated": 1797067589
+  "updated": 1797154008
 }
