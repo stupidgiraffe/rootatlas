@@ -36,6 +36,10 @@
       "kind": "catalog",
       "url": "https://github.com/raafi-abir/acc-automatic-cache-cleaner"
     },
+    "acc_profiles_webui": {
+      "kind": "catalog",
+      "url": "https://github.com/levirbl/acc-visual-control"
+    },
     "adb_enable": {
       "kind": "catalog",
       "url": "https://github.com/wanyoou/adbenable"
@@ -127,10 +131,6 @@
     "android-sshd": {
       "kind": "catalog",
       "url": "https://github.com/aethermagee/android-sshd"
-    },
-    "animation-scale-off": {
-      "kind": "catalog",
-      "url": "https://github.com/kurokayuzu13/animation-scale-off"
     },
     "abootloop": {
       "kind": "mmrl",
@@ -1046,7 +1046,7 @@
     },
     "tricky_store": {
       "kind": "mmrl",
-      "url": "https://juliazero.github.io/mrbj/"
+      "url": "https://zelect0r.github.io/zamr/"
     },
     "MaxManager": {
       "kind": "catalog",
@@ -1217,8 +1217,8 @@
       "url": "https://github.com/nikitos4683/nzapret"
     },
     "oh_my_keymint": {
-      "kind": "catalog",
-      "url": "https://github.com/qwq233/OhMyKeymint"
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
     },
     "omk_pif_suite": {
       "kind": "catalog",
@@ -1458,7 +1458,7 @@
     },
     "rezygisk": {
       "kind": "mmrl",
-      "url": "https://apt.izzysoft.de/magisk/"
+      "url": "https://zelect0r.github.io/zamr/"
     },
     "rdes": {
       "kind": "catalog",
@@ -1527,6 +1527,10 @@
     "skia-motion-blur": {
       "kind": "catalog",
       "url": "https://github.com/yassernull/skia-motion-blur"
+    },
+    "skip_exfat_fsck": {
+      "kind": "catalog",
+      "url": "https://github.com/v0idspace/ksu-skip-exfat-fsck"
     },
     "scenethesky": {
       "kind": "catalog",
@@ -1860,6 +1864,10 @@
       "kind": "catalog",
       "url": "https://github.com/justadeayo/viper4-xf"
     },
+    "VoidDoze": {
+      "kind": "catalog",
+      "url": "https://github.com/ditzabcd/voiddoze"
+    },
     "volumesteps": {
       "kind": "catalog",
       "url": "https://github.com/soskn/volumesteps"
@@ -1927,6 +1935,10 @@
     "wadbd": {
       "kind": "catalog",
       "url": "https://github.com/Magisk-Modules-Alt-Repo/wadbd"
+    },
+    "wpctl": {
+      "kind": "catalog",
+      "url": "https://github.com/saneclacibos19/wpctl"
     },
     "xhhttp": {
       "kind": "mmrl",
@@ -2302,7 +2314,7 @@
     },
     "auriya": {
       "kind": "mmrl",
-      "url": "https://zelect0r.github.io/zamr/"
+      "url": "https://mmrl.dev/repo/ksu/"
     },
     "backtap": {
       "kind": "mmrl",
@@ -2338,7 +2350,7 @@
     },
     "com.chiller3.msd": {
       "kind": "mmrl",
-      "url": "https://juliazero.github.io/mrbj/"
+      "url": "https://apt.izzysoft.de/magisk/"
     },
     "custom-certificate-authorities": {
       "kind": "mmrl",
@@ -3304,6 +3316,10 @@
       "kind": "mmrl",
       "url": "https://mmrl.dev/repo/"
     },
+    "autoapk": {
+      "kind": "mmrl",
+      "url": "https://mmrl.dev/repo/"
+    },
     "bdJJPDbVGjKU": {
       "kind": "mmrl",
       "url": "https://mmrl.dev/repo/"
@@ -3370,7 +3386,7 @@
     },
     "adblocker": {
       "kind": "mmrl",
-      "url": "https://mmrl.dev/repo/ksu/"
+      "url": "https://zelect0r.github.io/zamr/"
     },
     "ancli": {
       "kind": "mmrl",
@@ -3382,7 +3398,7 @@
     },
     "big_brother": {
       "kind": "mmrl",
-      "url": "https://mmrl.dev/repo/ksu/"
+      "url": "https://zelect0r.github.io/zamr/"
     },
     "ByeBlur": {
       "kind": "mmrl",
@@ -4185,6 +4201,7 @@
     "wx_pty_x": 1,
     "zipsigner": 1,
     "1sOtoOo63t0d": 1,
+    "autoapk": 1,
     "bdJJPDbVGjKU": 1,
     "com.dergoogler.mmrl.wx": 1,
     "hybrid-mount": 1,
@@ -4345,7 +4362,9 @@
     "https://github.com/elcapitanoe/5ghz-unlocker": "catalog",
     "https://github.com/magisk-modules-alt-repo/supl-replacer": "catalog",
     "https://github.com/nakixii/magisk_asoulopt": "catalog",
+    "https://github.com/ayankarmakar913/a2dp-sink-yunluo": "catalog",
     "https://github.com/raafi-abir/acc-automatic-cache-cleaner": "catalog",
+    "https://github.com/levirbl/acc-visual-control": "catalog",
     "https://github.com/wanyoou/adbenable": "catalog",
     "https://github.com/d3sox/adb-tcp-toggle": "catalog",
     "https://github.com/nightmean/android-adb-over-tcp-at-boot": "catalog",
@@ -4368,7 +4387,6 @@
     "https://github.com/ravindu644/android-bridge": "catalog",
     "https://github.com/brill594/pppoe_for_android": "catalog",
     "https://github.com/aethermagee/android-sshd": "catalog",
-    "https://github.com/kurokayuzu13/animation-scale-off": "catalog",
     "https://github.com/magisk-modules-alt-repo/abootloop": "catalog",
     "https://github.com/astoritin/antisafetycore": "catalog",
     "https://github.com/rgws-liulai/any_ca": "catalog",
@@ -4395,6 +4413,7 @@
     "https://github.com/chenxiaolong/bcr": "catalog",
     "https://github.com/lordarrin/beszel-agent-magisk": "catalog",
     "https://github.com/pixel-props/betterknowninstalled": "catalog",
+    "https://github.com/matanmi12/bigme-b1051c-android16": "catalog",
     "https://github.com/bindhosts/bindhosts": "catalog",
     "https://github.com/sakthibalank-f/marble-poco-f5-black-glow-fix": "catalog",
     "https://github.com/pantsufan/blockads": "catalog",
@@ -4697,6 +4716,7 @@
     "https://github.com/5jona/sideveil-proxy": "catalog",
     "https://github.com/magisk-modules-alt-repo/simple_bootloopsaver": "catalog",
     "https://github.com/yassernull/skia-motion-blur": "catalog",
+    "https://github.com/v0idspace/ksu-skip-exfat-fsck": "catalog",
     "https://github.com/weirdmidas/skysceneaddon": "catalog",
     "https://github.com/fawpie/galaxy-tab-s9-fe-plus-gsi-autobrightness": "catalog",
     "https://github.com/saadnahid7/smalipatcherreborn": "catalog",
@@ -4771,6 +4791,7 @@
     "https://github.com/1213015988/verity-guard": "catalog",
     "https://github.com/maventra-dev/vibrate-ramp": "catalog",
     "https://github.com/justadeayo/viper4-xf": "catalog",
+    "https://github.com/ditzabcd/voiddoze": "catalog",
     "https://github.com/soskn/volumesteps": "catalog",
     "https://github.com/portablediag/volumeperapp": "catalog",
     "https://github.com/ruyisio/vpn-share-proxy": "catalog",
@@ -4788,6 +4809,7 @@
     "https://github.com/e3n-glotm/wifi7-lab-safe": "catalog",
     "https://github.com/googlers-repo/wpd": "catalog",
     "https://github.com/magisk-modules-alt-repo/wadbd": "catalog",
+    "https://github.com/saneclacibos19/wpctl": "catalog",
     "https://github.com/magisk-modules-alt-repo/xhhttp": "catalog",
     "https://github.com/nosiybugs/uu-wheel-evdev": "catalog",
     "https://github.com/leapdragon/xiaomiplaystorefix": "catalog",

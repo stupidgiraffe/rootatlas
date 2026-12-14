@@ -3,19 +3,19 @@
   "source": "https://github.com/krishna3163/best-root-apps-for-android",
   "upstream_website": "https://krishna3163.github.io/best-root-apps-for-android/",
   "summary": {
-    "total_entries": 2581,
-    "readme_entries": 2352,
+    "total_entries": 2602,
+    "readme_entries": 2373,
     "morphe_entries": 45,
     "tracker_extras": 0,
-    "unique_github_repositories": 2330,
+    "unique_github_repositories": 2351,
     "by_kind": {
       "android_app": 36,
-      "android_tool": 847,
+      "android_tool": 855,
       "lsposed": 194,
-      "lsposed_or_zygisk": 439,
+      "lsposed_or_zygisk": 447,
       "patched_apk": 45,
-      "root_module_candidate": 756,
-      "shizuku": 264
+      "root_module_candidate": 757,
+      "shizuku": 268
     },
     "by_provider": {
       "adguard.com": 1,
@@ -23,7 +23,7 @@
       "blokada.org": 1,
       "codeberg.org": 3,
       "gitea.angry.im": 1,
-      "github.com": 2518,
+      "github.com": 2539,
       "gitlab.com": 6,
       "joycondroid.gitbook.io": 1,
       "lsposed.zip": 1,
@@ -38,14 +38,14 @@
       "xdaforums.com": 2
     },
     "magisk_hub_entries": 184,
-    "repository_candidates": 2330,
-    "checked_repositories": 2330,
+    "repository_candidates": 2351,
+    "checked_repositories": 2351,
     "pending_repositories": 0,
-    "valid_module_repositories": 555,
-    "mmrl_modules": 1005,
-    "kernelsu_next_modules": 503,
-    "catalog_mmrl_modules": 525,
-    "catalog_kernelsu_next_modules": 487,
+    "valid_module_repositories": 558,
+    "mmrl_modules": 1009,
+    "kernelsu_next_modules": 508,
+    "catalog_mmrl_modules": 528,
+    "catalog_kernelsu_next_modules": 492,
     "federated_mmrl_sources": 51,
     "federated_ksu_sources": 2
   },
@@ -33795,6 +33795,405 @@
       "repository": "kazbekschool/zram-swap-manager"
     },
     {
+      "id": "a39c89ee16b2114e13",
+      "name": "acc-visual-control",
+      "url": "https://github.com/levirbl/acc-visual-control",
+      "description": "Multi-language offline Visual WebUI module for VR25's ACC (KernelSU Next, KernelSU, Magisk & APatch) with live acc -i viewer, 1-tap profiles & auto battery shutdown.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/levirbl/acc-visual-control"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "levirbl/acc-visual-control"
+    },
+    {
+      "id": "120fd3b8e31567f224",
+      "name": "DecimalBattery",
+      "url": "https://github.com/mahanytt/decimalbattery",
+      "description": "Real 0.01% hardware decimal battery percentage Xposed / LSPosed module for Samsung One UI 9 (Android 17) & rooted Android — live Compose status bar pill, Lock Screen, AOD & Settings",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/mahanytt/decimalbattery"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "mahanytt/decimalbattery"
+    },
+    {
+      "id": "430b94799e8e2002a4",
+      "name": "fcmfix",
+      "url": "https://github.com/uuapi/fcmfix",
+      "description": "LSPosed 模块：让 FCM 推送唤醒被「完全停止」的应用，穿透 OxygenOS / ColorOS 16 的启动限制，带诊断面板 · Xposed module that lets FCM wake force-stopped apps on OxygenOS/ColorOS 16",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/uuapi/fcmfix"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "uuapi/fcmfix"
+    },
+    {
+      "id": "aae89f7f92e6d54012",
+      "name": "FlowState",
+      "url": "https://github.com/thurzen/flowstate",
+      "description": "Android automation app: routines with auto-revert, Tasker-style rules, Shizuku, Glance widgets",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/thurzen/flowstate"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "thurzen/flowstate"
+    },
+    {
+      "id": "f7f6ef3ba2da30420e",
+      "name": "IA_Optimizer",
+      "url": "https://github.com/teyzen18/ia_optimizer",
+      "description": "Optimizador adaptativo de rendimiento y batería para Android con root (KernelSU/Magisk/APatch). Daemon en Rust + app companion en Kotlin. Sin nube, solo loopback.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/teyzen18/ia_optimizer"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "teyzen18/ia_optimizer"
+    },
+    {
+      "id": "85e798a9d1a4726a92",
+      "name": "IndicatorsWhitelist",
+      "url": "https://github.com/gilbsgilbs/indicatorswhitelist",
+      "description": "An XPosed / LSPosed module that prevents applications from spamming the annoying privacy notification dot on Android 13+.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/gilbsgilbs/indicatorswhitelist"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "gilbsgilbs/indicatorswhitelist"
+    },
+    {
+      "id": "60fa22f5947fc89dda",
+      "name": "kick-turbo-optimizer",
+      "url": "https://github.com/boolforge/kick-turbo-optimizer",
+      "description": "LSPosed/Vector Xposed module & system optimizer for KICK (com.kick.mobile): Android 8-14+ minSdk/Play Store bypass, largeHeap, Datadog/Mux/Datazoom/Insider removal, ExoPlayer & OkHttp tuning",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/boolforge/kick-turbo-optimizer"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "boolforge/kick-turbo-optimizer"
+    },
+    {
+      "id": "3837833fa54a7ca61f",
+      "name": "ksu-skip-exfat-fsck",
+      "url": "https://github.com/v0idspace/ksu-skip-exfat-fsck",
+      "description": "Magisk / KernelSU module that bypasses Android vold's 45s fsck.exfat timeout on large exFAT SD cards",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/v0idspace/ksu-skip-exfat-fsck"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "v0idspace/ksu-skip-exfat-fsck"
+    },
+    {
+      "id": "147a94cd396bdcc2de",
+      "name": "Modul-Updater",
+      "url": "https://github.com/temkina/modul-updater",
+      "description": "Android-App zum Aktualisieren von Root-Modulen (Magisk, KernelSU, KernelSU Next, APatch) – auch aus GitHub Actions",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/temkina/modul-updater"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "temkina/modul-updater"
+    },
+    {
+      "id": "587a04d918723e6fa9",
+      "name": "NothingLayer",
+      "url": "https://github.com/ak1o-t/nothinglayer",
+      "description": "Authentic Nothing OS frosted glass blur across SystemUI and launcher components (LSPosed Module).",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ak1o-t/nothinglayer"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "ak1o-t/nothinglayer"
+    },
+    {
+      "id": "353a41ce68bf2c6306",
+      "name": "OpenKlimt-Manager",
+      "url": "https://github.com/kernelklimt/openklimt-manager",
+      "description": "A universal lsposed module for ColorOS 17, made for fun and testing.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/kernelklimt/openklimt-manager"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "kernelklimt/openklimt-manager"
+    },
+    {
+      "id": "2c86fa5ae8bd31a3b2",
+      "name": "phone-optimizer",
+      "url": "https://github.com/wegalad-netizen/phone-optimizer",
+      "description": "No-root Android phone optimizer: health score, one-tap RAM boost, junk clean and largest app cache ranking",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/wegalad-netizen/phone-optimizer"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "wegalad-netizen/phone-optimizer"
+    },
+    {
+      "id": "8d2080803373cad908",
+      "name": "QQ-Cleaner",
+      "url": "https://github.com/kuriyona/qq-cleaner",
+      "description": "Android app to clean QQ chat files via Shizuku",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/kuriyona/qq-cleaner"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "kuriyona/qq-cleaner"
+    },
+    {
+      "id": "98044001f8c760c165",
+      "name": "QRCam",
+      "url": "https://github.com/luckye-zz/qrcam",
+      "description": "Android virtual camera (LSPosed module): feeds a chosen still image to any app camera, for QR login flows that refuse gallery picks.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/luckye-zz/qrcam"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "luckye-zz/qrcam"
+    },
+    {
+      "id": "3fb326fca561619e93",
+      "name": "ryand-art.github.io",
+      "url": "https://github.com/ryand-art/ryand-art.github.io",
+      "description": "Site root for app links (SurfStrong Android app)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ryand-art/ryand-art.github.io"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "ryand-art/ryand-art.github.io"
+    },
+    {
+      "id": "6d127298dfc22de1c9",
+      "name": "short-range-system-app",
+      "url": "https://github.com/zjh1934/short-range-system-app",
+      "description": "短距离系统 · 系统之手（hand 放行规则）+ HTML 系统面板（我发布的 HTML，sha256 校验后 WebView 加载）+ 详细日志上传中转仓 + 整份快照 Ed25519 封印；安卓固定签名 CI 出包",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/zjh1934/short-range-system-app"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "zjh1934/short-range-system-app"
+    },
+    {
+      "id": "6b79cc5411621c88cf",
+      "name": "shrimpl",
+      "url": "https://github.com/valghora/shrimpl",
+      "description": "Shrimpl is a Progressive Web App (PWA) Manager designed for Googlebooks. It provides on-device creation of fully customizable PWAs wrapped in a native APK.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/valghora/shrimpl"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "valghora/shrimpl"
+    },
+    {
+      "id": "cd532bc9b7a0d81759",
+      "name": "voicepad-coder",
+      "url": "https://github.com/skomae/voicepad-coder",
+      "description": "VoicePad Coder — say what the app should do and an agent builds it on the phone: Compose UI, Termux/pi runtime, Shizuku installs, GitHub CI.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/skomae/voicepad-coder"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "skomae/voicepad-coder"
+    },
+    {
+      "id": "cfbc1f8e9cc465cb32",
+      "name": "VoidDoze",
+      "url": "https://github.com/ditzabcd/voiddoze",
+      "description": "Lightweight, reversible Android Doze tuning by ditzz. Script-only module for Magisk, KernelSU and APatch; no daemon, compilation or mount dependency.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ditzabcd/voiddoze"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "ditzabcd/voiddoze"
+    },
+    {
+      "id": "4409e88ae35df81acf",
+      "name": "wifi-sleep-saver",
+      "url": "https://github.com/meimeiii-sns/wifi-sleep-saver",
+      "description": "Android tablet app that automatically disables Wi-Fi (or blocks background traffic) during sleep mode to save battery, using a hybrid Shizuku + Local VPN Firewall + Legacy API engine.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/meimeiii-sns/wifi-sleep-saver"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "meimeiii-sns/wifi-sleep-saver"
+    },
+    {
+      "id": "0de19c67b0c83b1977",
+      "name": "wpctl",
+      "url": "https://github.com/saneclacibos19/wpctl",
+      "description": "Root module for Android that freezes apps of an existing work profile and controls it with Quiet Mode. Rust daemon, Material 3 WebUI, no APK, no Zygisk.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/saneclacibos19/wpctl"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "saneclacibos19/wpctl"
+    },
+    {
       "id": "cc52f8fa35dcda6edd",
       "name": "⭐ KernelSU",
       "url": "https://github.com/tiann/KernelSU",
@@ -50003,5 +50402,5 @@
       "origin": "magisk_hub"
     }
   ],
-  "updated": 1797154008
+  "updated": 1797240810
 }
