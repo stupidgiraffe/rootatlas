@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": 1797240810,
+  "generated": 1797326994,
   "repositories": {
     "cabiamdos/my-mmrl-repository": {
       "kind": "mmrl",
@@ -709,7 +709,7 @@
       "status": "unmatched",
       "repository": "MemDeco-WG/Kam",
       "last_error": "HTTPError",
-      "checked": 1794907477
+      "checked": 1797326994
     },
     "nikakvo/ipset_arm64": {
       "kind": "none",
@@ -730,7 +730,7 @@
       "status": "unmatched",
       "repository": "nikakvo/sqlite3-android-arm64-only",
       "last_error": "HTTPError",
-      "checked": 1794907477
+      "checked": 1797326994
     },
     "nikakvo/lan-cloak-arm64": {
       "kind": "none",
@@ -901,7 +901,7 @@
       "status": "unmatched",
       "repository": "Victorious93/victorlaunch",
       "last_error": "HTTPError",
-      "checked": 1794907477
+      "checked": 1797326994
     },
     "xiaohaoqvq/quickcharge": {
       "kind": "none",
@@ -915,7 +915,7 @@
       "status": "unmatched",
       "repository": "wfire06100/TOPG",
       "last_error": "HTTPError",
-      "checked": 1794907477
+      "checked": 1797326994
     },
     "yuzlyn/font-settings": {
       "kind": "none",
@@ -1233,7 +1233,7 @@
       "status": "unmatched",
       "repository": "ZG089/ZG089",
       "last_error": "HTTPError",
-      "checked": 1795598707
+      "checked": 1797326994
     },
     "zograr/my-ksu-repo": {
       "kind": "mmrl",
@@ -1248,7 +1248,7 @@
       "status": "unmatched",
       "repository": "ifoknr/FastbootStudio-Companion",
       "last_error": "HTTPError",
-      "checked": 1795685091
+      "checked": 1797326994
     },
     "vd171/vd-installer": {
       "kind": "none",
@@ -1304,7 +1304,7 @@
       "status": "unmatched",
       "repository": "Shuos118/ADB-Disabler",
       "last_error": "HTTPError",
-      "checked": 1795944197
+      "checked": 1797326994
     },
     "froldikk/optix_omni": {
       "kind": "none",
@@ -1325,7 +1325,7 @@
       "status": "unmatched",
       "repository": "Shuos118/Auto-USB",
       "last_error": "HTTPError",
-      "checked": 1795944197
+      "checked": 1797326994
     },
     "mystivara-creator/coresurface": {
       "kind": "none",
@@ -1374,21 +1374,21 @@
       "status": "unmatched",
       "repository": "zelect0r/mmfu",
       "last_error": "HTTPError",
-      "checked": 1796030961
+      "checked": 1797326994
     },
     "zelect0r/ospl-fix": {
       "kind": "none",
       "status": "unmatched",
       "repository": "zelect0r/ospl-fix",
       "last_error": "HTTPError",
-      "checked": 1796030961
+      "checked": 1797326994
     },
     "zelect0r/dt2w-fix": {
       "kind": "none",
       "status": "unmatched",
       "repository": "zelect0r/dt2w-fix",
       "last_error": "HTTPError",
-      "checked": 1796030961
+      "checked": 1797326994
     },
     "h1nchek/yafm-module": {
       "kind": "none",
@@ -1409,7 +1409,7 @@
       "status": "unmatched",
       "repository": "ash-iir/ihateads",
       "last_error": "HTTPError",
-      "checked": 1796030961
+      "checked": 1797326994
     },
     "maoyuna0w0/redreply-kernelsu-module": {
       "kind": "none",
@@ -1767,6 +1767,76 @@
       "repository": "Najip/Morphe-Container",
       "last_error": "HTTPError",
       "checked": 1797067589
+    },
+    "dyokism/dexforge": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "dyokism/DexForge",
+      "last_error": "HTTPError",
+      "checked": 1797326994
+    },
+    "meanlint/keybox-sync": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "meanlint/keybox-sync",
+      "last_error": "HTTPError",
+      "checked": 1797326994
+    },
+    "asteranone/leaferkp-standalone": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "AsteraNone/LeaferKP-Standalone",
+      "last_error": "HTTPError",
+      "checked": 1797326994
+    },
+    "noirholm/universal-hotspot-netd-fix": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "noirholm/Universal-Hotspot-Netd-Fix",
+      "last_error": "HTTPError",
+      "checked": 1797326994
+    },
+    "levirbl/acc-visual-control": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "levirbl/acc-visual-control",
+      "last_error": "HTTPError",
+      "checked": 1797326994
+    },
+    "bily31/nyazygisk-rootfix": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "bily31/NyaZygisk-rootfix",
+      "last_error": "HTTPError",
+      "checked": 1797326994
+    },
+    "jikocuek/sukisu": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "jikocuek/SUKISU",
+      "last_error": "HTTPError",
+      "checked": 1797326994
+    },
+    "1orz/tailmask": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "1orz/tailmask",
+      "last_error": "HTTPError",
+      "checked": 1797326994
+    },
+    "wuhua0871/hotspot_auto_hosts": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "wuhua0871/hotspot_auto_hosts",
+      "last_error": "HTTPError",
+      "checked": 1797326994
+    },
+    "xiaomodian/finasu": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "XiaoMoDian/finasu",
+      "last_error": "HTTPError",
+      "checked": 1797326994
     }
   }
 }

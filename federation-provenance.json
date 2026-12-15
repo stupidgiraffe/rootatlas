@@ -180,6 +180,10 @@
       "kind": "mmrl",
       "url": "https://magisk-modules-alt-repo.github.io/json-v2/"
     },
+    "audio-safe-volume-battery-aware": {
+      "kind": "catalog",
+      "url": "https://github.com/lycidias93/audio-safe-volume-battery-aware"
+    },
     "audio-samplerate-changer": {
       "kind": "mmrl",
       "url": "https://magisk-modules-alt-repo.github.io/json-v2/"
@@ -332,6 +336,10 @@
       "kind": "catalog",
       "url": "https://github.com/hafiezanarman/game-engine-"
     },
+    "cj7_tweak": {
+      "kind": "catalog",
+      "url": "https://github.com/hafiezanarman/cj7_tweak"
+    },
     "cj7x_mlbb_boost": {
       "kind": "catalog",
       "url": "https://github.com/hafiezanarman/cj7x-mlbb-boost-universal-v1.1.0"
@@ -393,8 +401,8 @@
       "url": "https://github.com/powerAn2020/crond4android"
     },
     "cubic-adblock": {
-      "kind": "mmrl",
-      "url": "https://gr.dergoogler.com/gmr/"
+      "kind": "catalog",
+      "url": "https://github.com/Vaz15k/Cubic-AdBlock"
     },
     "Custom-Certificate-Authorities": {
       "kind": "mmrl",
@@ -675,6 +683,10 @@
     "gpm_dex": {
       "kind": "catalog",
       "url": "https://github.com/denniswung/gamepaddex"
+    },
+    "gamespace": {
+      "kind": "catalog",
+      "url": "https://github.com/maveyusril/android-gamespace-magiskksu"
     },
     "gaming_tweak": {
       "kind": "catalog",
@@ -1038,7 +1050,7 @@
     },
     "magpie": {
       "kind": "catalog",
-      "url": "https://github.com/hacksynth/magpie-ksu"
+      "url": "https://github.com/yooshare/magpie-module"
     },
     "maple_mono_font": {
       "kind": "catalog",
@@ -1145,8 +1157,8 @@
       "url": "https://shamratrh-web.github.io/mmrl-repo/"
     },
     "netproxy": {
-      "kind": "mmrl",
-      "url": "https://mmrl.dev/repo/ksu/"
+      "kind": "catalog",
+      "url": "https://github.com/Fanju6/NetProxy-Magisk"
     },
     "netproxy_xray": {
       "kind": "catalog",
@@ -1191,6 +1203,10 @@
     "nortc": {
       "kind": "catalog",
       "url": "https://github.com/cheems-boop/nortc-leak"
+    },
+    "noswipe": {
+      "kind": "catalog",
+      "url": "https://github.com/countchen1/noswipe"
     },
     "nt_display_refresh": {
       "kind": "catalog",
@@ -1459,10 +1475,6 @@
     "rezygisk": {
       "kind": "mmrl",
       "url": "https://zelect0r.github.io/zamr/"
-    },
-    "rdes": {
-      "kind": "catalog",
-      "url": "https://github.com/zelect0r/rdes"
     },
     "root2privacy": {
       "kind": "catalog",
@@ -1847,6 +1859,10 @@
     "zygisk_vector": {
       "kind": "mmrl",
       "url": "https://shamratrh-web.github.io/mmrl-repo/"
+    },
+    "vegas-perf-swap": {
+      "kind": "catalog",
+      "url": "https://github.com/preparedtobereckless/vegas-perf-swap-gsi"
     },
     "vgd": {
       "kind": "catalog",
@@ -3478,7 +3494,7 @@
     },
     "kernelsu-tailscaled": {
       "kind": "mmrl",
-      "url": "https://zelect0r.github.io/zamr/"
+      "url": "https://mmrl.dev/repo/ksu/"
     },
     "ksuwebui_demo": {
       "kind": "mmrl",
@@ -3570,7 +3586,7 @@
     },
     "yukizygisk": {
       "kind": "mmrl",
-      "url": "https://mmrl.dev/repo/ksu/"
+      "url": "https://zelect0r.github.io/zamr/"
     },
     "zygisk_fusehide": {
       "kind": "mmrl",
@@ -4091,7 +4107,7 @@
     "flagsecurepatcher": 4,
     "iOS_Emoji": 5,
     "lune_bridge": 4,
-    "magic_mount_rs": 3,
+    "magic_mount_rs": 5,
     "magisk-wifiadb": 2,
     "meta-overlayfs": 2,
     "nano-ndk": 2,
@@ -4178,7 +4194,6 @@
     "stevenblock": 2,
     "ospl-fix": 2,
     "mmfu": 2,
-    "rdes": 2,
     "specter": 2,
     "adblocker": 2,
     "big_brother": 2,
@@ -4398,6 +4413,7 @@
     "https://github.com/ripperhybrid/ashlooper": "catalog",
     "https://github.com/magisk-modules-alt-repo/audio-jitter-silencer": "catalog",
     "https://github.com/magisk-modules-alt-repo/audio-misc-settings": "catalog",
+    "https://github.com/lycidias93/audio-safe-volume-battery-aware": "catalog",
     "https://github.com/magisk-modules-alt-repo/audio-samplerate-changer": "catalog",
     "https://github.com/silvzr/auditpatch": "catalog",
     "https://github.com/tkocean/aurora": "catalog",
@@ -4433,6 +4449,7 @@
     "https://github.com/abhishektor55/charging-bypass-magisk": "catalog",
     "https://github.com/magisk-modules-alt-repo/chroot-distro": "catalog",
     "https://github.com/hafiezanarman/game-engine-": "catalog",
+    "https://github.com/hafiezanarman/cj7_tweak": "catalog",
     "https://github.com/skypin969/clear-by-skypin": "catalog",
     "https://github.com/flycom-e/clearbox": "catalog",
     "https://github.com/as-tsaqib/cliproxyapi-module": "catalog",
@@ -4515,6 +4532,7 @@
     "https://github.com/lan13443/google-photo-on-xringo1": "catalog",
     "https://github.com/youtiaoll1745055735-afk/gameshield": "catalog",
     "https://github.com/denniswung/gamepaddex": "catalog",
+    "https://github.com/maveyusril/android-gamespace-magiskksu": "catalog",
     "https://github.com/hafiezanarman/gaming-tweak-v1.0.0": "catalog",
     "https://github.com/arimacose/keep_default_assistant_as_gemini": "catalog",
     "https://github.com/kahramanedit/magisk-gifboot": "catalog",
@@ -4636,6 +4654,7 @@
     "https://github.com/codertcy/nomount-user-certs": "catalog",
     "https://github.com/lzghzr/apatch_kpm": "catalog",
     "https://github.com/cheems-boop/nortc-leak": "catalog",
+    "https://github.com/countchen1/noswipe": "catalog",
     "https://github.com/ak1o-t/nothingphone3-120hz-smoothui": "catalog",
     "https://github.com/ak1o-t/nothingphone3-display-120hz-unlocker": "catalog",
     "https://github.com/reindex-ot/nothing-euicc": "catalog",
@@ -4698,7 +4717,6 @@
     "https://github.com/magisk-modules-alt-repo/resampling-for-cheapies": "catalog",
     "https://github.com/xeloria/resonancefx": "catalog",
     "https://github.com/ahmed-alnassif/resusfs": "catalog",
-    "https://github.com/zelect0r/rdes": "catalog",
     "https://github.com/n3kkod4rk/root2privacy": "catalog",
     "https://github.com/astoritin/rotationsuggestionsclosed": "catalog",
     "https://github.com/astoritin/rotationsuggestionstoggle": "catalog",
@@ -4788,6 +4806,7 @@
     "https://github.com/astoritin/vbmetadisguiser": "catalog",
     "https://github.com/reveny/android-vbmeta-fixer": "catalog",
     "https://github.com/vd171/vd-installer": "catalog",
+    "https://github.com/preparedtobereckless/vegas-perf-swap-gsi": "catalog",
     "https://github.com/1213015988/verity-guard": "catalog",
     "https://github.com/maventra-dev/vibrate-ramp": "catalog",
     "https://github.com/justadeayo/viper4-xf": "catalog",

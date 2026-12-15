@@ -3,18 +3,18 @@
   "source": "https://github.com/krishna3163/best-root-apps-for-android",
   "upstream_website": "https://krishna3163.github.io/best-root-apps-for-android/",
   "summary": {
-    "total_entries": 2602,
-    "readme_entries": 2373,
+    "total_entries": 2624,
+    "readme_entries": 2395,
     "morphe_entries": 45,
     "tracker_extras": 0,
-    "unique_github_repositories": 2351,
+    "unique_github_repositories": 2373,
     "by_kind": {
       "android_app": 36,
-      "android_tool": 855,
+      "android_tool": 864,
       "lsposed": 194,
-      "lsposed_or_zygisk": 447,
+      "lsposed_or_zygisk": 454,
       "patched_apk": 45,
-      "root_module_candidate": 757,
+      "root_module_candidate": 763,
       "shizuku": 268
     },
     "by_provider": {
@@ -23,7 +23,7 @@
       "blokada.org": 1,
       "codeberg.org": 3,
       "gitea.angry.im": 1,
-      "github.com": 2539,
+      "github.com": 2561,
       "gitlab.com": 6,
       "joycondroid.gitbook.io": 1,
       "lsposed.zip": 1,
@@ -38,14 +38,14 @@
       "xdaforums.com": 2
     },
     "magisk_hub_entries": 184,
-    "repository_candidates": 2351,
-    "checked_repositories": 2351,
+    "repository_candidates": 2373,
+    "checked_repositories": 2373,
     "pending_repositories": 0,
-    "valid_module_repositories": 558,
-    "mmrl_modules": 1009,
-    "kernelsu_next_modules": 508,
-    "catalog_mmrl_modules": 528,
-    "catalog_kernelsu_next_modules": 492,
+    "valid_module_repositories": 562,
+    "mmrl_modules": 1013,
+    "kernelsu_next_modules": 512,
+    "catalog_mmrl_modules": 532,
+    "catalog_kernelsu_next_modules": 496,
     "federated_mmrl_sources": 51,
     "federated_ksu_sources": 2
   },
@@ -34194,6 +34194,424 @@
       "repository": "saneclacibos19/wpctl"
     },
     {
+      "id": "63f56e8ed3107cbb0e",
+      "name": "android-a11y-display-guard",
+      "url": "https://github.com/andyleimc-source/android-a11y-display-guard",
+      "description": "Per-app LSPosed/Xposed module to mask accessibility service and virtual display telemetry on Android",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/andyleimc-source/android-a11y-display-guard"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "andyleimc-source/android-a11y-display-guard"
+    },
+    {
+      "id": "294fbaccff7fea4cfa",
+      "name": "Android-GameSpace-MagiskKSU",
+      "url": "https://github.com/maveyusril/android-gamespace-magiskksu",
+      "description": "GameSpace for Android: a flashable Magisk/KernelSU module that adds an in-game panel with Quick Tools: screen record, mic button, FPS meter, bypass charging, performance modes, DND, RAM clean, display filters, crosshair, floating app windows and auto click. Root required.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/maveyusril/android-gamespace-magiskksu"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "maveyusril/android-gamespace-magiskksu"
+    },
+    {
+      "id": "c24a3a22d59ae0b5df",
+      "name": "AndroidFakerXposed",
+      "url": "https://github.com/gio470/androidfakerxposed",
+      "description": "LSPosed module that gives the apps you choose a fake device identity",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/gio470/androidfakerxposed"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "gio470/androidfakerxposed"
+    },
+    {
+      "id": "a80c2c6bd3381ee350",
+      "name": "AppFreezer",
+      "url": "https://github.com/lomglong8888/appfreezer",
+      "description": "快冻：Root 后一键冻结/解冻 Android 应用，冻结即从桌面消失、数据保留 \\| Material 3",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/lomglong8888/appfreezer"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "lomglong8888/appfreezer"
+    },
+    {
+      "id": "3672b8dfb2595672cf",
+      "name": "audio-safe-volume-battery-aware",
+      "url": "https://github.com/lycidias93/audio-safe-volume-battery-aware",
+      "description": "Battery-aware Magisk module for Android audio safe-volume/CSD settings",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/lycidias93/audio-safe-volume-battery-aware"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "lycidias93/audio-safe-volume-battery-aware"
+    },
+    {
+      "id": "a88628c4aa17ca9d2b",
+      "name": "CJ7_TWEAK",
+      "url": "https://github.com/hafiezanarman/cj7_tweak",
+      "description": "CJ7_TWEAK is an advanced Android performance optimization Magisk module designed for rooted devices. Features include CPU, GPU, RAM, scheduler, system optimization, gaming performance tweaks, device information, daemon monitoring, and a modern dark purple glass WebUI. Developed by CJ7xGAMING.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/hafiezanarman/cj7_tweak"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "hafiezanarman/cj7_tweak"
+    },
+    {
+      "id": "681e664d74b9c15a63",
+      "name": "ColorOS-FoldMotion",
+      "url": "https://github.com/rakhashi-0/coloros-foldmotion",
+      "description": "Suction trapezoid, 3D perspective tilt, and curved paper transition physics LSPosed module for ColorOS 16 System Launcher.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/rakhashi-0/coloros-foldmotion"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "rakhashi-0/coloros-foldmotion"
+    },
+    {
+      "id": "aee3b51c5cd2f37548",
+      "name": "Concentrate",
+      "url": "https://github.com/param3504/concentrate",
+      "description": "Focus mode for Android. Pick the apps that stay online and block the rest with VpnService. No root needed.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/param3504/concentrate"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "param3504/concentrate"
+    },
+    {
+      "id": "bbe0d61fac9029a8ce",
+      "name": "CrateBackup",
+      "url": "https://github.com/shi-zi-feng/cratebackup",
+      "description": "Android 手机数据备份 App：Root、Rust .wxbak 归档、校验与回滚，本地优先。",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/shi-zi-feng/cratebackup"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "shi-zi-feng/cratebackup"
+    },
+    {
+      "id": "bef792b3475ffabbcf",
+      "name": "freeform-decor",
+      "url": "https://github.com/yue-gis/freeform-decor",
+      "description": "Lightweight VirtualDisplay floating window LSPosed module for Pixel / AOSP Android 16",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/yue-gis/freeform-decor"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "yue-gis/freeform-decor"
+    },
+    {
+      "id": "5a80419d9f0e63fc65",
+      "name": "GoLinuxAndroid",
+      "url": "https://github.com/dosgo/golinuxandroid",
+      "description": "Run Alpine Linux in an Android app via go-linux (wasm JIT) with ext4 root disk and auto SSH",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/dosgo/golinuxandroid"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "dosgo/golinuxandroid"
+    },
+    {
+      "id": "ec0d767dac10feac94",
+      "name": "headlink",
+      "url": "https://github.com/headlink-app/headlink",
+      "description": "Open-source phone side of the CarbitLink/EasyConn projection protocol: your Android phone's dashboard and native apps on Chinese head units, over USB or Wi‑Fi, without the official app.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/headlink-app/headlink"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "headlink-app/headlink"
+    },
+    {
+      "id": "9e2d68e047b5116737",
+      "name": "HyperOS-Lab-Android",
+      "url": "https://github.com/mchipta/hyperos-lab-android",
+      "description": "One LSPosed module for HyperOS: iPhone-style Home, gestures and settings, photo widgets, and more.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/mchipta/hyperos-lab-android"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "mchipta/hyperos-lab-android"
+    },
+    {
+      "id": "8d21301fab48b2fe4f",
+      "name": "kestrel",
+      "url": "https://github.com/tuanpham-dev/kestrel",
+      "description": "A full Linux desktop on Android, no root: Debian, Ubuntu, Fedora or Arch with XFCE, KDE Plasma or GNOME, GPU-accelerated on Adreno, with Windows apps through Wine.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/tuanpham-dev/kestrel"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "tuanpham-dev/kestrel"
+    },
+    {
+      "id": "0c5b57a9e6e89f1111",
+      "name": "NoSwipe",
+      "url": "https://github.com/countchen1/noswipe",
+      "description": "HyperOS / MIUI 通知栏横滑不再删除通知，改为切页。An LSPosed module that stops swipe-to-dismiss in the notification shade.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/countchen1/noswipe"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "countchen1/noswipe"
+    },
+    {
+      "id": "a8da251f0bb7ebe76f",
+      "name": "Optimizer-module-Godoys",
+      "url": "https://github.com/godoy-adb/optimizer-module-godoys",
+      "description": "Local adaptive game booster for rooted Android (Magisk/KernelSU/ReSukiSU), 2/4/8 GB RAM. Learns per game, predicts heat, restores thermal protection and notifies you. \\| Optimizador de juegos local para Android con root, 2/4/8 GB de RAM. Aprende por juego, predice el calor, protege y te avisa.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/godoy-adb/optimizer-module-godoys"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "godoy-adb/optimizer-module-godoys"
+    },
+    {
+      "id": "6b0bbdb19012f5cc10",
+      "name": "powerd-freqcap",
+      "url": "https://github.com/kktwo2923-creator/powerd-freqcap",
+      "description": "自适配动态限频：按场景为 CPU 簇与 GPU 设置上限的 Android 限频模块（KernelSU / Magisk / APatch），C 核心 + Jetpack Compose App",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/kktwo2923-creator/powerd-freqcap"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "kktwo2923-creator/powerd-freqcap"
+    },
+    {
+      "id": "be62ae881d4e4444f3",
+      "name": "RootDetector",
+      "url": "https://github.com/bizkut/rootdetector",
+      "description": "RootDetector — Android app that scans a device for rooting methods (Magisk, KernelSU variants, APatch, legacy su, hooks, Frida) with an evidence checklist",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/bizkut/rootdetector"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "bizkut/rootdetector"
+    },
+    {
+      "id": "267cb694240b2e5aa0",
+      "name": "RootModuleVault",
+      "url": "https://github.com/jon2g/rootmodulevault",
+      "description": "Desktop admin for Android root modules (Magisk, KernelSU, APatch) over ADB: save your module library with zips and metadata, remove all, and restore staged — 1 by 1, 3 by 3, or all at once.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/jon2g/rootmodulevault"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "jon2g/rootmodulevault"
+    },
+    {
+      "id": "844cfa360cc58ca52d",
+      "name": "t3code-android-rose-pine",
+      "url": "https://github.com/noahhhi/t3code-android-rose-pine",
+      "description": "All natural pine, faux fur and a bit of soho vibes for T3 Code Android (LSPosed custom theme module)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/noahhhi/t3code-android-rose-pine"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "noahhhi/t3code-android-rose-pine"
+    },
+    {
+      "id": "6e28b8c40a3c2ac0f7",
+      "name": "vegas-perf-swap-gsi",
+      "url": "https://github.com/preparedtobereckless/vegas-perf-swap-gsi",
+      "description": "Systemless Magisk module by Reckless for Android 17 blur removal, zRAM, and 8GB swapfile tuning on Moto G Power 2025 (vegas)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/preparedtobereckless/vegas-perf-swap-gsi"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "preparedtobereckless/vegas-perf-swap-gsi"
+    },
+    {
+      "id": "fb85b72db671f36d5d",
+      "name": "Vitreous",
+      "url": "https://github.com/pollnull/vitreous",
+      "description": "Glass icon pack for Android built on your phone from Arcticons: liquid and frosted glass, tinted with Material You. Root module (KernelSU/Magisk).",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/pollnull/vitreous"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "pollnull/vitreous"
+    },
+    {
       "id": "cc52f8fa35dcda6edd",
       "name": "⭐ KernelSU",
       "url": "https://github.com/tiann/KernelSU",
@@ -50402,5 +50820,5 @@
       "origin": "magisk_hub"
     }
   ],
-  "updated": 1797240810
+  "updated": 1797326994
 }
