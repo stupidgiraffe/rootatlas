@@ -266,7 +266,7 @@
     },
     "SH_Blocker": {
       "kind": "catalog",
-      "url": "https://github.com/pantsufan/Magisk-Ad-Blocking-Module"
+      "url": "https://github.com/pantsufan/BlockAds"
     },
     "blurclosed": {
       "kind": "catalog",
@@ -401,8 +401,8 @@
       "url": "https://github.com/powerAn2020/crond4android"
     },
     "cubic-adblock": {
-      "kind": "catalog",
-      "url": "https://github.com/Vaz15k/Cubic-AdBlock"
+      "kind": "mmrl",
+      "url": "https://gr.dergoogler.com/gmr/"
     },
     "Custom-Certificate-Authorities": {
       "kind": "mmrl",
@@ -684,10 +684,6 @@
       "kind": "catalog",
       "url": "https://github.com/denniswung/gamepaddex"
     },
-    "gamespace": {
-      "kind": "catalog",
-      "url": "https://github.com/maveyusril/android-gamespace-magiskksu"
-    },
     "gaming_tweak": {
       "kind": "catalog",
       "url": "https://github.com/hafiezanarman/gaming-tweak-v1.0.0"
@@ -916,6 +912,10 @@
       "kind": "catalog",
       "url": "https://github.com/ylh440104/kernelsu-tuner"
     },
+    "ksu-tproxy": {
+      "kind": "catalog",
+      "url": "https://github.com/liuqi176/ksu-tproxy"
+    },
     "ksu-webui-module-template": {
       "kind": "catalog",
       "url": "https://github.com/barsikus007/ksu-webui-module-template"
@@ -1050,7 +1050,7 @@
     },
     "magpie": {
       "kind": "catalog",
-      "url": "https://github.com/yooshare/magpie-module"
+      "url": "https://github.com/hacksynth/magpie-ksu"
     },
     "maple_mono_font": {
       "kind": "catalog",
@@ -1157,8 +1157,8 @@
       "url": "https://shamratrh-web.github.io/mmrl-repo/"
     },
     "netproxy": {
-      "kind": "catalog",
-      "url": "https://github.com/Fanju6/NetProxy-Magisk"
+      "kind": "mmrl",
+      "url": "https://mmrl.dev/repo/ksu/"
     },
     "netproxy_xray": {
       "kind": "catalog",
@@ -1414,7 +1414,7 @@
     },
     "proteus": {
       "kind": "catalog",
-      "url": "https://github.com/Xposed-Modules-Repo/com.wowsoftware.hidemyandroid"
+      "url": "https://github.com/xposed-modules-repo/net.wowsoftware.hidemyemulator"
     },
     "py2droid": {
       "kind": "catalog",
@@ -1499,6 +1499,10 @@
     "phonelink_module": {
       "kind": "catalog",
       "url": "https://github.com/fleshoo/phonelink-aosp-module"
+    },
+    "samsung_ota_off": {
+      "kind": "catalog",
+      "url": "https://github.com/davnozdu/samsung-ota-off"
     },
     "scalpel": {
       "kind": "catalog",
@@ -4532,7 +4536,6 @@
     "https://github.com/lan13443/google-photo-on-xringo1": "catalog",
     "https://github.com/youtiaoll1745055735-afk/gameshield": "catalog",
     "https://github.com/denniswung/gamepaddex": "catalog",
-    "https://github.com/maveyusril/android-gamespace-magiskksu": "catalog",
     "https://github.com/hafiezanarman/gaming-tweak-v1.0.0": "catalog",
     "https://github.com/arimacose/keep_default_assistant_as_gemini": "catalog",
     "https://github.com/kahramanedit/magisk-gifboot": "catalog",
@@ -4588,6 +4591,7 @@
     "https://github.com/nativestar/kernelsugranttoast": "catalog",
     "https://github.com/chisewaguri/ksu-ssh": "catalog",
     "https://github.com/ylh440104/kernelsu-tuner": "catalog",
+    "https://github.com/liuqi176/ksu-tproxy": "catalog",
     "https://github.com/barsikus007/ksu-webui-module-template": "catalog",
     "https://github.com/n3kkod4rk/kernelwifi": "catalog",
     "https://github.com/tbc0309/kpa-modules": "catalog",
@@ -4725,6 +4729,7 @@
     "https://github.com/andresuhensleeby-a11y/thermal-fire-universal-v1.4.0": "catalog",
     "https://github.com/supermarsx/magisk-samsung-dex-standalone-mode": "catalog",
     "https://github.com/fleshoo/phonelink-aosp-module": "catalog",
+    "https://github.com/davnozdu/samsung-ota-off": "catalog",
     "https://github.com/evdenis/selinux_permissive": "catalog",
     "https://github.com/rovarcore/sydzrams": "catalog",
     "https://github.com/zzyyyds88/sextant": "catalog",

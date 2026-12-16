@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": 1797326994,
+  "generated": 1797413052,
   "repositories": {
     "cabiamdos/my-mmrl-repository": {
       "kind": "mmrl",
@@ -344,7 +344,7 @@
       "status": "unmatched",
       "repository": "MMRLApp/MMRL",
       "last_error": "HTTPError",
-      "checked": 1796117560
+      "checked": 1797413052
     },
     "vaginessa/magisk-modules-repo": {
       "kind": "none",
@@ -1837,6 +1837,69 @@
       "repository": "XiaoMoDian/finasu",
       "last_error": "HTTPError",
       "checked": 1797326994
+    },
+    "greatday2233/antigravity-webui": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "Greatday2233/antigravity-webui",
+      "last_error": "HTTPError",
+      "checked": 1797413052
+    },
+    "bryz01/helios-kernel-extension": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "bryz01/Helios-Kernel-Extension",
+      "last_error": "HTTPError",
+      "checked": 1797413052
+    },
+    "chenul-thenuwara/material-you-app-list": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "Chenul-Thenuwara/Material-You-app-list",
+      "last_error": "HTTPError",
+      "checked": 1797413052
+    },
+    "meehua/swaploom": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "meehua/SwapLoom",
+      "last_error": "HTTPError",
+      "checked": 1797413052
+    },
+    "sysarchx/hr-optimizer": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "SysArchX/Hr-Optimizer",
+      "last_error": "HTTPError",
+      "checked": 1797413052
+    },
+    "rocker14427c/keybox-next": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "Rocker14427c/KeyBox-Next",
+      "last_error": "HTTPError",
+      "checked": 1797413052
+    },
+    "hazy-codes/unimount": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "HazY-Codes/Unimount",
+      "last_error": "HTTPError",
+      "checked": 1797413052
+    },
+    "d2-project/teleweb": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "d2-Project/teleweb",
+      "last_error": "HTTPError",
+      "checked": 1797413052
+    },
+    "ttwyce/nyazygisk-andvm": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "ttwyce/NyaZygisk-andvm",
+      "last_error": "HTTPError",
+      "checked": 1797413052
     }
   }
 }
