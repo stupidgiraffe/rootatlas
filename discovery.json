@@ -3,19 +3,19 @@
   "source": "https://github.com/krishna3163/best-root-apps-for-android",
   "upstream_website": "https://krishna3163.github.io/best-root-apps-for-android/",
   "summary": {
-    "total_entries": 2645,
-    "readme_entries": 2416,
+    "total_entries": 2658,
+    "readme_entries": 2430,
     "morphe_entries": 45,
     "tracker_extras": 0,
-    "unique_github_repositories": 2394,
+    "unique_github_repositories": 2407,
     "by_kind": {
       "android_app": 36,
-      "android_tool": 874,
+      "android_tool": 881,
       "lsposed": 194,
-      "lsposed_or_zygisk": 458,
+      "lsposed_or_zygisk": 461,
       "patched_apk": 45,
-      "root_module_candidate": 766,
-      "shizuku": 272
+      "root_module_candidate": 767,
+      "shizuku": 274
     },
     "by_provider": {
       "adguard.com": 1,
@@ -23,7 +23,7 @@
       "blokada.org": 1,
       "codeberg.org": 3,
       "gitea.angry.im": 1,
-      "github.com": 2582,
+      "github.com": 2595,
       "gitlab.com": 6,
       "joycondroid.gitbook.io": 1,
       "lsposed.zip": 1,
@@ -37,15 +37,15 @@
       "revanced.app": 1,
       "xdaforums.com": 2
     },
-    "magisk_hub_entries": 184,
-    "repository_candidates": 2394,
-    "checked_repositories": 2394,
+    "magisk_hub_entries": 183,
+    "repository_candidates": 2407,
+    "checked_repositories": 2407,
     "pending_repositories": 0,
-    "valid_module_repositories": 563,
-    "mmrl_modules": 1014,
-    "kernelsu_next_modules": 513,
-    "catalog_mmrl_modules": 533,
-    "catalog_kernelsu_next_modules": 497,
+    "valid_module_repositories": 564,
+    "mmrl_modules": 1015,
+    "kernelsu_next_modules": 515,
+    "catalog_mmrl_modules": 534,
+    "catalog_kernelsu_next_modules": 499,
     "federated_mmrl_sources": 51,
     "federated_ksu_sources": 2
   },
@@ -35011,6 +35011,272 @@
       "repository": "pixelcode01/uibloatwareregistry"
     },
     {
+      "id": "66bcbe00dba6b11159",
+      "name": "android-phone-bridge",
+      "url": "https://github.com/hsd221/android-phone-bridge",
+      "description": "Low-token, no-root MCP bridge for AI agents on Android — works over cellular/Wi-Fi with per-app permissions. \\| 低 Token、免 Root、流量可用且支持分应用控权的安卓 MCP 桥",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/hsd221/android-phone-bridge"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "hsd221/android-phone-bridge"
+    },
+    {
+      "id": "db3ab96f5bc2759c73",
+      "name": "android-quasi-bypass-charge",
+      "url": "https://github.com/champlus/android-quasi-bypass-charge",
+      "description": "Closed-loop quasi-bypass charging Magisk/KernelSU module for rooted Qualcomm Android devices",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/champlus/android-quasi-bypass-charge"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "champlus/android-quasi-bypass-charge"
+    },
+    {
+      "id": "455cbab7fe88941161",
+      "name": "apple-music-root-patch",
+      "url": "https://github.com/qpg93/apple-music-root-patch",
+      "description": "Build tooling and RE notes to disable Apple Music's root detection on rooted Android devices and TVs. No APKs hosted.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/qpg93/apple-music-root-patch"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "qpg93/apple-music-root-patch"
+    },
+    {
+      "id": "f469d0326f0f054ca0",
+      "name": "Bluefish-Tomb",
+      "url": "https://github.com/bluefishairoot/bluefish-tomb",
+      "description": "Bluefish Tomb — Android 系统级后台挂起管理（App Freezer + Root 守护），含 App 源码与 Magisk/KernelSU 模块源码",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/bluefishairoot/bluefish-tomb"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "bluefishairoot/bluefish-tomb"
+    },
+    {
+      "id": "69d46b8d7fee92a13e",
+      "name": "fgcam",
+      "url": "https://github.com/archlinuxaddict/fgcam",
+      "description": "FG Cam: Xposed virtual camera module (Camera1/Camera2 preview & photo replacement) for Android 7+, built for Android 16/17. Works with LSPosed, Vector and LSPatch.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/archlinuxaddict/fgcam"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "archlinuxaddict/fgcam"
+    },
+    {
+      "id": "dafd41608fd45edc0a",
+      "name": "freefall",
+      "url": "https://github.com/colonelpanic8/freefall",
+      "description": "Use OpenAI Skydive on Linux (Wayland/X11), Windows and Android. Ask by voice or text, draw click-through hints over apps and control them in real time. Unofficial open-source client built with Rust, Kotlin and WebRTC.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/colonelpanic8/freefall"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "colonelpanic8/freefall"
+    },
+    {
+      "id": "a322b62f11a0eaee20",
+      "name": "honor-pad-v8pro-gms",
+      "url": "https://github.com/dytchem/honor-pad-v8pro-gms",
+      "description": "Native GMS & Google Play recovery for HONOR Pad V8 Pro (ROD-W09, MagicOS 8 / Android 14): standalone helper app, systemless bind-mount scripts and reproducible guide. Official Google Play only; no Aurora Store/F-Droid; no Play Integrity fix.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/dytchem/honor-pad-v8pro-gms"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "dytchem/honor-pad-v8pro-gms"
+    },
+    {
+      "id": "6e9425428685004684",
+      "name": "HuaweiPods-ColorOS",
+      "url": "https://github.com/bytejuno/huaweipods-coloros",
+      "description": "LSPosed module bringing Huawei earphones & FreeClip controls into ColorOS system UI \\| 让华为耳机接入 ColorOS 系统界面的 LSPosed 模块",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/bytejuno/huaweipods-coloros"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "bytejuno/huaweipods-coloros"
+    },
+    {
+      "id": "fcbe758279444fad16",
+      "name": "Hyper-Freeform-Manager",
+      "url": "https://github.com/kaixin233/hyper-freeform-manager",
+      "description": "LSPosed module for HyperOS 4 / Android 17: keeps docked freeform windows running in the foreground.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/kaixin233/hyper-freeform-manager"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "kaixin233/hyper-freeform-manager"
+    },
+    {
+      "id": "828ab55b753968a9ae",
+      "name": "Linuxhub",
+      "url": "https://github.com/xishanp/linuxhub",
+      "description": "无root/rootless 安卓手机运行 Ubuntu 24.04 GNOME 46 Linux 桌面：Android，Husk 原生 glibc、非 PRoot/VM、near-native；HuskWD Wayland→SurfaceFlinger（no X11/VNC）。Shizuku native app windows/应用窗口、multi-window；hardware bridge/硬件桥/相机麦克风传感器定位；USB/LAN H.264 WebCodecs remote desktop/远程桌面。天玑 GPU 加速 MediaTek GPU acceleration Mali PanVK v6–v14（v9–v13实机），高通 Qualcomm Adreno Turnip。",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/xishanp/linuxhub"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "xishanp/linuxhub"
+    },
+    {
+      "id": "377f41c6259372b523",
+      "name": "MonsterHalo",
+      "url": "https://github.com/natalyashimanovskaya1836-sketch/monsterhalo",
+      "description": "iQOO 13 (V2408A) 后盖光环 Monster Halo 自定义控制 App（开源，MIT）。需 root，仅 Android 17 / PD2408D_A_17.2.13.3.W10 实测通过；其他机型/系统版本未验证。玩机小白，有漏洞勿喷。",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/natalyashimanovskaya1836-sketch/monsterhalo"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "natalyashimanovskaya1836-sketch/monsterhalo"
+    },
+    {
+      "id": "3141738c50639369b3",
+      "name": "mp01-nfc-fix",
+      "url": "https://github.com/marekrzajac/mp01-nfc-fix",
+      "description": "Magisk module that restores NFC on the Minimal Phone MP01 Android 15 build (feature flags, NFC app, screen-lock deadlock fix)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/marekrzajac/mp01-nfc-fix"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "marekrzajac/mp01-nfc-fix"
+    },
+    {
+      "id": "34800aa6e320e5cc38",
+      "name": "scgkeg-app",
+      "url": "https://github.com/geka-instinct/scgkeg-app",
+      "description": "SCGKEG as an Android app: hotspot traffic control with root + Shizuku. Independent fork of the SCGKEG engine; the KernelSU module project is separate.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/geka-instinct/scgkeg-app"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "geka-instinct/scgkeg-app"
+    },
+    {
+      "id": "4b81e2071e91efb3ee",
+      "name": "xiaomi-pad6pro-bass-boost",
+      "url": "https://github.com/yna-554/xiaomi-pad6pro-bass-boost",
+      "description": "Xiaomi Pad6Pro Bass Boost · 小米 Pad6Pro 低音增强 — Magisk/KernelSU/APatch Dolby DAX low-volume bass enhancement module + tuner app for Xiaomi Pad 6 Pro (liuqin). 面向小米平板 6 Pro 的杜比低音增强模块与调音台。",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/yna-554/xiaomi-pad6pro-bass-boost"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "yna-554/xiaomi-pad6pro-bass-boost"
+    },
+    {
       "id": "cc52f8fa35dcda6edd",
       "name": "⭐ KernelSU",
       "url": "https://github.com/tiann/KernelSU",
@@ -50335,22 +50601,6 @@
       "origin": "magisk_hub"
     },
     {
-      "id": "fe772c80db1d6c49f9",
-      "name": "Simple_BootloopSaver",
-      "url": "https://github.com/Magisk-Modules-Alt-Repo/Simple_BootloopSaver",
-      "repository": "Magisk-Modules-Alt-Repo/Simple_BootloopSaver",
-      "description": "Protect your system from bootloop caused by Magisk modules by turning off all your modules and restart your system if bootloop is detected.",
-      "category": "System Utilities",
-      "provider": "github.com",
-      "frameworks": [
-        "Magisk"
-      ],
-      "license": "GPL-3.0",
-      "links": [],
-      "kind": "root_module_candidate",
-      "origin": "magisk_hub"
-    },
-    {
       "id": "dd288146a6c3f8b489",
       "name": "SkySceneAddon",
       "url": "https://github.com/WeirdMidas/SkySceneAddon",
@@ -51219,5 +51469,5 @@
       "origin": "magisk_hub"
     }
   ],
-  "updated": 1797413052
+  "updated": 1797499417
 }

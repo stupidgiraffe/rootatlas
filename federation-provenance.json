@@ -128,6 +128,10 @@
       "kind": "catalog",
       "url": "https://github.com/brill594/pppoe_for_android"
     },
+    "quasi_bypass_charge": {
+      "kind": "catalog",
+      "url": "https://github.com/champlus/android-quasi-bypass-charge"
+    },
     "android-sshd": {
       "kind": "catalog",
       "url": "https://github.com/aethermagee/android-sshd"
@@ -175,6 +179,10 @@
     "audio-jitter-silencer": {
       "kind": "mmrl",
       "url": "https://magisk-modules-alt-repo.github.io/json-v2/"
+    },
+    "audio_lab": {
+      "kind": "catalog",
+      "url": "https://github.com/yna-554/xiaomi-pad6pro-bass-boost"
     },
     "audio-misc-settings": {
       "kind": "mmrl",
@@ -1128,6 +1136,10 @@
       "kind": "mmrl",
       "url": "https://mmrl.dev/repo/ksu/"
     },
+    "mp01_nfc_fix": {
+      "kind": "catalog",
+      "url": "https://github.com/marekrzajac/mp01-nfc-fix"
+    },
     "multiuseruienabler": {
       "kind": "catalog",
       "url": "https://github.com/InsertX2k/multiuseruienabler"
@@ -1157,8 +1169,8 @@
       "url": "https://shamratrh-web.github.io/mmrl-repo/"
     },
     "netproxy": {
-      "kind": "mmrl",
-      "url": "https://mmrl.dev/repo/ksu/"
+      "kind": "catalog",
+      "url": "https://github.com/Fanju6/NetProxy-Magisk"
     },
     "netproxy_xray": {
       "kind": "catalog",
@@ -1535,10 +1547,6 @@
     "sideveil_proxy": {
       "kind": "catalog",
       "url": "https://github.com/5jona/sideveil-proxy"
-    },
-    "simple_bootloopsaver": {
-      "kind": "catalog",
-      "url": "https://github.com/Magisk-Modules-Alt-Repo/Simple_BootloopSaver"
     },
     "skia-motion-blur": {
       "kind": "catalog",
@@ -2103,10 +2111,6 @@
     "secondspace_hotspot_guard": {
       "kind": "catalog",
       "url": "https://github.com/earlchen945/secondspacehotspotguard"
-    },
-    "nanhe_ovo": {
-      "kind": "catalog",
-      "url": "https://github.com/nanhe-ovo/nanhe_ovo-module"
     },
     "thermocharge": {
       "kind": "catalog",
@@ -4405,6 +4409,7 @@
     "https://github.com/htryban/android-auto-daynight": "catalog",
     "https://github.com/ravindu644/android-bridge": "catalog",
     "https://github.com/brill594/pppoe_for_android": "catalog",
+    "https://github.com/champlus/android-quasi-bypass-charge": "catalog",
     "https://github.com/aethermagee/android-sshd": "catalog",
     "https://github.com/magisk-modules-alt-repo/abootloop": "catalog",
     "https://github.com/astoritin/antisafetycore": "catalog",
@@ -4416,6 +4421,7 @@
     "https://github.com/cinitdev/appopt": "catalog",
     "https://github.com/ripperhybrid/ashlooper": "catalog",
     "https://github.com/magisk-modules-alt-repo/audio-jitter-silencer": "catalog",
+    "https://github.com/yna-554/xiaomi-pad6pro-bass-boost": "catalog",
     "https://github.com/magisk-modules-alt-repo/audio-misc-settings": "catalog",
     "https://github.com/lycidias93/audio-safe-volume-battery-aware": "catalog",
     "https://github.com/magisk-modules-alt-repo/audio-samplerate-changer": "catalog",
@@ -4641,6 +4647,7 @@
     "https://github.com/rchrdariza/moto-g15-raw": "catalog",
     "https://github.com/zelect0r/mmfu": "catalog",
     "https://github.com/ys1231/movecertificate": "catalog",
+    "https://github.com/marekrzajac/mp01-nfc-fix": "catalog",
     "https://github.com/insertx2k/multiuseruienabler": "catalog",
     "https://github.com/mysu-org/meta-overlayfs": "catalog",
     "https://github.com/tbc0309/myuppy-font-crdroid12": "catalog",
@@ -4737,7 +4744,6 @@
     "https://github.com/nalbe/shark8-smartrefresh-gsi": "catalog",
     "https://github.com/liyw0205/sidekeyplus": "catalog",
     "https://github.com/5jona/sideveil-proxy": "catalog",
-    "https://github.com/magisk-modules-alt-repo/simple_bootloopsaver": "catalog",
     "https://github.com/yassernull/skia-motion-blur": "catalog",
     "https://github.com/v0idspace/ksu-skip-exfat-fsck": "catalog",
     "https://github.com/weirdmidas/skysceneaddon": "catalog",
