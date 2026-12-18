@@ -144,6 +144,10 @@
       "kind": "catalog",
       "url": "https://github.com/Astoritin/AntiSafetyCore"
     },
+    "antiwipe_ksu": {
+      "kind": "catalog",
+      "url": "https://github.com/x0wlx/antiwipe-ksu"
+    },
     "Any_CA": {
       "kind": "catalog",
       "url": "https://github.com/rgws-liulai/any_ca"
@@ -315,6 +319,10 @@
     "camx_fullsize": {
       "kind": "catalog",
       "url": "https://github.com/kailashrs/camx-fullsize"
+    },
+    "car-mic-router": {
+      "kind": "catalog",
+      "url": "https://github.com/zilewang7/car-mic-router"
     },
     "caros-switcher": {
       "kind": "catalog",
@@ -536,6 +544,10 @@
       "kind": "catalog",
       "url": "https://github.com/ovehbe/duraspeed-off"
     },
+    "duywifi5gfull": {
+      "kind": "catalog",
+      "url": "https://github.com/doanduy09/duywifi5gfull"
+    },
     "DynamicSystemTweaks": {
       "kind": "catalog",
       "url": "https://github.com/g7755726/Dynamic-System-Tweaks-Magisk-Module"
@@ -563,6 +575,10 @@
     "extremegmsdoze": {
       "kind": "catalog",
       "url": "https://github.com/Skyghost090/Extreme-Gms-Doze"
+    },
+    "faapyvim": {
+      "kind": "catalog",
+      "url": "https://github.com/faaramadhann/faa-pyvim"
     },
     "falcon_integrity_fix": {
       "kind": "catalog",
@@ -671,6 +687,10 @@
     "galaxy-multiuser": {
       "kind": "catalog",
       "url": "https://github.com/elvex10/galaxy-multiuser"
+    },
+    "galaxywatch_media_crash_fix": {
+      "kind": "catalog",
+      "url": "https://github.com/alroy214/galaxywatch-oneui9.0-mediacrashfix"
     },
     "gxr_window_curvature": {
       "kind": "catalog",
@@ -827,6 +847,10 @@
     "hyperos-accessibility-fix": {
       "kind": "catalog",
       "url": "https://github.com/chickendrop89/hyperos-accessibility-fix"
+    },
+    "hyperos_aosp_packageinstaller": {
+      "kind": "catalog",
+      "url": "https://github.com/ayankarmakar913/hyperos-aosp-packageinstaller"
     },
     "HyperUnlocked": {
       "kind": "catalog",
@@ -1169,8 +1193,8 @@
       "url": "https://shamratrh-web.github.io/mmrl-repo/"
     },
     "netproxy": {
-      "kind": "catalog",
-      "url": "https://github.com/Fanju6/NetProxy-Magisk"
+      "kind": "mmrl",
+      "url": "https://mmrl.dev/repo/ksu/"
     },
     "netproxy_xray": {
       "kind": "catalog",
@@ -1479,10 +1503,6 @@
     "ReSuSFS": {
       "kind": "catalog",
       "url": "https://github.com/ahmed-alnassif/resusfs"
-    },
-    "revancex-tools": {
-      "kind": "catalog",
-      "url": "https://github.com/thunderkex/revancex"
     },
     "rezygisk": {
       "kind": "mmrl",
@@ -2020,6 +2040,10 @@
       "kind": "catalog",
       "url": "https://github.com/ditzabcd/yinzero-universal"
     },
+    "yolo": {
+      "kind": "catalog",
+      "url": "https://github.com/fuyou886/yolo-rust"
+    },
     "Yurikey": {
       "kind": "mmrl",
       "url": "https://shamratrh-web.github.io/mmrl-repo/"
@@ -2111,6 +2135,10 @@
     "secondspace_hotspot_guard": {
       "kind": "catalog",
       "url": "https://github.com/earlchen945/secondspacehotspotguard"
+    },
+    "dualwifi": {
+      "kind": "catalog",
+      "url": "https://github.com/analytical-cn/dualwifi"
     },
     "thermocharge": {
       "kind": "catalog",
@@ -2374,7 +2402,7 @@
     },
     "com.chiller3.msd": {
       "kind": "mmrl",
-      "url": "https://apt.izzysoft.de/magisk/"
+      "url": "https://juliazero.github.io/mrbj/"
     },
     "custom-certificate-authorities": {
       "kind": "mmrl",
@@ -4413,6 +4441,7 @@
     "https://github.com/aethermagee/android-sshd": "catalog",
     "https://github.com/magisk-modules-alt-repo/abootloop": "catalog",
     "https://github.com/astoritin/antisafetycore": "catalog",
+    "https://github.com/x0wlx/antiwipe-ksu": "catalog",
     "https://github.com/rgws-liulai/any_ca": "catalog",
     "https://github.com/rgws-liulai/anykeybox_module": "catalog",
     "https://github.com/mirsella/aod-battery-saver-override": "catalog",
@@ -4454,6 +4483,7 @@
     "https://github.com/vvb2060/zygisk_cacerts": "catalog",
     "https://github.com/moscow146/callbridge": "catalog",
     "https://github.com/kailashrs/camx-fullsize": "catalog",
+    "https://github.com/zilewang7/car-mic-router": "catalog",
     "https://github.com/doezer/caros-profile-switcher": "catalog",
     "https://github.com/pwnlogs/cert-fixer": "catalog",
     "https://github.com/abhishektor55/charging-bypass-magisk": "catalog",
@@ -4504,6 +4534,7 @@
     "https://github.com/ahmed-alnassif/dsp-audiofix": "catalog",
     "https://github.com/bouteillepleine/duckmock": "catalog",
     "https://github.com/ovehbe/duraspeed-off": "catalog",
+    "https://github.com/doanduy09/duywifi5gfull": "catalog",
     "https://github.com/ps2classicsvault/dynamic-system-tweaks-magisk-module": "catalog",
     "https://github.com/g7755726/dynamic-system-tweaks-magisk-module": "catalog",
     "https://github.com/mizuno-sachiko/easytier-magisk": "catalog",
@@ -4537,6 +4568,7 @@
     "https://github.com/jun430/g750-boost": "catalog",
     "https://github.com/poliipietro-cmd/galaxy-a57-highend-animations": "catalog",
     "https://github.com/elvex10/galaxy-multiuser": "catalog",
+    "https://github.com/alroy214/galaxywatch-oneui9.0-mediacrashfix": "catalog",
     "https://github.com/bluescorpiovr/galaxyxr-modules": "catalog",
     "https://github.com/cameleonnbss/galaxyhz": "catalog",
     "https://github.com/lan13443/google-photo-on-xringo1": "catalog",
@@ -4574,6 +4606,7 @@
     "https://github.com/yudharn/hypercool": "catalog",
     "https://github.com/xe-ark/sbc-xq-hyperos": "catalog",
     "https://github.com/como-cuando-que/poco-x7-pro-hyperos4-ksu-modules": "catalog",
+    "https://github.com/ayankarmakar913/hyperos-aosp-packageinstaller": "catalog",
     "https://github.com/ukriu/hyperunlocked": "catalog",
     "https://github.com/leohearts/i-dont-want-to-catch-up": "catalog",
     "https://github.com/j-hc/ih8securelock": "catalog",
@@ -4853,6 +4886,7 @@
     "https://github.com/magisk-modules-alt-repo/yetanotherbootloopprotector": "catalog",
     "https://github.com/h1nchek/yafm-module": "catalog",
     "https://github.com/ditzabcd/yinzero-universal": "catalog",
+    "https://github.com/fuyou886/yolo-rust": "catalog",
     "https://github.com/yurii0307/yurikey": "catalog",
     "https://github.com/dpejoh/yurikey": "catalog",
     "https://github.com/sevcator/zapret-magisk": "catalog",
@@ -4872,6 +4906,7 @@
     "https://github.com/hongphong5115/zygote-heap-scrub": "catalog",
     "https://github.com/alirezaparsi/copg": "catalog",
     "https://github.com/earlchen945/secondspacehotspotguard": "catalog",
+    "https://github.com/analytical-cn/dualwifi": "catalog",
     "https://github.com/luoyi0914/thermocharge": "catalog",
     "https://github.com/tsangasuna/hoshitele-dns-module": "catalog",
     "https://github.com/mieaiiii/oplus-antidizzy-module": "catalog",

@@ -3,19 +3,19 @@
   "source": "https://github.com/krishna3163/best-root-apps-for-android",
   "upstream_website": "https://krishna3163.github.io/best-root-apps-for-android/",
   "summary": {
-    "total_entries": 2658,
-    "readme_entries": 2430,
+    "total_entries": 2679,
+    "readme_entries": 2451,
     "morphe_entries": 45,
     "tracker_extras": 0,
-    "unique_github_repositories": 2407,
+    "unique_github_repositories": 2428,
     "by_kind": {
       "android_app": 36,
-      "android_tool": 881,
+      "android_tool": 889,
       "lsposed": 194,
-      "lsposed_or_zygisk": 461,
+      "lsposed_or_zygisk": 466,
       "patched_apk": 45,
-      "root_module_candidate": 767,
-      "shizuku": 274
+      "root_module_candidate": 772,
+      "shizuku": 277
     },
     "by_provider": {
       "adguard.com": 1,
@@ -23,7 +23,7 @@
       "blokada.org": 1,
       "codeberg.org": 3,
       "gitea.angry.im": 1,
-      "github.com": 2595,
+      "github.com": 2616,
       "gitlab.com": 6,
       "joycondroid.gitbook.io": 1,
       "lsposed.zip": 1,
@@ -38,14 +38,14 @@
       "xdaforums.com": 2
     },
     "magisk_hub_entries": 183,
-    "repository_candidates": 2407,
-    "checked_repositories": 2407,
+    "repository_candidates": 2428,
+    "checked_repositories": 2428,
     "pending_repositories": 0,
-    "valid_module_repositories": 564,
-    "mmrl_modules": 1015,
-    "kernelsu_next_modules": 515,
-    "catalog_mmrl_modules": 534,
-    "catalog_kernelsu_next_modules": 499,
+    "valid_module_repositories": 571,
+    "mmrl_modules": 1022,
+    "kernelsu_next_modules": 522,
+    "catalog_mmrl_modules": 541,
+    "catalog_kernelsu_next_modules": 506,
     "federated_mmrl_sources": 51,
     "federated_ksu_sources": 2
   },
@@ -35277,6 +35277,405 @@
       "repository": "yna-554/xiaomi-pad6pro-bass-boost"
     },
     {
+      "id": "f84e7cd96b6f50fd41",
+      "name": "aether-linux",
+      "url": "https://github.com/bjoernhar10/aether-linux",
+      "description": "Arch Linux ARM as a regular Android app via PRoot – no root, ADB or Termux. Terminal, pacman, and KDE apps on Openbox over VNC. GPL-3.0.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/bjoernhar10/aether-linux"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "bjoernhar10/aether-linux"
+    },
+    {
+      "id": "fe7d0a8151c6a48add",
+      "name": "android-iphone-usb",
+      "url": "https://github.com/jashparekh/android-iphone-usb",
+      "description": "Talk to an iPhone or iPad over USB from an Android app. No root, no computer, no native code.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/jashparekh/android-iphone-usb"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "jashparekh/android-iphone-usb"
+    },
+    {
+      "id": "10188f1c8f567b7bbf",
+      "name": "AntiWipe-KSU",
+      "url": "https://github.com/x0wlx/antiwipe-ksu",
+      "description": "锁BL临时Root防格机卫士 \\| Runtime anti-wipe module for locked-bootloader temporary Root (KernelSU/SukiSU)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/x0wlx/antiwipe-ksu"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "x0wlx/antiwipe-ksu"
+    },
+    {
+      "id": "554f8fb51db730c119",
+      "name": "AstroResize",
+      "url": "https://github.com/amaker444/astroresize",
+      "description": "LSPosed module for OxygenOS 15 / ColorOS — Resizable Control Centre, Liquid Glass 2.0 (AGSL), System Launcher & Lock Screen Widgets.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/amaker444/astroresize"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "amaker444/astroresize"
+    },
+    {
+      "id": "0a799112c06433310c",
+      "name": "car-mic-router",
+      "url": "https://github.com/zilewang7/car-mic-router",
+      "description": "Android Root module (Magisk/KernelSU/APatch) that dynamically routes microphone input to a connected Bluetooth HFP/SCO car head unit on demand",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/zilewang7/car-mic-router"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "zilewang7/car-mic-router"
+    },
+    {
+      "id": "dc3bed4a1e75d062cf",
+      "name": "clumsy-droid",
+      "url": "https://github.com/esabook/clumsy-droid",
+      "description": "Clumsy for Android: simulate a bad network (lag, drop, throttle, duplicate, out of order, tamper, RST, bandwidth) for one app, without root",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/esabook/clumsy-droid"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "esabook/clumsy-droid"
+    },
+    {
+      "id": "f347e998b759014b67",
+      "name": "DualWifi",
+      "url": "https://github.com/analytical-cn/dualwifi",
+      "description": "让 Android 设备同时连两个 WiFi（5G + 2.4G），自动建链、断链自愈，自带门户浏览器解决校园网认证。KernelSU 模块，不改系统分区，卸载即还原。",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/analytical-cn/dualwifi"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "analytical-cn/dualwifi"
+    },
+    {
+      "id": "8cf521cad3dc3b7c1a",
+      "name": "duywifi5gfull",
+      "url": "https://github.com/doanduy09/duywifi5gfull",
+      "description": "Super 5G & Wi-Fi 160MHz (2401/2402 Mbps) Router Root Module (KernelSU/APatch/Magisk) — 24h Dual-Band Keep-Alive, 32-Client Additive RRO, Auto-RPS/RFS, BBRv3/mq-safe FQ, QUIC/UDP Turbo",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/doanduy09/duywifi5gfull"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "doanduy09/duywifi5gfull"
+    },
+    {
+      "id": "522de52e01d446f75a",
+      "name": "Faa-PyVim",
+      "url": "https://github.com/faaramadhann/faa-pyvim",
+      "description": "PyVim - terminal-native modal text editor for Android, packaged as a Magisk/KernelSU/APatch module with bundled Python 3.14.7 (arm64).",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/faaramadhann/faa-pyvim"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "faaramadhann/faa-pyvim"
+    },
+    {
+      "id": "32d4785bad79c6331d",
+      "name": "FlClash-Enhanced",
+      "url": "https://github.com/hhhmb763-collab/flclash-enhanced",
+      "description": "FlClash Enhanced: Android arm64, non-app processes via VPN (root), LSPosed hide VPN, root boot autostart",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/hhhmb763-collab/flclash-enhanced"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "hhhmb763-collab/flclash-enhanced"
+    },
+    {
+      "id": "ed6976d9ea5395392f",
+      "name": "Hinter",
+      "url": "https://github.com/grumb13/hinter",
+      "description": "Live floating apps & games running behind your screen on Android (Shizuku)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/grumb13/hinter"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "grumb13/hinter"
+    },
+    {
+      "id": "83631be4cc6304930b",
+      "name": "hyperos-aosp-packageinstaller",
+      "url": "https://github.com/ayankarmakar913/hyperos-aosp-packageinstaller",
+      "description": "Systemless Magisk/KernelSU/APatch module to replace HyperOS Package Installer with the built-in Android Package Installer.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ayankarmakar913/hyperos-aosp-packageinstaller"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "ayankarmakar913/hyperos-aosp-packageinstaller"
+    },
+    {
+      "id": "cbf97c2b234b6f56de",
+      "name": "pixel-freeform-unlock",
+      "url": "https://github.com/htryban/pixel-freeform-unlock",
+      "description": "KernelSU/Magisk + LSPosed module: floating app bubbles and more desktop windows on the Pixel Tablet (Android 17)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/htryban/pixel-freeform-unlock"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "htryban/pixel-freeform-unlock"
+    },
+    {
+      "id": "32d5f23fc0c941a14c",
+      "name": "ShadeDeck",
+      "url": "https://github.com/639469715/shadedeck",
+      "description": "ShadeDeck (幕控台): a no-root Android virtual-display control deck powered by Shizuku. Live app cards, 4/6-grid and fill layouts, single-finger touch. English README + 中文说明.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/639469715/shadedeck"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "639469715/shadedeck"
+    },
+    {
+      "id": "ac7c19dba2120b0a48",
+      "name": "Shibuya",
+      "url": "https://github.com/ismeetxd/shibuya",
+      "description": "Standalone privileged Binder IPC framework & Material 3 Expressive manager for Android. Lets apps call system APIs with ADB or Root permissions without spawning su/shell processes.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ismeetxd/shibuya"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "ismeetxd/shibuya"
+    },
+    {
+      "id": "b83280a61afe612a2f",
+      "name": "Sola-Apps",
+      "url": "https://github.com/513131lss/sola-apps",
+      "description": "给折叠屏做的 Android 小工具：拾光相框、续刻续航预测、呼吸边缘灯。Android photo widgets, battery time estimates & edge lighting for foldables. Free, no root or Shizuku required.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/513131lss/sola-apps"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "513131lss/sola-apps"
+    },
+    {
+      "id": "a38fb0725ae6304d6a",
+      "name": "TVSC",
+      "url": "https://github.com/brutal-dev/tvsc",
+      "description": "App Android TV 9+: overlay de escurecimento, modo noturno e agendamento por horário. D-pad, pt-BR/EN, WCAG 2.2 AA, sem root e sem internet.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/brutal-dev/tvsc"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "brutal-dev/tvsc"
+    },
+    {
+      "id": "5d9be4251b9ac73e94",
+      "name": "U30Pro-FakeSim2",
+      "url": "https://github.com/qinwuse/u30pro-fakesim2",
+      "description": "把中兴 U30 Pro 随身 WiFi 的移动网络信号映射成手机状态栏上的卡 2：HyperOS 4 / Android 17 的 LSPosed 模块，显示第二组信号（5G + 信号格 + 运营商），随 U30 Pro 真实信号与 WiFi 在线状态实时变化。LSPosed module that mirrors ZTE U30 Pro signal as SIM 2 on HyperOS 4.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/qinwuse/u30pro-fakesim2"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "qinwuse/u30pro-fakesim2"
+    },
+    {
+      "id": "c0bbd9586be29c6760",
+      "name": "UniRoot-Next",
+      "url": "https://github.com/mahanytt/uniroot-next",
+      "description": "One-tap KernelSU-Next & KernelSU root app for Samsung Galaxy & Android GKI 2.0 devices (no bootloader unlock, Knox 0x0).",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/mahanytt/uniroot-next"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "mahanytt/uniroot-next"
+    },
+    {
+      "id": "db962e78ab3f581a5a",
+      "name": "Veil",
+      "url": "https://github.com/praynikita/veil",
+      "description": "Veil - an Xposed/LSPosed module to enhance Snapchat (GPLv3 fork of Purrfect)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/praynikita/veil"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "praynikita/veil"
+    },
+    {
+      "id": "d5fdd64fa0462a550d",
+      "name": "yolo-rust",
+      "url": "https://github.com/fuyou886/yolo-rust",
+      "description": "yolo-offline CPU graph inference + yolod Android daemon + Paradise SDK touch output + KernelSU module",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/fuyou886/yolo-rust"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "fuyou886/yolo-rust"
+    },
+    {
       "id": "cc52f8fa35dcda6edd",
       "name": "⭐ KernelSU",
       "url": "https://github.com/tiann/KernelSU",
@@ -51469,5 +51868,5 @@
       "origin": "magisk_hub"
     }
   ],
-  "updated": 1797499417
+  "updated": 1797585835
 }
