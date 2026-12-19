@@ -3,19 +3,19 @@
   "source": "https://github.com/krishna3163/best-root-apps-for-android",
   "upstream_website": "https://krishna3163.github.io/best-root-apps-for-android/",
   "summary": {
-    "total_entries": 2679,
-    "readme_entries": 2451,
+    "total_entries": 2703,
+    "readme_entries": 2475,
     "morphe_entries": 45,
     "tracker_extras": 0,
-    "unique_github_repositories": 2428,
+    "unique_github_repositories": 2452,
     "by_kind": {
       "android_app": 36,
-      "android_tool": 889,
+      "android_tool": 898,
       "lsposed": 194,
-      "lsposed_or_zygisk": 466,
+      "lsposed_or_zygisk": 475,
       "patched_apk": 45,
-      "root_module_candidate": 772,
-      "shizuku": 277
+      "root_module_candidate": 775,
+      "shizuku": 280
     },
     "by_provider": {
       "adguard.com": 1,
@@ -23,7 +23,7 @@
       "blokada.org": 1,
       "codeberg.org": 3,
       "gitea.angry.im": 1,
-      "github.com": 2616,
+      "github.com": 2640,
       "gitlab.com": 6,
       "joycondroid.gitbook.io": 1,
       "lsposed.zip": 1,
@@ -38,14 +38,14 @@
       "xdaforums.com": 2
     },
     "magisk_hub_entries": 183,
-    "repository_candidates": 2428,
-    "checked_repositories": 2428,
+    "repository_candidates": 2452,
+    "checked_repositories": 2452,
     "pending_repositories": 0,
-    "valid_module_repositories": 571,
+    "valid_module_repositories": 570,
     "mmrl_modules": 1022,
-    "kernelsu_next_modules": 522,
-    "catalog_mmrl_modules": 541,
-    "catalog_kernelsu_next_modules": 506,
+    "kernelsu_next_modules": 521,
+    "catalog_mmrl_modules": 540,
+    "catalog_kernelsu_next_modules": 505,
     "federated_mmrl_sources": 51,
     "federated_ksu_sources": 2
   },
@@ -35676,6 +35676,462 @@
       "repository": "fuyou886/yolo-rust"
     },
     {
+      "id": "c5fe2ee48e762366d9",
+      "name": "AimaTweak",
+      "url": "https://github.com/zionad1988/aimatweak",
+      "description": "LSPosed module: Aima tab cleanup + BLE key keep-alive for com.adb.useroperation",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/zionad1988/aimatweak"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "zionad1988/aimatweak"
+    },
+    {
+      "id": "426c65eeaa032b73c0",
+      "name": "apatch-shell-root-off",
+      "url": "https://github.com/fyhbauyg/apatch-shell-root-off",
+      "description": "APatch/KernelPatch module that revokes Android shell (UID 2000) SU at boot. Preserves Sui/Shizuku app grants, KernelSU SSH and Sui ADB Root.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/fyhbauyg/apatch-shell-root-off"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "fyhbauyg/apatch-shell-root-off"
+    },
+    {
+      "id": "cded4b3b40c6e08009",
+      "name": "AppAxis",
+      "url": "https://github.com/qing881013-159/appaxis",
+      "description": "基于 MaaFramework 的通用 Android 应用自动化：任意应用目标、截图/模板识别点击、等待与滑动录制；手机优先。",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/qing881013-159/appaxis"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "qing881013-159/appaxis"
+    },
+    {
+      "id": "4dff23592eced0a236",
+      "name": "AuraLock",
+      "url": "https://github.com/koou21/auralock",
+      "description": "Material 3 Expressive + Liquid Glass music lock screen Xposed/Vector module for Pixel & Stock Android",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/koou21/auralock"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "koou21/auralock"
+    },
+    {
+      "id": "31317e06a28a472b53",
+      "name": "Cayin-n6iii-NewUi",
+      "url": "https://github.com/marvin666-ru/cayin-n6iii-newui",
+      "description": "Hi-Fi Control launcher and player for Cayin N6iii: R202, official firmware 1.7 (Android 12). Sources, build guides, Magisk modules and LSPosed theme.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/marvin666-ru/cayin-n6iii-newui"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "marvin666-ru/cayin-n6iii-newui"
+    },
+    {
+      "id": "6beb31181e28feba46",
+      "name": "Chimera-Apps",
+      "url": "https://github.com/513131lss/chimera-apps",
+      "description": "Chimera · 给折叠屏的免费 Android 小工具，六款 2.0 统一 Material 3：拾光相框（桌面照片组件）、实时续航（电池续航与充电估时）、余量查询（Codex 额度 / DeepSeek 余额）、屏幕呼吸（屏幕边缘灯）、留剪 Clip（本地剪贴板历史与悬浮窗）、内外屏联动（原双映，内屏操作、外屏画板/文字板/时钟/工坊）。无需 Root；留剪自动记录与内外屏联动双屏展示可选 Shizuku。",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/513131lss/chimera-apps"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "513131lss/chimera-apps"
+    },
+    {
+      "id": "ad927a5ccd92826ed2",
+      "name": "deepseek-patches-lsp",
+      "url": "https://github.com/simlalsy/deepseek-patches-lsp",
+      "description": "Experimental libxposed API 102 module for DeepSeek: DEX fingerprint auto-adaptation and in-process settings, with notes for Morphe-derived GPL-3.0 work.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/simlalsy/deepseek-patches-lsp"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "simlalsy/deepseek-patches-lsp"
+    },
+    {
+      "id": "d10a3d348b320b5a0e",
+      "name": "DUALNET-v1.0.0",
+      "url": "https://github.com/hafiezanarman/dualnet-v1.0.0",
+      "description": "DUALNET is an advanced Magisk module featuring Zygisk integration, simultaneous Wi-Fi and Mobile Data support, real-time network monitoring, background daemon management, and a premium iOS Liquid Glass WebUI. Built for Android performance, stability, and connectivity.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/hafiezanarman/dualnet-v1.0.0"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "hafiezanarman/dualnet-v1.0.0"
+    },
+    {
+      "id": "c947e10dd932025217",
+      "name": "highclaws-phone",
+      "url": "https://github.com/yison09/highclaws-phone",
+      "description": "Android app that exposes a phone to HighClaws sandbox agents over hc Safe Connect (Shizuku / Root / Accessibility)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/yison09/highclaws-phone"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "yison09/highclaws-phone"
+    },
+    {
+      "id": "38cd261c1567d8f84b",
+      "name": "ISOdroid-UASP",
+      "url": "https://github.com/seongeunn4349-arch/isodroid-uasp",
+      "description": "ISOdroid UASP + BOT Dual-Mode Android App (Root / KernelSU / Magisk) & Linux Kernel f_tcm / DWC3 UASP Patching Guide",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/seongeunn4349-arch/isodroid-uasp"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "seongeunn4349-arch/isodroid-uasp"
+    },
+    {
+      "id": "9867ba5913c3c6fd26",
+      "name": "JARVIS-AI-Android",
+      "url": "https://github.com/nemesismr008/jarvis-ai-android",
+      "description": "An Iron Man-inspired AI assistant for Android with Multi-Provider LLM routing (Free AI, Gemini, ChatGPT, Claude, Grok, DeepSeek, Qwen), Root & Non-Root In-App Wireless ADB automation, Screen Vision Agent, and EN/Bengali Voice.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/nemesismr008/jarvis-ai-android"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "nemesismr008/jarvis-ai-android"
+    },
+    {
+      "id": "e6729009069402c7cc",
+      "name": "KitsuneBox",
+      "url": "https://github.com/minosuko/kitsunebox",
+      "description": "An Android Root Toolbox to manage keybox and root module",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/minosuko/kitsunebox"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "minosuko/kitsunebox"
+    },
+    {
+      "id": "efc29ce8d00eecd94c",
+      "name": "lemon-kernel-opensource",
+      "url": "https://github.com/326486/lemon-kernel-opensource",
+      "description": "小柠檬 · 端侧 Android MCP 工具内核（LemonCore 8788）。在已 Root 手机上把 shell、文件、App 控制、网络与逆向分析封装成 MCP 工具（薄壳 879 个），含 slim 门面 8792、safe 确认门 8793、控制面板 8794、令牌闸 8796 与用户态 guard。仅限自有设备运维与安全研究。",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/326486/lemon-kernel-opensource"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "326486/lemon-kernel-opensource"
+    },
+    {
+      "id": "5d76bd7badf7d38e02",
+      "name": "LimitOff",
+      "url": "https://github.com/stfizer/limitoff",
+      "description": "OneUI 9 LSPosed restriction removal module (libxposed API 102)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/stfizer/limitoff"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "stfizer/limitoff"
+    },
+    {
+      "id": "875c75b4ec0e37ebff",
+      "name": "MotionArt",
+      "url": "https://github.com/sabinaya-404/motionart",
+      "description": "LSPosed module that brings animated music artwork to the HyperOS lock-screen media player",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/sabinaya-404/motionart"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "sabinaya-404/motionart"
+    },
+    {
+      "id": "7168d9278575bf88b4",
+      "name": "NoMainlineCronet",
+      "url": "https://github.com/sephuan/nomainlinecronet",
+      "description": "Lightweight Xposed/LSPosed module that disables Android Mainline Cronet (HttpEngineNativeProvider) to fix Play Store & X crashes on HyperOS.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/sephuan/nomainlinecronet"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "sephuan/nomainlinecronet"
+    },
+    {
+      "id": "f5962b60b1b2e6c337",
+      "name": "PrivInstaller",
+      "url": "https://github.com/wgl2012/privinstaller",
+      "description": "Silent APK installer for rooted Android 8.1, shipped as a Magisk module. Mounts a priv-app with a privapp-permissions whitelist for INSTALL_PACKAGES and installs through PackageInstaller sessions, bypassing vendor-crippled pm/adb install paths.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/wgl2012/privinstaller"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "wgl2012/privinstaller"
+    },
+    {
+      "id": "0ded59993574e8353e",
+      "name": "replay-integrity",
+      "url": "https://github.com/nercone-labs/replay-integrity",
+      "description": "An app that brings Play Integrity to STRONG on a rooted device, and keeps it there.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/nercone-labs/replay-integrity"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "nercone-labs/replay-integrity"
+    },
+    {
+      "id": "cf50ca0d21929b04bf",
+      "name": "SafScreenFix",
+      "url": "https://github.com/keweiya/safscreenfix",
+      "description": "LSPosed (libxposed API 102) module for Android 17 / HyperOS 4: fixes SAF folder picker restriction and auto-approves system screen capture consent, with searchable app exclusion UI.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/keweiya/safscreenfix"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "keweiya/safscreenfix"
+    },
+    {
+      "id": "5edbe89c1fb8f7dc61",
+      "name": "samsung-s22-ultra-root-research",
+      "url": "https://github.com/xplosivoctopus/samsung-s22-ultra-root-research",
+      "description": "Firmware profiling, offline kernel ABI checks, and existing-root diagnostics for Galaxy S22 Ultra research. Python toolkit and Android app source.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/xplosivoctopus/samsung-s22-ultra-root-research"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "xplosivoctopus/samsung-s22-ultra-root-research"
+    },
+    {
+      "id": "98b0b4feab598cd40d",
+      "name": "Soft-Reboot-Shortcut",
+      "url": "https://github.com/mr-coder-v4/soft-reboot-shortcut",
+      "description": "A lightweight KernelSU module for triggering Android user space soft reboot.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/mr-coder-v4/soft-reboot-shortcut"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "mr-coder-v4/soft-reboot-shortcut"
+    },
+    {
+      "id": "4edc205bbb23f8f39a",
+      "name": "SpecLab",
+      "url": "https://github.com/suryaavx/speclab",
+      "description": "Offline Android app for checking hardware specs, live CPU/battery stats and diagnostic tools.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/suryaavx/speclab"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "suryaavx/speclab"
+    },
+    {
+      "id": "dfedcafb70538a7964",
+      "name": "tapwire",
+      "url": "https://github.com/cenkgundev/tapwire",
+      "description": "Sub-millisecond Android automation engine for AI agents, scrapers, and scripts — zero APK, zero root, 21 KB app_process daemon + Go CLI & MCP server",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/cenkgundev/tapwire"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "cenkgundev/tapwire"
+    },
+    {
+      "id": "05bbd34a195bcad1b7",
+      "name": "typeface-droplet",
+      "url": "https://github.com/nercone-labs/typeface-droplet",
+      "description": "An app that changes the system fonts of a rooted Android device, at once and without a reboot.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/nercone-labs/typeface-droplet"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "nercone-labs/typeface-droplet"
+    },
+    {
       "id": "cc52f8fa35dcda6edd",
       "name": "⭐ KernelSU",
       "url": "https://github.com/tiann/KernelSU",
@@ -51868,5 +52324,5 @@
       "origin": "magisk_hub"
     }
   ],
-  "updated": 1797585835
+  "updated": 1797672204
 }

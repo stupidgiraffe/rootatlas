@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": 1797585835,
+  "generated": 1797672204,
   "repositories": {
     "cabiamdos/my-mmrl-repository": {
       "kind": "mmrl",
@@ -394,7 +394,7 @@
       "status": "unmatched",
       "repository": "ang3lo-azevedo/my-awesome-stars",
       "last_error": "HTTPError",
-      "checked": 1796290337
+      "checked": 1797672204
     },
     "arupen1/auto-samplerate-changer-android": {
       "kind": "none",
@@ -422,7 +422,7 @@
       "status": "unmatched",
       "repository": "AetherMagee/android-tailscaled",
       "last_error": "HTTPError",
-      "checked": 1796290337
+      "checked": 1797672204
     },
     "dea1hwatcher/teleweb": {
       "kind": "none",
@@ -436,7 +436,7 @@
       "status": "unmatched",
       "repository": "2113apps/verified-android-apps",
       "last_error": "HTTPError",
-      "checked": 1796290337
+      "checked": 1797672204
     },
     "dikafarabian/finasu": {
       "kind": "none",
@@ -450,7 +450,7 @@
       "status": "unmatched",
       "repository": "dr460nf1r3/awesome-starred",
       "last_error": "HTTPError",
-      "checked": 1796376355
+      "checked": 1797672204
     },
     "d3sox/awesome-stars": {
       "kind": "none",
@@ -464,7 +464,7 @@
       "status": "unmatched",
       "repository": "Easyllls/AppList",
       "last_error": "HTTPError",
-      "checked": 1796290337
+      "checked": 1797672204
     },
     "enhansome/enhansome-game-security": {
       "kind": "none",
@@ -478,7 +478,7 @@
       "status": "unmatched",
       "repository": "drewbitt/starred",
       "last_error": "HTTPError",
-      "checked": 1796290337
+      "checked": 1797672204
     },
     "enhansome/enhansome-android-root": {
       "kind": "none",
@@ -506,14 +506,14 @@
       "status": "unmatched",
       "repository": "gmh5225/awesome-game-security",
       "last_error": "HTTPError",
-      "checked": 1796290337
+      "checked": 1797672204
     },
     "f1owkang/crecordevolution": {
       "kind": "none",
       "status": "unmatched",
       "repository": "f1owkang/CRecordEvolution",
       "last_error": "HTTPError",
-      "checked": 1796290337
+      "checked": 1797672204
     },
     "googlers-repo/gmr": {
       "kind": "mmrl",
@@ -572,7 +572,7 @@
       "status": "unmatched",
       "repository": "huxc573/workbuddy2api-panel-magisk",
       "last_error": "HTTPError",
-      "checked": 1796290337
+      "checked": 1797672204
     },
     "katiusu/dsha-keepalive": {
       "kind": "none",
@@ -593,7 +593,7 @@
       "status": "unmatched",
       "repository": "krishna3163/best-root-apps-for-android",
       "last_error": "HTTPError",
-      "checked": 1796290337
+      "checked": 1797672204
     },
     "kveld9/microg-minimal": {
       "kind": "none",
@@ -651,14 +651,14 @@
       "status": "unmatched",
       "repository": "ling9ling7/RedMagic-FanExtreme",
       "last_error": "HTTPError",
-      "checked": 1796290337
+      "checked": 1797672204
     },
     "lyravoid/finasu": {
       "kind": "none",
       "status": "unmatched",
       "repository": "LyraVoid/FinaSU",
       "last_error": "HTTPError",
-      "checked": 1796290337
+      "checked": 1797672204
     },
     "magisk-modules-alt-repo/json-v2": {
       "kind": "mmrl",
@@ -794,7 +794,7 @@
       "status": "unmatched",
       "repository": "rexackermann/android-luks-mounter",
       "last_error": "HTTPError",
-      "checked": 1796290337
+      "checked": 1797672204
     },
     "rem01gaming/encore": {
       "kind": "none",
@@ -836,7 +836,7 @@
       "status": "unmatched",
       "repository": "qianyumeng0228/ShizuSU-Modules",
       "last_error": "no_module_index",
-      "checked": 1796290337
+      "checked": 1797672204
     },
     "sunny090623/wifi-priority-manager": {
       "kind": "none",
@@ -850,7 +850,7 @@
       "status": "unmatched",
       "repository": "timschneeb/awesome-shizuku",
       "last_error": "HTTPError",
-      "checked": 1796290337
+      "checked": 1797672204
     },
     "tugaia56/bootanimation-manager": {
       "kind": "none",
@@ -864,7 +864,7 @@
       "status": "unmatched",
       "repository": "usdogu/awesome-stars",
       "last_error": "HTTPError",
-      "checked": 1796290337
+      "checked": 1797672204
     },
     "spoilsme/sidekey": {
       "kind": "none",
@@ -878,7 +878,7 @@
       "status": "unmatched",
       "repository": "Vaz15k/Cubic-AdBlock",
       "last_error": "HTTPError",
-      "checked": 1796290337
+      "checked": 1797672204
     },
     "vitahaforgame-oss/mmrlapp": {
       "kind": "mmrl",
@@ -943,7 +943,7 @@
       "status": "unmatched",
       "repository": "yudharn/HyperCool",
       "last_error": "HTTPError",
-      "checked": 1796290337
+      "checked": 1797672204
     },
     "droidtop/droidtop-plugin-mmrl": {
       "kind": "none",
@@ -1177,7 +1177,7 @@
       "status": "unmatched",
       "repository": "Alfnnnnyy/ssh-KSU",
       "last_error": "HTTPError",
-      "checked": 1795598707
+      "checked": 1797672204
     },
     "okhsunrog/imsforge": {
       "kind": "none",
@@ -1444,7 +1444,7 @@
       "status": "unmatched",
       "repository": "0556sagar/Stealth-AdBlock-KSU",
       "last_error": "HTTPError",
-      "checked": 1796290337
+      "checked": 1797672204
     },
     "honeywhitecloud/bootvine-for-android": {
       "kind": "none",
@@ -1486,7 +1486,7 @@
       "status": "unmatched",
       "repository": "maozdemir/GKI-Tether-Shield",
       "last_error": "HTTPError",
-      "checked": 1796290337
+      "checked": 1797672204
     },
     "vd171/vd-infos": {
       "kind": "none",
@@ -1521,7 +1521,7 @@
       "status": "unmatched",
       "repository": "Najip/RKP-Mfr-Auto-Match",
       "last_error": "HTTPError",
-      "checked": 1796290337
+      "checked": 1797672204
     },
     "heoudonkey/pixel7-nexmon-inject": {
       "kind": "none",
@@ -1900,6 +1900,76 @@
       "repository": "ttwyce/NyaZygisk-andvm",
       "last_error": "HTTPError",
       "checked": 1797413052
+    },
+    "jv3xz03/jxtweaks": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "jv3xz03/JXTweaks",
+      "last_error": "HTTPError",
+      "checked": 1797672204
+    },
+    "ayankarmakar913/smart-refresh-9rt": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "ayankarmakar913/smart-refresh-9rt",
+      "last_error": "HTTPError",
+      "checked": 1797672204
+    },
+    "hgd100000/android-smb-server-module": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "hgd100000/Android-SMB-Server-Module",
+      "last_error": "HTTPError",
+      "checked": 1797672204
+    },
+    "davnozdu/palma": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "davnozdu/Palma",
+      "last_error": "HTTPError",
+      "checked": 1797672204
+    },
+    "ashwinadhd/billie_fmradio": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "ashwinADHD/billie_fmradio",
+      "last_error": "HTTPError",
+      "checked": 1797672204
+    },
+    "ayankarmakar913/yunluo-hyperos4-snapshot-blur": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "ayankarmakar913/yunluo-hyperos4-snapshot-blur",
+      "last_error": "HTTPError",
+      "checked": 1797672204
+    },
+    "kahramanedit/magisk-su-restorer": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "KahramanEdit/MAGISK-SU-RESTORER",
+      "last_error": "HTTPError",
+      "checked": 1797672204
+    },
+    "iarshman/hollowx-zygisk": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "iArshman/HollowX-Zygisk",
+      "last_error": "HTTPError",
+      "checked": 1797672204
+    },
+    "nashenop/battery-longer-duration": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "nashenop/battery-longer-duration",
+      "last_error": "HTTPError",
+      "checked": 1797672204
+    },
+    "suyaner/cmcc-daily-sign": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "Suyaner/cmcc-daily-sign",
+      "last_error": "HTTPError",
+      "checked": 1797672204
     }
   }
 }

@@ -436,10 +436,6 @@
       "kind": "catalog",
       "url": "https://github.com/Xocio/CZero"
     },
-    "damon_reclaim_off": {
-      "kind": "catalog",
-      "url": "https://github.com/nalbe/shark8-damon-reclaim-off"
-    },
     "debdroid": {
       "kind": "catalog",
       "url": "https://github.com/NICUP14/DebDroid"
@@ -535,6 +531,10 @@
     "dsp_audio_fix": {
       "kind": "catalog",
       "url": "https://github.com/ahmed-alnassif/DSP-AudioFix"
+    },
+    "dualnet": {
+      "kind": "catalog",
+      "url": "https://github.com/hafiezanarman/dualnet-v1.0.0"
     },
     "duckmock": {
       "kind": "catalog",
@@ -1157,8 +1157,8 @@
       "url": "https://github.com/zelect0r/mmfu"
     },
     "MoveCertificate": {
-      "kind": "mmrl",
-      "url": "https://mmrl.dev/repo/ksu/"
+      "kind": "catalog",
+      "url": "https://github.com/ys1231/MoveCertificate"
     },
     "mp01_nfc_fix": {
       "kind": "catalog",
@@ -1444,6 +1444,10 @@
       "kind": "catalog",
       "url": "https://github.com/ayoubvvch/privapp-systemizer-magisk"
     },
+    "privinstaller": {
+      "kind": "catalog",
+      "url": "https://github.com/wgl2012/privinstaller"
+    },
     "projectx-webui": {
       "kind": "catalog",
       "url": "https://github.com/adrianageng7/projectx-webui"
@@ -1552,13 +1556,9 @@
       "kind": "catalog",
       "url": "https://github.com/zzyyyds88/sextant"
     },
-    "shark8_gamemode": {
+    "shellrootoff": {
       "kind": "catalog",
-      "url": "https://github.com/nalbe/shark8-gamemode-gsi"
-    },
-    "shark8-smartrefresh": {
-      "kind": "catalog",
-      "url": "https://github.com/nalbe/shark8-smartrefresh-gsi"
+      "url": "https://github.com/fyhbauyg/apatch-shell-root-off"
     },
     "SideKeyPlus": {
       "kind": "catalog",
@@ -1607,6 +1607,10 @@
     "smsforward": {
       "kind": "catalog",
       "url": "https://github.com/maksim-venus/magisk-sms-forward"
+    },
+    "soft-reboot-shortcut": {
+      "kind": "catalog",
+      "url": "https://github.com/mr-coder-v4/soft-reboot-shortcut"
     },
     "sortify": {
       "kind": "catalog",
@@ -1700,10 +1704,6 @@
       "kind": "mmrl",
       "url": "https://gr.dergoogler.com/gmr/"
     },
-    "systemui_contacts": {
-      "kind": "catalog",
-      "url": "https://github.com/nalbe/shark8-systemui-contacts-fix"
-    },
     "magisk-tailscaled": {
       "kind": "catalog",
       "url": "https://github.com/thewildjames/magisk-tailscaled"
@@ -1771,10 +1771,6 @@
     "treat_wheel": {
       "kind": "catalog",
       "url": "https://github.com/PerformanC/Treat-Wheel-Zygisk"
-    },
-    "treble_su": {
-      "kind": "catalog",
-      "url": "https://github.com/nalbe/shark8-treble-su-fix"
     },
     "TA_utl": {
       "kind": "mmrl",
@@ -2098,7 +2094,7 @@
     },
     "zygisk-sui": {
       "kind": "mmrl",
-      "url": "https://mmrl.dev/repo/ksu/"
+      "url": "https://yukari0201.github.io/mmrl-repo/"
     },
     "zygisk-module-xfingerprint-pay-all": {
       "kind": "catalog",
@@ -3888,6 +3884,10 @@
       "kind": "mmrl",
       "url": "https://zelect0r.github.io/zamr/"
     },
+    "opcamera_6_6t": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
     "BCR": {
       "kind": "mmrl",
       "url": "https://zguation-projects.github.io/ZG-R/"
@@ -4153,8 +4153,8 @@
     "tricky_store": 13,
     "vbmeta-fixer": 2,
     "zygisk-detach": 14,
-    "zygisk_lsposed": 10,
-    "zygisksu": 12,
+    "zygisk_lsposed": 11,
+    "zygisksu": 13,
     "com.chiller3.msd": 2,
     "hybrid_mount": 5,
     "BuiltIn-BusyBox": 2,
@@ -4404,7 +4404,8 @@
     "smart-bypass-charging": 1,
     "ssmcp-magisk": 1,
     "fusehide": 1,
-    "sui": 1
+    "sui": 1,
+    "opcamera_6_6t": 1
   },
   "ksu_origins": {
     "https://github.com/rrr333nnn333/brene": "catalog",
@@ -4509,7 +4510,6 @@
     "https://github.com/yujiacheng1996/custom-certificates": "catalog",
     "https://github.com/ritikthakur22/brightnesscontrol": "catalog",
     "https://github.com/xocio/czero": "catalog",
-    "https://github.com/nalbe/shark8-damon-reclaim-off": "catalog",
     "https://github.com/htryban/debian-chroot": "catalog",
     "https://github.com/azyrn/deepdoze-enforcer": "catalog",
     "https://github.com/aurora-nasa-1/deepsuppressor": "catalog",
@@ -4532,6 +4532,7 @@
     "https://github.com/ayoubvvch/sshserver-magisk": "catalog",
     "https://github.com/2ertwo6/dropbear-ssh-android-module": "catalog",
     "https://github.com/ahmed-alnassif/dsp-audiofix": "catalog",
+    "https://github.com/hafiezanarman/dualnet-v1.0.0": "catalog",
     "https://github.com/bouteillepleine/duckmock": "catalog",
     "https://github.com/ovehbe/duraspeed-off": "catalog",
     "https://github.com/doanduy09/duywifi5gfull": "catalog",
@@ -4746,6 +4747,7 @@
     "https://github.com/siimsek/pop-zram": "catalog",
     "https://github.com/yusuf6411/powerboost": "catalog",
     "https://github.com/ayoubvvch/privapp-systemizer-magisk": "catalog",
+    "https://github.com/wgl2012/privinstaller": "catalog",
     "https://github.com/adrianageng7/projectx-webui": "catalog",
     "https://github.com/xposed-modules-repo/com.wowsoftware.hidemyandroid": "catalog",
     "https://github.com/xposed-modules-repo/net.wowsoftware.hidemyemulator": "catalog",
@@ -4773,8 +4775,7 @@
     "https://github.com/evdenis/selinux_permissive": "catalog",
     "https://github.com/rovarcore/sydzrams": "catalog",
     "https://github.com/zzyyyds88/sextant": "catalog",
-    "https://github.com/nalbe/shark8-gamemode-gsi": "catalog",
-    "https://github.com/nalbe/shark8-smartrefresh-gsi": "catalog",
+    "https://github.com/fyhbauyg/apatch-shell-root-off": "catalog",
     "https://github.com/liyw0205/sidekeyplus": "catalog",
     "https://github.com/5jona/sideveil-proxy": "catalog",
     "https://github.com/yassernull/skia-motion-blur": "catalog",
@@ -4787,6 +4788,7 @@
     "https://github.com/shuo67713-stack/smoothflow": "catalog",
     "https://github.com/bigfguy8/lxx521-smoothrom": "catalog",
     "https://github.com/maksim-venus/magisk-sms-forward": "catalog",
+    "https://github.com/mr-coder-v4/soft-reboot-shortcut": "catalog",
     "https://github.com/xcaptain09/sortify": "catalog",
     "https://github.com/andresuhensleeby-a11y/sound-universal-update": "catalog",
     "https://github.com/andresuhensleeby-a11y/sound-universal-update-5.1.4": "catalog",
@@ -4809,7 +4811,6 @@
     "https://github.com/yadavnikhil03/swapboost-pro": "catalog",
     "https://github.com/magisk-modules-alt-repo/systemless-adblocker": "catalog",
     "https://github.com/symbuzzer/systemless-hosts-kernelsu-module": "catalog",
-    "https://github.com/nalbe/shark8-systemui-contacts-fix": "catalog",
     "https://github.com/maventra-dev/tailscale-adb": "catalog",
     "https://github.com/joinchang/tailscale-root": "catalog",
     "https://github.com/xiofelix/magisk-tailscale-xio": "catalog",
@@ -4827,7 +4828,6 @@
     "https://github.com/slopport/tq-android-perf": "catalog",
     "https://github.com/slopport/tq-traders": "catalog",
     "https://github.com/performanc/treat-wheel-zygisk": "catalog",
-    "https://github.com/nalbe/shark8-treble-su-fix": "catalog",
     "https://github.com/kowx712/tricky-addon-update-target-list": "catalog",
     "https://github.com/5ec1cff/trickystore": "catalog",
     "https://github.com/beakthoven/trickystoreoss": "catalog",
