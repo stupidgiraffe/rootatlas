@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": 1797672204,
+  "generated": 1797758563,
   "repositories": {
     "cabiamdos/my-mmrl-repository": {
       "kind": "mmrl",
@@ -1062,7 +1062,7 @@
       "status": "unmatched",
       "repository": "nikakvo/dnscrypt-proxy-android-arm64-only",
       "last_error": "HTTPError",
-      "checked": 1795339377
+      "checked": 1797758563
     },
     "nikakvo/gps-locker": {
       "kind": "none",
@@ -1437,7 +1437,7 @@
       "status": "unmatched",
       "repository": "CyberNova2333/swipereaper",
       "last_error": "HTTPError",
-      "checked": 1796290337
+      "checked": 1797758563
     },
     "0556sagar/stealth-adblock-ksu": {
       "kind": "none",
@@ -1500,7 +1500,7 @@
       "status": "unmatched",
       "repository": "LyraVoid/FolkPatch",
       "last_error": "HTTPError",
-      "checked": 1796290337
+      "checked": 1797758563
     },
     "gamer99495/autoapk": {
       "kind": "none",
@@ -1970,6 +1970,27 @@
       "repository": "Suyaner/cmcc-daily-sign",
       "last_error": "HTTPError",
       "checked": 1797672204
+    },
+    "ashutoshnishad799-svg/ashudialer-v3-public": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "ashutoshnishad799-svg/AshuDialer-v3-public",
+      "last_error": "HTTPError",
+      "checked": 1797758563
+    },
+    "e1digitalpf/custos": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "E1DIGITALPF/Custos",
+      "last_error": "HTTPError",
+      "checked": 1797758563
+    },
+    "hotsteel2901/filebase": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "Hotsteel2901/FileBase",
+      "last_error": "HTTPError",
+      "checked": 1797758563
     }
   }
 }

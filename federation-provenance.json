@@ -304,6 +304,10 @@
       "kind": "catalog",
       "url": "https://github.com/CHIZI-0618/box4magisk"
     },
+    "bt192lock": {
+      "kind": "catalog",
+      "url": "https://github.com/fufeng2011/bt192-sample-rate-lock"
+    },
     "busybox-ndk": {
       "kind": "mmrl",
       "url": "https://gr.dergoogler.com/gmr/"
@@ -732,6 +736,10 @@
       "kind": "catalog",
       "url": "https://github.com/dioedh/google-accelerator"
     },
+    "google_passkey_redirect": {
+      "kind": "catalog",
+      "url": "https://github.com/index1080/googlepasskeyredirect"
+    },
     "unlimitedphotos": {
       "kind": "catalog",
       "url": "https://github.com/Rev4N1/GPhotosUnlimited"
@@ -811,6 +819,10 @@
     "hma_oss_zygisk": {
       "kind": "catalog",
       "url": "https://github.com/frknkrc44/HMA-OSS"
+    },
+    "homepodlink_avsync": {
+      "kind": "catalog",
+      "url": "https://github.com/kev1nweng/homepodlink"
     },
     "honor_lsp_fix": {
       "kind": "catalog",
@@ -1484,10 +1496,6 @@
       "kind": "catalog",
       "url": "https://github.com/maoyuna0w0/redreply-kernelsu-module"
     },
-    "remotesh": {
-      "kind": "catalog",
-      "url": "https://github.com/alfnnnnyy/ssh-ksu"
-    },
     "remove_external_display_confirmation": {
       "kind": "catalog",
       "url": "https://github.com/cyanide-zh/remove_external_display_confirmation"
@@ -1599,10 +1607,6 @@
     "smoothflow": {
       "kind": "catalog",
       "url": "https://github.com/shuo67713-stack/smoothflow"
-    },
-    "smoothrom300-allinone": {
-      "kind": "catalog",
-      "url": "https://github.com/bigfguy8/lxx521-smoothrom"
     },
     "smsforward": {
       "kind": "catalog",
@@ -1719,6 +1723,10 @@
     "tailscale_xio": {
       "kind": "catalog",
       "url": "https://github.com/xiofelix/magisk-tailscale-xio"
+    },
+    "tailscaled-next": {
+      "kind": "catalog",
+      "url": "https://github.com/analytical-cn/tailscaled-next"
     },
     "hdrfix_fp16_client_target": {
       "kind": "catalog",
@@ -2602,7 +2610,7 @@
     },
     "zygisk_lsposed": {
       "kind": "mmrl",
-      "url": "https://yukari0201.github.io/mmrl-repo/"
+      "url": "https://mmrl.dev/repo/ksu/"
     },
     "hid-gadget-module": {
       "kind": "mmrl",
@@ -4469,7 +4477,6 @@
     "https://github.com/chenxiaolong/bcr": "catalog",
     "https://github.com/lordarrin/beszel-agent-magisk": "catalog",
     "https://github.com/pixel-props/betterknowninstalled": "catalog",
-    "https://github.com/matanmi12/bigme-b1051c-android16": "catalog",
     "https://github.com/bindhosts/bindhosts": "catalog",
     "https://github.com/sakthibalank-f/marble-poco-f5-black-glow-fix": "catalog",
     "https://github.com/pantsufan/blockads": "catalog",
@@ -4480,6 +4487,7 @@
     "https://github.com/taamarin/box_for_magisk": "catalog",
     "https://github.com/xrz324/mbox-ksu": "catalog",
     "https://github.com/chizi-0618/box4magisk": "catalog",
+    "https://github.com/fufeng2011/bt192-sample-rate-lock": "catalog",
     "https://github.com/magisk-modules-repo/busybox-ndk": "catalog",
     "https://github.com/vvb2060/zygisk_cacerts": "catalog",
     "https://github.com/moscow146/callbridge": "catalog",
@@ -4580,6 +4588,7 @@
     "https://github.com/kahramanedit/magisk-gifboot": "catalog",
     "https://github.com/vaccreate/glyphkeeper": "catalog",
     "https://github.com/dioedh/google-accelerator": "catalog",
+    "https://github.com/index1080/googlepasskeyredirect": "catalog",
     "https://github.com/rev4n1/gphotosunlimited": "catalog",
     "https://github.com/andyching168/gwallet-cardart": "catalog",
     "https://github.com/nikakvo/gps-locker": "catalog",
@@ -4599,6 +4608,7 @@
     "https://github.com/yzyhk904/hifi-maximizer-mod": "catalog",
     "https://github.com/ahkehra/high_perf_dac": "catalog",
     "https://github.com/atrejokm301/hilightlink": "catalog",
+    "https://github.com/kev1nweng/homepodlink": "catalog",
     "https://github.com/mengwuzhuanshou/honorlsposedfix": "catalog",
     "https://github.com/isac12345/hsin": "catalog",
     "https://github.com/yuzakikokuban/meta-hybrid_mount": "catalog",
@@ -4757,7 +4767,6 @@
     "https://github.com/zg089/re-malwack": "catalog",
     "https://github.com/moloo4ni/statusbar-fix-obsidian": "catalog",
     "https://github.com/maoyuna0w0/redreply-kernelsu-module": "catalog",
-    "https://github.com/alfnnnnyy/ssh-ksu": "catalog",
     "https://github.com/cyanide-zh/remove_external_display_confirmation": "catalog",
     "https://github.com/exloud/render-switcher": "catalog",
     "https://github.com/magisk-modules-alt-repo/resampling-for-cheapies": "catalog",
@@ -4786,7 +4795,6 @@
     "https://github.com/leanxmodulostk/smallbattery": "catalog",
     "https://github.com/charlesgool/smb_smart_sync": "catalog",
     "https://github.com/shuo67713-stack/smoothflow": "catalog",
-    "https://github.com/bigfguy8/lxx521-smoothrom": "catalog",
     "https://github.com/maksim-venus/magisk-sms-forward": "catalog",
     "https://github.com/mr-coder-v4/soft-reboot-shortcut": "catalog",
     "https://github.com/xcaptain09/sortify": "catalog",
@@ -4814,6 +4822,7 @@
     "https://github.com/maventra-dev/tailscale-adb": "catalog",
     "https://github.com/joinchang/tailscale-root": "catalog",
     "https://github.com/xiofelix/magisk-tailscale-xio": "catalog",
+    "https://github.com/analytical-cn/tailscaled-next": "catalog",
     "https://github.com/wxz2672554287/lenovo-tab-ultrahdr-fix": "catalog",
     "https://github.com/nandang314/tb710fu-oos7-allinone": "catalog",
     "https://github.com/philiphall6/tcl-power-menu-r51mt05": "catalog",

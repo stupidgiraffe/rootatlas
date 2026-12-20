@@ -3,19 +3,19 @@
   "source": "https://github.com/krishna3163/best-root-apps-for-android",
   "upstream_website": "https://krishna3163.github.io/best-root-apps-for-android/",
   "summary": {
-    "total_entries": 2703,
-    "readme_entries": 2475,
+    "total_entries": 2731,
+    "readme_entries": 2503,
     "morphe_entries": 45,
     "tracker_extras": 0,
-    "unique_github_repositories": 2452,
+    "unique_github_repositories": 2480,
     "by_kind": {
       "android_app": 36,
-      "android_tool": 898,
+      "android_tool": 910,
       "lsposed": 194,
-      "lsposed_or_zygisk": 475,
+      "lsposed_or_zygisk": 481,
       "patched_apk": 45,
-      "root_module_candidate": 775,
-      "shizuku": 280
+      "root_module_candidate": 778,
+      "shizuku": 287
     },
     "by_provider": {
       "adguard.com": 1,
@@ -23,7 +23,7 @@
       "blokada.org": 1,
       "codeberg.org": 3,
       "gitea.angry.im": 1,
-      "github.com": 2640,
+      "github.com": 2668,
       "gitlab.com": 6,
       "joycondroid.gitbook.io": 1,
       "lsposed.zip": 1,
@@ -38,14 +38,14 @@
       "xdaforums.com": 2
     },
     "magisk_hub_entries": 183,
-    "repository_candidates": 2452,
-    "checked_repositories": 2452,
+    "repository_candidates": 2480,
+    "checked_repositories": 2480,
     "pending_repositories": 0,
-    "valid_module_repositories": 570,
-    "mmrl_modules": 1022,
-    "kernelsu_next_modules": 521,
-    "catalog_mmrl_modules": 540,
-    "catalog_kernelsu_next_modules": 505,
+    "valid_module_repositories": 572,
+    "mmrl_modules": 1024,
+    "kernelsu_next_modules": 522,
+    "catalog_mmrl_modules": 542,
+    "catalog_kernelsu_next_modules": 506,
     "federated_mmrl_sources": 51,
     "federated_ksu_sources": 2
   },
@@ -36132,6 +36132,538 @@
       "repository": "nercone-labs/typeface-droplet"
     },
     {
+      "id": "2daf00fdb8afc06708",
+      "name": "AppAudioBridge",
+      "url": "https://github.com/rxs-0918/appaudiobridge",
+      "description": "把 A 应用正在播放的声音或本地音频文件实时送进 B 应用的麦克风（Android AudioPolicy 注入，支持 Root / Shizuku，GPL-3.0）",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/rxs-0918/appaudiobridge"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "rxs-0918/appaudiobridge"
+    },
+    {
+      "id": "d46b1d1d2e57d7f906",
+      "name": "arrows-root-m08",
+      "url": "https://github.com/ryuya0124/arrows-root-m08",
+      "description": "Experimental temporary KernelSU root app for FCNT arrows Alpha M08 (November 2026 build)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ryuya0124/arrows-root-m08"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "ryuya0124/arrows-root-m08"
+    },
+    {
+      "id": "97bd9cef541df5902e",
+      "name": "BSBForPiliPlus",
+      "url": "https://github.com/haperwu/bsbforpiliplus",
+      "description": "Xposed / LSPosed module: BilibiliSponsorBlock skipping for PiliPlus (Flutter) on Android",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/haperwu/bsbforpiliplus"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "haperwu/bsbforpiliplus"
+    },
+    {
+      "id": "62a9be9a1f7c993923",
+      "name": "bt192-sample-rate-lock",
+      "url": "https://github.com/fufeng2011/bt192-sample-rate-lock",
+      "description": "KernelSU/Magisk module that restores supported 192 kHz Bluetooth A2DP codec settings after reconnect, including SDK 37 and LHDC.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/fufeng2011/bt192-sample-rate-lock"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "fufeng2011/bt192-sample-rate-lock"
+    },
+    {
+      "id": "6cd3b428cb7628d234",
+      "name": "cleandroid-oss",
+      "url": "https://github.com/cjrlabs/cleandroid-oss",
+      "description": "Free Windows app that removes preinstalled Android apps (bloatware) without root – see every app first, restore anytime.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/cjrlabs/cleandroid-oss"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "cjrlabs/cleandroid-oss"
+    },
+    {
+      "id": "1f24986bddd348446a",
+      "name": "Cody-Settings",
+      "url": "https://github.com/codrax/cody-settings",
+      "description": "A settings app for Android that reaches the hidden options, through Shizuku or root",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/codrax/cody-settings"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "codrax/cody-settings"
+    },
+    {
+      "id": "59d7f157bb73f05a45",
+      "name": "ColorOS16Island",
+      "url": "https://github.com/kostyagithujssjsj/coloros16island",
+      "description": "iOS 18 Dynamic Island (Apple CAML / SystemAperture) + One UI 8 Quick Panel LSPosed module for Android SystemUI",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/kostyagithujssjsj/coloros16island"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "kostyagithujssjsj/coloros16island"
+    },
+    {
+      "id": "3adc1eb4bd2444e518",
+      "name": "CoreFetch-Catalog",
+      "url": "https://github.com/elhizazi1/corefetch-catalog",
+      "description": "Independent catalog of Shizuku-compatible Android apps verified directly from release APKs. Includes the scanner bot, static web store, and Cloudflare Worker backend.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/elhizazi1/corefetch-catalog"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "elhizazi1/corefetch-catalog"
+    },
+    {
+      "id": "83da8ee1cd6c6a3b3e",
+      "name": "DroidOps",
+      "url": "https://github.com/harrigonsa/droidops",
+      "description": "Windows desktop app that debloats, speeds up and audits office Android phones over ADB - no root, fully reversible. By Harrison González Santa (Colombia).",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/harrigonsa/droidops"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "harrigonsa/droidops"
+    },
+    {
+      "id": "b2c9dfa7fa053ee110",
+      "name": "GameTurbo-Elmahwos",
+      "url": "https://github.com/elmahowes/gameturbo-elmahwos",
+      "description": "GameTurbo Elmahwos v1 – Android gaming optimization app featuring game management, floating gaming tools, Shizuku integration, display optimization, and a custom gaming interface.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/elmahowes/gameturbo-elmahwos"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "elmahowes/gameturbo-elmahwos"
+    },
+    {
+      "id": "c8bd35acbb6eeb640d",
+      "name": "GooglePasskeyRedirect",
+      "url": "https://github.com/index1080/googlepasskeyredirect",
+      "description": "HyperOS 4 (Android 17) KernelSU module & scripts to redirect Passkey & Autofill from Xiaomi Password Vault to Google Password Manager",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/index1080/googlepasskeyredirect"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "index1080/googlepasskeyredirect"
+    },
+    {
+      "id": "0f95a4d10ceb384225",
+      "name": "HomePodLink",
+      "url": "https://github.com/kev1nweng/homepodlink",
+      "description": "在安卓上自动发现、控制 HomePod，并把手机声音投放过去 \\| Discover, control and cast audio to a HomePod from Android, with an optional Vector module.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/kev1nweng/homepodlink"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "kev1nweng/homepodlink"
+    },
+    {
+      "id": "9a17ac2addedfcb459",
+      "name": "HyperStatus",
+      "url": "https://github.com/yinqiu100102/hyperstatus",
+      "description": "HyperOS 4 状态栏 / 小横条增强（LSPosed 模块）：按 3.0 逻辑重建状态栏跟随动画，隐藏状态栏图标与桌面手势小横条，需要 Root。",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/yinqiu100102/hyperstatus"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "yinqiu100102/hyperstatus"
+    },
+    {
+      "id": "dc619d58d06c851884",
+      "name": "LAN-Audio-Bridge",
+      "url": "https://github.com/luvhx/lan-audio-bridge",
+      "description": "Windows to LAN to rooted Android to USB DAC audio bridge. Local web console, ARM64 root module, native/fallback DAC output, no hotspot control.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/luvhx/lan-audio-bridge"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "luvhx/lan-audio-bridge"
+    },
+    {
+      "id": "cc38e1f433372d648b",
+      "name": "LarpKernel",
+      "url": "https://github.com/mansur54321/larpkernel",
+      "description": "GKI kernels with KernelSU-Next and SUSFS for OPlus phones: OnePlus 12 (SM8650) and realme 11 Pro (MT6877). Pinned build scripts and KMI audits against the stock vendor modules.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/mansur54321/larpkernel"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "mansur54321/larpkernel"
+    },
+    {
+      "id": "4bbdcd070fbf652251",
+      "name": "MatchiTOOL",
+      "url": "https://github.com/saikoc9/matchitool",
+      "description": "Android app with a web console for the ZTE F50 hotspot: AT commands, SMS, live signal and status, root terminal, plugins.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/saikoc9/matchitool"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "saikoc9/matchitool"
+    },
+    {
+      "id": "9730cadecd610b7a3c",
+      "name": "Module-Updater-Rust",
+      "url": "https://github.com/analytical-cn/module-updater-rust",
+      "description": "Module Updater：面向 KernelSU 的轻量模块更新器（Rust 单文件核心），多镜像并发测速、模块仓库与本地安装、四段式自动更新、LSPosed Hook，空闲零常驻。GPL-3.0-only。",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/analytical-cn/module-updater-rust"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "analytical-cn/module-updater-rust"
+    },
+    {
+      "id": "1799f1890433e0e21d",
+      "name": "OneSpot",
+      "url": "https://github.com/vaibhavsharma8699-byte/onespot",
+      "description": "Lightweight, lockscreen-ready Spotlight search overlay for Samsung One UI with Shizuku integration, app shortcuts, and on-device file search.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/vaibhavsharma8699-byte/onespot"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "vaibhavsharma8699-byte/onespot"
+    },
+    {
+      "id": "e80527b7c5144a503d",
+      "name": "Oops-Remover",
+      "url": "https://github.com/rirozizo/oops-remover",
+      "description": "Vector/LSPosed module that blocks OMT Pay's \"Oops\" page (CallbackActivity) on rooted Android devices",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/rirozizo/oops-remover"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "rirozizo/oops-remover"
+    },
+    {
+      "id": "4c7ef4d83a9f5a6f92",
+      "name": "Pixel-Sheng-Mod",
+      "url": "https://github.com/mobbb-mobbb/pixel-sheng-mod",
+      "description": "Xposed/LSPosed module for Pixel Launcher on PixelOS tablets: dock corner radius, always-visible clear-all button, backup & restore, Simplified Chinese / English UI. Fork of PixelLauncherEnhanced (GPL-3.0).",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/mobbb-mobbb/pixel-sheng-mod"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "mobbb-mobbb/pixel-sheng-mod"
+    },
+    {
+      "id": "cdf4453178ed46fd58",
+      "name": "QuickSlate",
+      "url": "https://github.com/musaddiqbaluch/quickslate",
+      "description": "QuickSlate is a lightweight Android Quick Settings tile utility toolkit providing fast, offline system tools, shortcuts, and utilities directly from the notification shade. Built for speed and minimalism, it enables instant system-level actions without opening apps, background services, or internet access.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/musaddiqbaluch/quickslate"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "musaddiqbaluch/quickslate"
+    },
+    {
+      "id": "166c19e82b9f9a2d37",
+      "name": "rootpass",
+      "url": "https://github.com/rootcard/rootpass",
+      "description": "End-to-end encrypted password manager unlocked with your rootcard identity. Local-first, with an optional sync server that only sees ciphertext. Chrome/Edge extension, Android app, Rust core.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/rootcard/rootpass"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "rootcard/rootpass"
+    },
+    {
+      "id": "3fdda45265b988a6af",
+      "name": "Shizaki",
+      "url": "https://github.com/xbibzofficial777/shizaki",
+      "description": "Use system APIs through ADB or root, with a modern manager app. A maintained Shizuku fork by Xbibz Official Technology ID.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/xbibzofficial777/shizaki"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "xbibzofficial777/shizaki"
+    },
+    {
+      "id": "cf397c1eac91b6c9c7",
+      "name": "Sidepress",
+      "url": "https://github.com/vinayakpawar777/sidepress",
+      "description": "Remap the Vivo S1 Smart Button with single, double and triple taps. Offline Android app, no root required.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/vinayakpawar777/sidepress"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "vinayakpawar777/sidepress"
+    },
+    {
+      "id": "23de5839b4234653c8",
+      "name": "Tailscaled-Next",
+      "url": "https://github.com/analytical-cn/tailscaled-next",
+      "description": "Rust 核心、无 VPN 图标的 root Tailscale 模块：秒开中文 WebUI、登录过期自动静默恢复、手动更新引擎与局域网模式（KernelSU / Android arm64）",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/analytical-cn/tailscaled-next"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "analytical-cn/tailscaled-next"
+    },
+    {
+      "id": "432b9a5c5aaae03657",
+      "name": "uar-CVE-2026-143204",
+      "url": "https://github.com/mrqjj/uar-cve-2026-143204",
+      "description": "CVE-2026-143204-Android  exploit app  No need for shizuku",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/mrqjj/uar-cve-2026-143204"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "mrqjj/uar-cve-2026-143204"
+    },
+    {
+      "id": "c39dc0c80357b1f72b",
+      "name": "younus-ms.github.io",
+      "url": "https://github.com/younus-ms/younus-ms.github.io",
+      "description": "GitHub Pages root for the mishi Android app: serves .well-known/assetlinks.json so the Trusted Web Activity opens full screen.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/younus-ms/younus-ms.github.io"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "younus-ms/younus-ms.github.io"
+    },
+    {
+      "id": "06d443119cb346be0e",
+      "name": "ZapretDesyncDPI",
+      "url": "https://github.com/boltorev/zapretdesyncdpi",
+      "description": "Android-клиент для обхода DPI на базе RustRoute + hev-socks5-tunnel. Без root: одна кнопка, автоматический подбор стратегий, per-host правила YouTube/Discord/X, Per-App VPN и отдельный Telegram MTProto→WS прокси. MIT.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/boltorev/zapretdesyncdpi"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "boltorev/zapretdesyncdpi"
+    },
+    {
       "id": "cc52f8fa35dcda6edd",
       "name": "⭐ KernelSU",
       "url": "https://github.com/tiann/KernelSU",
@@ -52324,5 +52856,5 @@
       "origin": "magisk_hub"
     }
   ],
-  "updated": 1797672204
+  "updated": 1797758563
 }
