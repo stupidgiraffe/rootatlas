@@ -228,6 +228,10 @@
       "kind": "catalog",
       "url": "https://github.com/Liliya2727/AZenith"
     },
+    "routerandroid": {
+      "kind": "catalog",
+      "url": "https://github.com/babybloxz/9routerandroid"
+    },
     "appslayer": {
       "kind": "catalog",
       "url": "https://github.com/UNKNUW/Background-App-Slayer"
@@ -435,6 +439,10 @@
     "custom-min-brightness": {
       "kind": "catalog",
       "url": "https://github.com/ritikthakur22/brightnesscontrol"
+    },
+    "cx_dark_overlay": {
+      "kind": "catalog",
+      "url": "https://github.com/ricky9ism/cx-dark-overlay"
     },
     "CZero": {
       "kind": "catalog",
@@ -1036,6 +1044,14 @@
       "kind": "catalog",
       "url": "https://github.com/ricklou2/logd-disable"
     },
+    "zygisk_lsposed": {
+      "kind": "mmrl",
+      "url": "https://mmrl.dev/repo/ksu/"
+    },
+    "lte_indicator": {
+      "kind": "catalog",
+      "url": "https://github.com/dyaax/lte-indicator"
+    },
     "LuciferVeil": {
       "kind": "catalog",
       "url": "https://github.com/shibry88-netizen/luciferveil"
@@ -1205,8 +1221,8 @@
       "url": "https://shamratrh-web.github.io/mmrl-repo/"
     },
     "netproxy": {
-      "kind": "mmrl",
-      "url": "https://mmrl.dev/repo/ksu/"
+      "kind": "catalog",
+      "url": "https://github.com/Fanju6/NetProxy-Magisk"
     },
     "netproxy_xray": {
       "kind": "catalog",
@@ -1520,6 +1536,10 @@
       "kind": "mmrl",
       "url": "https://zelect0r.github.io/zamr/"
     },
+    "root_guard": {
+      "kind": "catalog",
+      "url": "https://github.com/kduyxqlc/rootguard"
+    },
     "root2privacy": {
       "kind": "catalog",
       "url": "https://github.com/n3kkod4rk/root2privacy"
@@ -1787,6 +1807,10 @@
     "TA_enhanced": {
       "kind": "catalog",
       "url": "https://github.com/Enginex0/tricky-addon-enhanced"
+    },
+    "true_solar_alarm_root_helper": {
+      "kind": "catalog",
+      "url": "https://github.com/seashell666/truesolaralarm"
     },
     "trustmycert": {
       "kind": "catalog",
@@ -2607,10 +2631,6 @@
     "zygisk_ifw_enhance": {
       "kind": "mmrl",
       "url": "https://apt.izzysoft.de/magisk/"
-    },
-    "zygisk_lsposed": {
-      "kind": "mmrl",
-      "url": "https://mmrl.dev/repo/ksu/"
     },
     "hid-gadget-module": {
       "kind": "mmrl",
@@ -4136,6 +4156,7 @@
     "zapret": 1,
     "zygisk-assistant": 7,
     "zygisk-sui": 4,
+    "zygisk_lsposed": 12,
     "zygisk_nohello": 1,
     "zygisk_vector": 5,
     "bindhosts": 25,
@@ -4161,7 +4182,6 @@
     "tricky_store": 13,
     "vbmeta-fixer": 2,
     "zygisk-detach": 14,
-    "zygisk_lsposed": 11,
     "zygisksu": 13,
     "com.chiller3.msd": 2,
     "hybrid_mount": 5,
@@ -4470,6 +4490,7 @@
     "https://github.com/l3fel/axionrecents": "catalog",
     "https://github.com/ahmedyasir2023/ay-lightning-pro": "catalog",
     "https://github.com/liliya2727/azenith": "catalog",
+    "https://github.com/babybloxz/9routerandroid": "catalog",
     "https://github.com/cpufreestyle/bg-keepalive": "catalog",
     "https://github.com/weirdmidas/basiccleaner": "catalog",
     "https://github.com/kaminarich/batteryhoney": "catalog",
@@ -4517,6 +4538,7 @@
     "https://github.com/magisk-modules-alt-repo/custom-certificate-authorities": "catalog",
     "https://github.com/yujiacheng1996/custom-certificates": "catalog",
     "https://github.com/ritikthakur22/brightnesscontrol": "catalog",
+    "https://github.com/ricky9ism/cx-dark-overlay": "catalog",
     "https://github.com/xocio/czero": "catalog",
     "https://github.com/htryban/debian-chroot": "catalog",
     "https://github.com/azyrn/deepdoze-enforcer": "catalog",
@@ -4659,6 +4681,8 @@
     "https://github.com/scozzadroid-cpu/lockjaw-magisk-ksu": "catalog",
     "https://github.com/hxreborn/log-catcher": "catalog",
     "https://github.com/ricklou2/logd-disable": "catalog",
+    "https://github.com/lsposed/lsposed": "catalog",
+    "https://github.com/dyaax/lte-indicator": "catalog",
     "https://github.com/shibry88-netizen/luciferveil": "catalog",
     "https://github.com/uraniam9/lune-bridge": "catalog",
     "https://github.com/inverx/lysis": "catalog",
@@ -4772,6 +4796,7 @@
     "https://github.com/magisk-modules-alt-repo/resampling-for-cheapies": "catalog",
     "https://github.com/xeloria/resonancefx": "catalog",
     "https://github.com/ahmed-alnassif/resusfs": "catalog",
+    "https://github.com/kduyxqlc/rootguard": "catalog",
     "https://github.com/n3kkod4rk/root2privacy": "catalog",
     "https://github.com/astoritin/rotationsuggestionsclosed": "catalog",
     "https://github.com/astoritin/rotationsuggestionstoggle": "catalog",
@@ -4840,6 +4865,7 @@
     "https://github.com/kowx712/tricky-addon-update-target-list": "catalog",
     "https://github.com/5ec1cff/trickystore": "catalog",
     "https://github.com/beakthoven/trickystoreoss": "catalog",
+    "https://github.com/seashell666/truesolaralarm": "catalog",
     "https://github.com/de4869/tunclash": "catalog",
     "https://github.com/hafiezanarman/turboxengine_performance": "catalog",
     "https://github.com/adalynastatine/turnoffsensors-magisk": "catalog",

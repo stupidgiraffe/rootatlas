@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": 1797758563,
+  "generated": 1797845200,
   "repositories": {
     "cabiamdos/my-mmrl-repository": {
       "kind": "mmrl",
@@ -1991,6 +1991,13 @@
       "repository": "Hotsteel2901/FileBase",
       "last_error": "HTTPError",
       "checked": 1797758563
+    },
+    "mikeyphw/mmrl-legacy": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "Mikeyphw/MMRL-Legacy",
+      "last_error": "HTTPError",
+      "checked": 1797845200
     }
   }
 }

@@ -1,19 +1,19 @@
 {
-  "updated": 1797758563,
+  "updated": 1797845200,
   "source": "krishna3163/best-root-apps-for-android",
-  "catalog_entries": 2731,
-  "catalog_readme_entries": 2503,
+  "catalog_entries": 2754,
+  "catalog_readme_entries": 2526,
   "morphe_apks": 45,
   "tracked_extras": 0,
-  "github_repositories": 2480,
-  "checked_repositories": 2480,
+  "github_repositories": 2503,
+  "checked_repositories": 2503,
   "pending_repositories": 0,
-  "checked_this_run": 958,
-  "verified_module_repositories": 572,
-  "mmrl_modules": 1024,
-  "kernelsu_next_modules": 522,
-  "catalog_mmrl_modules": 542,
-  "catalog_ksu_modules": 506,
+  "checked_this_run": 2000,
+  "verified_module_repositories": 578,
+  "mmrl_modules": 1029,
+  "kernelsu_next_modules": 528,
+  "catalog_mmrl_modules": 548,
+  "catalog_ksu_modules": 512,
   "federation": {
     "fetched": 46,
     "failed": 7,
@@ -45,12 +45,6 @@
       },
       {
         "kind": "mmrl",
-        "source": "https://apt.izzysoft.de/magisk/",
-        "status": "stale",
-        "error": "HTTPError"
-      },
-      {
-        "kind": "mmrl",
         "source": "https://raw.githubusercontent.com/privshell/privshell-repo/master/",
         "status": "stale",
         "error": "HTTPError"
@@ -60,26 +54,32 @@
         "source": "https://ssmg4.github.io/SSR/",
         "status": "excluded",
         "error": "HTTPError"
+      },
+      {
+        "kind": "mmrl",
+        "source": "https://apt.izzysoft.de/magisk/",
+        "status": "stale",
+        "error": "HTTPError"
       }
     ],
     "total": 53,
     "mmrl_upstream_sources": 51,
     "ksu_upstream_sources": 2,
-    "base_mmrl_modules": 542,
-    "base_ksu_modules": 506,
-    "unified_mmrl_modules": 1024,
-    "unified_ksu_modules": 522,
-    "mmrl_external_selected": 529,
+    "base_mmrl_modules": 548,
+    "base_ksu_modules": 512,
+    "unified_mmrl_modules": 1029,
+    "unified_ksu_modules": 528,
+    "mmrl_external_selected": 528,
     "ksu_external_selected": 16,
     "duplicate_ids_resolved": 316,
     "directory_notes": [],
     "independent_discovery": {
       "github_queries": 8,
       "github_search_errors": [],
-      "github_search_candidates_this_run": 112,
-      "new_candidates_inspected": 6,
+      "github_search_candidates_this_run": 48,
+      "new_candidates_inspected": 1,
       "remaining_unchecked_candidates": 0,
-      "candidates_ever_checked": 280,
+      "candidates_ever_checked": 281,
       "discovered_feeds": 30,
       "discovered_mmrl_feeds": 30,
       "discovered_ksu_feeds": 0
@@ -93,25 +93,25 @@
   },
   "categories": {
     "Audio": 29,
-    "Battery & Power": 33,
-    "Customization": 167,
+    "Battery & Power": 34,
+    "Customization": 169,
     "Development": 61,
     "Frameworks & Metamodules": 109,
     "Networking & DNS": 89,
-    "Other": 271,
+    "Other": 273,
     "Performance & Gaming": 94,
     "Root & Security": 59,
     "System Utilities": 219
   },
   "fresh": {
     "days": 30,
-    "mmrl_modules": 266,
-    "kernelsu_next_modules": 188,
+    "mmrl_modules": 272,
+    "kernelsu_next_modules": 194,
     "ksu_unknown_dates": 0
   },
   "exclusions_by_reason": {
-    "ambiguous_multiple_module_ids": 22,
-    "no_latest_release": 664,
-    "no_valid_module_zip": 985
+    "ambiguous_multiple_module_ids": 21,
+    "no_latest_release": 668,
+    "no_valid_module_zip": 1003
   }
 }

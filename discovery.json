@@ -3,19 +3,19 @@
   "source": "https://github.com/krishna3163/best-root-apps-for-android",
   "upstream_website": "https://krishna3163.github.io/best-root-apps-for-android/",
   "summary": {
-    "total_entries": 2731,
-    "readme_entries": 2503,
+    "total_entries": 2754,
+    "readme_entries": 2526,
     "morphe_entries": 45,
     "tracker_extras": 0,
-    "unique_github_repositories": 2480,
+    "unique_github_repositories": 2503,
     "by_kind": {
       "android_app": 36,
-      "android_tool": 910,
+      "android_tool": 921,
       "lsposed": 194,
-      "lsposed_or_zygisk": 481,
+      "lsposed_or_zygisk": 487,
       "patched_apk": 45,
-      "root_module_candidate": 778,
-      "shizuku": 287
+      "root_module_candidate": 781,
+      "shizuku": 290
     },
     "by_provider": {
       "adguard.com": 1,
@@ -23,7 +23,7 @@
       "blokada.org": 1,
       "codeberg.org": 3,
       "gitea.angry.im": 1,
-      "github.com": 2668,
+      "github.com": 2691,
       "gitlab.com": 6,
       "joycondroid.gitbook.io": 1,
       "lsposed.zip": 1,
@@ -38,14 +38,14 @@
       "xdaforums.com": 2
     },
     "magisk_hub_entries": 183,
-    "repository_candidates": 2480,
-    "checked_repositories": 2480,
+    "repository_candidates": 2503,
+    "checked_repositories": 2503,
     "pending_repositories": 0,
-    "valid_module_repositories": 572,
-    "mmrl_modules": 1024,
-    "kernelsu_next_modules": 522,
-    "catalog_mmrl_modules": 542,
-    "catalog_kernelsu_next_modules": 506,
+    "valid_module_repositories": 578,
+    "mmrl_modules": 1029,
+    "kernelsu_next_modules": 528,
+    "catalog_mmrl_modules": 548,
+    "catalog_kernelsu_next_modules": 512,
     "federated_mmrl_sources": 51,
     "federated_ksu_sources": 2
   },
@@ -36664,6 +36664,443 @@
       "repository": "boltorev/zapretdesyncdpi"
     },
     {
+      "id": "ec60ecb9eee873f8ca",
+      "name": "9RouterAndroid",
+      "url": "https://github.com/babybloxz/9routerandroid",
+      "description": "BabyBloxZ 9Router — Magisk/KernelSU/APatch module to run 9Router on rooted Android (fork of 9RouterAndroid). Cloudflare Tunnel works out of the box, glass WebUI with Update button.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/babybloxz/9routerandroid"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "babybloxz/9routerandroid"
+    },
+    {
+      "id": "013eabc6df0ab8e7f6",
+      "name": "AfarMessage",
+      "url": "https://github.com/pearx1n/afarmessage",
+      "description": "彼信 (AfarMessage) — 极简 4 段式节点消息中继与自动化工具（Android 7.0~16 · 非Root · 短信/双卡/电话/App转发 · WoL唤醒 · 盯屏 · JS脚本 · 局域网控制台）",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/pearx1n/afarmessage"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "pearx1n/afarmessage"
+    },
+    {
+      "id": "decafc06114444135c",
+      "name": "atoto-s8-debloat-aafix",
+      "url": "https://github.com/srgwidowmaker/atoto-s8-debloat-aafix",
+      "description": "ATOTO S8 Ultra: Magisk modules to debloat the head unit and fix wireless Android Auto hanging on \"Waiting for the device to connect\"",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/srgwidowmaker/atoto-s8-debloat-aafix"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "srgwidowmaker/atoto-s8-debloat-aafix"
+    },
+    {
+      "id": "ea153f4eb37b9d89da",
+      "name": "camswitch",
+      "url": "https://github.com/rnuranu/camswitch",
+      "description": "Lightweight rooted Android virtual camera & lens switcher module (LSPosed/Xposed) supporting Camera1/Camera2 preview and capture.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/rnuranu/camswitch"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "rnuranu/camswitch"
+    },
+    {
+      "id": "697a71d9aebc2792cf",
+      "name": "ChromePhoneExt",
+      "url": "https://github.com/svohoyzvozyvs/chromephoneext",
+      "description": "LSPosed (libxposed API 102) module that enables Android PC Chrome's extensions menu & tablet toolbar on phones at 100% native DPI—no scaling, no crashes.基于 LSPosed（libxposed API 102）的轻量模块：无需修改手机 DPI 或网页缩放，修复 Android PC 版 Chrome 在手机端点击扩展程序菜单闪退的问题。",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/svohoyzvozyvs/chromephoneext"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "svohoyzvozyvs/chromephoneext"
+    },
+    {
+      "id": "4b5a73056f01127172",
+      "name": "codnexture",
+      "url": "https://github.com/chenshi723/codnexture",
+      "description": "Native Android 8.0+ arm64 non-root local AI coding workstation powered by official Codex (codex-app-server) & Termux toolchain. Free closed beta.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/chenshi723/codnexture"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "chenshi723/codnexture"
+    },
+    {
+      "id": "92b5e7de48b5fee807",
+      "name": "cx-dark-overlay",
+      "url": "https://github.com/ricky9ism/cx-dark-overlay",
+      "description": "CX Dark Overlay — a dark theme and dark mode for CX File Explorer on Android, delivered as a KernelSU/Magisk Runtime Resource Overlay module without repacking the CX APK.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ricky9ism/cx-dark-overlay"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "ricky9ism/cx-dark-overlay"
+    },
+    {
+      "id": "e72a5a52efa1611774",
+      "name": "GeoTest",
+      "url": "https://github.com/muzrc/geotest",
+      "description": "GeoTest is a lightweight, bilingual (EN/BM) Android GPS mock location app for testing location-aware apps without root. Drop a pin on the map, tap Start, and override device coordinates across Google Maps and local apps via LocationManager and FusedLocationProviderClient.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/muzrc/geotest"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "muzrc/geotest"
+    },
+    {
+      "id": "bc60c18d3a6a4da834",
+      "name": "INAIR-Pod-INAIR-OS-Toolkit",
+      "url": "https://github.com/smart-home-user/inair-pod-inair-os-toolkit",
+      "description": "An unofficial, open-source Android app for the INAIR Pod. Remap the Home button, customize gestures, automate tasks, and manage windows on XR glasses or external displays. Add widgets to the Pod’s round screen or use it as a Bluetooth trackpad, mouse, or remote. Supports Shizuku and root.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/smart-home-user/inair-pod-inair-os-toolkit"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "smart-home-user/inair-pod-inair-os-toolkit"
+    },
+    {
+      "id": "6ff504d4657c1b5725",
+      "name": "iQOO13-OriginOS5-Modules",
+      "url": "https://github.com/luoqixishishen/iqoo13-originos5-modules",
+      "description": "iQOO 13 (PD2408) OriginOS 5 / Android 15 KernelSU & LSPosed module collection",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/luoqixishishen/iqoo13-originos5-modules"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "luoqixishishen/iqoo13-originos5-modules"
+    },
+    {
+      "id": "b3885973d28e43e7b8",
+      "name": "kernelsight",
+      "url": "https://github.com/husoelrey/kernelsight",
+      "description": "VPN-less Android Root eBPF Firewall, Speed Limiter & App Traffic Inspector",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/husoelrey/kernelsight"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "husoelrey/kernelsight"
+    },
+    {
+      "id": "b2f7aaaef7b81cb7df",
+      "name": "LSPrivilege",
+      "url": "https://github.com/lsposed/lsprivilege",
+      "description": "Modular kernel privilege-escalation app for Android",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/lsposed/lsprivilege"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "lsposed/lsprivilege"
+    },
+    {
+      "id": "13c4a58b2d34fdb092",
+      "name": "lte-indicator",
+      "url": "https://github.com/dyaax/lte-indicator",
+      "description": "KernelSU module that shows LTE / LTE+ instead of 4G / 4G+ in the One UI 7 status bar (ExtremeROM, Galaxy S10+)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/dyaax/lte-indicator"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "dyaax/lte-indicator"
+    },
+    {
+      "id": "961bd71180b6a048a8",
+      "name": "Meridian-Code",
+      "url": "https://github.com/kukirin-ui/meridian-code",
+      "description": "Five Android apps around an on-device core: local models, knowledge with evidence labels, and a Fixer and Coder that prove each fix by running it. Built and run on the phone with Termux. No root, no PC, works offline. GPL-3.0-or-later.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/kukirin-ui/meridian-code"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "kukirin-ui/meridian-code"
+    },
+    {
+      "id": "6d5b6c4e00ebccf79d",
+      "name": "nestbox",
+      "url": "https://github.com/braincluster/nestbox",
+      "description": "Run older Android versions (4.4 to 13) as virtual phones inside an app on your phone. No root, no ads, no telemetry.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/braincluster/nestbox"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "braincluster/nestbox"
+    },
+    {
+      "id": "df0868986efea63d4e",
+      "name": "NoInAppBrowser",
+      "url": "https://github.com/alks141/noinappbrowser",
+      "description": "Xposed module (LSPosed/Vector): forces WhatsApp, Facebook, Telegram and other apps to open links in your default browser instead of in-app browsers / Chrome Custom Tabs. Built for KernelSU/BakaSU + Zygisk Next.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/alks141/noinappbrowser"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "alks141/noinappbrowser"
+    },
+    {
+      "id": "bb7bb4ae2208ede702",
+      "name": "PickerHook",
+      "url": "https://github.com/glitchy22/pickerhook",
+      "description": "LSPosed module that redirects Android file-picker intents to a single user-selected file manager.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/glitchy22/pickerhook"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "glitchy22/pickerhook"
+    },
+    {
+      "id": "d5811b9b5258882de1",
+      "name": "qwentts-android",
+      "url": "https://github.com/xiaoxiaoyu-miao/qwentts-android",
+      "description": "Qwen3-TTS Android app v2.1.1 (CPU, Shizuku QQ share, voice-clone recording)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/xiaoxiaoyu-miao/qwentts-android"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "xiaoxiaoyu-miao/qwentts-android"
+    },
+    {
+      "id": "95c53112658d8ca91b",
+      "name": "rootguard",
+      "url": "https://github.com/kduyxqlc/rootguard",
+      "description": "🛡️ Bảo vệ máy Android root APatch: KPM chặn trong nhân + module quét + app (cổng root PIN/vân tay, tường lửa theo app, quản lý app, tệp, terminal). Bản xem trước.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/kduyxqlc/rootguard"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "kduyxqlc/rootguard"
+    },
+    {
+      "id": "509bf437f4a13be8f1",
+      "name": "TrueSolarAlarm",
+      "url": "https://github.com/seashell666/truesolaralarm",
+      "description": "真太阳时精准闹钟 Android App：按当地经纬度与每日均时差校准真太阳时，支持精确闹钟、指南针定位、MIUI 时钟菜单入口与 Vector/root 保活。",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/seashell666/truesolaralarm"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "seashell666/truesolaralarm"
+    },
+    {
+      "id": "dd8d40d1f2d96766d6",
+      "name": "VavaChroma",
+      "url": "https://github.com/nipmarsh/vavachroma",
+      "description": "Fixes for the VAVA Chroma (VA-SP003) laser UST projector on Android 9: turns off with its HDMI source (HDMI-CEC standby) and keeps Custom brightness after power-on. USB-stick app with no firmware changes, or an optional root install with automatic fallback.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/nipmarsh/vavachroma"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "nipmarsh/vavachroma"
+    },
+    {
+      "id": "1e5e41b253c69302b7",
+      "name": "WearHIDEnabler",
+      "url": "https://github.com/lliiaannggyu/wearhidenabler",
+      "description": "LSPosed module: let Samsung Galaxy Watch (Wear OS / One UI Watch) stock Bluetooth settings discover, pair and use Bluetooth HID mice/keyboards. AGPL-3.0.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/lliiaannggyu/wearhidenabler"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "lliiaannggyu/wearhidenabler"
+    },
+    {
+      "id": "2c3432b8d4b7dfc76d",
+      "name": "YOET",
+      "url": "https://github.com/yoyo-yoet/yoet",
+      "description": "HuanLab Engine 设备调优控制台 · Android device tuning console: performance modes, refresh rate, per-app profiles, background control, and monitoring via Shizuku",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/yoyo-yoet/yoet"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "yoyo-yoet/yoet"
+    },
+    {
       "id": "cc52f8fa35dcda6edd",
       "name": "⭐ KernelSU",
       "url": "https://github.com/tiann/KernelSU",
@@ -52856,5 +53293,5 @@
       "origin": "magisk_hub"
     }
   ],
-  "updated": 1797758563
+  "updated": 1797845200
 }
