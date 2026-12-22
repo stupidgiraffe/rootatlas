@@ -3,19 +3,19 @@
   "source": "https://github.com/krishna3163/best-root-apps-for-android",
   "upstream_website": "https://krishna3163.github.io/best-root-apps-for-android/",
   "summary": {
-    "total_entries": 2754,
-    "readme_entries": 2526,
+    "total_entries": 2787,
+    "readme_entries": 2559,
     "morphe_entries": 45,
     "tracker_extras": 0,
-    "unique_github_repositories": 2503,
+    "unique_github_repositories": 2536,
     "by_kind": {
       "android_app": 36,
-      "android_tool": 921,
+      "android_tool": 930,
       "lsposed": 194,
-      "lsposed_or_zygisk": 487,
+      "lsposed_or_zygisk": 495,
       "patched_apk": 45,
-      "root_module_candidate": 781,
-      "shizuku": 290
+      "root_module_candidate": 789,
+      "shizuku": 298
     },
     "by_provider": {
       "adguard.com": 1,
@@ -23,7 +23,7 @@
       "blokada.org": 1,
       "codeberg.org": 3,
       "gitea.angry.im": 1,
-      "github.com": 2691,
+      "github.com": 2724,
       "gitlab.com": 6,
       "joycondroid.gitbook.io": 1,
       "lsposed.zip": 1,
@@ -38,14 +38,14 @@
       "xdaforums.com": 2
     },
     "magisk_hub_entries": 183,
-    "repository_candidates": 2503,
-    "checked_repositories": 2503,
+    "repository_candidates": 2536,
+    "checked_repositories": 2536,
     "pending_repositories": 0,
-    "valid_module_repositories": 578,
-    "mmrl_modules": 1029,
-    "kernelsu_next_modules": 528,
-    "catalog_mmrl_modules": 548,
-    "catalog_kernelsu_next_modules": 512,
+    "valid_module_repositories": 586,
+    "mmrl_modules": 1038,
+    "kernelsu_next_modules": 534,
+    "catalog_mmrl_modules": 556,
+    "catalog_kernelsu_next_modules": 518,
     "federated_mmrl_sources": 51,
     "federated_ksu_sources": 2
   },
@@ -37101,6 +37101,633 @@
       "repository": "yoyo-yoet/yoet"
     },
     {
+      "id": "59b808e838bf2f4a70",
+      "name": "AHALLE",
+      "url": "https://github.com/eomukp/ahalle",
+      "description": "Enable aptX HD, Adaptive, LL & Lossless on Samsung Galaxy — KernelSU module with on-device patching",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/eomukp/ahalle"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "eomukp/ahalle"
+    },
+    {
+      "id": "a32d60ba8da737c21f",
+      "name": "AirBridge",
+      "url": "https://github.com/mixsad/airbridge",
+      "description": "把安卓备用机的短信、验证码、App 通知和来电转发到 iPhone 或另一台安卓。来电提醒附归属地、时间和响铃时长；安卓接收端内置 ntfy，电话走运营商呼叫转移（关机也能转）。无需 Root，iPhone 侧不用装定制 App。",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/mixsad/airbridge"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "mixsad/airbridge"
+    },
+    {
+      "id": "a00fecd5af273cf124",
+      "name": "aldrd.github.io",
+      "url": "https://github.com/aldrd/aldrd.github.io",
+      "description": "Root of aldrd.github.io (Android app links)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/aldrd/aldrd.github.io"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "aldrd/aldrd.github.io"
+    },
+    {
+      "id": "67ab17021bef1019bc",
+      "name": "alonsoaguayo.github.io",
+      "url": "https://github.com/alonsoaguayo/alonsoaguayo.github.io",
+      "description": "Root GitHub Pages site (Digital Asset Links for Android apps)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/alonsoaguayo/alonsoaguayo.github.io"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "alonsoaguayo/alonsoaguayo.github.io"
+    },
+    {
+      "id": "f723a895a911be91b7",
+      "name": "android-dhcpv6-ng",
+      "url": "https://github.com/silicer/android-dhcpv6-ng",
+      "description": "Stateful DHCPv6 (IA_NA) client module for Android 11-17+ (Magisk / KernelSU / APatch) with AF_PACKET UDP/546 bypass and KernelSU WebUI.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/silicer/android-dhcpv6-ng"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "silicer/android-dhcpv6-ng"
+    },
+    {
+      "id": "ac6380b602925e59dc",
+      "name": "apk-explorer",
+      "url": "https://github.com/egodivergente/apk-explorer",
+      "description": "Recorre tus apps Android, captura sus pantallas y revisalas. App Android (Shizuku) y herramienta de PC.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/egodivergente/apk-explorer"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "egodivergente/apk-explorer"
+    },
+    {
+      "id": "3f6ebed4f3db7df3eb",
+      "name": "AppMask",
+      "url": "https://github.com/yadav-aayansh/appmask",
+      "description": "LSPosed/Vector privacy module for rooted Android. Per-app Contact Scopes, fake GPS, spoof Android ID, device, SIM and Wi-Fi, app firewall. Fails closed.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/yadav-aayansh/appmask"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "yadav-aayansh/appmask"
+    },
+    {
+      "id": "0a588dea744ddc98b8",
+      "name": "AutoDisplay",
+      "url": "https://github.com/fuzzy0260/autodisplay",
+      "description": "Run any app on a VirtualDisplay and project it to Android Auto (Shizuku + Car App Library)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/fuzzy0260/autodisplay"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "fuzzy0260/autodisplay"
+    },
+    {
+      "id": "8c09f2ccfa75c6d370",
+      "name": "BandGlance",
+      "url": "https://github.com/internetbugs/bandglance",
+      "description": "LSPosed module to display Xiaomi Fitness daily activity and sleep metrics inside HyperOS Fusion Device Center band cards",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/internetbugs/bandglance"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "internetbugs/bandglance"
+    },
+    {
+      "id": "c652c6c954232b3bca",
+      "name": "EquiLoud",
+      "url": "https://github.com/306266563/equiloud",
+      "description": "ISO 226 equal-loudness compensation audio effect for Android, shipped as a Magisk module",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/306266563/equiloud"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "306266563/equiloud"
+    },
+    {
+      "id": "d7e960e5d901ff47a8",
+      "name": "hoverbar",
+      "url": "https://github.com/x59420/hoverbar",
+      "description": "GitHub project discovered by the android magisk module scanner.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/x59420/hoverbar"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "x59420/hoverbar"
+    },
+    {
+      "id": "cc9bf1cf9b83058763",
+      "name": "HyperIosNavBar",
+      "url": "https://github.com/assumii/hyperiosnavbar",
+      "description": "HyperOS 4 (Android 17) system_server-only LSPosed module for iOS-style gesture pill follow, instant launch attach, hide on Home, and universal app-agnostic immersive gesture bar",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/assumii/hyperiosnavbar"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "assumii/hyperiosnavbar"
+    },
+    {
+      "id": "b43859aa2e4b52dbe8",
+      "name": "Hz-Monitor",
+      "url": "https://github.com/peppicry/hz-monitor",
+      "description": "Android refresh rate monitor with a status bar indicator, a 60-second history, and optional per-app controls via Shizuku.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/peppicry/hz-monitor"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "peppicry/hz-monitor"
+    },
+    {
+      "id": "9c0d30d5701332068f",
+      "name": "io.github.bahlucas_devops.veu",
+      "url": "https://github.com/xposed-modules-repo/io.github.bahlucas_devops.veu",
+      "description": "Véu - Give every app its own fake phone. Per-app spoofing of IDs, sensors, location, contacts & more on rooted Android — LSPosed + Zygisk. Try free for 15 minutes.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/xposed-modules-repo/io.github.bahlucas_devops.veu"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "xposed-modules-repo/io.github.bahlucas_devops.veu"
+    },
+    {
+      "id": "3a45a5f52d7347812b",
+      "name": "kali-nethunter-rootless-app",
+      "url": "https://github.com/indigoseaflow/kali-nethunter-rootless-app",
+      "description": "Kali NetHunter Rootless App is a mobile penetration testing platform that runs a full Kali Linux toolset on non-rooted Android devices via Termux. Security researchers, ethical hackers, and students use it to perform network audits, run security scripts, and practice cybersecurity workflows on the go without unlocking the bootloader.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/indigoseaflow/kali-nethunter-rootless-app"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "indigoseaflow/kali-nethunter-rootless-app"
+    },
+    {
+      "id": "5e654e3050ba335531",
+      "name": "ksu-adb-control",
+      "url": "https://github.com/zllsyyds/ksu-adb-control",
+      "description": "KernelSU 模块：USB 调试自动开关（插线开启/拔线关闭）、应用前台自动关闭 ADB、开机卸载 inte 反作弊内核模块；WebUI 实时配置、热安装即生效；已加入多品牌与平板兼容回退。",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/zllsyyds/ksu-adb-control"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "zllsyyds/ksu-adb-control"
+    },
+    {
+      "id": "37a7c0fb17e6968b6b",
+      "name": "lsposed-xposed-framework",
+      "url": "https://github.com/fastchairmanslicer/lsposed-xposed-framework",
+      "description": "LSPosed Xposed Framework is a Zygisk-based Android hooking framework that modifies system and app behavior at runtime without altering APK files. Android power users, developers, and modders use it alongside Magisk or KernelSU to run Xposed modules, customize UI elements, and patch app functionality selectively.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/fastchairmanslicer/lsposed-xposed-framework"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "fastchairmanslicer/lsposed-xposed-framework"
+    },
+    {
+      "id": "1c01d7bee46d405ea5",
+      "name": "Magisk-Module-with-network-tools",
+      "url": "https://github.com/bnsmb/magisk-module-with-network-tools",
+      "description": "Magisk Module with Network  tools compiled for Android on arm64 CPUs",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/bnsmb/magisk-module-with-network-tools"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "bnsmb/magisk-module-with-network-tools"
+    },
+    {
+      "id": "8c8fdfde2c4be75bc8",
+      "name": "MiniApp-Runner-Release",
+      "url": "https://github.com/omerkurdi79/miniapp-runner-release",
+      "description": "Offline-first Android MiniApp host engine (~100 KB HTML/JS apps with native ExoPlayer, FFmpeg, MediaStore, Notifications, Widgets, Termux & Shizuku bridges)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/omerkurdi79/miniapp-runner-release"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "omerkurdi79/miniapp-runner-release"
+    },
+    {
+      "id": "9266c01f7f66ac6062",
+      "name": "mt7921u-nethunter",
+      "url": "https://github.com/gavin-crazycoding/mt7921u-nethunter",
+      "description": "MT7921U / USB WiFi drivers for Kali NetHunter on GKI Android (kernel 6.6.92), KernelSU/SukiSU module with auto-load, firmware, auto permissive SELinux and auto-up",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/gavin-crazycoding/mt7921u-nethunter"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "gavin-crazycoding/mt7921u-nethunter"
+    },
+    {
+      "id": "130e673f7b7b3d779a",
+      "name": "Nothing-Distracts",
+      "url": "https://github.com/24f2001637/nothing-distracts",
+      "description": "A minimalist, Nothing OS-inspired Android app that lets you toggle notifications for selected apps with a single tap using home screen widgets and Shizuku, without blocking access to the apps themselves.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/24f2001637/nothing-distracts"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "24f2001637/nothing-distracts"
+    },
+    {
+      "id": "0438177791d2c1bc8f",
+      "name": "NotifLock",
+      "url": "https://github.com/evyrx/notiflock",
+      "description": "LSPosed module that keeps selected Android notification channels from being swiped away or cleared.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/evyrx/notiflock"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "evyrx/notiflock"
+    },
+    {
+      "id": "c0ec9af740c13a1fd7",
+      "name": "ohexport",
+      "url": "https://github.com/borey78/ohexport",
+      "description": "OHExport: offline .pbce decryption (XXTEA-derived AES-GCM key) + FIT encoder + LSPosed module to export OPPO Health (欢太健康) sport records and GPS tracks",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/borey78/ohexport"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "borey78/ohexport"
+    },
+    {
+      "id": "12678303a0397e006a",
+      "name": "phone-agent-app",
+      "url": "https://github.com/vrbx84/phone-agent-app",
+      "description": "Standalone no-root Android AI phone automation app (Skydive-style Do/Show modes + Universal Any-Model API Client)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/vrbx84/phone-agent-app"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "vrbx84/phone-agent-app"
+    },
+    {
+      "id": "30723b83c6c010a0af",
+      "name": "pi500plus-keyboard-led-controller-android",
+      "url": "https://github.com/smilez1985/pi500plus-keyboard-led-controller-android",
+      "description": "Android app for the Raspberry Pi 500+ keyboard: RGB LED control and firmware update via Shizuku/root",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/smilez1985/pi500plus-keyboard-led-controller-android"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "smilez1985/pi500plus-keyboard-led-controller-android"
+    },
+    {
+      "id": "85df134ae949e02fec",
+      "name": "pocket-router",
+      "url": "https://github.com/enki013/pocket-router",
+      "description": "Turn a rooted Android phone into a full-featured managed Wi-Fi router — Jetpack Compose (M3 Expressive) app, Go core daemon (pocketd), KernelSU/Magisk/APatch module, AdBlock DNS, WireGuard/VPN, HTB/CAKE QoS, Captive Portal & LAN Web Panel.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/enki013/pocket-router"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "enki013/pocket-router"
+    },
+    {
+      "id": "0b90072e1bb8fe65bd",
+      "name": "PointPic",
+      "url": "https://github.com/vladivostok1017/pointpic",
+      "description": "LSPosed/Vector 模块：长按任意界面里的图片或控件，存成图片文件并唤起系统分享",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/vladivostok1017/pointpic"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "vladivostok1017/pointpic"
+    },
+    {
+      "id": "8df07e56593cc51e3b",
+      "name": "ROG-MANAGER",
+      "url": "https://github.com/sipit265-arch/rog-manager",
+      "description": "All-in-one KernelSU module & native Android app for battery telemetry, 3-mode tuning, per-app profiles, Device Faker, charging control, FPS recording, and per-app firewall.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/sipit265-arch/rog-manager"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "sipit265-arch/rog-manager"
+    },
+    {
+      "id": "72f3f4d67208a9bce6",
+      "name": "SamsungPhantom",
+      "url": "https://github.com/sergecore/samsungphantom",
+      "description": "Stay online without cellular call interruptions. An independent Android app for compatible Samsung Galaxy phones running One UI.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/sergecore/samsungphantom"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "sergecore/samsungphantom"
+    },
+    {
+      "id": "5f4e2c8567f4ff9f90",
+      "name": "SysRefresh",
+      "url": "https://github.com/hiiraginemu/sysrefresh",
+      "description": "Zero-polling Shizuku domestic app background suppressor & system health guard for near-stock Android 10-16 — GKD-style JSON rules, no gray icons, no appops network break",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/hiiraginemu/sysrefresh"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "hiiraginemu/sysrefresh"
+    },
+    {
+      "id": "7764f3a552dc98231c",
+      "name": "thermal-relax",
+      "url": "https://github.com/tareq612345/thermal-relax",
+      "description": "Magisk / KernelSU module that removes Android's thermal throttle ceilings, keeps the battery current and voltage protection, and gives you a dashboard to switch it on and off without a reboot.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/tareq612345/thermal-relax"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "tareq612345/thermal-relax"
+    },
+    {
+      "id": "3e8b79305be035ed23",
+      "name": "updatior-releases",
+      "url": "https://github.com/vrayen76/updatior-releases",
+      "description": "Official releases of Updatior: track and install updates for Android apps and root modules from GitHub, F-Droid, Play, APKPure and more.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/vrayen76/updatior-releases"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "vrayen76/updatior-releases"
+    },
+    {
+      "id": "38b1af52a4785b2a63",
+      "name": "Veylfin",
+      "url": "https://github.com/nking91/veylfin",
+      "description": "Mock GPS locations and automate Wi-Fi, VPN and Private DNS on Android 10+. Offline map, per-app pause rules and Shizuku integration. No analytics or internet permission.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/nking91/veylfin"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "nking91/veylfin"
+    },
+    {
       "id": "cc52f8fa35dcda6edd",
       "name": "⭐ KernelSU",
       "url": "https://github.com/tiann/KernelSU",
@@ -53293,5 +53920,5 @@
       "origin": "magisk_hub"
     }
   ],
-  "updated": 1797845200
+  "updated": 1797931457
 }

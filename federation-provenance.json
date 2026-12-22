@@ -64,6 +64,10 @@
       "kind": "catalog",
       "url": "https://github.com/ccmra404/adblock-pro"
     },
+    "disable_adb_inte": {
+      "kind": "catalog",
+      "url": "https://github.com/zllsyyds/ksu-adb-control"
+    },
     "AdGuardDNS4Magisk-Family": {
       "kind": "catalog",
       "url": "https://github.com/k3v1991/adguarddns4magisk-family"
@@ -75,6 +79,10 @@
     "acc": {
       "kind": "catalog",
       "url": "https://github.com/VR-25/acc"
+    },
+    "ahalle": {
+      "kind": "catalog",
+      "url": "https://github.com/eomukp/ahalle"
     },
     "aiagent": {
       "kind": "catalog",
@@ -340,6 +348,10 @@
       "kind": "catalog",
       "url": "https://github.com/ctrl-mietze/cathook-multitask-launcher"
     },
+    "cayin_n6iii_ui_perf": {
+      "kind": "catalog",
+      "url": "https://github.com/marvin666-ru/cayin-n6iii-newui"
+    },
     "cert-fixer": {
       "kind": "catalog",
       "url": "https://github.com/pwnlogs/cert-fixer"
@@ -476,6 +488,10 @@
       "kind": "catalog",
       "url": "https://github.com/ilkygul/dex-display-control"
     },
+    "dhcpv6_ng": {
+      "kind": "catalog",
+      "url": "https://github.com/silicer/android-dhcpv6-ng"
+    },
     "dirac_universal": {
       "kind": "catalog",
       "url": "https://github.com/talgorhythmic/dirac-universal-magisk-module"
@@ -571,6 +587,10 @@
     "encore": {
       "kind": "catalog",
       "url": "https://github.com/Rem01Gaming/encore"
+    },
+    "equiloud": {
+      "kind": "catalog",
+      "url": "https://github.com/306266563/equiloud"
     },
     "esim_manager": {
       "kind": "catalog",
@@ -860,7 +880,7 @@
       "kind": "catalog",
       "url": "https://github.com/xe-ark/sbc-xq-hyperos"
     },
-    "hos4_flagship_visual_rodin": {
+    "hos4_official_launcher_rodin": {
       "kind": "catalog",
       "url": "https://github.com/como-cuando-que/poco-x7-pro-hyperos4-ksu-modules"
     },
@@ -1221,12 +1241,16 @@
       "url": "https://shamratrh-web.github.io/mmrl-repo/"
     },
     "netproxy": {
-      "kind": "catalog",
-      "url": "https://github.com/Fanju6/NetProxy-Magisk"
+      "kind": "mmrl",
+      "url": "https://mmrl.dev/repo/ksu/"
     },
     "netproxy_xray": {
       "kind": "catalog",
       "url": "https://github.com/llp2333/netproxy-xtls-kernelsu"
+    },
+    "network_tools": {
+      "kind": "catalog",
+      "url": "https://github.com/bnsmb/magisk-module-with-network-tools"
     },
     "nidhi_wlblock": {
       "kind": "catalog",
@@ -1447,6 +1471,10 @@
     "pluskey": {
       "kind": "catalog",
       "url": "https://github.com/naplon74/magisk-pluskey"
+    },
+    "pocket_router_core": {
+      "kind": "catalog",
+      "url": "https://github.com/enki013/pocket-router"
     },
     "poco_f7_crdroid17_wifi7_6ghz": {
       "kind": "catalog",
@@ -1780,6 +1808,10 @@
       "kind": "catalog",
       "url": "https://github.com/yumamax3/tethys-tailscaled"
     },
+    "thermal_relax": {
+      "kind": "catalog",
+      "url": "https://github.com/tareq612345/thermal-relax"
+    },
     "thor_auto_timezone": {
       "kind": "catalog",
       "url": "https://github.com/darkaxt/thorautotimezone"
@@ -1816,7 +1848,7 @@
       "kind": "catalog",
       "url": "https://github.com/konanguyen/trustmycert"
     },
-    "mihomo_tproxy": {
+    "TunClash": {
       "kind": "catalog",
       "url": "https://github.com/de4869/tunclash"
     },
@@ -2097,8 +2129,8 @@
       "url": "https://github.com/thesingular/zerotier-root-ksu"
     },
     "zygisknextsu": {
-      "kind": "catalog",
-      "url": "https://github.com/verybaaad/znnext"
+      "kind": "mmrl",
+      "url": "https://mmrl.dev/repo/"
     },
     "zram16": {
       "kind": "catalog",
@@ -2126,7 +2158,7 @@
     },
     "zygisk-sui": {
       "kind": "mmrl",
-      "url": "https://yukari0201.github.io/mmrl-repo/"
+      "url": "https://mmrl.dev/repo/ksu/"
     },
     "zygisk-module-xfingerprint-pay-all": {
       "kind": "catalog",
@@ -3448,6 +3480,10 @@
       "kind": "mmrl",
       "url": "https://mmrl.dev/repo/"
     },
+    "wifi_config_tuner": {
+      "kind": "mmrl",
+      "url": "https://mmrl.dev/repo/"
+    },
     "A-STEPS": {
       "kind": "mmrl",
       "url": "https://mmrl.dev/repo/ksu/"
@@ -4127,7 +4163,7 @@
     "NovaInstaller": 1,
     "ZRAM-Module": 3,
     "abootloop": 7,
-    "acc": 4,
+    "acc": 6,
     "adb_root": 1,
     "audio-jitter-silencer": 3,
     "audio-misc-settings": 3,
@@ -4222,7 +4258,8 @@
     "AZenith": 3,
     "COPG": 6,
     "encore": 6,
-    "altdb": 1,
+    "zygisknextsu": 3,
+    "altdb": 3,
     "auriya": 3,
     "Clear_Rubbish": 1,
     "COPG-VD": 2,
@@ -4246,7 +4283,6 @@
     "vdbackup": 2,
     "vdinstaller": 2,
     "wipe_cache": 1,
-    "zygisknextsu": 1,
     "zygisk_shamiko": 9,
     "Yurikey": 2,
     "com.chiller3.bcr": 2,
@@ -4292,6 +4328,7 @@
     "nextsusfs": 1,
     "psh": 1,
     "qgcP03aUu-Rq": 1,
+    "wifi_config_tuner": 1,
     "1_MARS_SOM_BASE-GEAR_FIRST": 1,
     "AFWall-Boot-AntiLeak": 1,
     "Better-MIUI-Icons": 1,
@@ -4454,6 +4491,7 @@
     "https://github.com/k3v1991/adguarddns4magisk-family": "catalog",
     "https://github.com/snowzlmbot/adguardhome-android-module": "catalog",
     "https://github.com/bokaroka/generic": "catalog",
+    "https://github.com/eomukp/ahalle": "catalog",
     "https://github.com/zafxyra/zafxyragent": "catalog",
     "https://github.com/iodn/android-kernel-tweaker": "catalog",
     "https://github.com/hrishi2861/alioth-loud": "catalog",
@@ -4515,6 +4553,7 @@
     "https://github.com/kailashrs/camx-fullsize": "catalog",
     "https://github.com/zilewang7/car-mic-router": "catalog",
     "https://github.com/doezer/caros-profile-switcher": "catalog",
+    "https://github.com/marvin666-ru/cayin-n6iii-newui": "catalog",
     "https://github.com/pwnlogs/cert-fixer": "catalog",
     "https://github.com/abhishektor55/charging-bypass-magisk": "catalog",
     "https://github.com/magisk-modules-alt-repo/chroot-distro": "catalog",
@@ -4546,6 +4585,7 @@
     "https://github.com/seyud/device_faker": "catalog",
     "https://github.com/sidex15/deviceidchanger": "catalog",
     "https://github.com/ilkygul/dex-display-control": "catalog",
+    "https://github.com/silicer/android-dhcpv6-ng": "catalog",
     "https://github.com/talgorhythmic/dirac-universal-magisk-module": "catalog",
     "https://github.com/justmlc4real/disable-default-game-frame-rate": "catalog",
     "https://github.com/danish3311/disable-fuse-bpf": "catalog",
@@ -4570,6 +4610,7 @@
     "https://github.com/g7755726/dynamic-system-tweaks-magisk-module": "catalog",
     "https://github.com/mizuno-sachiko/easytier-magisk": "catalog",
     "https://github.com/rem01gaming/encore": "catalog",
+    "https://github.com/306266563/equiloud": "catalog",
     "https://github.com/hupochun/esim-manager": "catalog",
     "https://github.com/dedeadend/evilfont": "catalog",
     "https://github.com/shivrajtode/extradim-magisk": "catalog",
@@ -4725,6 +4766,7 @@
     "https://github.com/magisk-modules-alt-repo/hidenavbar": "catalog",
     "https://github.com/rem01gaming/net-switch": "catalog",
     "https://github.com/fanju6/netproxy-magisk": "catalog",
+    "https://github.com/bnsmb/magisk-module-with-network-tools": "catalog",
     "https://github.com/kaixenberg/nidhiwakelockblocker": "catalog",
     "https://github.com/briclyaz/nlsound": "catalog",
     "https://github.com/briclyaz/nlsound_module_qcom": "catalog",
@@ -4776,6 +4818,7 @@
     "https://github.com/daboynb/playcurlnext": "catalog",
     "https://github.com/lenluxue/plf110-touch-rate-sync": "catalog",
     "https://github.com/naplon74/magisk-pluskey": "catalog",
+    "https://github.com/enki013/pocket-router": "catalog",
     "https://github.com/mor4land/poco-m5-hyperos3-lockscreen": "catalog",
     "https://github.com/mzerionx/poco-x6-hyperos-optimizer": "catalog",
     "https://github.com/siimsek/pop-zram": "catalog",
@@ -4857,6 +4900,7 @@
     "https://github.com/jojobear691/termuxrootmods-ksu-toolkit": "catalog",
     "https://github.com/mariayuno/termuxsu-magisk": "catalog",
     "https://github.com/yumamax3/tethys-tailscaled": "catalog",
+    "https://github.com/tareq612345/thermal-relax": "catalog",
     "https://github.com/darkaxt/thorautotimezone": "catalog",
     "https://github.com/fawrz/thrawl": "catalog",
     "https://github.com/slopport/tq-android-perf": "catalog",
@@ -4866,7 +4910,6 @@
     "https://github.com/5ec1cff/trickystore": "catalog",
     "https://github.com/beakthoven/trickystoreoss": "catalog",
     "https://github.com/seashell666/truesolaralarm": "catalog",
-    "https://github.com/de4869/tunclash": "catalog",
     "https://github.com/hafiezanarman/turboxengine_performance": "catalog",
     "https://github.com/adalynastatine/turnoffsensors-magisk": "catalog",
     "https://github.com/katelynthestargazer/turnoffsensors-magisk": "catalog",
