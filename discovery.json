@@ -3,19 +3,19 @@
   "source": "https://github.com/krishna3163/best-root-apps-for-android",
   "upstream_website": "https://krishna3163.github.io/best-root-apps-for-android/",
   "summary": {
-    "total_entries": 2787,
-    "readme_entries": 2559,
+    "total_entries": 2813,
+    "readme_entries": 2585,
     "morphe_entries": 45,
     "tracker_extras": 0,
-    "unique_github_repositories": 2536,
+    "unique_github_repositories": 2563,
     "by_kind": {
       "android_app": 36,
-      "android_tool": 930,
+      "android_tool": 939,
       "lsposed": 194,
-      "lsposed_or_zygisk": 495,
+      "lsposed_or_zygisk": 502,
       "patched_apk": 45,
-      "root_module_candidate": 789,
-      "shizuku": 298
+      "root_module_candidate": 795,
+      "shizuku": 302
     },
     "by_provider": {
       "adguard.com": 1,
@@ -23,7 +23,7 @@
       "blokada.org": 1,
       "codeberg.org": 3,
       "gitea.angry.im": 1,
-      "github.com": 2724,
+      "github.com": 2750,
       "gitlab.com": 6,
       "joycondroid.gitbook.io": 1,
       "lsposed.zip": 1,
@@ -38,14 +38,14 @@
       "xdaforums.com": 2
     },
     "magisk_hub_entries": 183,
-    "repository_candidates": 2536,
-    "checked_repositories": 2536,
+    "repository_candidates": 2563,
+    "checked_repositories": 2563,
     "pending_repositories": 0,
-    "valid_module_repositories": 586,
-    "mmrl_modules": 1038,
-    "kernelsu_next_modules": 534,
-    "catalog_mmrl_modules": 556,
-    "catalog_kernelsu_next_modules": 518,
+    "valid_module_repositories": 590,
+    "mmrl_modules": 1041,
+    "kernelsu_next_modules": 545,
+    "catalog_mmrl_modules": 559,
+    "catalog_kernelsu_next_modules": 522,
     "federated_mmrl_sources": 51,
     "federated_ksu_sources": 2
   },
@@ -37728,6 +37728,500 @@
       "repository": "nking91/veylfin"
     },
     {
+      "id": "8710ce332fc3399ec7",
+      "name": "AgyL10n",
+      "url": "https://github.com/ach4nc3/agyl10n",
+      "description": "Multi-language localization LSPosed module for Google Antigravity Mobile",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ach4nc3/agyl10n"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "ach4nc3/agyl10n"
+    },
+    {
+      "id": "8f86debcc0c091a62e",
+      "name": "antigravity-zh-shell",
+      "url": "https://github.com/agui1771/antigravity-zh-shell",
+      "description": "Antigravity Android App 的非官方中文界面壳（需要 Shizuku + 正版 Antigravity）",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/agui1771/antigravity-zh-shell"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "agui1771/antigravity-zh-shell"
+    },
+    {
+      "id": "93a52df4ed03e8a6c6",
+      "name": "BetterOutlook",
+      "url": "https://github.com/buffcow/betteroutlook",
+      "description": "Make Outlook better. A lightweight LSPosed module for Outlook on Android.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/buffcow/betteroutlook"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "buffcow/betteroutlook"
+    },
+    {
+      "id": "87678cfee2ad2b6ef8",
+      "name": "Custos",
+      "url": "https://github.com/e1digitalpf/custos",
+      "description": "A paranoid-level defensive Magisk module designed to neutralize forensic extraction vectors used by commercial tools such as Cellebrite UFED, Oxygen Forensic Detective, and MOBILedit Forensic.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/e1digitalpf/custos"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "e1digitalpf/custos"
+    },
+    {
+      "id": "7fe27efb395e69b1b6",
+      "name": "DeviceIdAttestation",
+      "url": "https://github.com/eldavoo/deviceidattestation",
+      "description": "KernelSU/Magisk module that restores the android.software.device_id_attestation feature for Play Integrity device-ID attestation",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/eldavoo/deviceidattestation"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "eldavoo/deviceidattestation"
+    },
+    {
+      "id": "aec0ce0ca8df8bdfa4",
+      "name": "DisableFlagSecureZygisk",
+      "url": "https://github.com/bhargavpalan/disableflagsecurezygisk",
+      "description": "Standalone Zygisk module that enables screenshots and screen recording in FLAG_SECURE apps and blocks screenshot/recording detection. No LSPosed required. Supports Android 12+ on KernelSU, FinaSU, Magisk and APatch",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/bhargavpalan/disableflagsecurezygisk"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "bhargavpalan/disableflagsecurezygisk"
+    },
+    {
+      "id": "bb7ce64197ea84f32d",
+      "name": "EtaImeSwitch",
+      "url": "https://github.com/057553/etaimeswitch",
+      "description": "LSPosed module: long-press to switch between WeType and Youmo (Fcitx5) input methods",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/057553/etaimeswitch"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "057553/etaimeswitch"
+    },
+    {
+      "id": "a2b3a985c33bb04c2e",
+      "name": "flowscale",
+      "url": "https://github.com/yangrq-2006/flowscale",
+      "description": "NPU-accelerated frame generation and super resolution framework for Android (KernelSU / Magisk module)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/yangrq-2006/flowscale"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "yangrq-2006/flowscale"
+    },
+    {
+      "id": "1cb91738f813aa4710",
+      "name": "Frida-Forge",
+      "url": "https://github.com/luizinlll/frida-forge",
+      "description": "Intercepta HTTPS de apps Android sem root e sem instalar CA — repackaging de APK com frida-gadget + unpinning de TLS (Conscrypt/OkHttp), pronto pro seu proxy.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/luizinlll/frida-forge"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "luizinlll/frida-forge"
+    },
+    {
+      "id": "464575246bc61b481d",
+      "name": "GhostRoot",
+      "url": "https://github.com/thesayol/ghostroot",
+      "description": "Single-app temporary root for Lenovo TB371FC (Android 14, kernel 4.19.157) via GhostLock CVE-2026-43499",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/thesayol/ghostroot"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "thesayol/ghostroot"
+    },
+    {
+      "id": "bcfb2eeafa32fa79fb",
+      "name": "github-search-repos-lsposed",
+      "url": "https://github.com/a642079866/github-search-repos-lsposed",
+      "description": "LSPosed 模块：GitHub 安卓客户端主页搜索框输入后按回车开始搜索，默认搜索仓库而不是搜索代码 / LSPosed module for GitHub for Android: pressing Enter in the home search box searches Repositories by default, not Code.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/a642079866/github-search-repos-lsposed"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "a642079866/github-search-repos-lsposed"
+    },
+    {
+      "id": "713ef39b487abc66f5",
+      "name": "Inter-Font-LOS23.2",
+      "url": "https://github.com/zinqshere/inter-font-los23.2",
+      "description": "Systemless Inter v4.1 variable font module for LineageOS 23.2 (Android 16) with KernelSU Next",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/zinqshere/inter-font-los23.2"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "zinqshere/inter-font-los23.2"
+    },
+    {
+      "id": "8d516a724586fc4fce",
+      "name": "JXTweaks",
+      "url": "https://github.com/jv3xz03/jxtweaks",
+      "description": "JX Tweaks - Adaptive Android gaming performance root module for KernelSU, APatch and Magisk.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/jv3xz03/jxtweaks"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "jv3xz03/jxtweaks"
+    },
+    {
+      "id": "9d7b2b22bcb57357ae",
+      "name": "KsuWebUIPin",
+      "url": "https://github.com/adityaprasad502/ksuwebuipin",
+      "description": "A lightweight, zero-dependency Android launcher for KernelSU / SukiSU / APatch module WebUIs with customizable home-screen shortcuts.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/adityaprasad502/ksuwebuipin"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "adityaprasad502/ksuwebuipin"
+    },
+    {
+      "id": "8b2499591e337492aa",
+      "name": "linepay-root-vguard-bypass",
+      "url": "https://github.com/aesophor/linepay-root-vguard-bypass",
+      "description": "Bypass root detection in the standalone LINE pay app in rooted Android environment.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/aesophor/linepay-root-vguard-bypass"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "aesophor/linepay-root-vguard-bypass"
+    },
+    {
+      "id": "f1a2e1eb07e63e9e74",
+      "name": "NoClearAll",
+      "url": "https://github.com/d3sox/noclearall",
+      "description": "Minimal libxposed module that removes SystemUI’s Clear all notification button",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/d3sox/noclearall"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "d3sox/noclearall"
+    },
+    {
+      "id": "0e98d2b036b2d29a9d",
+      "name": "odin-tv-magic",
+      "url": "https://github.com/odinozlen/odin-tv-magic",
+      "description": "Your smart TV is slow, full of junk and the remote is lost. Fix all three from your phone: a browser remote, one-tap cleanup, debloat and Philips Ambilight for Android TV & Google TV. No app, no root, no cloud.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/odinozlen/odin-tv-magic"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "odinozlen/odin-tv-magic"
+    },
+    {
+      "id": "fe57d29837c32352dc",
+      "name": "OpenBoxAuto",
+      "url": "https://github.com/jeko1975/openboxauto",
+      "description": "Qualsiasi app Android sullo schermo dell'auto via Android Auto, senza root e senza altre app: schermo diviso, cruscotto a widget con stili, OBD, griglia delle app.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/jeko1975/openboxauto"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "jeko1975/openboxauto"
+    },
+    {
+      "id": "e7007090672ccbb23e",
+      "name": "PhantomID",
+      "url": "https://github.com/miroslavradzivill/phantomid",
+      "description": "LSPosed module (libxposed API 102) with native ELF PLT/GOT hook engine, storage sandbox, WebView isolation, and multi-slot profiles.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/miroslavradzivill/phantomid"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "miroslavradzivill/phantomid"
+    },
+    {
+      "id": "1bcf48727ed4d62ffc",
+      "name": "phonehop",
+      "url": "https://github.com/danlniel/phonehop",
+      "description": "Back up an Android phone to your computer and restore it: photos, files, apps and permissions. Root optional. macOS, Linux, Windows.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/danlniel/phonehop"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "danlniel/phonehop"
+    },
+    {
+      "id": "3bd48f457851f60647",
+      "name": "QuickGesturePlus",
+      "url": "https://github.com/mohanli1/quickgestureplus",
+      "description": "快捷手势+：Android 8.0+ 轻敲/手势 → 自定义 URL Scheme 快捷启动（默认 likejz://ai-scan），纯本地不联网。方式 A：支持「打开应用」的快捷手势机型（如部分 vivo）或快捷方式/自动化指向本 App，静默跳转免无障碍；方式 B：监听系统静音广播，小米/Redmi HyperOS 背部轻敲原生适配（HyperOS 轻敲无「打开应用」选项），其他 Android 亦可用。包名 com.mohanli1.quickgestureplus（v3.6 起）；Miuix UI、Root/Shizuku 保活、误触抑制、7 天日志、多任务隐藏。",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/mohanli1/quickgestureplus"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "mohanli1/quickgestureplus"
+    },
+    {
+      "id": "a266eb86c5bafbacd7",
+      "name": "s23-qualcomm-airdrop",
+      "url": "https://github.com/dhirendrabhatta29-lab/s23-qualcomm-airdrop",
+      "description": "Native Apple AirDrop (AWDL) ported to rooted Samsung Galaxy S23 (SM-S911B / SM8550 / qca6490) with RAM-only KernelSU module",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/dhirendrabhatta29-lab/s23-qualcomm-airdrop"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "dhirendrabhatta29-lab/s23-qualcomm-airdrop"
+    },
+    {
+      "id": "e8c86a84b5088e4384",
+      "name": "sridhar-2222.github.io",
+      "url": "https://github.com/sridhar-2222/sridhar-2222.github.io",
+      "description": "Bharose site root (Android app link proof)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/sridhar-2222/sridhar-2222.github.io"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "sridhar-2222/sridhar-2222.github.io"
+    },
+    {
+      "id": "5b8b06cf4dbed38ec0",
+      "name": "tap-guard",
+      "url": "https://github.com/akamekaga/tap-guard",
+      "description": "Lightweight Android Root / Shizuku dual-mode scheduled automation daemon & alert companion app (for learning and research only)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/akamekaga/tap-guard"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "akamekaga/tap-guard"
+    },
+    {
+      "id": "b72c7d29a0b11665e6",
+      "name": "trimleaf",
+      "url": "https://github.com/hhalai007/trimleaf",
+      "description": "Tidy up your Android phone from your PC: unused apps, battery drain, permissions, photos and documents. No root needed.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/hhalai007/trimleaf"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "hhalai007/trimleaf"
+    },
+    {
+      "id": "28ccf2418cd4d4c2a6",
+      "name": "tunekit",
+      "url": "https://github.com/riskizoo/tunekit",
+      "description": "TuneKit: app tuner Android (Kotlin + core Rust/UniFFI) via Shizuku. Tanpa izin INTERNET, tanpa PacketSDK.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/riskizoo/tunekit"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "riskizoo/tunekit"
+    },
+    {
       "id": "cc52f8fa35dcda6edd",
       "name": "⭐ KernelSU",
       "url": "https://github.com/tiann/KernelSU",
@@ -52498,10 +52992,10 @@
       "origin": "magisk_hub"
     },
     {
-      "id": "ecf27bc92959400b52",
+      "id": "f918af52d53d548a74",
       "name": "NetProxy-Magisk",
-      "url": "https://github.com/Fanju6/NetProxy-Magisk",
-      "repository": "Fanju6/NetProxy-Magisk",
+      "url": "https://github.com/NetProxy-Project/NetProxy",
+      "repository": "NetProxy-Project/NetProxy",
       "description": "Based on the sing-box core, this Android proxy module supports one-click start/stop of transparent proxy and is designed for Android devices.",
       "category": "Networking & DNS",
       "provider": "github.com",
@@ -53920,5 +54414,5 @@
       "origin": "magisk_hub"
     }
   ],
-  "updated": 1797931457
+  "updated": 1798017821
 }

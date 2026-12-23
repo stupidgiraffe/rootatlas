@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": 1797931457,
+  "generated": 1798017821,
   "repositories": {
     "cabiamdos/my-mmrl-repository": {
       "kind": "mmrl",
@@ -751,7 +751,7 @@
       "status": "unmatched",
       "repository": "OnyxZygisk/OnyxZygisk",
       "last_error": "HTTPError",
-      "checked": 1796635716
+      "checked": 1798017821
     },
     "only7rb-coder/ksuprocspoof": {
       "kind": "none",
@@ -801,7 +801,7 @@
       "status": "unmatched",
       "repository": "Rem01Gaming/encore",
       "last_error": "HTTPError",
-      "checked": 1796334618
+      "checked": 1798017821
     },
     "sagxd/awesome-stars": {
       "kind": "none",
@@ -985,7 +985,7 @@
       "status": "unmatched",
       "repository": "DivitMittal/awesome",
       "last_error": "HTTPError",
-      "checked": 1796635716
+      "checked": 1798017821
     },
     "hiighbob/sd_mounter": {
       "kind": "none",
@@ -999,7 +999,7 @@
       "status": "unmatched",
       "repository": "huxc573/Agent2API-Magisk",
       "last_error": "HTTPError",
-      "checked": 1796635716
+      "checked": 1798017821
     },
     "foxderin/foxytail": {
       "kind": "none",
@@ -1563,7 +1563,7 @@
       "status": "unmatched",
       "repository": "ThePrimalBreath/Primal-Bootscript-Manager",
       "last_error": "HTTPError",
-      "checked": 1796376355
+      "checked": 1798017821
     },
     "m24ih/nothing-essential-sync": {
       "kind": "none",
@@ -1619,7 +1619,7 @@
       "status": "unmatched",
       "repository": "nphil/latch",
       "last_error": "HTTPError",
-      "checked": 1796635716
+      "checked": 1798017821
     },
     "leemikepop/droidfacker": {
       "kind": "none",
@@ -1633,14 +1633,14 @@
       "status": "unmatched",
       "repository": "Pandaver/xpush",
       "last_error": "HTTPError",
-      "checked": 1796635716
+      "checked": 1798017821
     },
     "ryhandd/ry-optimizer": {
       "kind": "none",
       "status": "unmatched",
       "repository": "Ryhandd/Ry-Optimizer",
       "last_error": "HTTPError",
-      "checked": 1796635716
+      "checked": 1798017821
     },
     "wanghao12hhh/keybox-auto": {
       "kind": "none",
@@ -1682,7 +1682,7 @@
       "status": "unmatched",
       "repository": "dizthebot/COPG-VD",
       "last_error": "HTTPError",
-      "checked": 1796721933
+      "checked": 1798017821
     },
     "official-arvind/ruby-ultra-tune": {
       "kind": "none",
@@ -1998,6 +1998,48 @@
       "repository": "Mikeyphw/MMRL-Legacy",
       "last_error": "HTTPError",
       "checked": 1797845200
+    },
+    "xushanzhenxun2233/chargelimit": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "xushanzhenxun2233/ChargeLimit",
+      "last_error": "HTTPError",
+      "checked": 1798017821
+    },
+    "tareq612345/thermal-relax": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "Tareq612345/thermal-relax",
+      "last_error": "HTTPError",
+      "checked": 1798017821
+    },
+    "toastinitiatives/smartmanager-cn": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "toastinitiatives/smartmanager-cn",
+      "last_error": "HTTPError",
+      "checked": 1798017821
+    },
+    "ezrealrh/night-guard": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "EzrealRh/night-guard",
+      "last_error": "HTTPError",
+      "checked": 1798017821
+    },
+    "eniacmike/angleappswitch": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "eniacmike/AngleAppSwitch",
+      "last_error": "HTTPError",
+      "checked": 1798017821
+    },
+    "rabehx/depurate": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "RabehX/Depurate",
+      "last_error": "HTTPError",
+      "checked": 1798017821
     }
   }
 }

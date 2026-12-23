@@ -480,6 +480,10 @@
       "kind": "mmrl",
       "url": "https://mmrl.dev/repo/ksu/"
     },
+    "device_id_attestation": {
+      "kind": "catalog",
+      "url": "https://github.com/eldavoo/deviceidattestation"
+    },
     "deviceidchanger": {
       "kind": "catalog",
       "url": "https://github.com/sidex15/deviceidchanger"
@@ -515,6 +519,10 @@
     "touchscreen_backlight_disabler": {
       "kind": "catalog",
       "url": "https://github.com/1ndevelopment/foxxd_a67l_touch_backlight_disabler"
+    },
+    "disableflagsecure": {
+      "kind": "catalog",
+      "url": "https://github.com/bhargavpalan/disableflagsecurezygisk"
     },
     "DNS_WATCH4Magisk": {
       "kind": "catalog",
@@ -720,6 +728,10 @@
       "kind": "catalog",
       "url": "https://github.com/elvex10/galaxy-multiuser"
     },
+    "razr-airdrop": {
+      "kind": "catalog",
+      "url": "https://github.com/dhirendrabhatta29-lab/s23-qualcomm-airdrop"
+    },
     "galaxywatch_media_crash_fix": {
       "kind": "catalog",
       "url": "https://github.com/alroy214/galaxywatch-oneui9.0-mediacrashfix"
@@ -847,10 +859,6 @@
     "hma_oss_zygisk": {
       "kind": "catalog",
       "url": "https://github.com/frknkrc44/HMA-OSS"
-    },
-    "homepodlink_avsync": {
-      "kind": "catalog",
-      "url": "https://github.com/kev1nweng/homepodlink"
     },
     "honor_lsp_fix": {
       "kind": "catalog",
@@ -1241,8 +1249,8 @@
       "url": "https://shamratrh-web.github.io/mmrl-repo/"
     },
     "netproxy": {
-      "kind": "mmrl",
-      "url": "https://mmrl.dev/repo/ksu/"
+      "kind": "catalog",
+      "url": "https://github.com/Fanju6/NetProxy-Magisk"
     },
     "netproxy_xray": {
       "kind": "catalog",
@@ -1959,6 +1967,10 @@
     "vgd": {
       "kind": "catalog",
       "url": "https://github.com/1213015988/verity-guard"
+    },
+    "vguard_bypass": {
+      "kind": "catalog",
+      "url": "https://github.com/aesophor/linepay-root-vguard-bypass"
     },
     "vibrate_ramp": {
       "kind": "catalog",
@@ -4583,6 +4595,7 @@
     "https://github.com/azyrn/deepdoze-enforcer": "catalog",
     "https://github.com/aurora-nasa-1/deepsuppressor": "catalog",
     "https://github.com/seyud/device_faker": "catalog",
+    "https://github.com/eldavoo/deviceidattestation": "catalog",
     "https://github.com/sidex15/deviceidchanger": "catalog",
     "https://github.com/ilkygul/dex-display-control": "catalog",
     "https://github.com/silicer/android-dhcpv6-ng": "catalog",
@@ -4591,6 +4604,7 @@
     "https://github.com/danish3311/disable-fuse-bpf": "catalog",
     "https://github.com/magisk-modules-alt-repo/disable-low-ram": "catalog",
     "https://github.com/1ndevelopment/foxxd_a67l_touch_backlight_disabler": "catalog",
+    "https://github.com/bhargavpalan/disableflagsecurezygisk": "catalog",
     "https://github.com/k3v1991/dns.watch4magisk": "catalog",
     "https://github.com/gasciljh/dnscrypt-proxy-webui": "catalog",
     "https://github.com/gegedevs/dnsresolve-termux": "catalog",
@@ -4640,6 +4654,7 @@
     "https://github.com/jun430/g750-boost": "catalog",
     "https://github.com/poliipietro-cmd/galaxy-a57-highend-animations": "catalog",
     "https://github.com/elvex10/galaxy-multiuser": "catalog",
+    "https://github.com/dhirendrabhatta29-lab/s23-qualcomm-airdrop": "catalog",
     "https://github.com/alroy214/galaxywatch-oneui9.0-mediacrashfix": "catalog",
     "https://github.com/bluescorpiovr/galaxyxr-modules": "catalog",
     "https://github.com/cameleonnbss/galaxyhz": "catalog",
@@ -4671,7 +4686,6 @@
     "https://github.com/yzyhk904/hifi-maximizer-mod": "catalog",
     "https://github.com/ahkehra/high_perf_dac": "catalog",
     "https://github.com/atrejokm301/hilightlink": "catalog",
-    "https://github.com/kev1nweng/homepodlink": "catalog",
     "https://github.com/mengwuzhuanshou/honorlsposedfix": "catalog",
     "https://github.com/isac12345/hsin": "catalog",
     "https://github.com/yuzakikokuban/meta-hybrid_mount": "catalog",
@@ -4766,6 +4780,7 @@
     "https://github.com/magisk-modules-alt-repo/hidenavbar": "catalog",
     "https://github.com/rem01gaming/net-switch": "catalog",
     "https://github.com/fanju6/netproxy-magisk": "catalog",
+    "https://github.com/netproxy-project/netproxy": "catalog",
     "https://github.com/bnsmb/magisk-module-with-network-tools": "catalog",
     "https://github.com/kaixenberg/nidhiwakelockblocker": "catalog",
     "https://github.com/briclyaz/nlsound": "catalog",
@@ -4930,6 +4945,7 @@
     "https://github.com/vd171/vd-installer": "catalog",
     "https://github.com/preparedtobereckless/vegas-perf-swap-gsi": "catalog",
     "https://github.com/1213015988/verity-guard": "catalog",
+    "https://github.com/aesophor/linepay-root-vguard-bypass": "catalog",
     "https://github.com/maventra-dev/vibrate-ramp": "catalog",
     "https://github.com/justadeayo/viper4-xf": "catalog",
     "https://github.com/ditzabcd/voiddoze": "catalog",
@@ -5006,6 +5022,13 @@
     "https://github.com/qwq233/ohmykeymint": "KernelSU Next official open-source",
     "https://github.com/frknkrc44/hma-oss": "KernelSU Next official open-source",
     "https://github.com/michongs/frida-rs": "KernelSU Next official open-source",
-    "https://github.com/virb3/magisk-frida": "KernelSU Next official open-source"
+    "https://github.com/virb3/magisk-frida": "KernelSU Next official open-source",
+    "https://github.com/gloeyisk/universal-gms-doze": "KernelSU Next official open-source",
+    "https://github.com/nixie24/susdock": "KernelSU Next official open-source",
+    "https://github.com/luigicolantuono/power11": "KernelSU Next official open-source",
+    "https://github.com/najip/rkp-mfr-auto-match": "KernelSU Next official open-source",
+    "https://github.com/escareal/escareal-wechat": "KernelSU Next official open-source",
+    "https://github.com/yuppiesnotzhuhao/play_keep": "KernelSU Next official open-source",
+    "https://github.com/fenta4333/skyward_helper": "KernelSU Next official open-source"
   }
 }
