@@ -3,19 +3,19 @@
   "source": "https://github.com/krishna3163/best-root-apps-for-android",
   "upstream_website": "https://krishna3163.github.io/best-root-apps-for-android/",
   "summary": {
-    "total_entries": 2813,
-    "readme_entries": 2585,
+    "total_entries": 2831,
+    "readme_entries": 2603,
     "morphe_entries": 45,
     "tracker_extras": 0,
-    "unique_github_repositories": 2563,
+    "unique_github_repositories": 2580,
     "by_kind": {
       "android_app": 36,
-      "android_tool": 939,
+      "android_tool": 945,
       "lsposed": 194,
-      "lsposed_or_zygisk": 502,
+      "lsposed_or_zygisk": 507,
       "patched_apk": 45,
-      "root_module_candidate": 795,
-      "shizuku": 302
+      "root_module_candidate": 796,
+      "shizuku": 308
     },
     "by_provider": {
       "adguard.com": 1,
@@ -23,7 +23,7 @@
       "blokada.org": 1,
       "codeberg.org": 3,
       "gitea.angry.im": 1,
-      "github.com": 2750,
+      "github.com": 2768,
       "gitlab.com": 6,
       "joycondroid.gitbook.io": 1,
       "lsposed.zip": 1,
@@ -38,14 +38,14 @@
       "xdaforums.com": 2
     },
     "magisk_hub_entries": 183,
-    "repository_candidates": 2563,
-    "checked_repositories": 2563,
+    "repository_candidates": 2580,
+    "checked_repositories": 2580,
     "pending_repositories": 0,
-    "valid_module_repositories": 590,
-    "mmrl_modules": 1041,
-    "kernelsu_next_modules": 545,
-    "catalog_mmrl_modules": 559,
-    "catalog_kernelsu_next_modules": 522,
+    "valid_module_repositories": 595,
+    "mmrl_modules": 1046,
+    "kernelsu_next_modules": 548,
+    "catalog_mmrl_modules": 564,
+    "catalog_kernelsu_next_modules": 525,
     "federated_mmrl_sources": 51,
     "federated_ksu_sources": 2
   },
@@ -38222,6 +38222,348 @@
       "repository": "riskizoo/tunekit"
     },
     {
+      "id": "649676af45d699f2d8",
+      "name": "aa-patch",
+      "url": "https://github.com/amarinne/aa-patch",
+      "description": "LSPosed module for Google Maps and Android Auto",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/amarinne/aa-patch"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "amarinne/aa-patch"
+    },
+    {
+      "id": "d3f5c1e8f0e873b79a",
+      "name": "android-device-spoof",
+      "url": "https://github.com/lingmeng0001/android-device-spoof",
+      "description": "Device spoof module for Android with KernelSU/Magisk. Rewrites ro.product.* props in memory via resetprop, no partition writes, auto-restore on reboot. \\| 红魔/努比亚机型伪装模块，内存改写设备属性，不写分区，重启自动还原。",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/lingmeng0001/android-device-spoof"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "lingmeng0001/android-device-spoof"
+    },
+    {
+      "id": "4c1c566b72c5bebdb8",
+      "name": "AutoTap",
+      "url": "https://github.com/caochuankuan/autotap",
+      "description": "Android UI automation app supporting Accessibility, Shizuku, and Root modes.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/caochuankuan/autotap"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "caochuankuan/autotap"
+    },
+    {
+      "id": "c6d36d806ca4eab673",
+      "name": "Better-Disable-Thermal",
+      "url": "https://github.com/wzn15/better-disable-thermal",
+      "description": "Android 13+ panic-safe universal Magisk / KernelSU / APatch module to disable thermal throttling (including vendor daemons & configs).",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/wzn15/better-disable-thermal"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "wzn15/better-disable-thermal"
+    },
+    {
+      "id": "25db12e37fa3fcb236",
+      "name": "ColorIsland",
+      "url": "https://github.com/victhorcaius/colorisland",
+      "description": "Dynamic island for ColorOS 15: every app's notifications in a capsule around the camera. Root + LSPosed. A vibe-coded fork of Smart Island.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/victhorcaius/colorisland"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "victhorcaius/colorisland"
+    },
+    {
+      "id": "df8e30da9b269e0ac5",
+      "name": "filex",
+      "url": "https://github.com/abdulw2840/filex",
+      "description": "Root-grade Android file manager: dual pane, encrypted vault, 7z/ZIP archives, document reader, PDF & media studio, downloader, LocalSend, Telegram cloud drive, storage cleaner, app manager",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/abdulw2840/filex"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "abdulw2840/filex"
+    },
+    {
+      "id": "ca2c95dd94b247acfc",
+      "name": "hikari-android",
+      "url": "https://github.com/miafetta/hikari-android",
+      "description": "An Android app for syncing phone status to a personal homepage via Shizuku.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/miafetta/hikari-android"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "miafetta/hikari-android"
+    },
+    {
+      "id": "d417484ecbeaca0b23",
+      "name": "lsp_updater",
+      "url": "https://github.com/lyfiiu/lsp_updater",
+      "description": "Automated LSPosed module updater for KernelSU/APatch with native WebUI, zero API rate-limit checks, strict APK signature SHA-256 verification, and no-downgrade protection",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/lyfiiu/lsp_updater"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "lyfiiu/lsp_updater"
+    },
+    {
+      "id": "7304a40d3df1d2c25d",
+      "name": "magisk-swapspace",
+      "url": "https://github.com/chkndrp/magisk-swapspace",
+      "description": "This module allows for creating a persistent swap space on android",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/chkndrp/magisk-swapspace"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "chkndrp/magisk-swapspace"
+    },
+    {
+      "id": "9ef43fada10377b737",
+      "name": "MuraByte",
+      "url": "https://github.com/murordev/murabyte",
+      "description": "One-tap temporary root for Google Pixel — Material You app bundling the CVE-2026-98260 exploit, Shizuku, and KernelSU.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/murordev/murabyte"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "murordev/murabyte"
+    },
+    {
+      "id": "4514a9c79b9384c4d5",
+      "name": "neosubs",
+      "url": "https://github.com/deepdarkv/neosubs",
+      "description": "NeoPlayer (live.alist.mpv.gp) LSPosed module: current-time-first progressive subtitle translation for embedded text subtitles, with write-back of the finished SRT next to the source video.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/deepdarkv/neosubs"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "deepdarkv/neosubs"
+    },
+    {
+      "id": "6fe68ff5554cbb77fc",
+      "name": "NetBoundary",
+      "url": "https://github.com/onemanmountain/netboundary",
+      "description": "Offline-first whole-device network-time boundary app for Android (zero INTERNET permission, optional Shizuku)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/onemanmountain/netboundary"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "onemanmountain/netboundary"
+    },
+    {
+      "id": "abc9d9df23c2f5baa5",
+      "name": "OpenDeviceMask",
+      "url": "https://github.com/likith007/opendevicemask",
+      "description": "Open-source Android Xposed/LSPosed device-identity spoofing module built with Kotlin and Material 3",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/likith007/opendevicemask"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "likith007/opendevicemask"
+    },
+    {
+      "id": "9ee4526de85b3c2342",
+      "name": "paraband",
+      "url": "https://github.com/dylenq/paraband",
+      "description": "Paraband: a system-wide graphic and parametric equalizer for Android, no root. AutoEq import. Rust core, Kotlin and Compose app.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/dylenq/paraband"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "dylenq/paraband"
+    },
+    {
+      "id": "128cdbdb371e49ac2f",
+      "name": "snapswitch",
+      "url": "https://github.com/duy-d3v/snapswitch",
+      "description": "Ultra-lightweight zero-lag Windows-style Alt+Tab app switcher for Android tablets with glassmorphic live preview HUD and Shizuku support",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/duy-d3v/snapswitch"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "duy-d3v/snapswitch"
+    },
+    {
+      "id": "91459ff0195f7c5f6f",
+      "name": "sysroot",
+      "url": "https://github.com/partwright/sysroot",
+      "description": "An Alpine-shaped root inside an Android app's private storage: a musl loader built for Android and a Kotlin installer for Alpine packages",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/partwright/sysroot"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "partwright/sysroot"
+    },
+    {
+      "id": "1ce64d85f240a4ec0e",
+      "name": "tibetan-dict",
+      "url": "https://github.com/hubowey/tibetan-dict",
+      "description": "Offline Tibetan dictionary for Android: import your own MDX/SQLite dictionaries, live cursor lookup in any app, syllable-level sentence segmentation, reverse lookup from target-language definitions and auto flashcards. No account, OCR, overlay permission or root.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/hubowey/tibetan-dict"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "hubowey/tibetan-dict"
+    },
+    {
+      "id": "2a2177a2829bc4e396",
+      "name": "voltkit",
+      "url": "https://github.com/adamabitov0905-byte/voltkit",
+      "description": "VoltKit — Android system toolbox (ADB/Shizuku) + PC remote control app",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/adamabitov0905-byte/voltkit"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "adamabitov0905-byte/voltkit"
+    },
+    {
       "id": "cc52f8fa35dcda6edd",
       "name": "⭐ KernelSU",
       "url": "https://github.com/tiann/KernelSU",
@@ -52800,7 +53142,7 @@
         "Magisk",
         "KernelSU"
       ],
-      "license": "GPL-3.0",
+      "license": "GPL-2.0",
       "links": [],
       "kind": "root_module_candidate",
       "origin": "magisk_hub"
@@ -54414,5 +54756,5 @@
       "origin": "magisk_hub"
     }
   ],
-  "updated": 1798017821
+  "updated": 1798104210
 }

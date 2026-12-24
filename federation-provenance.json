@@ -616,6 +616,10 @@
       "kind": "catalog",
       "url": "https://github.com/Skyghost090/Extreme-Gms-Doze"
     },
+    "faapython": {
+      "kind": "catalog",
+      "url": "https://github.com/faaramadhann/magisk-python"
+    },
     "faapyvim": {
       "kind": "catalog",
       "url": "https://github.com/faaramadhann/faa-pyvim"
@@ -1072,6 +1076,10 @@
       "kind": "catalog",
       "url": "https://github.com/ricklou2/logd-disable"
     },
+    "lsp_updater": {
+      "kind": "catalog",
+      "url": "https://github.com/lyfiiu/lsp_updater"
+    },
     "zygisk_lsposed": {
       "kind": "mmrl",
       "url": "https://mmrl.dev/repo/ksu/"
@@ -1249,8 +1257,8 @@
       "url": "https://shamratrh-web.github.io/mmrl-repo/"
     },
     "netproxy": {
-      "kind": "catalog",
-      "url": "https://github.com/Fanju6/NetProxy-Magisk"
+      "kind": "mmrl",
+      "url": "https://mmrl.dev/repo/ksu/"
     },
     "netproxy_xray": {
       "kind": "catalog",
@@ -1518,7 +1526,7 @@
     },
     "proteus": {
       "kind": "catalog",
-      "url": "https://github.com/xposed-modules-repo/net.wowsoftware.hidemyemulator"
+      "url": "https://github.com/Xposed-Modules-Repo/com.wowsoftware.hidemyandroid"
     },
     "py2droid": {
       "kind": "catalog",
@@ -1567,6 +1575,10 @@
     "ReSuSFS": {
       "kind": "catalog",
       "url": "https://github.com/ahmed-alnassif/resusfs"
+    },
+    "revancex-tools": {
+      "kind": "catalog",
+      "url": "https://github.com/thunderkex/revancex"
     },
     "rezygisk": {
       "kind": "mmrl",
@@ -1679,6 +1691,10 @@
     "sound_universal": {
       "kind": "catalog",
       "url": "https://github.com/andresuhensleeby-a11y/sound-universal-update-5.1.4"
+    },
+    "Sound_And_Emoji_IOS": {
+      "kind": "catalog",
+      "url": "https://github.com/antoniomalheirs/sound_and_emoji_ios"
     },
     "ezme-dex-space": {
       "kind": "mmrl",
@@ -2231,6 +2247,10 @@
     "fakescreen_lite": {
       "kind": "catalog",
       "url": "https://github.com/zephyr7030/fakescreen-lite"
+    },
+    "rm11gs_spoof": {
+      "kind": "catalog",
+      "url": "https://github.com/lingmeng0001/android-device-spoof"
     },
     "Lowlife": {
       "kind": "catalog",
@@ -4630,6 +4650,7 @@
     "https://github.com/shivrajtode/extradim-magisk": "catalog",
     "https://github.com/shivrajtode/extradim-nightlight-readingmode-magisk": "catalog",
     "https://github.com/skyghost090/extreme-gms-doze": "catalog",
+    "https://github.com/faaramadhann/magisk-python": "catalog",
     "https://github.com/ahmed2111x/falcon_integrity_fix": "catalog",
     "https://github.com/philpav/fallback-battery-gauge": "catalog",
     "https://github.com/shadow3aaa/fas-rs": "catalog",
@@ -4688,7 +4709,6 @@
     "https://github.com/atrejokm301/hilightlink": "catalog",
     "https://github.com/mengwuzhuanshou/honorlsposedfix": "catalog",
     "https://github.com/isac12345/hsin": "catalog",
-    "https://github.com/yuzakikokuban/meta-hybrid_mount": "catalog",
     "https://github.com/aestasbritannia/hydro-br-leur": "catalog",
     "https://github.com/tatshsiow/hyperoptimize": "catalog",
     "https://github.com/yudharn/hypercool": "catalog",
@@ -4736,6 +4756,7 @@
     "https://github.com/scozzadroid-cpu/lockjaw-magisk-ksu": "catalog",
     "https://github.com/hxreborn/log-catcher": "catalog",
     "https://github.com/ricklou2/logd-disable": "catalog",
+    "https://github.com/lyfiiu/lsp_updater": "catalog",
     "https://github.com/lsposed/lsposed": "catalog",
     "https://github.com/dyaax/lte-indicator": "catalog",
     "https://github.com/shibry88-netizen/luciferveil": "catalog",
@@ -4883,6 +4904,7 @@
     "https://github.com/xcaptain09/sortify": "catalog",
     "https://github.com/andresuhensleeby-a11y/sound-universal-update": "catalog",
     "https://github.com/andresuhensleeby-a11y/sound-universal-update-5.1.4": "catalog",
+    "https://github.com/antoniomalheirs/sound_and_emoji_ios": "catalog",
     "https://github.com/magisk-modules-alt-repo/ezme-dex-space": "catalog",
     "https://github.com/dpejoh/specter": "catalog",
     "https://github.com/llucs/speedcool-magisk-module": "catalog",
@@ -5006,6 +5028,7 @@
     "https://github.com/mieaiiii/oplus-antidizzy-module": "catalog",
     "https://github.com/petittux1/xiaomiautomation": "catalog",
     "https://github.com/zephyr7030/fakescreen-lite": "catalog",
+    "https://github.com/lingmeng0001/android-device-spoof": "catalog",
     "https://github.com/enddream-zm/lowlife": "catalog",
     "https://github.com/hybrid-mount/meta-hybrid_mount": "KernelSU Next official metamodules",
     "https://github.com/backslashxx/mountify": "KernelSU Next official metamodules",
