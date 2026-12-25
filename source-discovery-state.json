@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": 1798104210,
+  "generated": 1798190650,
   "repositories": {
     "cabiamdos/my-mmrl-repository": {
       "kind": "mmrl",
@@ -2061,6 +2061,13 @@
       "repository": "ish4ra/awesome-android-megathread",
       "last_error": "HTTPError",
       "checked": 1798104210
+    },
+    "bnsmb/magisk-module-with-compression-tools-for-android": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "bnsmb/Magisk-Module-with-compression-tools-for-Android",
+      "last_error": "HTTPError",
+      "checked": 1798190650
     }
   }
 }

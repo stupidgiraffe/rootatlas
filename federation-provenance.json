@@ -458,7 +458,7 @@
     },
     "CZero": {
       "kind": "catalog",
-      "url": "https://github.com/Xocio/CZero"
+      "url": "https://github.com/Nagikun0/CZero"
     },
     "debdroid": {
       "kind": "catalog",
@@ -604,6 +604,10 @@
       "kind": "catalog",
       "url": "https://github.com/hupochun/esim-manager"
     },
+    "etssh": {
+      "kind": "catalog",
+      "url": "https://github.com/dafeiyuba/et-ssh"
+    },
     "EvilFont": {
       "kind": "catalog",
       "url": "https://github.com/dedeadend/EvilFont"
@@ -727,6 +731,14 @@
     "a57_safe_highend": {
       "kind": "catalog",
       "url": "https://github.com/poliipietro-cmd/galaxy-a57-highend-animations"
+    },
+    "galaxy_game_diet": {
+      "kind": "catalog",
+      "url": "https://github.com/oneui-mods/galaxy-game-diet"
+    },
+    "galaxy_memory_diet": {
+      "kind": "catalog",
+      "url": "https://github.com/oneui-mods/galaxy-memory-diet"
     },
     "galaxy-multiuser": {
       "kind": "catalog",
@@ -1308,6 +1320,10 @@
       "kind": "catalog",
       "url": "https://github.com/cheems-boop/nortc-leak"
     },
+    "nostos_autobackup": {
+      "kind": "catalog",
+      "url": "https://github.com/eid25/nostos"
+    },
     "noswipe": {
       "kind": "catalog",
       "url": "https://github.com/countchen1/noswipe"
@@ -1403,6 +1419,10 @@
     "patch-inline-trackmotion": {
       "kind": "catalog",
       "url": "https://github.com/lanrhyme/patch-inline-trackmotion"
+    },
+    "penproto": {
+      "kind": "catalog",
+      "url": "https://github.com/alextmfn/penproto-oneplus-pad-3-erhai"
     },
     "PerfGame": {
       "kind": "catalog",
@@ -1526,7 +1546,7 @@
     },
     "proteus": {
       "kind": "catalog",
-      "url": "https://github.com/Xposed-Modules-Repo/com.wowsoftware.hidemyandroid"
+      "url": "https://github.com/xposed-modules-repo/net.wowsoftware.hidemyemulator"
     },
     "py2droid": {
       "kind": "catalog",
@@ -1836,6 +1856,10 @@
       "kind": "catalog",
       "url": "https://github.com/tareq612345/thermal-relax"
     },
+    "thermanull": {
+      "kind": "catalog",
+      "url": "https://github.com/yadavnikhil03/thermanull"
+    },
     "thor_auto_timezone": {
       "kind": "catalog",
       "url": "https://github.com/darkaxt/thorautotimezone"
@@ -1999,6 +2023,10 @@
     "Viper4-XF": {
       "kind": "catalog",
       "url": "https://github.com/justadeayo/viper4-xf"
+    },
+    "block_vivo_ota": {
+      "kind": "catalog",
+      "url": "https://github.com/maloy20071008-cmd/vivo-ota-blocker"
     },
     "VoidDoze": {
       "kind": "catalog",
@@ -4610,7 +4638,7 @@
     "https://github.com/yujiacheng1996/custom-certificates": "catalog",
     "https://github.com/ritikthakur22/brightnesscontrol": "catalog",
     "https://github.com/ricky9ism/cx-dark-overlay": "catalog",
-    "https://github.com/xocio/czero": "catalog",
+    "https://github.com/nagikun0/czero": "catalog",
     "https://github.com/htryban/debian-chroot": "catalog",
     "https://github.com/azyrn/deepdoze-enforcer": "catalog",
     "https://github.com/aurora-nasa-1/deepsuppressor": "catalog",
@@ -4646,6 +4674,7 @@
     "https://github.com/rem01gaming/encore": "catalog",
     "https://github.com/306266563/equiloud": "catalog",
     "https://github.com/hupochun/esim-manager": "catalog",
+    "https://github.com/dafeiyuba/et-ssh": "catalog",
     "https://github.com/dedeadend/evilfont": "catalog",
     "https://github.com/shivrajtode/extradim-magisk": "catalog",
     "https://github.com/shivrajtode/extradim-nightlight-readingmode-magisk": "catalog",
@@ -4674,6 +4703,8 @@
     "https://github.com/mango0oo/g-news-control": "catalog",
     "https://github.com/jun430/g750-boost": "catalog",
     "https://github.com/poliipietro-cmd/galaxy-a57-highend-animations": "catalog",
+    "https://github.com/oneui-mods/galaxy-game-diet": "catalog",
+    "https://github.com/oneui-mods/galaxy-memory-diet": "catalog",
     "https://github.com/elvex10/galaxy-multiuser": "catalog",
     "https://github.com/dhirendrabhatta29-lab/s23-qualcomm-airdrop": "catalog",
     "https://github.com/alroy214/galaxywatch-oneui9.0-mediacrashfix": "catalog",
@@ -4811,6 +4842,7 @@
     "https://github.com/codertcy/nomount-user-certs": "catalog",
     "https://github.com/lzghzr/apatch_kpm": "catalog",
     "https://github.com/cheems-boop/nortc-leak": "catalog",
+    "https://github.com/eid25/nostos": "catalog",
     "https://github.com/countchen1/noswipe": "catalog",
     "https://github.com/ak1o-t/nothingphone3-120hz-smoothui": "catalog",
     "https://github.com/ak1o-t/nothingphone3-display-120hz-unlocker": "catalog",
@@ -4833,6 +4865,7 @@
     "https://github.com/epicmann24/oosgms-optimiser": "catalog",
     "https://github.com/rhythmcache/partition-backup": "catalog",
     "https://github.com/lanrhyme/patch-inline-trackmotion": "catalog",
+    "https://github.com/alextmfn/penproto-oneplus-pad-3-erhai": "catalog",
     "https://github.com/adivenxnataly/perfgame": "catalog",
     "https://github.com/juaniman/perfmtk": "catalog",
     "https://github.com/17for26/petit-planet-mobile-fps-unlocker": "catalog",
@@ -4938,6 +4971,7 @@
     "https://github.com/mariayuno/termuxsu-magisk": "catalog",
     "https://github.com/yumamax3/tethys-tailscaled": "catalog",
     "https://github.com/tareq612345/thermal-relax": "catalog",
+    "https://github.com/yadavnikhil03/thermanull": "catalog",
     "https://github.com/darkaxt/thorautotimezone": "catalog",
     "https://github.com/fawrz/thrawl": "catalog",
     "https://github.com/slopport/tq-android-perf": "catalog",
@@ -4970,6 +5004,7 @@
     "https://github.com/aesophor/linepay-root-vguard-bypass": "catalog",
     "https://github.com/maventra-dev/vibrate-ramp": "catalog",
     "https://github.com/justadeayo/viper4-xf": "catalog",
+    "https://github.com/maloy20071008-cmd/vivo-ota-blocker": "catalog",
     "https://github.com/ditzabcd/voiddoze": "catalog",
     "https://github.com/soskn/volumesteps": "catalog",
     "https://github.com/portablediag/volumeperapp": "catalog",

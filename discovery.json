@@ -3,19 +3,19 @@
   "source": "https://github.com/krishna3163/best-root-apps-for-android",
   "upstream_website": "https://krishna3163.github.io/best-root-apps-for-android/",
   "summary": {
-    "total_entries": 2831,
-    "readme_entries": 2603,
+    "total_entries": 2854,
+    "readme_entries": 2627,
     "morphe_entries": 45,
     "tracker_extras": 0,
-    "unique_github_repositories": 2580,
+    "unique_github_repositories": 2604,
     "by_kind": {
       "android_app": 36,
-      "android_tool": 945,
+      "android_tool": 952,
       "lsposed": 194,
-      "lsposed_or_zygisk": 507,
+      "lsposed_or_zygisk": 511,
       "patched_apk": 45,
-      "root_module_candidate": 796,
-      "shizuku": 308
+      "root_module_candidate": 801,
+      "shizuku": 315
     },
     "by_provider": {
       "adguard.com": 1,
@@ -23,7 +23,7 @@
       "blokada.org": 1,
       "codeberg.org": 3,
       "gitea.angry.im": 1,
-      "github.com": 2768,
+      "github.com": 2791,
       "gitlab.com": 6,
       "joycondroid.gitbook.io": 1,
       "lsposed.zip": 1,
@@ -37,15 +37,15 @@
       "revanced.app": 1,
       "xdaforums.com": 2
     },
-    "magisk_hub_entries": 183,
-    "repository_candidates": 2580,
-    "checked_repositories": 2580,
+    "magisk_hub_entries": 182,
+    "repository_candidates": 2604,
+    "checked_repositories": 2604,
     "pending_repositories": 0,
-    "valid_module_repositories": 595,
-    "mmrl_modules": 1046,
-    "kernelsu_next_modules": 548,
-    "catalog_mmrl_modules": 564,
-    "catalog_kernelsu_next_modules": 525,
+    "valid_module_repositories": 602,
+    "mmrl_modules": 1053,
+    "kernelsu_next_modules": 555,
+    "catalog_mmrl_modules": 571,
+    "catalog_kernelsu_next_modules": 532,
     "federated_mmrl_sources": 51,
     "federated_ksu_sources": 2
   },
@@ -38564,6 +38564,462 @@
       "repository": "adamabitov0905-byte/voltkit"
     },
     {
+      "id": "56f5ad17123553a76b",
+      "name": "AndroidModsManager",
+      "url": "https://github.com/android-mods-tools/androidmodsmanager",
+      "description": "Browse, install, and update Android Mods Tools apps from GitHub releases",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/android-mods-tools/androidmodsmanager"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "android-mods-tools/androidmodsmanager"
+    },
+    {
+      "id": "0d5f36060eb4145db4",
+      "name": "AnkerX",
+      "url": "https://github.com/leluo123/ankerx",
+      "description": "LSPosed module: turn ColorOS 设备空间 into a soundcore (Liberty 5 Pro) control center - battery, ANC, EQ, spatial audio, switches. No App needed.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/leluo123/ankerx"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "leluo123/ankerx"
+    },
+    {
+      "id": "01496ba511189400f2",
+      "name": "AutoApp",
+      "url": "https://github.com/konapku0/autoapp",
+      "description": "Record Android gestures on a virtual display, arrange reusable scripts and replay them locally with OCR and image matching. Kotlin, Compose & Shizuku.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/konapku0/autoapp"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "konapku0/autoapp"
+    },
+    {
+      "id": "f198871c65fa6c2319",
+      "name": "AutoSwitch",
+      "url": "https://github.com/darshambadkar/autoswitch",
+      "description": "Android app that switches mobile data, Bluetooth and more when you leave or get back to your Wi-Fi. Uses Shizuku, no internet, no trackers.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/darshambadkar/autoswitch"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "darshambadkar/autoswitch"
+    },
+    {
+      "id": "ca8541d9dcdef7e9b7",
+      "name": "CallRecorder",
+      "url": "https://github.com/zylisor/callrecorder",
+      "description": "Personal Android call recorder: auto record calls, in-app player, ADB and Shizuku methods, no cloud",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/zylisor/callrecorder"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "zylisor/callrecorder"
+    },
+    {
+      "id": "91736308da97199665",
+      "name": "ET-SSH",
+      "url": "https://github.com/dafeiyuba/et-ssh",
+      "description": "EasyTier + Dropbear root SSH for Android (Magisk/KernelSU/APatch module) with WebUI",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/dafeiyuba/et-ssh"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "dafeiyuba/et-ssh"
+    },
+    {
+      "id": "d3d671aba92f465a2f",
+      "name": "FlymeFix",
+      "url": "https://github.com/accelerator-ow/flymefix",
+      "description": "LSPosed/Vector module for Flyme OS (Android 14) that restores stock-like notifications, background execution, JobScheduler stability, and RAM management.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/accelerator-ow/flymefix"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "accelerator-ow/flymefix"
+    },
+    {
+      "id": "c034867cc93ab0b232",
+      "name": "FreeSize",
+      "url": "https://github.com/ketley2aug/freesize",
+      "description": "Lightweight Android app window resizer designed for XR glasses and Viture Pro Neckband, with customizable aspect ratios, positioning and Shizuku-powered virtual displays.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ketley2aug/freesize"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "ketley2aug/freesize"
+    },
+    {
+      "id": "6522cda387a01d3c5e",
+      "name": "galaxy-game-diet",
+      "url": "https://github.com/oneui-mods/galaxy-game-diet",
+      "description": "KernelSU module and Kotlin Material 3 manager app for automatic zero-touch in-game CPU/VM/I/O/RAM optimization on Samsung Galaxy",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/oneui-mods/galaxy-game-diet"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "oneui-mods/galaxy-game-diet"
+    },
+    {
+      "id": "322b0371eda1e4fb3b",
+      "name": "galaxy-memory-diet",
+      "url": "https://github.com/oneui-mods/galaxy-memory-diet",
+      "description": "KernelSU module and Material 3 manager app for zero-feature-loss RAM & ZRAM tuning on Samsung Galaxy",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/oneui-mods/galaxy-memory-diet"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "oneui-mods/galaxy-memory-diet"
+    },
+    {
+      "id": "e8f16db52ce966f729",
+      "name": "jarvis-on-mobile",
+      "url": "https://github.com/kristofbaylosis0-wq/jarvis-on-mobile",
+      "description": "Silent hands-off wake-word Android voice app launcher with Vosk (AudioRecord, no Android mic chime) and Shizuku support",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/kristofbaylosis0-wq/jarvis-on-mobile"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "kristofbaylosis0-wq/jarvis-on-mobile"
+    },
+    {
+      "id": "3d520d6605acbcce25",
+      "name": "mando-facil",
+      "url": "https://github.com/ulises47123/mando-facil",
+      "description": "MandoFácil: app Android para jugar con mando a juegos que no lo reconocen (Shizuku, sin root)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ulises47123/mando-facil"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "ulises47123/mando-facil"
+    },
+    {
+      "id": "2d3ccf12d536700ba8",
+      "name": "NetControlSpeed",
+      "url": "https://github.com/yasiryi/netcontrolspeed",
+      "description": "Root-based Android app to limit internet speed and block devices connected to mobile hotspot",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/yasiryi/netcontrolspeed"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "yasiryi/netcontrolspeed"
+    },
+    {
+      "id": "dcf61cfd24ef4f8931",
+      "name": "nostos",
+      "url": "https://github.com/eid25/nostos",
+      "description": "Root-only backup and restore for Android app data: data folders, APKs, permissions, and system data (SMS, call log, contacts, Wi-Fi, Bluetooth, settings). KernelSU module included.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/eid25/nostos"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "eid25/nostos"
+    },
+    {
+      "id": "b6bb751bb9786e5a41",
+      "name": "OneUIModsManager",
+      "url": "https://github.com/oneui-mods/oneuimodsmanager",
+      "description": "Android app catalog and verified GitHub release updates for OneUI Mods",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/oneui-mods/oneuimodsmanager"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "oneui-mods/oneuimodsmanager"
+    },
+    {
+      "id": "d456bb207d6a8275ee",
+      "name": "penproto-oneplus-pad-3-erhai",
+      "url": "https://github.com/alextmfn/penproto-oneplus-pad-3-erhai",
+      "description": "PenProto — Magisk module + Android app: configurable gestures (double-tap, slides) and cursor fix for the OnePlus Stylus 2 on OnePlus Pad 3 (erhai, OPD2415, Snapdragon 8 Elite) and OxygenOS/ColorOS tablets. Tested on LineageOS 24.0 / Android 17.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/alextmfn/penproto-oneplus-pad-3-erhai"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "alextmfn/penproto-oneplus-pad-3-erhai"
+    },
+    {
+      "id": "fd054cf392ce75d2fb",
+      "name": "recordly-android-ai-studio",
+      "url": "https://github.com/dittomao/recordly-android-ai-studio",
+      "description": "AI Studio-importable mirror of TapSwoop (recordly-android ai-studio branch): root-level Android/Gradle app with committed WebView renderer assets. Canonical development is on recordly-android master.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/dittomao/recordly-android-ai-studio"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "dittomao/recordly-android-ai-studio"
+    },
+    {
+      "id": "d04291899b8e5e2915",
+      "name": "RinganLauncher-Android",
+      "url": "https://github.com/gupron98/ringanlauncher-android",
+      "description": "Ultra-lightweight (~584 KB) minimalist Android launcher with Machi-Chara, iOS 26 Liquid Glass Dock, Pocket Mode & No-Root App Killer",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/gupron98/ringanlauncher-android"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "gupron98/ringanlauncher-android"
+    },
+    {
+      "id": "990d18a7aaf3df7193",
+      "name": "secondphone",
+      "url": "https://github.com/sweetheart-dev/secondphone",
+      "description": "Let AI agents (Claude Code, Codex, ChatGPT and other MCP clients) see and control a real Android phone: open apps, read the screen, tap, type and reply to notifications. Open-source Android MCP server with one-command USB setup. No root, no PC left running.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/sweetheart-dev/secondphone"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "sweetheart-dev/secondphone"
+    },
+    {
+      "id": "8863bf4295e7c2f4a4",
+      "name": "Shizuku-Permission-Manager",
+      "url": "https://github.com/xjdnsjeje-hub/shizuku-permission-manager",
+      "description": "Android permission manager with Shizuku support to check app permissions and manage overlay settings.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/xjdnsjeje-hub/shizuku-permission-manager"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "xjdnsjeje-hub/shizuku-permission-manager"
+    },
+    {
+      "id": "560710cd0b3e37c3ca",
+      "name": "Thermanull",
+      "url": "https://github.com/yadavnikhil03/thermanull",
+      "description": "Thermal throttling control for the Nothing CMF Phone 2 Pro (Galaga, Dimensity 7300 Pro). Root module for KernelSU, APatch and Magisk with WebUI",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/yadavnikhil03/thermanull"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "yadavnikhil03/thermanull"
+    },
+    {
+      "id": "b80db02fa3c7b783e5",
+      "name": "vivo-ota-blocker",
+      "url": "https://github.com/maloy20071008-cmd/vivo-ota-blocker",
+      "description": "vivo/iQOO OTA Blocker & device-fix module for KernelSU/Magisk: auto version lifting for Funtouch/OriginOS, updater package/settings blocking, Google Play update blocking, e2ee bypass, integrity spoofing, and WebUI.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/maloy20071008-cmd/vivo-ota-blocker"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "maloy20071008-cmd/vivo-ota-blocker"
+    },
+    {
+      "id": "db4c079c865630aea5",
+      "name": "xiaomi18fold-full-aod-lsposed",
+      "url": "https://github.com/redstaro/xiaomi18fold-full-aod-lsposed",
+      "description": "LSPosed module enabling inner-screen fullscreen AOD on Xiaomi 18 Fold (HyperOS 4 / Android 17) — 小米18 Fold 内屏全屏 AOD 模块",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/redstaro/xiaomi18fold-full-aod-lsposed"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "redstaro/xiaomi18fold-full-aod-lsposed"
+    },
+    {
+      "id": "4a0b613cc048a80afe",
+      "name": "ZeroGravity",
+      "url": "https://github.com/techuouo520/zerogravity",
+      "description": "An LSPosed module (libxposed API 101) for Google Antigravity with Simplified Chinese localization, quota reset times, and multi-account quota overview.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/techuouo520/zerogravity"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "techuouo520/zerogravity"
+    },
+    {
       "id": "cc52f8fa35dcda6edd",
       "name": "⭐ KernelSU",
       "url": "https://github.com/tiann/KernelSU",
@@ -52197,10 +52653,10 @@
       "origin": "magisk_hub"
     },
     {
-      "id": "b1bba0b4cf57201b33",
+      "id": "a86158cccfbfed3201",
       "name": "CZero",
-      "url": "https://github.com/Xocio/CZero",
-      "repository": "Xocio/CZero",
+      "url": "https://github.com/Nagikun0/CZero",
+      "repository": "Nagikun0/CZero",
       "description": "A system cache cleaning and optimisation module made just for Android.",
       "category": "System Utilities",
       "provider": "github.com",
@@ -53426,22 +53882,6 @@
         "KernelSU"
       ],
       "license": "AGPL-3.0",
-      "links": [],
-      "kind": "root_module_candidate",
-      "origin": "magisk_hub"
-    },
-    {
-      "id": "c2613a00130c9aec30",
-      "name": "oneplus-8series-9r-camera-unlocker",
-      "url": "https://github.com/Magisk-Modules-Alt-Repo/oneplus-8series-9r-camera-unlocker",
-      "repository": "Magisk-Modules-Alt-Repo/oneplus-8series-9r-camera-unlocker",
-      "description": "Unlocks auxiliary cameras (ultra-wide, telephoto, macro) and up to 5-second long exposure capture in GCam and third-party camera apps on OnePlus 8, 8 Pro, 8T, and 9R.",
-      "category": "Customization",
-      "provider": "github.com",
-      "frameworks": [
-        "Magisk"
-      ],
-      "license": "GPL-2.0",
       "links": [],
       "kind": "root_module_candidate",
       "origin": "magisk_hub"
@@ -54756,5 +55196,5 @@
       "origin": "magisk_hub"
     }
   ],
-  "updated": 1798104210
+  "updated": 1798190650
 }

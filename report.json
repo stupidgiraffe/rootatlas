@@ -1,19 +1,19 @@
 {
-  "updated": 1798104210,
+  "updated": 1798190650,
   "source": "krishna3163/best-root-apps-for-android",
-  "catalog_entries": 2831,
-  "catalog_readme_entries": 2603,
+  "catalog_entries": 2854,
+  "catalog_readme_entries": 2627,
   "morphe_apks": 45,
   "tracked_extras": 0,
-  "github_repositories": 2580,
-  "checked_repositories": 2580,
+  "github_repositories": 2604,
+  "checked_repositories": 2604,
   "pending_repositories": 0,
-  "checked_this_run": 2000,
-  "verified_module_repositories": 595,
-  "mmrl_modules": 1046,
-  "kernelsu_next_modules": 548,
-  "catalog_mmrl_modules": 564,
-  "catalog_ksu_modules": 525,
+  "checked_this_run": 1199,
+  "verified_module_repositories": 602,
+  "mmrl_modules": 1053,
+  "kernelsu_next_modules": 555,
+  "catalog_mmrl_modules": 571,
+  "catalog_ksu_modules": 532,
   "federation": {
     "fetched": 46,
     "failed": 7,
@@ -27,13 +27,13 @@
       },
       {
         "kind": "mmrl",
-        "source": "https://leloubil.github.io/magisk-repo/",
+        "source": "https://misak10.github.io/mmrl-repo/",
         "status": "excluded",
         "error": "HTTPError"
       },
       {
         "kind": "mmrl",
-        "source": "https://misak10.github.io/mmrl-repo/",
+        "source": "https://leloubil.github.io/magisk-repo/",
         "status": "excluded",
         "error": "HTTPError"
       },
@@ -65,10 +65,10 @@
     "total": 53,
     "mmrl_upstream_sources": 51,
     "ksu_upstream_sources": 2,
-    "base_mmrl_modules": 564,
-    "base_ksu_modules": 525,
-    "unified_mmrl_modules": 1046,
-    "unified_ksu_modules": 548,
+    "base_mmrl_modules": 571,
+    "base_ksu_modules": 532,
+    "unified_mmrl_modules": 1053,
+    "unified_ksu_modules": 555,
     "mmrl_external_selected": 531,
     "ksu_external_selected": 23,
     "duplicate_ids_resolved": 317,
@@ -76,10 +76,10 @@
     "independent_discovery": {
       "github_queries": 8,
       "github_search_errors": [],
-      "github_search_candidates_this_run": 113,
-      "new_candidates_inspected": 6,
+      "github_search_candidates_this_run": 49,
+      "new_candidates_inspected": 1,
       "remaining_unchecked_candidates": 0,
-      "candidates_ever_checked": 290,
+      "candidates_ever_checked": 291,
       "discovered_feeds": 30,
       "discovered_mmrl_feeds": 30,
       "discovered_ksu_feeds": 0
@@ -87,31 +87,31 @@
   },
   "magisk_hub": {
     "status": "loaded",
-    "records": 262,
-    "candidates": 183,
+    "records": 261,
+    "candidates": 182,
     "additional_repositories": 42
   },
   "categories": {
     "Audio": 30,
-    "Battery & Power": 35,
+    "Battery & Power": 37,
     "Customization": 171,
-    "Development": 61,
+    "Development": 64,
     "Frameworks & Metamodules": 111,
     "Networking & DNS": 91,
-    "Other": 280,
-    "Performance & Gaming": 97,
+    "Other": 283,
+    "Performance & Gaming": 99,
     "Root & Security": 61,
-    "System Utilities": 219
+    "System Utilities": 220
   },
   "fresh": {
     "days": 30,
-    "mmrl_modules": 276,
-    "kernelsu_next_modules": 201,
+    "mmrl_modules": 277,
+    "kernelsu_next_modules": 205,
     "ksu_unknown_dates": 0
   },
   "exclusions_by_reason": {
     "ambiguous_multiple_module_ids": 22,
-    "no_latest_release": 682,
-    "no_valid_module_zip": 1049
+    "no_latest_release": 686,
+    "no_valid_module_zip": 1062
   }
 }
