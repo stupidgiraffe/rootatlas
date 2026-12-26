@@ -3,19 +3,19 @@
   "source": "https://github.com/krishna3163/best-root-apps-for-android",
   "upstream_website": "https://krishna3163.github.io/best-root-apps-for-android/",
   "summary": {
-    "total_entries": 2854,
-    "readme_entries": 2627,
+    "total_entries": 2876,
+    "readme_entries": 2649,
     "morphe_entries": 45,
     "tracker_extras": 0,
-    "unique_github_repositories": 2604,
+    "unique_github_repositories": 2626,
     "by_kind": {
       "android_app": 36,
-      "android_tool": 952,
+      "android_tool": 959,
       "lsposed": 194,
-      "lsposed_or_zygisk": 511,
+      "lsposed_or_zygisk": 517,
       "patched_apk": 45,
-      "root_module_candidate": 801,
-      "shizuku": 315
+      "root_module_candidate": 803,
+      "shizuku": 322
     },
     "by_provider": {
       "adguard.com": 1,
@@ -23,7 +23,7 @@
       "blokada.org": 1,
       "codeberg.org": 3,
       "gitea.angry.im": 1,
-      "github.com": 2791,
+      "github.com": 2813,
       "gitlab.com": 6,
       "joycondroid.gitbook.io": 1,
       "lsposed.zip": 1,
@@ -38,14 +38,14 @@
       "xdaforums.com": 2
     },
     "magisk_hub_entries": 182,
-    "repository_candidates": 2604,
-    "checked_repositories": 2604,
+    "repository_candidates": 2626,
+    "checked_repositories": 2626,
     "pending_repositories": 0,
-    "valid_module_repositories": 602,
-    "mmrl_modules": 1053,
-    "kernelsu_next_modules": 555,
-    "catalog_mmrl_modules": 571,
-    "catalog_kernelsu_next_modules": 532,
+    "valid_module_repositories": 605,
+    "mmrl_modules": 1059,
+    "kernelsu_next_modules": 558,
+    "catalog_mmrl_modules": 574,
+    "catalog_kernelsu_next_modules": 535,
     "federated_mmrl_sources": 51,
     "federated_ksu_sources": 2
   },
@@ -39020,6 +39020,424 @@
       "repository": "techuouo520/zerogravity"
     },
     {
+      "id": "123c11960468e60ef2",
+      "name": "absolute-zero",
+      "url": "https://github.com/naeembolchhi/absolute-zero",
+      "description": "A fork of SuperFreezZ that force-stops background apps on-demand. Includes Shizuku integration, new UI, and targets newer Android versions.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/naeembolchhi/absolute-zero"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "naeembolchhi/absolute-zero"
+    },
+    {
+      "id": "22bb2fca5baaf2ffd1",
+      "name": "Appndroid-Store",
+      "url": "https://github.com/iq200y/appndroid-store",
+      "description": "An open-source, iOS-inspired Android App Store built with Kotlin, Jetpack Compose, and real-time Liquid Glass GPU refraction. Features multi-mirror downloads, Shizuku/Root silent installs & auto-updates.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/iq200y/appndroid-store"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "iq200y/appndroid-store"
+    },
+    {
+      "id": "24fab05cd1b1661679",
+      "name": "edgeswitch",
+      "url": "https://github.com/tbzmike/edgeswitch",
+      "description": "EdgeSwitch is a lightweight, open-source Android sidebar for app switching, shortcuts, phone search, and freezing apps with Shizuku.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/tbzmike/edgeswitch"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "tbzmike/edgeswitch"
+    },
+    {
+      "id": "2cd9d4c33dd7647510",
+      "name": "GoogleDiscoverBridge",
+      "url": "https://github.com/entr0pia/googlediscoverbridge",
+      "description": "Headless LSPosed module restoring Google Discover feed on third-party Android launchers (Google App v17.83+)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/entr0pia/googlediscoverbridge"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "entr0pia/googlediscoverbridge"
+    },
+    {
+      "id": "420a21951be1271d3b",
+      "name": "hyper-island",
+      "url": "https://github.com/nerufuyo/hyper-island",
+      "description": "Puts the notifications of any Android app in the HyperOS island on Xiaomi phones, with themes, widgets and mute profiles. A fork of HyperBridge.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/nerufuyo/hyper-island"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "nerufuyo/hyper-island"
+    },
+    {
+      "id": "4882fc4a79f3b46c0b",
+      "name": "iDroid",
+      "url": "https://github.com/tiann/idroid",
+      "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/tiann/idroid"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "tiann/idroid"
+    },
+    {
+      "id": "50d809fcc2590d85fd",
+      "name": "jace-os-android",
+      "url": "https://github.com/okjace/jace-os-android",
+      "description": "Jace OS for Android: Sign in with Jace and install or update Jace's apps (no root needed)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/okjace/jace-os-android"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "okjace/jace-os-android"
+    },
+    {
+      "id": "d6987b11524283473b",
+      "name": "Kairo",
+      "url": "https://github.com/cognitiveshadows03/kairo",
+      "description": "A Shizuku-based Android app that reads the real hidden telephony state, lets you design a fake SIM profile",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/cognitiveshadows03/kairo"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "cognitiveshadows03/kairo"
+    },
+    {
+      "id": "37f88112aa940315fc",
+      "name": "ksu-selinux-filter",
+      "url": "https://github.com/wqhlgr/ksu-selinux-filter",
+      "description": "Lock-free native-passthrough SELinux context/access/procattr/xattr filter module for KernelSU (Android 12-17 GKI)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/wqhlgr/ksu-selinux-filter"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "wqhlgr/ksu-selinux-filter"
+    },
+    {
+      "id": "24fd8c141a8417561a",
+      "name": "linuxify-app",
+      "url": "https://github.com/bilal140202/linuxify-app",
+      "description": "Linuxify for Android — official landing page & APK release mirror. Real Ubuntu userspace + real terminal on your device. No root. Production source: superz1402/linuxify",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/bilal140202/linuxify-app"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "bilal140202/linuxify-app"
+    },
+    {
+      "id": "fd18fa29282ffb6a37",
+      "name": "NotificationLimitExpander",
+      "url": "https://github.com/orel6505/notificationlimitexpander",
+      "description": "Xposed module for Vector/LSPosed to allow android to show up more notifications",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/orel6505/notificationlimitexpander"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "orel6505/notificationlimitexpander"
+    },
+    {
+      "id": "a8f65476f6caa6cddc",
+      "name": "OriginGenie",
+      "url": "https://github.com/proshiv85-byte/origingenie",
+      "description": "Genie app open/close animation for vivo's OriginOS 7 launcher (LSPosed module)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/proshiv85-byte/origingenie"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "proshiv85-byte/origingenie"
+    },
+    {
+      "id": "2cc205fa7fdfd635c7",
+      "name": "panvkbase",
+      "url": "https://github.com/theonuverse/panvkbase",
+      "description": "PanVK (Mesa Vulkan) on Android's mali_kbase for Mali GPUs, without root: for Termux, Fedora (KDE Plasma) and DroidDeck (Steam). With Pave, an app that shows a Linux desktop.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/theonuverse/panvkbase"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "theonuverse/panvkbase"
+    },
+    {
+      "id": "b193868c252339bb5b",
+      "name": "qin_F22",
+      "url": "https://github.com/elonuziel/qin_f22",
+      "description": "Qin F22 Pro (DumberOS 21 / Android 14) fixes, Magisk modules, source code, and step-by-step guides",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/elonuziel/qin_f22"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "elonuziel/qin_f22"
+    },
+    {
+      "id": "11c87c86c1d63bff9b",
+      "name": "ShieldAFR",
+      "url": "https://github.com/johanst21/shieldafr",
+      "description": "Self-contained Auto Frame Rate (AFR) app for NVIDIA Shield TV (Android 11 / mdarcy) — no root, no AccessibilityService, no Shizuku.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/johanst21/shieldafr"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "johanst21/shieldafr"
+    },
+    {
+      "id": "543b5e71e6d1ae9b30",
+      "name": "standby-bucket-manager",
+      "url": "https://github.com/bvans/standby-bucket-manager",
+      "description": "Manage Android App Standby Buckets (including system apps) via Shizuku",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/bvans/standby-bucket-manager"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "bvans/standby-bucket-manager"
+    },
+    {
+      "id": "4f4eef9b1ffb26a4ff",
+      "name": "thumbwire",
+      "url": "https://github.com/clearlycoding/thumbwire",
+      "description": "Let Claude use your Android phone, by text or voice. One open-source app: no root, no computer.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/clearlycoding/thumbwire"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "clearlycoding/thumbwire"
+    },
+    {
+      "id": "352f391f12750e81bd",
+      "name": "ufcs-charging-guard",
+      "url": "https://github.com/pandaf159/ufcs-charging-guard",
+      "description": "Root module that stops third-party UFCS chargers disconnecting every few seconds on Oplus phones (OnePlus/OPPO/realme) by auto-capping charge rate. WebUI + manual override.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/pandaf159/ufcs-charging-guard"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "pandaf159/ufcs-charging-guard"
+    },
+    {
+      "id": "ab681608c8e556407a",
+      "name": "umbra-stealth",
+      "url": "https://github.com/partofcosmos-site/umbra-stealth",
+      "description": "Rootless Android app that turns off AMOLED panels at the hardware level via Shizuku while keeping apps awake.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/partofcosmos-site/umbra-stealth"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "partofcosmos-site/umbra-stealth"
+    },
+    {
+      "id": "9b44f30f6dcd7be5ad",
+      "name": "WeChatExport",
+      "url": "https://github.com/x0wlx/wechatexport",
+      "description": "A lightweight LSPosed module (libxposed API 102) to export WeChat chat history locally as HTML, TXT, and JSON. \\| 轻量微信聊天记录本地导出模块，纯本地无联网，支持全量/选人导出 HTML、TXT、JSON。",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/x0wlx/wechatexport"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "x0wlx/wechatexport"
+    },
+    {
+      "id": "9c2398d8540a162942",
+      "name": "WhatsApp-Permanent-About",
+      "url": "https://github.com/siyue-lu/whatsapp-permanent-about",
+      "description": "LSPosed/Xposed module that makes your WhatsApp About (status text) permanent so it never expires. Uses DexKit to find the obfuscated method at runtime, so it keeps working across WhatsApp updates",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/siyue-lu/whatsapp-permanent-about"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "siyue-lu/whatsapp-permanent-about"
+    },
+    {
+      "id": "26fbbadc9d5e5be148",
+      "name": "Xposedtest",
+      "url": "https://github.com/h2268/xposedtest",
+      "description": "Android Xposed / LSPosed module collection",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/h2268/xposedtest"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "h2268/xposedtest"
+    },
+    {
       "id": "cc52f8fa35dcda6edd",
       "name": "⭐ KernelSU",
       "url": "https://github.com/tiann/KernelSU",
@@ -55196,5 +55614,5 @@
       "origin": "magisk_hub"
     }
   ],
-  "updated": 1798190650
+  "updated": 1798276990
 }

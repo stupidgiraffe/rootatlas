@@ -1032,6 +1032,10 @@
       "kind": "catalog",
       "url": "https://github.com/KernelSU-Next/KPatch-Next-Module"
     },
+    "ksu_selinux_filter": {
+      "kind": "catalog",
+      "url": "https://github.com/wqhlgr/ksu-selinux-filter"
+    },
     "lan-cloak": {
       "kind": "catalog",
       "url": "https://github.com/nikakvo/lan-cloak-arm64"
@@ -1269,8 +1273,8 @@
       "url": "https://shamratrh-web.github.io/mmrl-repo/"
     },
     "netproxy": {
-      "kind": "mmrl",
-      "url": "https://mmrl.dev/repo/ksu/"
+      "kind": "catalog",
+      "url": "https://github.com/Fanju6/NetProxy-Magisk"
     },
     "netproxy_xray": {
       "kind": "catalog",
@@ -1551,6 +1555,10 @@
     "py2droid": {
       "kind": "catalog",
       "url": "https://github.com/Mrakorez/py2droid"
+    },
+    "qin_gestures": {
+      "kind": "catalog",
+      "url": "https://github.com/elonuziel/qin_f22"
     },
     "Quad9DNS4Magisk": {
       "kind": "catalog",
@@ -1935,6 +1943,10 @@
     "uburoot": {
       "kind": "catalog",
       "url": "https://github.com/reinanbr/uburoot"
+    },
+    "ufcs_cooldown_guard": {
+      "kind": "catalog",
+      "url": "https://github.com/pandaf159/ufcs-charging-guard"
     },
     "ultra_performance": {
       "kind": "catalog",
@@ -3560,6 +3572,10 @@
       "kind": "mmrl",
       "url": "https://zelect0r.github.io/zamr/"
     },
+    "altdusb": {
+      "kind": "mmrl",
+      "url": "https://mmrl.dev/repo/ksu/"
+    },
     "ancli": {
       "kind": "mmrl",
       "url": "https://mmrl.dev/repo/ksu/"
@@ -4009,6 +4025,14 @@
       "url": "https://zelect0r.github.io/zamr/"
     },
     "opcamera_6_6t": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "gms-optimizer-reborn": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "lmk-controller": {
       "kind": "mmrl",
       "url": "https://zelect0r.github.io/zamr/"
     },
@@ -4530,7 +4554,9 @@
     "ssmcp-magisk": 1,
     "fusehide": 1,
     "sui": 1,
-    "opcamera_6_6t": 1
+    "opcamera_6_6t": 1,
+    "gms-optimizer-reborn": 1,
+    "lmk-controller": 1
   },
   "ksu_origins": {
     "https://github.com/rrr333nnn333/brene": "catalog",
@@ -4774,6 +4800,7 @@
     "https://github.com/n3kkod4rk/kernelwifi": "catalog",
     "https://github.com/tbc0309/kpa-modules": "catalog",
     "https://github.com/kernelsu-next/kpatch-next-module": "catalog",
+    "https://github.com/wqhlgr/ksu-selinux-filter": "catalog",
     "https://github.com/nikakvo/lan-cloak-arm64": "catalog",
     "https://github.com/albatrossmicrosystems/lazarus-xposed": "catalog",
     "https://github.com/k3v1991/level3dns4magisk": "catalog",
@@ -4898,6 +4925,7 @@
     "https://github.com/xposed-modules-repo/com.wowsoftware.hidemyandroid": "catalog",
     "https://github.com/xposed-modules-repo/net.wowsoftware.hidemyemulator": "catalog",
     "https://github.com/mrakorez/py2droid": "catalog",
+    "https://github.com/elonuziel/qin_f22": "catalog",
     "https://github.com/k3v1991/quad9dns4magisk": "catalog",
     "https://github.com/literallyaxo/quest2-touch-on-quest3": "catalog",
     "https://github.com/zg089/re-malwack": "catalog",
@@ -4988,6 +5016,7 @@
     "https://github.com/magisk-modules-alt-repo/ttf-twemoji": "catalog",
     "https://github.com/deserthouse/twemoji-resurrection": "catalog",
     "https://github.com/magisk-modules-repo/twrp-keep": "catalog",
+    "https://github.com/pandaf159/ufcs-charging-guard": "catalog",
     "https://github.com/hafiezanarman/ultra-performance": "catalog",
     "https://github.com/corruptnova/unbound-dns-module": "catalog",
     "https://github.com/1ndevelopment/unisoc_gsi_callfix": "catalog",
