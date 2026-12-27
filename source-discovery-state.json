@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": 1798276990,
+  "generated": 1798363372,
   "repositories": {
     "cabiamdos/my-mmrl-repository": {
       "kind": "mmrl",
@@ -723,7 +723,7 @@
       "status": "unmatched",
       "repository": "nikakvo/Trust-User-Certs",
       "last_error": "HTTPError",
-      "checked": 1796290337
+      "checked": 1798363372
     },
     "nikakvo/sqlite3-android-arm64-only": {
       "kind": "none",
@@ -744,7 +744,7 @@
       "status": "unmatched",
       "repository": "mystivara-creator/CoreFlow-Engine",
       "last_error": "HTTPError",
-      "checked": 1796290337
+      "checked": 1798363372
     },
     "onyxzygisk/onyxzygisk": {
       "kind": "none",
@@ -978,7 +978,7 @@
       "status": "unmatched",
       "repository": "Magisk-Modules-Alt-Repo/COPG",
       "last_error": "HTTPError",
-      "checked": 1797067589
+      "checked": 1798363372
     },
     "divitmittal/awesome": {
       "kind": "none",
@@ -1020,7 +1020,7 @@
       "status": "unmatched",
       "repository": "SukiSU-Community/modules-site",
       "last_error": "HTTPError",
-      "checked": 1796981347
+      "checked": 1798363372
     },
     "uzbforce/treble-rro-creator": {
       "kind": "none",
@@ -1055,7 +1055,7 @@
       "status": "unmatched",
       "repository": "nikakvo/developer-option-persist",
       "last_error": "HTTPError",
-      "checked": 1796635716
+      "checked": 1798363372
     },
     "nikakvo/dnscrypt-proxy-android-arm64-only": {
       "kind": "none",
@@ -1069,7 +1069,7 @@
       "status": "unmatched",
       "repository": "nikakvo/gps-locker",
       "last_error": "HTTPError",
-      "checked": 1795339377
+      "checked": 1798363372
     },
     "fynks/awesome-kernelsu": {
       "kind": "none",
@@ -1098,7 +1098,7 @@
       "status": "unmatched",
       "repository": "AlirezaParsi/COPG",
       "last_error": "HTTPError",
-      "checked": 1797067589
+      "checked": 1798363372
     },
     "rama-x2/gms-breaker-miyabi-core": {
       "kind": "none",
@@ -1262,7 +1262,7 @@
       "status": "unmatched",
       "repository": "corruptnova/Unbound-DNS-Module",
       "last_error": "HTTPError",
-      "checked": 1796981347
+      "checked": 1798363372
     },
     "vd171/vd-backup": {
       "kind": "none",
@@ -1339,7 +1339,7 @@
       "status": "unmatched",
       "repository": "veLbin67/XINLAev",
       "last_error": "HTTPError",
-      "checked": 1795944197
+      "checked": 1798363372
     },
     "vd171/vdliveupdate": {
       "kind": "none",
@@ -1465,7 +1465,7 @@
       "status": "unmatched",
       "repository": "itswill00/HyperDL",
       "last_error": "HTTPError",
-      "checked": 1796290337
+      "checked": 1798363372
     },
     "jikocuek/sukisuu": {
       "kind": "none",
@@ -1542,7 +1542,7 @@
       "status": "unmatched",
       "repository": "yadavnikhil03/GameUnlocker",
       "last_error": "HTTPError",
-      "checked": 1796334618
+      "checked": 1798363372
     },
     "0xprosto/vivo-ota-guard": {
       "kind": "none",
@@ -1689,7 +1689,7 @@
       "status": "unmatched",
       "repository": "official-Arvind/ruby-ultra-tune",
       "last_error": "HTTPError",
-      "checked": 1796981347
+      "checked": 1798363372
     },
     "k4tt1308/ghostfreezerapp-": {
       "kind": "none",
@@ -1717,7 +1717,7 @@
       "status": "unmatched",
       "repository": "ukriu/HyperUnlocked",
       "last_error": "HTTPError",
-      "checked": 1796981347
+      "checked": 1798363372
     },
     "cq61tech/emojihub": {
       "kind": "none",
@@ -1738,7 +1738,7 @@
       "status": "unmatched",
       "repository": "HSSkyBoy/NyaZygisk",
       "last_error": "HTTPError",
-      "checked": 1796981347
+      "checked": 1798363372
     },
     "jon2g/rootshellrunner": {
       "kind": "none",
@@ -2068,6 +2068,90 @@
       "repository": "bnsmb/Magisk-Module-with-compression-tools-for-Android",
       "last_error": "HTTPError",
       "checked": 1798190650
+    },
+    "ezzeldine-m/ezzeldine-zygisk": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "Ezzeldine-M/Ezzeldine-Zygisk",
+      "last_error": "HTTPError",
+      "checked": 1798363372
+    },
+    "hao553/fnn": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "hao553/Fnn",
+      "last_error": "HTTPError",
+      "checked": 1798363372
+    },
+    "nuan-feng0/nf-charge-limit": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "Nuan-Feng0/nf-charge-limit",
+      "last_error": "HTTPError",
+      "checked": 1798363372
+    },
+    "iq-harry7/module-recovery-flasher": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "IQ-HARRY7/Module-Recovery-Flasher",
+      "last_error": "HTTPError",
+      "checked": 1798363372
+    },
+    "nuan-feng0/nf-app-manager": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "Nuan-Feng0/nf-app-manager",
+      "last_error": "HTTPError",
+      "checked": 1798363372
+    },
+    "konayame774/hyperos-side-slide-prev-app": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "KonAyame774/hyperos-side-slide-prev-app",
+      "last_error": "HTTPError",
+      "checked": 1798363372
+    },
+    "onnxscibroccoli/kit4inita145g": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "onnxscibroccoli/kit4initA145g",
+      "last_error": "HTTPError",
+      "checked": 1798363372
+    },
+    "alextmfn/penproto-oneplus-pad-3-erhai": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "AlexTMFN/penproto-oneplus-pad-3-erhai",
+      "last_error": "URLError",
+      "checked": 1798363372
+    },
+    "tamwai/vnt2tunkit": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "Tamwai/vnt2tunkit",
+      "last_error": "HTTPError",
+      "checked": 1798363372
+    },
+    "xingling66666/blockdeviceguardian": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "xingling66666/BlockDeviceGuardian",
+      "last_error": "HTTPError",
+      "checked": 1798363372
+    },
+    "xushanzhenxun2233/charge-limit": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "xushanzhenxun2233/charge-limit",
+      "last_error": "HTTPError",
+      "checked": 1798363372
+    },
+    "yedu1337/hyperwing": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "yedu1337/HyperWing",
+      "last_error": "HTTPError",
+      "checked": 1798363372
     }
   }
 }

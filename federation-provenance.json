@@ -168,6 +168,10 @@
       "kind": "catalog",
       "url": "https://github.com/mirsella/aod-battery-saver-override"
     },
+    "aodkeepon": {
+      "kind": "catalog",
+      "url": "https://github.com/bluegradienthorizon/aodkeepon"
+    },
     "system_app_nuker": {
       "kind": "mmrl",
       "url": "https://mmrl.dev/repo/"
@@ -379,10 +383,6 @@
     "cj7x_mlbb_boost": {
       "kind": "catalog",
       "url": "https://github.com/hafiezanarman/cj7x-mlbb-boost-universal-v1.1.0"
-    },
-    "clear_by_skypin": {
-      "kind": "catalog",
-      "url": "https://github.com/skypin969/clear-by-skypin"
     },
     "wipe_cache": {
       "kind": "catalog",
@@ -776,6 +776,10 @@
       "kind": "catalog",
       "url": "https://github.com/hafiezanarman/gaming-tweak-v1.0.0"
     },
+    "geergit_zygisk": {
+      "kind": "catalog",
+      "url": "https://github.com/pyshivam/geergit-discussion"
+    },
     "gemini_default_assistant_keeper": {
       "kind": "catalog",
       "url": "https://github.com/arimacose/keep_default_assistant_as_gemini"
@@ -799,6 +803,10 @@
     "unlimitedphotos": {
       "kind": "catalog",
       "url": "https://github.com/Rev4N1/GPhotosUnlimited"
+    },
+    "google_sans_a17": {
+      "kind": "catalog",
+      "url": "https://github.com/mangtianya/googlesans-android17-ksu"
     },
     "wallet_cardart": {
       "kind": "catalog",
@@ -911,10 +919,6 @@
     "hyperos-accessibility-fix": {
       "kind": "catalog",
       "url": "https://github.com/chickendrop89/hyperos-accessibility-fix"
-    },
-    "hyperos_aosp_packageinstaller": {
-      "kind": "catalog",
-      "url": "https://github.com/ayankarmakar913/hyperos-aosp-packageinstaller"
     },
     "HyperUnlocked": {
       "kind": "catalog",
@@ -1031,10 +1035,6 @@
     "KPatch-Next": {
       "kind": "catalog",
       "url": "https://github.com/KernelSU-Next/KPatch-Next-Module"
-    },
-    "ksu_selinux_filter": {
-      "kind": "catalog",
-      "url": "https://github.com/wqhlgr/ksu-selinux-filter"
     },
     "lan-cloak": {
       "kind": "catalog",
@@ -1575,6 +1575,14 @@
     "Re-Malwack": {
       "kind": "catalog",
       "url": "https://github.com/ZG089/Re-Malwack"
+    },
+    "nx809j_reboot_linux": {
+      "kind": "catalog",
+      "url": "https://github.com/reixo0/android-reboot-to-linux"
+    },
+    "rm12_wifi7_rfctl": {
+      "kind": "catalog",
+      "url": "https://github.com/vv-b0y/redmagic-12-pro-wifi7-inject"
     },
     "statusbar-fix-obsidian": {
       "kind": "catalog",
@@ -3540,6 +3548,10 @@
       "kind": "mmrl",
       "url": "https://mmrl.dev/repo/"
     },
+    "nextboard": {
+      "kind": "mmrl",
+      "url": "https://mmrl.dev/repo/"
+    },
     "nextsusfs": {
       "kind": "mmrl",
       "url": "https://mmrl.dev/repo/"
@@ -4242,7 +4254,7 @@
     "AshLooper": 1,
     "Custom-Certificate-Authorities": 1,
     "DynamicSystemTweaks": 1,
-    "HyperUnlocked": 2,
+    "HyperUnlocked": 3,
     "Infamick_script": 1,
     "NovaInstaller": 1,
     "ZRAM-Module": 3,
@@ -4409,6 +4421,7 @@
     "meta-overlayfsx": 1,
     "microg_installer_revived_again": 1,
     "misnomer": 1,
+    "nextboard": 1,
     "nextsusfs": 1,
     "psh": 1,
     "qgcP03aUu-Rq": 1,
@@ -4598,6 +4611,7 @@
     "https://github.com/rgws-liulai/any_ca": "catalog",
     "https://github.com/rgws-liulai/anykeybox_module": "catalog",
     "https://github.com/mirsella/aod-battery-saver-override": "catalog",
+    "https://github.com/bluegradienthorizon/aodkeepon": "catalog",
     "https://github.com/chisewaguri/systemapp_nuker": "catalog",
     "https://github.com/maventra-dev/app-vibration-control": "catalog",
     "https://github.com/cinitdev/appopt": "catalog",
@@ -4645,7 +4659,6 @@
     "https://github.com/magisk-modules-alt-repo/chroot-distro": "catalog",
     "https://github.com/hafiezanarman/game-engine-": "catalog",
     "https://github.com/hafiezanarman/cj7_tweak": "catalog",
-    "https://github.com/skypin969/clear-by-skypin": "catalog",
     "https://github.com/flycom-e/clearbox": "catalog",
     "https://github.com/as-tsaqib/cliproxyapi-module": "catalog",
     "https://github.com/tsaqb/cliproxyapi-android": "catalog",
@@ -4740,12 +4753,14 @@
     "https://github.com/youtiaoll1745055735-afk/gameshield": "catalog",
     "https://github.com/denniswung/gamepaddex": "catalog",
     "https://github.com/hafiezanarman/gaming-tweak-v1.0.0": "catalog",
+    "https://github.com/pyshivam/geergit-discussion": "catalog",
     "https://github.com/arimacose/keep_default_assistant_as_gemini": "catalog",
     "https://github.com/kahramanedit/magisk-gifboot": "catalog",
     "https://github.com/vaccreate/glyphkeeper": "catalog",
     "https://github.com/dioedh/google-accelerator": "catalog",
     "https://github.com/index1080/googlepasskeyredirect": "catalog",
     "https://github.com/rev4n1/gphotosunlimited": "catalog",
+    "https://github.com/mangtianya/googlesans-android17-ksu": "catalog",
     "https://github.com/andyching168/gwallet-cardart": "catalog",
     "https://github.com/nikakvo/gps-locker": "catalog",
     "https://github.com/caullenomdahl/grab-netprinter": "catalog",
@@ -4771,7 +4786,6 @@
     "https://github.com/yudharn/hypercool": "catalog",
     "https://github.com/xe-ark/sbc-xq-hyperos": "catalog",
     "https://github.com/como-cuando-que/poco-x7-pro-hyperos4-ksu-modules": "catalog",
-    "https://github.com/ayankarmakar913/hyperos-aosp-packageinstaller": "catalog",
     "https://github.com/ukriu/hyperunlocked": "catalog",
     "https://github.com/leohearts/i-dont-want-to-catch-up": "catalog",
     "https://github.com/j-hc/ih8securelock": "catalog",
@@ -4800,7 +4814,6 @@
     "https://github.com/n3kkod4rk/kernelwifi": "catalog",
     "https://github.com/tbc0309/kpa-modules": "catalog",
     "https://github.com/kernelsu-next/kpatch-next-module": "catalog",
-    "https://github.com/wqhlgr/ksu-selinux-filter": "catalog",
     "https://github.com/nikakvo/lan-cloak-arm64": "catalog",
     "https://github.com/albatrossmicrosystems/lazarus-xposed": "catalog",
     "https://github.com/k3v1991/level3dns4magisk": "catalog",
@@ -4858,14 +4871,13 @@
     "https://github.com/danglvk/hide-navbar": "catalog",
     "https://github.com/magisk-modules-alt-repo/hidenavbar": "catalog",
     "https://github.com/rem01gaming/net-switch": "catalog",
-    "https://github.com/fanju6/netproxy-magisk": "catalog",
-    "https://github.com/netproxy-project/netproxy": "catalog",
     "https://github.com/bnsmb/magisk-module-with-network-tools": "catalog",
     "https://github.com/kaixenberg/nidhiwakelockblocker": "catalog",
     "https://github.com/briclyaz/nlsound": "catalog",
     "https://github.com/briclyaz/nlsound_module_qcom": "catalog",
     "https://github.com/chandr1000/nm-compat-scanner": "catalog",
     "https://github.com/ymuuuu/noemulator": "catalog",
+    "https://github.com/bouteillepleine/nomount-suite": "catalog",
     "https://github.com/codertcy/nomount-user-certs": "catalog",
     "https://github.com/lzghzr/apatch_kpm": "catalog",
     "https://github.com/cheems-boop/nortc-leak": "catalog",
@@ -4929,6 +4941,8 @@
     "https://github.com/k3v1991/quad9dns4magisk": "catalog",
     "https://github.com/literallyaxo/quest2-touch-on-quest3": "catalog",
     "https://github.com/zg089/re-malwack": "catalog",
+    "https://github.com/reixo0/android-reboot-to-linux": "catalog",
+    "https://github.com/vv-b0y/redmagic-12-pro-wifi7-inject": "catalog",
     "https://github.com/moloo4ni/statusbar-fix-obsidian": "catalog",
     "https://github.com/maoyuna0w0/redreply-kernelsu-module": "catalog",
     "https://github.com/cyanide-zh/remove_external_display_confirmation": "catalog",
@@ -5116,6 +5130,7 @@
     "https://github.com/najip/rkp-mfr-auto-match": "KernelSU Next official open-source",
     "https://github.com/escareal/escareal-wechat": "KernelSU Next official open-source",
     "https://github.com/yuppiesnotzhuhao/play_keep": "KernelSU Next official open-source",
-    "https://github.com/fenta4333/skyward_helper": "KernelSU Next official open-source"
+    "https://github.com/fenta4333/skyward_helper": "KernelSU Next official open-source",
+    "https://github.com/alirezaparsi/nextboard": "KernelSU Next official open-source"
   }
 }

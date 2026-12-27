@@ -3,19 +3,19 @@
   "source": "https://github.com/krishna3163/best-root-apps-for-android",
   "upstream_website": "https://krishna3163.github.io/best-root-apps-for-android/",
   "summary": {
-    "total_entries": 2876,
-    "readme_entries": 2649,
+    "total_entries": 2903,
+    "readme_entries": 2677,
     "morphe_entries": 45,
     "tracker_extras": 0,
-    "unique_github_repositories": 2626,
+    "unique_github_repositories": 2654,
     "by_kind": {
       "android_app": 36,
-      "android_tool": 959,
+      "android_tool": 969,
       "lsposed": 194,
-      "lsposed_or_zygisk": 517,
+      "lsposed_or_zygisk": 526,
       "patched_apk": 45,
-      "root_module_candidate": 803,
-      "shizuku": 322
+      "root_module_candidate": 806,
+      "shizuku": 327
     },
     "by_provider": {
       "adguard.com": 1,
@@ -23,7 +23,7 @@
       "blokada.org": 1,
       "codeberg.org": 3,
       "gitea.angry.im": 1,
-      "github.com": 2813,
+      "github.com": 2840,
       "gitlab.com": 6,
       "joycondroid.gitbook.io": 1,
       "lsposed.zip": 1,
@@ -37,15 +37,15 @@
       "revanced.app": 1,
       "xdaforums.com": 2
     },
-    "magisk_hub_entries": 182,
-    "repository_candidates": 2626,
-    "checked_repositories": 2626,
+    "magisk_hub_entries": 181,
+    "repository_candidates": 2654,
+    "checked_repositories": 2654,
     "pending_repositories": 0,
-    "valid_module_repositories": 605,
-    "mmrl_modules": 1059,
-    "kernelsu_next_modules": 558,
-    "catalog_mmrl_modules": 574,
-    "catalog_kernelsu_next_modules": 535,
+    "valid_module_repositories": 607,
+    "mmrl_modules": 1062,
+    "kernelsu_next_modules": 560,
+    "catalog_mmrl_modules": 576,
+    "catalog_kernelsu_next_modules": 536,
     "federated_mmrl_sources": 51,
     "federated_ksu_sources": 2
   },
@@ -39438,6 +39438,538 @@
       "repository": "h2268/xposedtest"
     },
     {
+      "id": "bd97851e10f3be6ea4",
+      "name": "AA-Waze-Phone-Map-Unlock",
+      "url": "https://github.com/nightmean/aa-waze-phone-map-unlock",
+      "description": "Minimal LSPosed module that keeps Waze active on your phone while connected to Android Auto.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/nightmean/aa-waze-phone-map-unlock"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "nightmean/aa-waze-phone-map-unlock"
+    },
+    {
+      "id": "54e643f6ae2ae97b1f",
+      "name": "all-screenshots",
+      "url": "https://github.com/abhi123vj/all-screenshots",
+      "description": "LSPosed module for Android 17: screenshots and screen recordings in apps that block them. Runs only in System Framework.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/abhi123vj/all-screenshots"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "abhi123vj/all-screenshots"
+    },
+    {
+      "id": "67ab273fb538458123",
+      "name": "aodkeepon",
+      "url": "https://github.com/bluegradienthorizon/aodkeepon",
+      "description": "LSPosed module and KernelSU wrapper with AOD/doze compatibility fixes for HyperOS 4 (Android 17) on the Android 15 marble base",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/bluegradienthorizon/aodkeepon"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "bluegradienthorizon/aodkeepon"
+    },
+    {
+      "id": "1b498c610860af01f0",
+      "name": "boot2nd",
+      "url": "https://github.com/icantleaveyou/boot2nd",
+      "description": "KernelSU module: replace boot second screen with any image/video (WebUI)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/icantleaveyou/boot2nd"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "icantleaveyou/boot2nd"
+    },
+    {
+      "id": "082960eef1e443bf4c",
+      "name": "byd-ble-proximity-lsp",
+      "url": "https://github.com/jellypoi/byd-ble-proximity-lsp",
+      "description": "LSPosed module + companion app for hands-free BYD BLE key unlock/lock (unofficial research)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/jellypoi/byd-ble-proximity-lsp"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "jellypoi/byd-ble-proximity-lsp"
+    },
+    {
+      "id": "9c12a81793d6a1753e",
+      "name": "ClipGuard",
+      "url": "https://github.com/delmuratjan/clipguard",
+      "description": "LSPosed 模块：拦截应用读取剪贴板，阻止国产 App 窥探你的剪贴板 \\| LSPosed module that blocks apps from reading your clipboard",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/delmuratjan/clipguard"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "delmuratjan/clipguard"
+    },
+    {
+      "id": "53d250c95064f60783",
+      "name": "codex-go",
+      "url": "https://github.com/chongyangzhang92-hub/codex-go",
+      "description": "Run Codex CLI on Android. Get Skydive-style live screen sharing and voice control with any supported model. No ChatGPT sign-in required. Let an AI agent use apps on virtual screens while you keep using your phone. Watch the 20-second Taobao demo with captions in 9 languages.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/chongyangzhang92-hub/codex-go"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "chongyangzhang92-hub/codex-go"
+    },
+    {
+      "id": "210aee7c53b770febb",
+      "name": "DroidLivre",
+      "url": "https://github.com/ddamasceno785-cloud/droidlivre",
+      "description": "Loja de apps livres estilo F-Droid com instalador Shizuku, tema claro/escuro e lojas personalizadas",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ddamasceno785-cloud/droidlivre"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "ddamasceno785-cloud/droidlivre"
+    },
+    {
+      "id": "0612b8fc01f84e43f6",
+      "name": "eggy120",
+      "url": "https://github.com/fiyingcar/eggy120",
+      "description": "egg120 - Eggy Party 120fps patcher: no-root helper app (Shizuku) + LSPosed module, dual channel, hardened. Study only, see DISCLAIMER.md",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/fiyingcar/eggy120"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "fiyingcar/eggy120"
+    },
+    {
+      "id": "bcdd6042b194607295",
+      "name": "elish-hyperos4-d09-fixes",
+      "url": "https://github.com/shuo12138666/elish-hyperos4-d09-fixes",
+      "description": "Xiaomi Pad 5 Pro (elish) HyperOS 4 (D09 / Android 17) fixes, KernelSU module suite & verification logs",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/shuo12138666/elish-hyperos4-d09-fixes"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "shuo12138666/elish-hyperos4-d09-fixes"
+    },
+    {
+      "id": "3d62a9c824f1261edd",
+      "name": "gmsguard",
+      "url": "https://github.com/snipyer/gmsguard",
+      "description": "Fix delayed notifications on Xiaomi HyperOS: stops the system from freezing Google Play Services (GMS), so FCM push notifications arrive while the phone is locked, not only after unlocking. Android app, no root or Shizuku.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/snipyer/gmsguard"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "snipyer/gmsguard"
+    },
+    {
+      "id": "8d37a9542626ba2698",
+      "name": "GoogleSans-Android17-KSU",
+      "url": "https://github.com/mangtianya/googlesans-android17-ksu",
+      "description": "Systemless Google Sans Flex KernelSU module for Android 17 (dynamic font_fallback.xml patching & built-in Magic Mount fallback)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/mangtianya/googlesans-android17-ksu"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "mangtianya/googlesans-android17-ksu"
+    },
+    {
+      "id": "471bb22902ba6f9f86",
+      "name": "handset-store",
+      "url": "https://github.com/sunraku-dev7/handset-store",
+      "description": "Open-source Android app store, subscription savings scanner, Shizuku debloater, and community hub built with Kotlin and Jetpack Compose (GPL-3.0)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/sunraku-dev7/handset-store"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "sunraku-dev7/handset-store"
+    },
+    {
+      "id": "b4d9372abd8d6ae407",
+      "name": "kpm-usb-audio-zc",
+      "url": "https://github.com/ortom-io/kpm-usb-audio-zc",
+      "description": "ARM64 EL1 KernelPatch Module (.kpm) for Hardware Zero-Copy USB Audio, Lock-Free ALSA Mmap Sync & Sub-Audible 50 Hz xHCI BEI Coalescing on Android",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ortom-io/kpm-usb-audio-zc"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "ortom-io/kpm-usb-audio-zc"
+    },
+    {
+      "id": "edb31e011354014302",
+      "name": "LIGHT-REPO",
+      "url": "https://github.com/lightkrusher/light-repo",
+      "description": "Native Android catalog app for LIGHT Krusher Shizuku Repo — browse modules, read changelogs, and download APKs. Built with Kotlin + Jetpack Compose, no HTML/WebView.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/lightkrusher/light-repo"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "lightkrusher/light-repo"
+    },
+    {
+      "id": "35f333534a108a3b22",
+      "name": "MIET-Hostel-WiFi",
+      "url": "https://github.com/beyondrachit/miet-hostel-wifi",
+      "description": "Root-free Android app for MIET hostel Wi-Fi: manual sign-in, encrypted auto sign-in, Wi-Fi recovery, laptop pause/resume, and connection history. Full source + signed APK.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/beyondrachit/miet-hostel-wifi"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "beyondrachit/miet-hostel-wifi"
+    },
+    {
+      "id": "579b3b147d2743e59b",
+      "name": "MiraHz",
+      "url": "https://github.com/dravi0n/mirahz",
+      "description": "Per-app refresh-rate control for Android. Set 60/90/120 Hz or Auto per app or per category, with refresh-rate overlay, schedules, diagnostics, and backup/restore.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/dravi0n/mirahz"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "dravi0n/mirahz"
+    },
+    {
+      "id": "c6b2c224a6524c11fe",
+      "name": "OriginGenie-OS6",
+      "url": "https://github.com/huyzxr/origingenie-os6",
+      "description": "OriginOS 7 Genie app open/close animation ported to OriginOS 6 (vivo / iQOO) — LSPosed module with Auto-Discovery, 1-tap Force Stop Launcher, 4 languages & live GitHub sync",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/huyzxr/origingenie-os6"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "huyzxr/origingenie-os6"
+    },
+    {
+      "id": "7af5379399632741aa",
+      "name": "pixel-helper",
+      "url": "https://github.com/linw-dev/pixel-helper",
+      "description": "Pixel Helper · Pixel 助手 \\| Android 13+ · 免 Root 网络采集 APK、中英文离线回放与双卡 Wi-Fi 通话诊断。Record network switches and Android validation without root or internet permission. Compare sessions offline. Full app adds dual-SIM Wi-Fi Calling (VoWiFi), IMS and LTE/5G diagnostics.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/linw-dev/pixel-helper"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "linw-dev/pixel-helper"
+    },
+    {
+      "id": "fae2870f93e72ee747",
+      "name": "PlugAs",
+      "url": "https://github.com/hanchenzichen/plugas",
+      "description": "把 root 过的安卓手机当成键盘、鼠标、手柄、U 盘等 USB 设备来用。Android USB gadget app.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/hanchenzichen/plugas"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "hanchenzichen/plugas"
+    },
+    {
+      "id": "bee0c485cf93ea8d4b",
+      "name": "redmagic-12-pro-wifi7-inject",
+      "url": "https://github.com/vv-b0y/redmagic-12-pro-wifi7-inject",
+      "description": "RedMagic 12 Pro (NX819J / SM8975 / Android 17 GKI 6.18.21) internal Wi-Fi 7 monitor + raw 802.11 TX companion LKM (rm12_mon_inject.ko), rfctl playbooks, and drop-in KernelSU module for locked-bootloader temp root.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/vv-b0y/redmagic-12-pro-wifi7-inject"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "vv-b0y/redmagic-12-pro-wifi7-inject"
+    },
+    {
+      "id": "b90451a6930f5315b7",
+      "name": "rounded-corners",
+      "url": "https://github.com/iamthelaughingsun/rounded-corners",
+      "description": "Rounded window-animation corners for Android 17 (LineageOS): Magisk RRO module + Kotlin settings app",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/iamthelaughingsun/rounded-corners"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "iamthelaughingsun/rounded-corners"
+    },
+    {
+      "id": "50604fbbdce7653e3f",
+      "name": "SaveFinder",
+      "url": "https://github.com/kittman53-coder/savefinder",
+      "description": "Android 15 hidden file & savegame scanner/backup app without root (Kotlin + Jetpack Compose)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/kittman53-coder/savefinder"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "kittman53-coder/savefinder"
+    },
+    {
+      "id": "2930f79aae179b4c63",
+      "name": "SmoothOrigin",
+      "url": "https://github.com/huyzxr/smoothorigin",
+      "description": "120Hz Silky-Smooth App Transitions & Anti-Stutter LSPosed Module for OriginOS 6 (vivo / iQOO)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/huyzxr/smoothorigin"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "huyzxr/smoothorigin"
+    },
+    {
+      "id": "2c1f2cb443873fbc58",
+      "name": "stowbox",
+      "url": "https://github.com/sigura/stowbox",
+      "description": "Android app that backs up the APK files of your installed apps, split APKs included, to a folder you choose and reinstalls them on a new phone. Works without root. Each backup has a manifest with versions and SHA-256 hashes, and restore warns when an app does not fit the new device. App data is not backed up. GPL-3.0-or-later.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/sigura/stowbox"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "sigura/stowbox"
+    },
+    {
+      "id": "a03ea350e8a7a1cfc3",
+      "name": "tapswoop-android-ai-studio",
+      "url": "https://github.com/dittomao/tapswoop-android-ai-studio",
+      "description": "AI Studio-importable mirror of TapSwoop (recordly-android ai-studio branch): root-level Android/Gradle app with committed WebView renderer assets. Canonical development is on recordly-android master.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/dittomao/tapswoop-android-ai-studio"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "dittomao/tapswoop-android-ai-studio"
+    },
+    {
+      "id": "9f83fdabb24de6db45",
+      "name": "WaEnhancer-Neo",
+      "url": "https://github.com/yadavnikhil03/waenhancer-neo",
+      "description": "Open-source Xposed/LSPosed module for WhatsApp: privacy, deleted messages, media and CSS themes",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/yadavnikhil03/waenhancer-neo"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "yadavnikhil03/waenhancer-neo"
+    },
+    {
+      "id": "08f8cf9aeade9535c3",
+      "name": "XGO",
+      "url": "https://github.com/eggfine/xgo",
+      "description": "XGO is an LSPosed module for customizing X (Twitter) on Android. You can currently change the bottom bar, sidebar, search, and profile shortcuts.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/eggfine/xgo"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "eggfine/xgo"
+    },
+    {
       "id": "cc52f8fa35dcda6edd",
       "name": "⭐ KernelSU",
       "url": "https://github.com/tiann/KernelSU",
@@ -52939,22 +53471,6 @@
       "origin": "magisk_hub"
     },
     {
-      "id": "b9b0336b16c8ef550e",
-      "name": "charging-bypass-magisk",
-      "url": "https://github.com/AbhishekTor55/charging-bypass-magisk",
-      "repository": "AbhishekTor55/charging-bypass-magisk",
-      "description": "Charging Bypass Magisk Module — Android 14–16 supported. Disables charging when screen is ON and re-enables when OFF. Useful for gaming/dev use. Kernel-level control. Tested on Miatoll (AOSP 16). Logs saved to /sdcard/charging_bypass.log",
-      "category": "Performance & Gaming",
-      "provider": "github.com",
-      "frameworks": [
-        "Magisk"
-      ],
-      "license": "MIT",
-      "links": [],
-      "kind": "root_module_candidate",
-      "origin": "magisk_hub"
-    },
-    {
       "id": "99161a5742a1e3e75d",
       "name": "chroot-distro",
       "url": "https://github.com/Magisk-Modules-Alt-Repo/chroot-distro",
@@ -55614,5 +56130,5 @@
       "origin": "magisk_hub"
     }
   ],
-  "updated": 1798276990
+  "updated": 1798363372
 }
