@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": 1798363372,
+  "generated": 1798450022,
   "repositories": {
     "cabiamdos/my-mmrl-repository": {
       "kind": "mmrl",
@@ -688,7 +688,7 @@
       "status": "unmatched",
       "repository": "Magisk-Modules-Alt-Repo/StevenBlock",
       "last_error": "HTTPError",
-      "checked": 1796981347
+      "checked": 1798450022
     },
     "mistu01/mffmv14": {
       "kind": "none",
@@ -702,7 +702,7 @@
       "status": "unmatched",
       "repository": "mikropsoft/StevenBlock",
       "last_error": "HTTPError",
-      "checked": 1796981347
+      "checked": 1798450022
     },
     "memdeco-wg/kam": {
       "kind": "none",
@@ -716,7 +716,7 @@
       "status": "unmatched",
       "repository": "nikakvo/ipset_arm64",
       "last_error": "HTTPError",
-      "checked": 1794907477
+      "checked": 1798450022
     },
     "nikakvo/trust-user-certs": {
       "kind": "none",
@@ -737,7 +737,7 @@
       "status": "unmatched",
       "repository": "nikakvo/lan-cloak-arm64",
       "last_error": "HTTPError",
-      "checked": 1794907477
+      "checked": 1798450022
     },
     "mystivara-creator/coreflow-engine": {
       "kind": "none",
@@ -857,7 +857,7 @@
       "status": "unmatched",
       "repository": "tugaia56/Bootanimation-Manager",
       "last_error": "HTTPError",
-      "checked": 1794907477
+      "checked": 1798450022
     },
     "usdogu/awesome-stars": {
       "kind": "none",
@@ -1112,7 +1112,7 @@
       "status": "unmatched",
       "repository": "nikakvo/vpn-hotspot-arm64",
       "last_error": "HTTPError",
-      "checked": 1795339377
+      "checked": 1798450022
     },
     "yunyu614/modrepo": {
       "kind": "none",
@@ -1332,7 +1332,7 @@
       "status": "unmatched",
       "repository": "mystivara-creator/CoreSurface",
       "last_error": "HTTPError",
-      "checked": 1795944197
+      "checked": 1798450022
     },
     "velbin67/xinlaev": {
       "kind": "none",
@@ -1626,7 +1626,7 @@
       "status": "unmatched",
       "repository": "leemikepop/droidfacker",
       "last_error": "HTTPError",
-      "checked": 1796635716
+      "checked": 1798450022
     },
     "pandaver/xpush": {
       "kind": "none",
@@ -2152,6 +2152,34 @@
       "repository": "yedu1337/HyperWing",
       "last_error": "HTTPError",
       "checked": 1798363372
+    },
+    "notch4620/x300s_charge": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "Notch4620/x300s_charge",
+      "last_error": "HTTPError",
+      "checked": 1798450022
+    },
+    "qiqi66013-spec/ssq-bg": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "qiqi66013-spec/SSQ-BG",
+      "last_error": "HTTPError",
+      "checked": 1798450022
+    },
+    "asssc-yang/secmonitor": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "asssc-Yang/SecMonitor",
+      "last_error": "HTTPError",
+      "checked": 1798450022
+    },
+    "evga314/sf-latency-tuner": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "Evga314/sf-latency-tuner",
+      "last_error": "HTTPError",
+      "checked": 1798450022
     }
   }
 }

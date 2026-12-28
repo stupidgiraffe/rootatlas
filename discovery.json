@@ -3,19 +3,19 @@
   "source": "https://github.com/krishna3163/best-root-apps-for-android",
   "upstream_website": "https://krishna3163.github.io/best-root-apps-for-android/",
   "summary": {
-    "total_entries": 2903,
-    "readme_entries": 2677,
+    "total_entries": 2930,
+    "readme_entries": 2703,
     "morphe_entries": 45,
     "tracker_extras": 0,
-    "unique_github_repositories": 2654,
+    "unique_github_repositories": 2681,
     "by_kind": {
       "android_app": 36,
-      "android_tool": 969,
+      "android_tool": 980,
       "lsposed": 194,
-      "lsposed_or_zygisk": 526,
+      "lsposed_or_zygisk": 534,
       "patched_apk": 45,
-      "root_module_candidate": 806,
-      "shizuku": 327
+      "root_module_candidate": 811,
+      "shizuku": 330
     },
     "by_provider": {
       "adguard.com": 1,
@@ -23,7 +23,7 @@
       "blokada.org": 1,
       "codeberg.org": 3,
       "gitea.angry.im": 1,
-      "github.com": 2840,
+      "github.com": 2867,
       "gitlab.com": 6,
       "joycondroid.gitbook.io": 1,
       "lsposed.zip": 1,
@@ -37,15 +37,15 @@
       "revanced.app": 1,
       "xdaforums.com": 2
     },
-    "magisk_hub_entries": 181,
-    "repository_candidates": 2654,
-    "checked_repositories": 2654,
+    "magisk_hub_entries": 182,
+    "repository_candidates": 2681,
+    "checked_repositories": 2681,
     "pending_repositories": 0,
-    "valid_module_repositories": 607,
-    "mmrl_modules": 1062,
-    "kernelsu_next_modules": 560,
-    "catalog_mmrl_modules": 576,
-    "catalog_kernelsu_next_modules": 536,
+    "valid_module_repositories": 608,
+    "mmrl_modules": 1069,
+    "kernelsu_next_modules": 562,
+    "catalog_mmrl_modules": 577,
+    "catalog_kernelsu_next_modules": 538,
     "federated_mmrl_sources": 51,
     "federated_ksu_sources": 2
   },
@@ -39970,6 +39970,500 @@
       "repository": "eggfine/xgo"
     },
     {
+      "id": "d7d628d2cd092197a9",
+      "name": "99Langley-Li",
+      "url": "https://github.com/99langley-li/99langley-li",
+      "description": "Profile README - Android device research, ColorOS 17 OPUIX design spec and KernelSU modules",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/99langley-li/99langley-li"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "99langley-li/99langley-li"
+    },
+    {
+      "id": "cc2863b2a70cf14af0",
+      "name": "capsule",
+      "url": "https://github.com/basilelt/capsule",
+      "description": "Native macOS app that runs Android on Apple Silicon with the Play Store and optional Magisk root",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/basilelt/capsule"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "basilelt/capsule"
+    },
+    {
+      "id": "2e0f0c2fc9e616ba31",
+      "name": "chess-board-agent-android",
+      "url": "https://github.com/fajarnsp4-svg/chess-board-agent-android",
+      "description": "APK agen catur non-root: deteksi papan & langkah lintas-app (MediaProjection + OpenCV + Accessibility gesture), terhubung ke STB via WebSocket",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/fajarnsp4-svg/chess-board-agent-android"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "fajarnsp4-svg/chess-board-agent-android"
+    },
+    {
+      "id": "1565ba77a5551debd5",
+      "name": "ChromeMenuPlus",
+      "url": "https://github.com/fanju6/chromemenuplus",
+      "description": "An LSPosed module that enables desktop-style menus and extension support in Chrome's native Android phone layout, powered by DexKit.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/fanju6/chromemenuplus"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "fanju6/chromemenuplus"
+    },
+    {
+      "id": "a4e8a312e6a3eae935",
+      "name": "CoreTaskOptimizer",
+      "url": "https://github.com/c0d3h01/coretaskoptimizer",
+      "description": "Root module for Magisk, KernelSU and APatch that keeps the app you're using smooth and moves background work out of its way",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/c0d3h01/coretaskoptimizer"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "c0d3h01/coretaskoptimizer"
+    },
+    {
+      "id": "2d23583ed5454abab6",
+      "name": "essential-doppio-click",
+      "url": "https://github.com/bozinsky2023/essential-doppio-click",
+      "description": "Android app for Nothing phones: double-click the Essential button to open any app you choose. No Shizuku, no root.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/bozinsky2023/essential-doppio-click"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "bozinsky2023/essential-doppio-click"
+    },
+    {
+      "id": "4f7751b1e48fe55e4c",
+      "name": "ferret-releases",
+      "url": "https://github.com/alirezaparsi/ferret-releases",
+      "description": "Change the numbers in your games, add features to your apps. Memory scanner and code injection for Android, a Zygisk module.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/alirezaparsi/ferret-releases"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "alirezaparsi/ferret-releases"
+    },
+    {
+      "id": "75ecaa4cdae2cde48f",
+      "name": "Focaryn",
+      "url": "https://github.com/shah1dx-lab/focaryn",
+      "description": "Android app & site blocker you can't uninstall or switch off. No root, no VPN. Permanent, time-lock and schedule locks.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/shah1dx-lab/focaryn"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "shah1dx-lab/focaryn"
+    },
+    {
+      "id": "5d00ed7b10e3209a29",
+      "name": "GalaxyNetMaster",
+      "url": "https://github.com/vishalhoc/galaxynetmaster",
+      "description": "GalaxyNetMaster Android app & Galaxy Master Suite Companion Magisk module for Samsung Galaxy M32 5G (SM-M326B)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/vishalhoc/galaxynetmaster"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "vishalhoc/galaxynetmaster"
+    },
+    {
+      "id": "43cae8325275c6023f",
+      "name": "GboardOrigin",
+      "url": "https://github.com/huyzxr/gboardorigin",
+      "description": "LSPosed module that gives the real Gboard a glass look with rounded keys",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/huyzxr/gboardorigin"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "huyzxr/gboardorigin"
+    },
+    {
+      "id": "8d99dcfa3c0a372dfe",
+      "name": "Glyphbar",
+      "url": "https://github.com/q444222/glyphbar",
+      "description": "Customize your Samsung One UI status bar with alternative Wi-Fi, signal, 4G/5G, LTE, system and battery icons. An LSPosed module for a cleaner, personalized status bar.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/q444222/glyphbar"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "q444222/glyphbar"
+    },
+    {
+      "id": "f21e769f559a436cfd",
+      "name": "hyperion-manager",
+      "url": "https://github.com/ayankarmakar913/hyperion-manager",
+      "description": "Lightweight root-only Android companion app for Hyperion Kernel (onclite): bypass-vold drives/filesystems, USB HID gadget, and diagnostics",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ayankarmakar913/hyperion-manager"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "ayankarmakar913/hyperion-manager"
+    },
+    {
+      "id": "922582da7c8c511d0c",
+      "name": "HyperOS-VolumeControl",
+      "url": "https://github.com/54875644/hyperos-volumecontrol",
+      "description": "LSPosed module for HyperOS 3: per-app volume panel (native AudioManager) and media volume lock.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/54875644/hyperos-volumecontrol"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "54875644/hyperos-volumecontrol"
+    },
+    {
+      "id": "3ac33c0a0a5d8a614c",
+      "name": "IslandStretch",
+      "url": "https://github.com/dy-ybmpkf-dev2026/islandstretch",
+      "description": "IslandStretch: LSPosed module for HyperOS 4 (Android 17) that restyles the Super Island (size, font, color) and adds a screen recording island. Supports Chinese and English.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/dy-ybmpkf-dev2026/islandstretch"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "dy-ybmpkf-dev2026/islandstretch"
+    },
+    {
+      "id": "2d84d4ec3a72444a15",
+      "name": "kids-tv-launcher",
+      "url": "https://github.com/trungtnm/kids-tv-launcher",
+      "description": "Android TV kids launcher: PIN-locked app list, daily time limits and bedtime, controlled from a parent's phone. No root, no cloud.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/trungtnm/kids-tv-launcher"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "trungtnm/kids-tv-launcher"
+    },
+    {
+      "id": "85ac82e5261a889a20",
+      "name": "KitsuneMask",
+      "url": "https://github.com/ghostoftheeleven/kitsunemask",
+      "description": "Independent Kitsune Mask revival based on Magisk 31.1 · Android manager, module compatibility and emulator testing",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ghostoftheeleven/kitsunemask"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "ghostoftheeleven/kitsunemask"
+    },
+    {
+      "id": "2afb3d63cfbdca0d38",
+      "name": "MioBPF",
+      "url": "https://github.com/fuuuuckuwhobanmyacc/miobpf",
+      "description": "MioBPF - mihomo eBPF transparent proxy module for rooted Android (Magisk / KernelSU / APatch); no VPN or TUN needed. 无需 VPN/TUN 的 Android Root eBPF 透明代理模块。",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/fuuuuckuwhobanmyacc/miobpf"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "fuuuuckuwhobanmyacc/miobpf"
+    },
+    {
+      "id": "43103fbd8ffcea698f",
+      "name": "mlbb-resource-editor",
+      "url": "https://github.com/farizgd/mlbb-resource-editor",
+      "description": "an android app to modify mobile legends: bang bang! resources via shizuku. based on termux.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/farizgd/mlbb-resource-editor"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "farizgd/mlbb-resource-editor"
+    },
+    {
+      "id": "5bd54a1fb500373267",
+      "name": "MyAndroidToolsNext",
+      "url": "https://github.com/stih01/myandroidtoolsnext",
+      "description": "Modern fork of MyAndroidTools for managing Android app components (Root / Shizuku / IFW), app data, and diagnostics.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/stih01/myandroidtoolsnext"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "stih01/myandroidtoolsnext"
+    },
+    {
+      "id": "22b4dec1e34d5d17f1",
+      "name": "ps5-controller-wifi",
+      "url": "https://github.com/jaipixel22/ps5-controller-wifi",
+      "description": "🎮 PS5 Controller WiFi - App Android sin root. Se conecta a un servidor Python en tu laptop por WebSocket.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/jaipixel22/ps5-controller-wifi"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "jaipixel22/ps5-controller-wifi"
+    },
+    {
+      "id": "0d2981b64b00cffdba",
+      "name": "RedmiRoot",
+      "url": "https://github.com/hafizarfaarifin11-tech/redmiroot",
+      "description": "One click root app for Redmi 4A or android 7.1.2",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/hafizarfaarifin11-tech/redmiroot"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "hafizarfaarifin11-tech/redmiroot"
+    },
+    {
+      "id": "03851744c290aaf78c",
+      "name": "rooted-modules",
+      "url": "https://github.com/buliugu-labs/rooted-modules",
+      "description": "Catalog of Android root modules (HyperOS/MIUI ecosystem): island-redirect, sys_logger, kernelsu-battery-care",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/buliugu-labs/rooted-modules"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "buliugu-labs/rooted-modules"
+    },
+    {
+      "id": "5fd2cf9ff0b051cc21",
+      "name": "SmolaWin",
+      "url": "https://github.com/ueniie/smolawin",
+      "description": "LSPosed module for custom per-app window dimensions and positioning with pure-black letterboxing and input-layer zero-GC multi-touch border rejection.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ueniie/smolawin"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "ueniie/smolawin"
+    },
+    {
+      "id": "00b720b1cc954d967e",
+      "name": "VolumeSidebar",
+      "url": "https://github.com/ljili1/volumesidebar",
+      "description": "LSPosed module: replace HyperOS sidebar toolbox panel with the native volume panel (dual-mode: edge strip → volume, swipe-hold gesture → original sidebar). For HyperOS 4 / Android 17.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ljili1/volumesidebar"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "ljili1/volumesidebar"
+    },
+    {
+      "id": "287bac4f34d1caf3b5",
+      "name": "WeDeep",
+      "url": "https://github.com/yz8023/wedeep",
+      "description": "Android app to read, decrypt, browse, export and edit your own WeChat chat history locally via root snapshots. \\| 基于 Root 快照的微信聊天记录本地读取、解密、浏览、导出与编辑",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/yz8023/wedeep"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "yz8023/wedeep"
+    },
+    {
+      "id": "b83bc6bdb52faf9b85",
+      "name": "wps-cloud-bridge",
+      "url": "https://github.com/gigabeat89/wps-cloud-bridge",
+      "description": "Android Companion App bridging OneDrive & Google Drive to Huawei WPS Office PC (no-root)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/gigabeat89/wps-cloud-bridge"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "gigabeat89/wps-cloud-bridge"
+    },
+    {
       "id": "cc52f8fa35dcda6edd",
       "name": "⭐ KernelSU",
       "url": "https://github.com/tiann/KernelSU",
@@ -53504,24 +53998,6 @@
       "origin": "magisk_hub"
     },
     {
-      "id": "057a4563e404349c87",
-      "name": "COPG-VD",
-      "url": "https://github.com/VD171/COPG-VD",
-      "repository": "VD171/COPG-VD",
-      "description": "Global Zygisk-based device fingerprint and build property spoofer supporting JSON configuration, per-process overrides, WebUI, and VDLU updates.",
-      "category": "Performance & Gaming",
-      "provider": "github.com",
-      "frameworks": [
-        "Magisk",
-        "KernelSU",
-        "APatch"
-      ],
-      "license": "AGPL-3.0",
-      "links": [],
-      "kind": "root_module_candidate",
-      "origin": "magisk_hub"
-    },
-    {
       "id": "7690d8abada67f374a",
       "name": "COPG",
       "url": "https://github.com/AlirezaParsi/COPG",
@@ -54137,6 +54613,22 @@
       "origin": "magisk_hub"
     },
     {
+      "id": "56ec2d8daae4cbce4a",
+      "name": "HyperOS Torch Hold",
+      "url": "https://github.com/mchipta/HyperOS-Torch-Hold",
+      "repository": "mchipta/HyperOS-Torch-Hold",
+      "description": "Hold the physical power button on Xiaomi HyperOS to toggle the stock flashlight via miui.intent.action.TOGGLE_TORCH, with configurable hold threshold and Magisk Action toggle.",
+      "category": "Customization",
+      "provider": "github.com",
+      "frameworks": [
+        "Magisk"
+      ],
+      "license": "Proprietary",
+      "links": [],
+      "kind": "root_module_candidate",
+      "origin": "magisk_hub"
+    },
+    {
       "id": "b3dd747f257540b578",
       "name": "HyperUnlocked",
       "url": "https://github.com/ukriu/HyperUnlocked",
@@ -54165,6 +54657,24 @@
         "KernelSU"
       ],
       "license": "Apache-2.0",
+      "links": [],
+      "kind": "root_module_candidate",
+      "origin": "magisk_hub"
+    },
+    {
+      "id": "3032d46ac809fde2d4",
+      "name": "IHateAds",
+      "url": "https://github.com/ash-iir/ihateads",
+      "repository": "ash-iir/ihateads",
+      "description": "Zero-reboot Rust DNS and HTTPS ad blocker for rooted Android 10–17+ with hotspot ad blocking, per-app firewall, WireGuard without consuming the VPN slot, and an integrated WebUI.",
+      "category": "Networking & DNS",
+      "provider": "github.com",
+      "frameworks": [
+        "Magisk",
+        "KernelSU",
+        "APatch"
+      ],
+      "license": "MIT",
       "links": [],
       "kind": "root_module_candidate",
       "origin": "magisk_hub"
@@ -56130,5 +56640,5 @@
       "origin": "magisk_hub"
     }
   ],
-  "updated": 1798363372
+  "updated": 1798450022
 }

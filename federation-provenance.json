@@ -416,9 +416,9 @@
       "kind": "catalog",
       "url": "https://github.com/k3v1991/comodo-securedns4magisk"
     },
-    "COPG-VD": {
+    "task_optimizer": {
       "kind": "catalog",
-      "url": "https://github.com/VD171/COPG-VD"
+      "url": "https://github.com/c0d3h01/coretaskoptimizer"
     },
     "Quantom_Cpu_Limiter": {
       "kind": "catalog",
@@ -651,6 +651,10 @@
     "fastcharge-next": {
       "kind": "mmrl",
       "url": "https://apt.izzysoft.de/magisk/"
+    },
+    "ferret": {
+      "kind": "catalog",
+      "url": "https://github.com/alirezaparsi/ferret-releases"
     },
     "fix_dolby_headtrack_dir": {
       "kind": "catalog",
@@ -920,6 +924,10 @@
       "kind": "catalog",
       "url": "https://github.com/chickendrop89/hyperos-accessibility-fix"
     },
+    "torch_hold": {
+      "kind": "catalog",
+      "url": "https://github.com/mchipta/HyperOS-Torch-Hold"
+    },
     "HyperUnlocked": {
       "kind": "catalog",
       "url": "https://github.com/ukriu/HyperUnlocked"
@@ -933,8 +941,8 @@
       "url": "https://github.com/j-hc/ih8SecureLock"
     },
     "ihateads": {
-      "kind": "catalog",
-      "url": "https://github.com/ash-iir/ihateads"
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
     },
     "image_copy_hide": {
       "kind": "catalog",
@@ -1203,6 +1211,10 @@
     "MinecraftFont": {
       "kind": "catalog",
       "url": "https://github.com/DethByte64/Magisk-Minecraft-Font"
+    },
+    "mihomo-ebpf": {
+      "kind": "catalog",
+      "url": "https://github.com/fuuuuckuwhobanmyacc/miobpf"
     },
     "mirafix": {
       "kind": "catalog",
@@ -2007,14 +2019,6 @@
     "vbmeta-fixer": {
       "kind": "catalog",
       "url": "https://github.com/reveny/Android-VBMeta-Fixer"
-    },
-    "vdbackup": {
-      "kind": "catalog",
-      "url": "https://github.com/vd171/vd-backup"
-    },
-    "vdinstaller": {
-      "kind": "catalog",
-      "url": "https://github.com/vd171/vd-installer"
     },
     "zygisk_vector": {
       "kind": "mmrl",
@@ -3636,6 +3640,10 @@
       "kind": "mmrl",
       "url": "https://mmrl.dev/repo/ksu/"
     },
+    "COPG-VD": {
+      "kind": "mmrl",
+      "url": "https://mmrl.dev/repo/ksu/"
+    },
     "deadhand": {
       "kind": "mmrl",
       "url": "https://mmrl.dev/repo/ksu/"
@@ -3756,11 +3764,19 @@
       "kind": "mmrl",
       "url": "https://mmrl.dev/repo/ksu/"
     },
+    "vdbackup": {
+      "kind": "mmrl",
+      "url": "https://mmrl.dev/repo/ksu/"
+    },
     "vddropbear": {
       "kind": "mmrl",
       "url": "https://mmrl.dev/repo/ksu/"
     },
     "vdgoogle": {
+      "kind": "mmrl",
+      "url": "https://mmrl.dev/repo/ksu/"
+    },
+    "vdinstaller": {
       "kind": "mmrl",
       "url": "https://mmrl.dev/repo/ksu/"
     },
@@ -4048,6 +4064,22 @@
       "kind": "mmrl",
       "url": "https://zelect0r.github.io/zamr/"
     },
+    "hyperos-torch-hold": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "hyperunlocked": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "copg": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "yetanotherbootloopprotector": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
     "BCR": {
       "kind": "mmrl",
       "url": "https://zguation-projects.github.io/ZG-R/"
@@ -4181,10 +4213,6 @@
       "url": "https://raw.githubusercontent.com/uonou/mmrl-repo/main/"
     },
     "box_for_magisk": {
-      "kind": "mmrl",
-      "url": "https://raw.githubusercontent.com/uonou/mmrl-repo/main/"
-    },
-    "copg": {
       "kind": "mmrl",
       "url": "https://raw.githubusercontent.com/uonou/mmrl-repo/main/"
     },
@@ -4358,7 +4386,6 @@
     "altdb": 3,
     "auriya": 3,
     "Clear_Rubbish": 1,
-    "COPG-VD": 2,
     "CRecordEvolution": 1,
     "device_faker": 1,
     "duck-toolbox": 2,
@@ -4376,8 +4403,6 @@
     "oh_my_keymint": 3,
     "ReSuSFS": 1,
     "unityfix": 2,
-    "vdbackup": 2,
-    "vdinstaller": 2,
     "wipe_cache": 1,
     "zygisk_shamiko": 9,
     "Yurikey": 2,
@@ -4398,6 +4423,7 @@
     "sidewire": 2,
     "tailscale-bindhosts": 2,
     "yukizygisk": 2,
+    "ihateads": 2,
     "Malwack": 2,
     "MiXplorer": 2,
     "Xtreme-Battery-Saver": 2,
@@ -4496,8 +4522,11 @@
     "ytrevancedinject": 1,
     "bypasser": 1,
     "aa4mg": 1,
+    "COPG-VD": 1,
+    "vdbackup": 1,
     "vddropbear": 1,
     "vdgoogle": 1,
+    "vdinstaller": 1,
     "hostsredirect": 1,
     "magisk_custompinyindictionary_fcitx": 1,
     "meta-hybrid": 1,
@@ -4522,6 +4551,7 @@
     "oneshot-extended": 1,
     "MemoryOpt": 1,
     "asoulopt": 2,
+    "copg": 2,
     "neozygisk": 2,
     "sortify": 1,
     "zygisknext": 1,
@@ -4569,7 +4599,10 @@
     "sui": 1,
     "opcamera_6_6t": 1,
     "gms-optimizer-reborn": 1,
-    "lmk-controller": 1
+    "lmk-controller": 1,
+    "hyperos-torch-hold": 1,
+    "hyperunlocked": 1,
+    "yetanotherbootloopprotector": 1
   },
   "ksu_origins": {
     "https://github.com/rrr333nnn333/brene": "catalog",
@@ -4668,7 +4701,7 @@
     "https://github.com/masitankitavim-ux/codex-android": "catalog",
     "https://github.com/ajfiles/call-of-duty-mobile-120fps-magisk": "catalog",
     "https://github.com/k3v1991/comodo-securedns4magisk": "catalog",
-    "https://github.com/vd171/copg-vd": "catalog",
+    "https://github.com/c0d3h01/coretaskoptimizer": "catalog",
     "https://github.com/quantom2/realme-gt3-neo5-cpu-limiter": "catalog",
     "https://github.com/zarkentroska/crdroid-a16-skip-lockscreen": "catalog",
     "https://github.com/poweran2020/crond4android": "catalog",
@@ -4725,6 +4758,7 @@
     "https://github.com/sabbirafat96/fast-animation-stable-fps-": "catalog",
     "https://github.com/hafiezanarman/fast-charging": "catalog",
     "https://github.com/dev97633/fastcharge-next": "catalog",
+    "https://github.com/alirezaparsi/ferret-releases": "catalog",
     "https://github.com/konayame774/hyperos-dolby-headtrack-fix": "catalog",
     "https://github.com/xhamon1/fix-netflix-l1": "catalog",
     "https://github.com/j-hc/flagsecurepatcher": "catalog",
@@ -4786,6 +4820,7 @@
     "https://github.com/yudharn/hypercool": "catalog",
     "https://github.com/xe-ark/sbc-xq-hyperos": "catalog",
     "https://github.com/como-cuando-que/poco-x7-pro-hyperos4-ksu-modules": "catalog",
+    "https://github.com/mchipta/hyperos-torch-hold": "catalog",
     "https://github.com/ukriu/hyperunlocked": "catalog",
     "https://github.com/leohearts/i-dont-want-to-catch-up": "catalog",
     "https://github.com/j-hc/ih8securelock": "catalog",
@@ -4853,6 +4888,7 @@
     "https://github.com/mben25/micloud-a16": "catalog",
     "https://github.com/easleyclaymore/module": "catalog",
     "https://github.com/dethbyte64/magisk-minecraft-font": "catalog",
+    "https://github.com/fuuuuckuwhobanmyacc/miobpf": "catalog",
     "https://github.com/petittux1/mirafix": "catalog",
     "https://github.com/colorxi/mithermaltuner": "catalog",
     "https://github.com/bapirex/mitm-ca-system": "catalog",
@@ -5041,7 +5077,6 @@
     "https://github.com/nonebaiano/vanadium-webviewbrowser": "catalog",
     "https://github.com/astoritin/vbmetadisguiser": "catalog",
     "https://github.com/reveny/android-vbmeta-fixer": "catalog",
-    "https://github.com/vd171/vd-installer": "catalog",
     "https://github.com/preparedtobereckless/vegas-perf-swap-gsi": "catalog",
     "https://github.com/1213015988/verity-guard": "catalog",
     "https://github.com/aesophor/linepay-root-vguard-bypass": "catalog",
