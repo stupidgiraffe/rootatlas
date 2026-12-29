@@ -1,5 +1,9 @@
 {
   "module_origins": {
+    "krintegrity": {
+      "kind": "catalog",
+      "url": "https://github.com/krilikd-factory/krintegrity"
+    },
     "brene": {
       "kind": "catalog",
       "url": "https://github.com/rrr333nnn333/BRENE"
@@ -348,6 +352,10 @@
       "kind": "catalog",
       "url": "https://github.com/doezer/caros-profile-switcher"
     },
+    "carrier_statusbar": {
+      "kind": "catalog",
+      "url": "https://github.com/dyaax/carrier-name-statusbar"
+    },
     "catcore_multitask_root": {
       "kind": "catalog",
       "url": "https://github.com/ctrl-mietze/cathook-multitask-launcher"
@@ -437,8 +445,8 @@
       "url": "https://github.com/powerAn2020/crond4android"
     },
     "cubic-adblock": {
-      "kind": "mmrl",
-      "url": "https://gr.dergoogler.com/gmr/"
+      "kind": "catalog",
+      "url": "https://github.com/Vaz15k/Cubic-AdBlock"
     },
     "Custom-Certificate-Authorities": {
       "kind": "mmrl",
@@ -656,6 +664,10 @@
       "kind": "catalog",
       "url": "https://github.com/alirezaparsi/ferret-releases"
     },
+    "fingerprints_root": {
+      "kind": "catalog",
+      "url": "https://github.com/krizzix-git/fingerprint-s-magisk"
+    },
     "fix_dolby_headtrack_dir": {
       "kind": "catalog",
       "url": "https://github.com/konayame774/hyperos-dolby-headtrack-fix"
@@ -679,6 +691,10 @@
     "FODFixObsidian": {
       "kind": "catalog",
       "url": "https://github.com/moloo4ni/fod-fix-obsidian"
+    },
+    "foldnav_innerbar_110": {
+      "kind": "catalog",
+      "url": "https://github.com/lcmagi/foldnav"
     },
     "UnFont": {
       "kind": "catalog",
@@ -1015,6 +1031,10 @@
     "ksu-ssh": {
       "kind": "catalog",
       "url": "https://github.com/chisewaguri/ksu-ssh"
+    },
+    "ksu-tailscale": {
+      "kind": "catalog",
+      "url": "https://github.com/chisewaguri/ksu-tailscale"
     },
     "KernelSU-Tuner": {
       "kind": "catalog",
@@ -1420,6 +1440,10 @@
       "kind": "catalog",
       "url": "https://github.com/KernelSU-Modules-Repo/meta-overlayfs"
     },
+    "overtone": {
+      "kind": "catalog",
+      "url": "https://github.com/mcjosh-sys/overtone"
+    },
     "OOSGMS-OPTIMISER": {
       "kind": "catalog",
       "url": "https://github.com/epicmann24/OOSGMS-OPTIMISER"
@@ -1623,10 +1647,6 @@
     "ReSuSFS": {
       "kind": "catalog",
       "url": "https://github.com/ahmed-alnassif/resusfs"
-    },
-    "revancex-tools": {
-      "kind": "catalog",
-      "url": "https://github.com/thunderkex/revancex"
     },
     "rezygisk": {
       "kind": "mmrl",
@@ -3696,6 +3716,10 @@
       "kind": "mmrl",
       "url": "https://mmrl.dev/repo/ksu/"
     },
+    "LiteFont": {
+      "kind": "mmrl",
+      "url": "https://mmrl.dev/repo/ksu/"
+    },
     "Logd_Disabler_ColorOS16": {
       "kind": "mmrl",
       "url": "https://mmrl.dev/repo/ksu/"
@@ -3789,6 +3813,10 @@
       "url": "https://zelect0r.github.io/zamr/"
     },
     "zygisk_fusehide": {
+      "kind": "mmrl",
+      "url": "https://mmrl.dev/repo/ksu/"
+    },
+    "zygiskfridafork": {
       "kind": "mmrl",
       "url": "https://mmrl.dev/repo/ksu/"
     },
@@ -4300,7 +4328,7 @@
     "high_perf_dac": 1,
     "hma_oss_zygisk": 3,
     "kp_enhancer": 1,
-    "livebootmagisk": 3,
+    "livebootmagisk": 4,
     "lmk_controller_feerd": 1,
     "magisk-swapspace": 3,
     "mm": 3,
@@ -4382,6 +4410,7 @@
     "AZenith": 3,
     "COPG": 6,
     "encore": 6,
+    "ferret": 2,
     "zygisknextsu": 3,
     "altdb": 3,
     "auriya": 3,
@@ -4399,6 +4428,7 @@
     "motion_cues_port": 1,
     "MoveCertificate": 1,
     "netproxy": 1,
+    "nextboard": 2,
     "nomount": 1,
     "oh_my_keymint": 3,
     "ReSuSFS": 1,
@@ -4447,7 +4477,6 @@
     "meta-overlayfsx": 1,
     "microg_installer_revived_again": 1,
     "misnomer": 1,
-    "nextboard": 1,
     "nextsusfs": 1,
     "psh": 1,
     "qgcP03aUu-Rq": 1,
@@ -4605,6 +4634,7 @@
     "yetanotherbootloopprotector": 1
   },
   "ksu_origins": {
+    "https://github.com/krilikd-factory/krintegrity": "catalog",
     "https://github.com/rrr333nnn333/brene": "catalog",
     "https://github.com/n4bi10p/ios-emoji": "catalog",
     "https://github.com/dllhostexe/32bitandroid16enabler": "catalog",
@@ -4686,6 +4716,7 @@
     "https://github.com/kailashrs/camx-fullsize": "catalog",
     "https://github.com/zilewang7/car-mic-router": "catalog",
     "https://github.com/doezer/caros-profile-switcher": "catalog",
+    "https://github.com/dyaax/carrier-name-statusbar": "catalog",
     "https://github.com/marvin666-ru/cayin-n6iii-newui": "catalog",
     "https://github.com/pwnlogs/cert-fixer": "catalog",
     "https://github.com/abhishektor55/charging-bypass-magisk": "catalog",
@@ -4759,12 +4790,14 @@
     "https://github.com/hafiezanarman/fast-charging": "catalog",
     "https://github.com/dev97633/fastcharge-next": "catalog",
     "https://github.com/alirezaparsi/ferret-releases": "catalog",
+    "https://github.com/krizzix-git/fingerprint-s-magisk": "catalog",
     "https://github.com/konayame774/hyperos-dolby-headtrack-fix": "catalog",
     "https://github.com/xhamon1/fix-netflix-l1": "catalog",
     "https://github.com/j-hc/flagsecurepatcher": "catalog",
     "https://github.com/fouc3-mirror/hyperos-flclash-vpn-fix": "catalog",
     "https://github.com/meetox80/zflip3": "catalog",
     "https://github.com/moloo4ni/fod-fix-obsidian": "catalog",
+    "https://github.com/lcmagi/foldnav": "catalog",
     "https://github.com/ethanm6/google-sans-flex-magisk": "catalog",
     "https://github.com/ripperhybrid/fontcraft": "catalog",
     "https://github.com/luferos/forcedns_magisk-kernelsu": "catalog",
@@ -4843,6 +4876,7 @@
     "https://github.com/raajk20pro/kernelenhancer": "catalog",
     "https://github.com/nativestar/kernelsugranttoast": "catalog",
     "https://github.com/chisewaguri/ksu-ssh": "catalog",
+    "https://github.com/chisewaguri/ksu-tailscale": "catalog",
     "https://github.com/ylh440104/kernelsu-tuner": "catalog",
     "https://github.com/liuqi176/ksu-tproxy": "catalog",
     "https://github.com/barsikus007/ksu-webui-module-template": "catalog",
@@ -4873,8 +4907,6 @@
     "https://github.com/programminghoch10/magicalprotection": "catalog",
     "https://github.com/zhu-junwei/magisk-alist": "catalog",
     "https://github.com/rikj000/magisk-manager-for-recovery-mode": "catalog",
-    "https://github.com/chickendrop89/magisk-swapspace": "catalog",
-    "https://github.com/chkndrp/magisk-swapspace": "catalog",
     "https://github.com/mrh929/magisk-wifiadb": "catalog",
     "https://github.com/kyliekyler/magnetar": "catalog",
     "https://github.com/hacksynth/magpie-ksu": "catalog",
@@ -4936,6 +4968,7 @@
     "https://github.com/onyxzygisk/onyxzygisk": "catalog",
     "https://github.com/zelect0r/ospl-fix": "catalog",
     "https://github.com/kernelsu-modules-repo/meta-overlayfs": "catalog",
+    "https://github.com/mcjosh-sys/overtone": "catalog",
     "https://github.com/nickypearson/oosgms-optimiser": "catalog",
     "https://github.com/epicmann24/oosgms-optimiser": "catalog",
     "https://github.com/rhythmcache/partition-backup": "catalog",
