@@ -44,6 +44,10 @@
       "kind": "catalog",
       "url": "https://github.com/levirbl/acc-visual-control"
     },
+    "ace5pro_lz4kds": {
+      "kind": "catalog",
+      "url": "https://github.com/menghua-ovo/ace5pro-lz4kds-zram"
+    },
     "adb_enable": {
       "kind": "catalog",
       "url": "https://github.com/wanyoou/adbenable"
@@ -187,6 +191,10 @@
     "AppOpt": {
       "kind": "catalog",
       "url": "https://github.com/cinitdev/appopt"
+    },
+    "ares_bt_mic_control": {
+      "kind": "catalog",
+      "url": "https://github.com/khanra17/ares-bluetooth-call-mic"
     },
     "arkmodloader": {
       "kind": "catalog",
@@ -332,6 +340,10 @@
       "kind": "mmrl",
       "url": "https://gr.dergoogler.com/gmr/"
     },
+    "bypass_charging": {
+      "kind": "catalog",
+      "url": "https://github.com/ranggawbp/bypass-charging-ksu"
+    },
     "zygisk_cacerts": {
       "kind": "catalog",
       "url": "https://github.com/vvb2060/zygisk_cacerts"
@@ -445,8 +457,8 @@
       "url": "https://github.com/powerAn2020/crond4android"
     },
     "cubic-adblock": {
-      "kind": "catalog",
-      "url": "https://github.com/Vaz15k/Cubic-AdBlock"
+      "kind": "mmrl",
+      "url": "https://gr.dergoogler.com/gmr/"
     },
     "Custom-Certificate-Authorities": {
       "kind": "mmrl",
@@ -1224,6 +1236,10 @@
       "kind": "catalog",
       "url": "https://github.com/mben25/micloud-a16"
     },
+    "mido_internal_mic_fix": {
+      "kind": "catalog",
+      "url": "https://github.com/khanra17/mido-internal-mic-fix"
+    },
     "mihomo": {
       "kind": "catalog",
       "url": "https://github.com/easleyclaymore/module"
@@ -1292,6 +1308,10 @@
       "kind": "catalog",
       "url": "https://github.com/xinya28/nabu-os3-a16-module"
     },
+    "nameless_comic_font": {
+      "kind": "catalog",
+      "url": "https://github.com/xaibxero/nameless-fonts-comics-sans-ms"
+    },
     "nano-ndk": {
       "kind": "mmrl",
       "url": "https://gr.dergoogler.com/gmr/"
@@ -1305,8 +1325,8 @@
       "url": "https://shamratrh-web.github.io/mmrl-repo/"
     },
     "netproxy": {
-      "kind": "catalog",
-      "url": "https://github.com/Fanju6/NetProxy-Magisk"
+      "kind": "mmrl",
+      "url": "https://mmrl.dev/repo/ksu/"
     },
     "netproxy_xray": {
       "kind": "catalog",
@@ -1432,6 +1452,10 @@
       "kind": "catalog",
       "url": "https://github.com/ban-sky/openeuicc_for_magisk"
     },
+    "oscam_tpm171e": {
+      "kind": "catalog",
+      "url": "https://github.com/johnfromul/philips-oled873-oscam-with-internal-dvb-s-philips-tuner"
+    },
     "ospl-fix": {
       "kind": "catalog",
       "url": "https://github.com/zelect0r/ospl-fix"
@@ -1447,6 +1471,10 @@
     "OOSGMS-OPTIMISER": {
       "kind": "catalog",
       "url": "https://github.com/epicmann24/OOSGMS-OPTIMISER"
+    },
+    "p26_tablet_mode": {
+      "kind": "catalog",
+      "url": "https://github.com/c-loop/p26-tablet-mode"
     },
     "partition-backup": {
       "kind": "catalog",
@@ -1586,7 +1614,7 @@
     },
     "proteus": {
       "kind": "catalog",
-      "url": "https://github.com/xposed-modules-repo/net.wowsoftware.hidemyemulator"
+      "url": "https://github.com/Xposed-Modules-Repo/com.wowsoftware.hidemyandroid"
     },
     "py2droid": {
       "kind": "catalog",
@@ -3560,6 +3588,10 @@
       "kind": "mmrl",
       "url": "https://mmrl.dev/repo/"
     },
+    "mi_xspace_pp": {
+      "kind": "mmrl",
+      "url": "https://mmrl.dev/repo/"
+    },
     "microg_installer_revived_again": {
       "kind": "mmrl",
       "url": "https://mmrl.dev/repo/"
@@ -4108,6 +4140,82 @@
       "kind": "mmrl",
       "url": "https://zelect0r.github.io/zamr/"
     },
+    "lsposed": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "magicnet": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "stellar-tweaks": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "skiavk": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "certbridge": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "susfs-guard-lkm": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "kernelsu-grant-toast": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "kernelsu-tuner": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "maxmanager": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "svchub": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "device-faker": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "waenhancer-zygisk": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "rvxa-youtube-music": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "network-tools": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "khush": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "bipan": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "rvxa-youtube": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "debug-tools": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "compression-tools": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
     "BCR": {
       "kind": "mmrl",
       "url": "https://zguation-projects.github.io/ZG-R/"
@@ -4317,7 +4425,7 @@
     "abootloop": 7,
     "acc": 6,
     "adb_root": 1,
-    "audio-jitter-silencer": 3,
+    "audio-jitter-silencer": 5,
     "audio-misc-settings": 3,
     "bootanimation-module-ronux": 1,
     "box_for_root": 1,
@@ -4427,9 +4535,9 @@
     "MagicNet": 1,
     "motion_cues_port": 1,
     "MoveCertificate": 1,
-    "netproxy": 1,
+    "netproxy": 3,
     "nextboard": 2,
-    "nomount": 1,
+    "nomount": 3,
     "oh_my_keymint": 3,
     "ReSuSFS": 1,
     "unityfix": 2,
@@ -4454,6 +4562,7 @@
     "tailscale-bindhosts": 2,
     "yukizygisk": 2,
     "ihateads": 2,
+    "brene": 2,
     "Malwack": 2,
     "MiXplorer": 2,
     "Xtreme-Battery-Saver": 2,
@@ -4475,6 +4584,7 @@
     "IK6cln023OA3": 1,
     "magisk": 1,
     "meta-overlayfsx": 1,
+    "mi_xspace_pp": 1,
     "microg_installer_revived_again": 1,
     "misnomer": 1,
     "nextsusfs": 1,
@@ -4631,7 +4741,26 @@
     "lmk-controller": 1,
     "hyperos-torch-hold": 1,
     "hyperunlocked": 1,
-    "yetanotherbootloopprotector": 1
+    "yetanotherbootloopprotector": 1,
+    "lsposed": 1,
+    "magicnet": 1,
+    "stellar-tweaks": 1,
+    "skiavk": 1,
+    "certbridge": 1,
+    "susfs-guard-lkm": 1,
+    "kernelsu-grant-toast": 1,
+    "kernelsu-tuner": 1,
+    "maxmanager": 1,
+    "svchub": 1,
+    "device-faker": 1,
+    "waenhancer-zygisk": 1,
+    "rvxa-youtube-music": 1,
+    "network-tools": 1,
+    "khush": 1,
+    "bipan": 1,
+    "rvxa-youtube": 1,
+    "debug-tools": 1,
+    "compression-tools": 1
   },
   "ksu_origins": {
     "https://github.com/krilikd-factory/krintegrity": "catalog",
@@ -4644,6 +4773,7 @@
     "https://github.com/ayankarmakar913/a2dp-sink-yunluo": "catalog",
     "https://github.com/raafi-abir/acc-automatic-cache-cleaner": "catalog",
     "https://github.com/levirbl/acc-visual-control": "catalog",
+    "https://github.com/menghua-ovo/ace5pro-lz4kds-zram": "catalog",
     "https://github.com/wanyoou/adbenable": "catalog",
     "https://github.com/d3sox/adb-tcp-toggle": "catalog",
     "https://github.com/nightmean/android-adb-over-tcp-at-boot": "catalog",
@@ -4678,6 +4808,7 @@
     "https://github.com/chisewaguri/systemapp_nuker": "catalog",
     "https://github.com/maventra-dev/app-vibration-control": "catalog",
     "https://github.com/cinitdev/appopt": "catalog",
+    "https://github.com/khanra17/ares-bluetooth-call-mic": "catalog",
     "https://github.com/ripperhybrid/ashlooper": "catalog",
     "https://github.com/magisk-modules-alt-repo/audio-jitter-silencer": "catalog",
     "https://github.com/yna-554/xiaomi-pad6pro-bass-boost": "catalog",
@@ -4711,6 +4842,7 @@
     "https://github.com/chizi-0618/box4magisk": "catalog",
     "https://github.com/fufeng2011/bt192-sample-rate-lock": "catalog",
     "https://github.com/magisk-modules-repo/busybox-ndk": "catalog",
+    "https://github.com/ranggawbp/bypass-charging-ksu": "catalog",
     "https://github.com/vvb2060/zygisk_cacerts": "catalog",
     "https://github.com/moscow146/callbridge": "catalog",
     "https://github.com/kailashrs/camx-fullsize": "catalog",
@@ -4918,6 +5050,7 @@
     "https://github.com/kiran-embedded/micfix-magisk-module": "catalog",
     "https://github.com/guocheng1378/miclaw-api": "catalog",
     "https://github.com/mben25/micloud-a16": "catalog",
+    "https://github.com/khanra17/mido-internal-mic-fix": "catalog",
     "https://github.com/easleyclaymore/module": "catalog",
     "https://github.com/dethbyte64/magisk-minecraft-font": "catalog",
     "https://github.com/fuuuuckuwhobanmyacc/miobpf": "catalog",
@@ -4935,6 +5068,7 @@
     "https://github.com/mysu-org/meta-overlayfs": "catalog",
     "https://github.com/tbc0309/myuppy-font-crdroid12": "catalog",
     "https://github.com/xinya28/nabu-os3-a16-module": "catalog",
+    "https://github.com/xaibxero/nameless-fonts-comics-sans-ms": "catalog",
     "https://github.com/magisk-modules-repo/nano-ndk": "catalog",
     "https://github.com/danglvk/hide-navbar": "catalog",
     "https://github.com/magisk-modules-alt-repo/hidenavbar": "catalog",
@@ -4971,6 +5105,7 @@
     "https://github.com/mcjosh-sys/overtone": "catalog",
     "https://github.com/nickypearson/oosgms-optimiser": "catalog",
     "https://github.com/epicmann24/oosgms-optimiser": "catalog",
+    "https://github.com/c-loop/p26-tablet-mode": "catalog",
     "https://github.com/rhythmcache/partition-backup": "catalog",
     "https://github.com/lanrhyme/patch-inline-trackmotion": "catalog",
     "https://github.com/alextmfn/penproto-oneplus-pad-3-erhai": "catalog",

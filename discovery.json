@@ -3,19 +3,19 @@
   "source": "https://github.com/krishna3163/best-root-apps-for-android",
   "upstream_website": "https://krishna3163.github.io/best-root-apps-for-android/",
   "summary": {
-    "total_entries": 2951,
-    "readme_entries": 2725,
+    "total_entries": 2980,
+    "readme_entries": 2754,
     "morphe_entries": 45,
     "tracker_extras": 0,
-    "unique_github_repositories": 2703,
+    "unique_github_repositories": 2732,
     "by_kind": {
       "android_app": 36,
-      "android_tool": 994,
+      "android_tool": 1008,
       "lsposed": 194,
-      "lsposed_or_zygisk": 538,
+      "lsposed_or_zygisk": 545,
       "patched_apk": 45,
-      "root_module_candidate": 813,
-      "shizuku": 331
+      "root_module_candidate": 818,
+      "shizuku": 334
     },
     "by_provider": {
       "adguard.com": 1,
@@ -23,7 +23,7 @@
       "blokada.org": 1,
       "codeberg.org": 3,
       "gitea.angry.im": 1,
-      "github.com": 2888,
+      "github.com": 2917,
       "gitlab.com": 6,
       "joycondroid.gitbook.io": 1,
       "lsposed.zip": 1,
@@ -38,14 +38,14 @@
       "xdaforums.com": 2
     },
     "magisk_hub_entries": 181,
-    "repository_candidates": 2703,
-    "checked_repositories": 2703,
+    "repository_candidates": 2732,
+    "checked_repositories": 2732,
     "pending_repositories": 0,
-    "valid_module_repositories": 613,
-    "mmrl_modules": 1076,
-    "kernelsu_next_modules": 566,
-    "catalog_mmrl_modules": 582,
-    "catalog_kernelsu_next_modules": 542,
+    "valid_module_repositories": 620,
+    "mmrl_modules": 1103,
+    "kernelsu_next_modules": 572,
+    "catalog_mmrl_modules": 589,
+    "catalog_kernelsu_next_modules": 548,
     "federated_mmrl_sources": 52,
     "federated_ksu_sources": 2
   },
@@ -40882,6 +40882,557 @@
       "repository": "skoped/zeal"
     },
     {
+      "id": "2c0b2a7142579e6db1",
+      "name": "ace5pro-lz4kds-zram",
+      "url": "https://github.com/menghua-ovo/ace5pro-lz4kds-zram",
+      "description": "OnePlus Ace 5 Pro (PKR110 / 6.6.118-android15-8) open-source LZ4KDS (LZ4KD + SDDC) ZRAM KernelSU module (GPL-2.0-only, pure-source CI)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/menghua-ovo/ace5pro-lz4kds-zram"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "menghua-ovo/ace5pro-lz4kds-zram"
+    },
+    {
+      "id": "778adda83a820241be",
+      "name": "ahl",
+      "url": "https://github.com/jimbambuli/ahl",
+      "description": "Run Android apps on the Linux desktop, each in its own Wayland window and its own sandbox. No root, no virtual machine. Built on AOSP. Work in progress.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/jimbambuli/ahl"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "jimbambuli/ahl"
+    },
+    {
+      "id": "a68d0fdb40bf6a12dd",
+      "name": "android-native-runtime",
+      "url": "https://github.com/a3080499571-cell/android-native-runtime",
+      "description": "Standalone Android app: userspace Linux kernel runtime + native Android guest, no root",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/a3080499571-cell/android-native-runtime"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "a3080499571-cell/android-native-runtime"
+    },
+    {
+      "id": "df95f05aa2361359a2",
+      "name": "android-play-integrity-guide",
+      "url": "https://github.com/hxlh50k/android-play-integrity-guide",
+      "description": "Android Play Integrity guide, PC ADB tool, and KSU/Magisk modules",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/hxlh50k/android-play-integrity-guide"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "hxlh50k/android-play-integrity-guide"
+    },
+    {
+      "id": "eaf7ebcba3a039f364",
+      "name": "ares-bluetooth-call-mic",
+      "url": "https://github.com/khanra17/ares-bluetooth-call-mic",
+      "description": "KernelSU module for POCO F3 GT / Redmi K40 Gaming (ares, Android 16): use the phone's mic while Bluetooth calls play in the earbuds, or boost the earbud mic. Switch live from a Quick Settings tile. No LSPosed.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/khanra17/ares-bluetooth-call-mic"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "khanra17/ares-bluetooth-call-mic"
+    },
+    {
+      "id": "ab406698b47a112a10",
+      "name": "AutoLedger",
+      "url": "https://github.com/nisecata1/autoledger",
+      "description": "Pure Kotlin non-Root local-first Android automatic bookkeeping app",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/nisecata1/autoledger"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "nisecata1/autoledger"
+    },
+    {
+      "id": "cf6108b9164f4c2385",
+      "name": "bypass-charging-ksu",
+      "url": "https://github.com/ranggawbp/bypass-charging-ksu",
+      "description": "KernelSU module with Material 3 Expressive WebUI for bypass charging toggle",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ranggawbp/bypass-charging-ksu"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "ranggawbp/bypass-charging-ksu"
+    },
+    {
+      "id": "e375f91672dc5276e6",
+      "name": "CrDynbarpp",
+      "url": "https://github.com/polarissdesu/crdynbarpp",
+      "description": "Xposed module that refines the crDroid Dynamic Bar island: hide media progress bars, iOS-style motion and gestures",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/polarissdesu/crdynbarpp"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "polarissdesu/crdynbarpp"
+    },
+    {
+      "id": "852b4aeb02755b6a62",
+      "name": "CrossProfile",
+      "url": "https://github.com/shroud15/crossprofile",
+      "description": "Free, open-source, no-root Android app that automatically jumps Facebook ⇄ Instagram in one tap (Multi-Detection off)—or spots up to 6 people & celebrities on any app, video, or photo. Tap the floating bubble or Quick Settings tile anywhere to see matching FB & IG usernames over your screen, ranked highest to lowest confidence.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/shroud15/crossprofile"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "shroud15/crossprofile"
+    },
+    {
+      "id": "bed076cf5d175fa09a",
+      "name": "dalt",
+      "url": "https://github.com/mohamadkrayem/dalt",
+      "description": "Block internet access for any app or site on Android. Rules for Wi-Fi and mobile data, a Quick Settings tile, no root, no account, no ads.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/mohamadkrayem/dalt"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "mohamadkrayem/dalt"
+    },
+    {
+      "id": "296e82dcbe324adf2e",
+      "name": "deepseek-harness-app",
+      "url": "https://github.com/wanan8396/deepseek-harness-app",
+      "description": "DeepSeek harness Android 手机壳：官方 DSH rc.3 网页 + Flutter 壳 + 自动 Root/PRoot 本机引擎",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/wanan8396/deepseek-harness-app"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "wanan8396/deepseek-harness-app"
+    },
+    {
+      "id": "18f8fb62fb58a88d7d",
+      "name": "DELTrash",
+      "url": "https://github.com/kibgamer03/deltrash",
+      "description": "DELTrash — Open-source Android debloater. Remove bloatware and unwanted system apps using Shizuku. No root required.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/kibgamer03/deltrash"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "kibgamer03/deltrash"
+    },
+    {
+      "id": "23c9cd5b9e7a57c885",
+      "name": "Droidmony",
+      "url": "https://github.com/naryuki/droidmony",
+      "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/naryuki/droidmony"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "naryuki/droidmony"
+    },
+    {
+      "id": "e78810bccc13b224b5",
+      "name": "gps-simulator",
+      "url": "https://github.com/lanterncx/gps-simulator",
+      "description": "Android GPS Simulator & LSPosed/Vector system-level location simulation module",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/lanterncx/gps-simulator"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "lanterncx/gps-simulator"
+    },
+    {
+      "id": "a61f02ebebec20d2e1",
+      "name": "guidedaccessandroid",
+      "url": "https://github.com/burn140614/guidedaccessandroid",
+      "description": "An app that uses either Shizuku or Root to get the functionality of guided access on android.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/burn140614/guidedaccessandroid"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "burn140614/guidedaccessandroid"
+    },
+    {
+      "id": "c22892d28055437a49",
+      "name": "K50Alive-MIUI14",
+      "url": "https://github.com/ricodek/k50alive-miui14",
+      "description": "Redmi K50 Ultra (MIUI 14.0.5.0 / Android 13) Flyme Alive single-Surface AOD-Lock-Home live wallpaper and LSPosed module",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ricodek/k50alive-miui14"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "ricodek/k50alive-miui14"
+    },
+    {
+      "id": "83e4f58b03c96925e9",
+      "name": "maclink-hotspot",
+      "url": "https://github.com/satyamjha108/maclink-hotspot",
+      "description": "MacLink Hotspot: Direct macOS awdl0  rooted Android wireless & USB internet bridge (5 GHz P2P, dual-stack C proxy, RAM-only qcacld-3.0 MON_INJ module)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/satyamjha108/maclink-hotspot"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "satyamjha108/maclink-hotspot"
+    },
+    {
+      "id": "560cfc18309f9c56ef",
+      "name": "mido-internal-mic-fix",
+      "url": "https://github.com/khanra17/mido-internal-mic-fix",
+      "description": "KernelSU module for Redmi Note 4 (mido, Android 10) with a dead bottom mic: uses the top mic instead, and switches calls and apps between phone and Bluetooth mic, even during a call. No LSPosed.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/khanra17/mido-internal-mic-fix"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "khanra17/mido-internal-mic-fix"
+    },
+    {
+      "id": "8eb81672fc0082d803",
+      "name": "MotoDeck",
+      "url": "https://github.com/zhanxin-xu/motodeck",
+      "description": "MotoDeck 是一款安卓仪表投屏 App，通过独立虚拟屏把手机应用投到摩托车或电动车仪表上。免 Root，支持后台投屏，锁屏后也能继续显示。",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/zhanxin-xu/motodeck"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "zhanxin-xu/motodeck"
+    },
+    {
+      "id": "515278626ba440e8be",
+      "name": "nameless-fonts-comics-sans-ms",
+      "url": "https://github.com/xaibxero/nameless-fonts-comics-sans-ms",
+      "description": "Comic-style system font module for rooted Android 10+ (Magisk, KernelSU, APatch).",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/xaibxero/nameless-fonts-comics-sans-ms"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "xaibxero/nameless-fonts-comics-sans-ms"
+    },
+    {
+      "id": "fc64d65add0f3b51f0",
+      "name": "NetDiscoverMobile",
+      "url": "https://github.com/arafiy/netdiscovermobile",
+      "description": "Non-root Android LAN discovery, mDNS/UPnP, OUI vendor lookup & port scanner app inspired by Kali netdiscover (Kotlin + Jetpack Compose)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/arafiy/netdiscovermobile"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "arafiy/netdiscovermobile"
+    },
+    {
+      "id": "4445612e5392832902",
+      "name": "p26-tablet-mode",
+      "url": "https://github.com/c-loop/p26-tablet-mode",
+      "description": "Memory-only KernelSU module for Zinwa P26 (LineageOS 24 / Android 17): 384dpi large-screen + Lenovo TB-9707F tablet spoof via resetprop-rs stealth writes + per-app aspect ratio toggle. Testing build — switching spoofed devices frequently may trigger WeChat risk control; use a test account.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/c-loop/p26-tablet-mode"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "c-loop/p26-tablet-mode"
+    },
+    {
+      "id": "eca810f95e44c015f4",
+      "name": "Philips-OLED873-OSCAM-with-internal-DVB-S-Philips-Tuner",
+      "url": "https://github.com/johnfromul/philips-oled873-oscam-with-internal-dvb-s-philips-tuner",
+      "description": "OSCam bridge for the Philips OLED873 internal DVB-S tuner on Android TV 8.0 (TPM171E / MT5891), with a Magisk module, standby-aware watchdog and ARMv7 builds.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/johnfromul/philips-oled873-oscam-with-internal-dvb-s-philips-tuner"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "johnfromul/philips-oled873-oscam-with-internal-dvb-s-philips-tuner"
+    },
+    {
+      "id": "3083f00c31b0a735de",
+      "name": "samsung-galaxy-tab-e-fix",
+      "url": "https://github.com/ganbaaelmer/samsung-galaxy-tab-e-fix",
+      "description": "Samsung Galaxy Tab E slow, lagging or freezing? Free app that makes the Android 6 tablet (SM-T375S, SM-T375L, SM-T378K) fast again in 10 minutes. No root, no PC. 갤럭시 탭 E 느려짐, 멈춤 해결",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ganbaaelmer/samsung-galaxy-tab-e-fix"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "ganbaaelmer/samsung-galaxy-tab-e-fix"
+    },
+    {
+      "id": "6a4f3a4c7c72e3ebe7",
+      "name": "timeroff",
+      "url": "https://github.com/z7ui/timeroff",
+      "description": "LSPosed module: disable Android 72-hour strong authentication timeout alarm (One UI 8 / AOSP signature aware)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/z7ui/timeroff"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "z7ui/timeroff"
+    },
+    {
+      "id": "6645b96737bc535f37",
+      "name": "Tsuyu-Check",
+      "url": "https://github.com/hypercrisis/tsuyu-check",
+      "description": "Companion app for Tsuyu and Shizuku: tests on your own phone whether the installed service works, and puts the results into a report. Needs Tsuyu, Shizuku or a fork of it.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/hypercrisis/tsuyu-check"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "hypercrisis/tsuyu-check"
+    },
+    {
+      "id": "29268c1546db35d62a",
+      "name": "unbolt-zygisk",
+      "url": "https://github.com/plomens/unbolt-zygisk",
+      "description": "Unbolt Zygisk — GPL-3.0-or-later Zygisk module fork (NeoZygisk v2.4) with late-load KernelSU support.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/plomens/unbolt-zygisk"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "plomens/unbolt-zygisk"
+    },
+    {
+      "id": "b57aa59acc52c99e9e",
+      "name": "voltdock",
+      "url": "https://github.com/acteds/voltdock",
+      "description": "VoltDock: an ACC-based Android battery charging control and care app with charge ranges, plug-aware hold, stop modes, thermal protection, boost charging, profiles, diagnostics, and battery history.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/acteds/voltdock"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "acteds/voltdock"
+    },
+    {
+      "id": "679f80cf6416f51981",
+      "name": "voltrace",
+      "url": "https://github.com/pentestium/voltrace",
+      "description": "Per-app firewall and traffic analyzer for Android, no root needed. See where each app connects, block apps, countries, domains and trackers, and capture traffic to .pcap for Wireshark. Runs entirely on the phone.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/pentestium/voltrace"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "pentestium/voltrace"
+    },
+    {
       "id": "cc52f8fa35dcda6edd",
       "name": "⭐ KernelSU",
       "url": "https://github.com/tiann/KernelSU",
@@ -57042,5 +57593,5 @@
       "origin": "magisk_hub"
     }
   ],
-  "updated": 1798536274
+  "updated": 1798622651
 }
