@@ -81,8 +81,8 @@
       "url": "https://github.com/k3v1991/adguarddns4magisk-family"
     },
     "AdGuardHome": {
-      "kind": "catalog",
-      "url": "https://github.com/twoone-3/AdGuardHomeForRoot"
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
     },
     "acc": {
       "kind": "catalog",
@@ -225,8 +225,8 @@
       "url": "https://magisk-modules-alt-repo.github.io/json-v2/"
     },
     "auditpatch": {
-      "kind": "catalog",
-      "url": "https://github.com/silvzr/AuditPatch"
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
     },
     "Aurora": {
       "kind": "catalog",
@@ -313,8 +313,8 @@
       "url": "https://github.com/Astoritin/BlurClosed"
     },
     "bootanimation-module-ronux": {
-      "kind": "catalog",
-      "url": "https://github.com/readonlynux/bootanimation-module"
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
     },
     "bootloop-protection": {
       "kind": "catalog",
@@ -361,8 +361,8 @@
       "url": "https://github.com/zilewang7/car-mic-router"
     },
     "caros-switcher": {
-      "kind": "catalog",
-      "url": "https://github.com/doezer/caros-profile-switcher"
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
     },
     "carrier_statusbar": {
       "kind": "catalog",
@@ -435,6 +435,10 @@
     "Comodo_SecureDNS4Magisk": {
       "kind": "catalog",
       "url": "https://github.com/k3v1991/comodo-securedns4magisk"
+    },
+    "COPG-VD": {
+      "kind": "catalog",
+      "url": "https://github.com/VD171/COPG-VD"
     },
     "task_optimizer": {
       "kind": "catalog",
@@ -605,8 +609,8 @@
       "url": "https://github.com/doanduy09/duywifi5gfull"
     },
     "DynamicSystemTweaks": {
-      "kind": "catalog",
-      "url": "https://github.com/g7755726/Dynamic-System-Tweaks-Magisk-Module"
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
     },
     "easytier_personal": {
       "kind": "catalog",
@@ -639,6 +643,10 @@
     "extremegmsdoze": {
       "kind": "catalog",
       "url": "https://github.com/Skyghost090/Extreme-Gms-Doze"
+    },
+    "qin_gestures": {
+      "kind": "catalog",
+      "url": "https://github.com/elonuziel/qin_f22"
     },
     "faapython": {
       "kind": "catalog",
@@ -723,6 +731,10 @@
     "force_dns_cf": {
       "kind": "catalog",
       "url": "https://github.com/LuferOS/forcedns_Magisk-kernelsu"
+    },
+    "force_internal_mic": {
+      "kind": "catalog",
+      "url": "https://github.com/mrndstvndv/force-internal-mic"
     },
     "force_skiavk": {
       "kind": "catalog",
@@ -809,8 +821,8 @@
       "url": "https://github.com/hafiezanarman/gaming-tweak-v1.0.0"
     },
     "geergit_zygisk": {
-      "kind": "catalog",
-      "url": "https://github.com/pyshivam/geergit-discussion"
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
     },
     "gemini_default_assistant_keeper": {
       "kind": "catalog",
@@ -964,6 +976,10 @@
       "kind": "catalog",
       "url": "https://github.com/leohearts/i-dont-want-to-catch-up"
     },
+    "ia_optimizer": {
+      "kind": "catalog",
+      "url": "https://github.com/teyzen18/ia_optimizer"
+    },
     "ih8SecureLock": {
       "kind": "catalog",
       "url": "https://github.com/j-hc/ih8SecureLock"
@@ -996,6 +1012,10 @@
       "kind": "catalog",
       "url": "https://github.com/juanmacasado/instagram-amoled-black"
     },
+    "com.android.packageinstaller": {
+      "kind": "catalog",
+      "url": "https://github.com/bytejuno/installerx-revived-aosp-module"
+    },
     "iOS_Emoji": {
       "kind": "catalog",
       "url": "https://github.com/Keinta15/Magisk-iOS-Emoji"
@@ -1017,8 +1037,8 @@
       "url": "https://github.com/james34602/JamesDSPManager"
     },
     "MyJetBrainsMonoFont": {
-      "kind": "catalog",
-      "url": "https://github.com/Mars-Wave/jetbrains-font-magisk-module"
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
     },
     "jio-fixes": {
       "kind": "catalog",
@@ -1244,6 +1264,10 @@
       "kind": "catalog",
       "url": "https://github.com/easleyclaymore/module"
     },
+    "mtg_atv_gapps": {
+      "kind": "catalog",
+      "url": "https://github.com/xevanta/franklingapps"
+    },
     "MinecraftFont": {
       "kind": "catalog",
       "url": "https://github.com/DethByte64/Magisk-Minecraft-Font"
@@ -1348,6 +1372,10 @@
       "kind": "catalog",
       "url": "https://github.com/chandr1000/nm-compat-scanner"
     },
+    "no-direct-share": {
+      "kind": "catalog",
+      "url": "https://github.com/androplus-org/magisk-module-no-direct-share"
+    },
     "noemulator": {
       "kind": "catalog",
       "url": "https://github.com/ymuuuu/noemulator"
@@ -1445,8 +1473,8 @@
       "url": "https://github.com/aloozchips/OneUIEmojiPack"
     },
     "onyxzygisk": {
-      "kind": "catalog",
-      "url": "https://github.com/OnyxZygisk/OnyxZygisk"
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
     },
     "openeuicc": {
       "kind": "catalog",
@@ -1620,10 +1648,6 @@
       "kind": "catalog",
       "url": "https://github.com/Mrakorez/py2droid"
     },
-    "qin_gestures": {
-      "kind": "catalog",
-      "url": "https://github.com/elonuziel/qin_f22"
-    },
     "Quad9DNS4Magisk": {
       "kind": "catalog",
       "url": "https://github.com/k3v1991/quad9dns4magisk"
@@ -1633,8 +1657,8 @@
       "url": "https://github.com/literallyaxo/quest2-touch-on-quest3"
     },
     "rclone": {
-      "kind": "catalog",
-      "url": "https://github.com/NewFuture/rclone-fuse3-magisk"
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
     },
     "Re-Malwack": {
       "kind": "catalog",
@@ -1667,6 +1691,10 @@
     "resampling-for-cheapies": {
       "kind": "mmrl",
       "url": "https://magisk-modules-alt-repo.github.io/json-v2/"
+    },
+    "reset_vector_sc": {
+      "kind": "catalog",
+      "url": "https://github.com/teapot2525/reset-vector-shortcut"
     },
     "resonancefx": {
       "kind": "catalog",
@@ -1701,8 +1729,8 @@
       "url": "https://github.com/andresuhensleeby-a11y/thermal-fire-universal-v1.4.0"
     },
     "samsung-dex-standalone-mode": {
-      "kind": "catalog",
-      "url": "https://github.com/supermarsx/magisk-samsung-dex-standalone-mode"
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
     },
     "phonelink_module": {
       "kind": "catalog",
@@ -1749,8 +1777,8 @@
       "url": "https://github.com/v0idspace/ksu-skip-exfat-fsck"
     },
     "scenethesky": {
-      "kind": "catalog",
-      "url": "https://github.com/WeirdMidas/SkySceneAddon"
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
     },
     "fawpie_smx610_toolkit": {
       "kind": "catalog",
@@ -1781,8 +1809,8 @@
       "url": "https://github.com/mr-coder-v4/soft-reboot-shortcut"
     },
     "sortify": {
-      "kind": "catalog",
-      "url": "https://github.com/xCaptaiN09/Sortify"
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
     },
     "sound_universal": {
       "kind": "catalog",
@@ -1868,6 +1896,10 @@
       "kind": "catalog",
       "url": "https://github.com/yadavnikhil03/SwapBoost-Pro"
     },
+    "system-android-update": {
+      "kind": "catalog",
+      "url": "https://github.com/psychedelica86/system-android-update"
+    },
     "systemless_adblocker": {
       "kind": "catalog",
       "url": "https://github.com/Magisk-Modules-Alt-Repo/systemless-adblocker"
@@ -1923,6 +1955,10 @@
     "TermuxSu": {
       "kind": "catalog",
       "url": "https://github.com/mariayuno/termuxsu-magisk"
+    },
+    "tether_stealth_warp": {
+      "kind": "catalog",
+      "url": "https://github.com/1tordroid/tether-stealth"
     },
     "tethys-tailscaled": {
       "kind": "catalog",
@@ -2067,6 +2103,14 @@
     "vbmeta-fixer": {
       "kind": "catalog",
       "url": "https://github.com/reveny/Android-VBMeta-Fixer"
+    },
+    "vdbackup": {
+      "kind": "catalog",
+      "url": "https://github.com/vd171/vd-backup"
+    },
+    "vdinstaller": {
+      "kind": "catalog",
+      "url": "https://github.com/vd171/vd-installer"
     },
     "zygisk_vector": {
       "kind": "mmrl",
@@ -2238,7 +2282,7 @@
     },
     "zapret": {
       "kind": "mmrl",
-      "url": "https://apt.izzysoft.de/magisk/"
+      "url": "https://zelect0r.github.io/zamr/"
     },
     "zapret-ksu": {
       "kind": "catalog",
@@ -2339,6 +2383,10 @@
     "motion_cues_port": {
       "kind": "catalog",
       "url": "https://github.com/mieaiiii/oplus-antidizzy-module"
+    },
+    "deepclean": {
+      "kind": "catalog",
+      "url": "https://github.com/yuanjundi/deepclean"
     },
     "icbc_daily_water": {
       "kind": "catalog",
@@ -3570,7 +3618,7 @@
     },
     "duck-toolbox": {
       "kind": "mmrl",
-      "url": "https://mmrl.dev/repo/"
+      "url": "https://zelect0r.github.io/zamr/"
     },
     "hybrid-mount": {
       "kind": "mmrl",
@@ -3586,7 +3634,7 @@
     },
     "meta-overlayfsx": {
       "kind": "mmrl",
-      "url": "https://mmrl.dev/repo/"
+      "url": "https://zelect0r.github.io/zamr/"
     },
     "mi_xspace_pp": {
       "kind": "mmrl",
@@ -3594,7 +3642,7 @@
     },
     "microg_installer_revived_again": {
       "kind": "mmrl",
-      "url": "https://mmrl.dev/repo/"
+      "url": "https://zelect0r.github.io/zamr/"
     },
     "misnomer": {
       "kind": "mmrl",
@@ -3606,7 +3654,7 @@
     },
     "nextboard": {
       "kind": "mmrl",
-      "url": "https://mmrl.dev/repo/"
+      "url": "https://zelect0r.github.io/zamr/"
     },
     "nextsusfs": {
       "kind": "mmrl",
@@ -3689,10 +3737,6 @@
       "url": "https://mmrl.dev/repo/ksu/"
     },
     "coloros_wifi_sense": {
-      "kind": "mmrl",
-      "url": "https://mmrl.dev/repo/ksu/"
-    },
-    "COPG-VD": {
       "kind": "mmrl",
       "url": "https://mmrl.dev/repo/ksu/"
     },
@@ -3820,19 +3864,11 @@
       "kind": "mmrl",
       "url": "https://mmrl.dev/repo/ksu/"
     },
-    "vdbackup": {
-      "kind": "mmrl",
-      "url": "https://mmrl.dev/repo/ksu/"
-    },
     "vddropbear": {
       "kind": "mmrl",
       "url": "https://mmrl.dev/repo/ksu/"
     },
     "vdgoogle": {
-      "kind": "mmrl",
-      "url": "https://mmrl.dev/repo/ksu/"
-    },
-    "vdinstaller": {
       "kind": "mmrl",
       "url": "https://mmrl.dev/repo/ksu/"
     },
@@ -3882,7 +3918,7 @@
     },
     "magisk-frida": {
       "kind": "mmrl",
-      "url": "https://shamratrh-web.github.io/mmrl-repo/"
+      "url": "https://zelect0r.github.io/zamr/"
     },
     "yt-morphe": {
       "kind": "mmrl",
@@ -4216,6 +4252,162 @@
       "kind": "mmrl",
       "url": "https://zelect0r.github.io/zamr/"
     },
+    "meta-zeromount": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "fgetpriority": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "zygisk_iohide": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "tosya": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "komodo_beta_props": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "susfs_studio": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "susfs_lkm_loader": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "zloader_core": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "vanadiumwebviewmanager": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "vanadium-webviewbrowser": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "vanadium-webview": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "s23_ultra_tweaks": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "viper4android-re": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "obu": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "duckusb_zygisk": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "Game-Unlocker": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "ruby_ultra_tune": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "x1v-inf-core": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "ainur_lightningdsp": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "droidspaces": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "omk_control": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "busybox-brutal": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "MFGA": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "s8_gateway": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "ssh-ksu": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "phdroid": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "aroma_next_installer": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "stopservices": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "noshot_zygisk": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "noto_unicode_fallback": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "usb_dac_bitperfect": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "noogle-microg": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "simple_flag_secure_zygisk": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "vpnhide_zygisk": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "targetedhide": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "devicespooflab": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "AppleFonts": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "yuki_bootanim_installer": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
+    "block_ota_update": {
+      "kind": "mmrl",
+      "url": "https://zelect0r.github.io/zamr/"
+    },
     "BCR": {
       "kind": "mmrl",
       "url": "https://zguation-projects.github.io/ZG-R/"
@@ -4414,10 +4606,10 @@
     }
   },
   "module_conflicts": {
-    "AdGuardHome": 1,
+    "AdGuardHome": 3,
     "AshLooper": 1,
     "Custom-Certificate-Authorities": 1,
-    "DynamicSystemTweaks": 1,
+    "DynamicSystemTweaks": 3,
     "HyperUnlocked": 3,
     "Infamick_script": 1,
     "NovaInstaller": 1,
@@ -4426,19 +4618,19 @@
     "acc": 6,
     "adb_root": 1,
     "audio-jitter-silencer": 5,
-    "audio-misc-settings": 3,
-    "bootanimation-module-ronux": 1,
+    "audio-misc-settings": 5,
+    "bootanimation-module-ronux": 3,
     "box_for_root": 1,
-    "com.chiller3.alterinstaller": 1,
-    "disable-low-ram": 3,
+    "com.chiller3.alterinstaller": 3,
+    "disable-low-ram": 5,
     "fastcharge-next": 1,
-    "hifi-maximizer-mod": 1,
+    "hifi-maximizer-mod": 3,
     "high_perf_dac": 1,
     "hma_oss_zygisk": 3,
     "kp_enhancer": 1,
     "livebootmagisk": 4,
     "lmk_controller_feerd": 1,
-    "magisk-swapspace": 3,
+    "magisk-swapspace": 5,
     "mm": 3,
     "net-switch": 8,
     "openeuicc": 1,
@@ -4446,24 +4638,24 @@
     "rezygisk": 7,
     "supl-replacer": 3,
     "systemless-hosts-KernelSU-module": 3,
-    "universal-gms-doze": 3,
+    "universal-gms-doze": 5,
     "uperf": 5,
     "usb-samplerate-unlocker": 5,
-    "zapret": 1,
+    "zapret": 3,
     "zygisk-assistant": 7,
     "zygisk-sui": 4,
     "zygisk_lsposed": 12,
     "zygisk_nohello": 1,
     "zygisk_vector": 5,
     "bindhosts": 25,
-    "mmrl_wpd": 18,
-    "BetterKnownInstalled": 4,
+    "mmrl_wpd": 20,
+    "BetterKnownInstalled": 6,
     "Re-Malwack": 3,
     "TA_utl": 9,
     "acp": 2,
     "aml": 2,
     "busybox-ndk": 4,
-    "cubic-adblock": 3,
+    "cubic-adblock": 5,
     "djs": 4,
     "flagsecurepatcher": 4,
     "iOS_Emoji": 5,
@@ -4471,10 +4663,10 @@
     "magic_mount_rs": 5,
     "magisk-wifiadb": 2,
     "meta-overlayfs": 2,
-    "nano-ndk": 2,
+    "nano-ndk": 4,
     "sensitive_props": 5,
     "susfs4ksu": 9,
-    "system_app_nuker": 4,
+    "system_app_nuker": 6,
     "tricky_store": 13,
     "vbmeta-fixer": 2,
     "zygisk-detach": 14,
@@ -4509,7 +4701,7 @@
     "resampling-for-cheapies": 2,
     "selinux_mode": 2,
     "smallbattery": 3,
-    "sqlite3": 2,
+    "sqlite3": 4,
     "systemui-bootloop": 2,
     "trichromelibrary-squoosh": 2,
     "ttf-twemoji": 2,
@@ -4517,18 +4709,19 @@
     "xhhttp": 4,
     "AZenith": 3,
     "COPG": 6,
-    "encore": 6,
+    "encore": 8,
     "ferret": 2,
-    "zygisknextsu": 3,
+    "zygisknextsu": 5,
     "altdb": 3,
     "auriya": 3,
     "Clear_Rubbish": 1,
+    "COPG-VD": 2,
     "CRecordEvolution": 1,
     "device_faker": 1,
-    "duck-toolbox": 2,
+    "duck-toolbox": 4,
     "FreePPS": 1,
     "hypercool": 3,
-    "hyperos-accessibility-fix": 1,
+    "hyperos-accessibility-fix": 3,
     "KernelSU-Tuner": 1,
     "ksuGrantToast": 1,
     "lkm4ctr": 3,
@@ -4536,18 +4729,20 @@
     "motion_cues_port": 1,
     "MoveCertificate": 1,
     "netproxy": 3,
-    "nextboard": 2,
+    "nextboard": 4,
     "nomount": 3,
     "oh_my_keymint": 3,
     "ReSuSFS": 1,
-    "unityfix": 2,
+    "unityfix": 4,
+    "vdbackup": 2,
+    "vdinstaller": 2,
     "wipe_cache": 1,
     "zygisk_shamiko": 9,
     "Yurikey": 2,
-    "com.chiller3.bcr": 2,
+    "com.chiller3.bcr": 4,
     "cache_cleaner": 2,
     "zygiskfrida": 2,
-    "asoul_affinity_opt": 2,
+    "asoul_affinity_opt": 4,
     "fas_rs": 2,
     "mountify": 6,
     "stevenblock": 2,
@@ -4563,13 +4758,60 @@
     "yukizygisk": 2,
     "ihateads": 2,
     "brene": 2,
+    "meta-nomount": 2,
+    "meta-overlayfsx": 3,
+    "auditpatch": 2,
+    "dirtysepbypass": 2,
+    "treat_wheel": 2,
+    "onyxzygisk": 2,
+    "video-to-bootanimation": 2,
+    "caros-switcher": 2,
+    "twrp-keep": 2,
+    "samsung-dex-standalone-mode": 2,
+    "CZero": 2,
+    "perfmtk": 2,
+    "magisk-netbird": 2,
+    "geergit_zygisk": 2,
+    "swapboost": 2,
+    "smalipatcher_reborn": 2,
+    "magisk-frida": 3,
+    "microg_installer_revived_again": 3,
+    "xiaomi_usb_sec_bypass": 2,
+    "custom-certificates": 2,
+    "py2droid": 2,
+    "SH_Blocker": 2,
+    "usb-arsenal": 2,
+    "autousb": 2,
+    "adbdisabler": 2,
+    "kernelwifi_ath9k_kj6": 2,
+    "EvilFont": 2,
+    "razr-airdrop": 2,
+    "doppid": 2,
+    "MyJetBrainsMonoFont": 2,
+    "leanspoof": 2,
+    "classic_galaxy_sounds": 2,
+    "sortify": 3,
+    "debdroid": 2,
+    "ByeBlur": 2,
+    "KernelEnhancer": 2,
+    "rclone": 2,
+    "ih8SecureLock": 2,
+    "enable_miui_adb": 2,
+    "scenethesky": 2,
+    "NLSound": 2,
+    "unlimitedphotos": 2,
+    "MagicalProtection": 2,
+    "android_black_on_pink_boot_qmg": 2,
+    "StylizeText": 2,
+    "HyperOptimize_Tatsh": 2,
+    "iOS_Emoji_KSU": 2,
+    "tcp_optimiser": 4,
     "Malwack": 2,
     "MiXplorer": 2,
     "Xtreme-Battery-Saver": 2,
     "adb-ndk": 2,
     "gcc_on_android": 2,
     "magisk_overlayfs": 2,
-    "tcp_optimiser": 2,
     "amtsmagisk": 1,
     "ccbins": 1,
     "mmrl": 1,
@@ -4583,9 +4825,7 @@
     "hybrid-mount": 1,
     "IK6cln023OA3": 1,
     "magisk": 1,
-    "meta-overlayfsx": 1,
     "mi_xspace_pp": 1,
-    "microg_installer_revived_again": 1,
     "misnomer": 1,
     "nextsusfs": 1,
     "psh": 1,
@@ -4661,11 +4901,8 @@
     "ytrevancedinject": 1,
     "bypasser": 1,
     "aa4mg": 1,
-    "COPG-VD": 1,
-    "vdbackup": 1,
     "vddropbear": 1,
     "vdgoogle": 1,
-    "vdinstaller": 1,
     "hostsredirect": 1,
     "magisk_custompinyindictionary_fcitx": 1,
     "meta-hybrid": 1,
@@ -4679,7 +4916,6 @@
     "fake_sudo": 1,
     "aegis_firewall": 1,
     "gitmigrator": 1,
-    "magisk-frida": 1,
     "yt-morphe": 1,
     "ytm-morphe-arm64": 1,
     "Circle.to.Search": 1,
@@ -4692,7 +4928,6 @@
     "asoulopt": 2,
     "copg": 2,
     "neozygisk": 2,
-    "sortify": 1,
     "zygisknext": 1,
     "HyperOSMonetProject": 1,
     "Monet-All": 1,
@@ -4760,7 +4995,46 @@
     "bipan": 1,
     "rvxa-youtube": 1,
     "debug-tools": 1,
-    "compression-tools": 1
+    "compression-tools": 1,
+    "meta-zeromount": 1,
+    "fgetpriority": 1,
+    "zygisk_iohide": 1,
+    "tosya": 1,
+    "komodo_beta_props": 1,
+    "susfs_studio": 1,
+    "susfs_lkm_loader": 1,
+    "zloader_core": 1,
+    "vanadiumwebviewmanager": 1,
+    "vanadium-webviewbrowser": 1,
+    "vanadium-webview": 1,
+    "s23_ultra_tweaks": 1,
+    "viper4android-re": 1,
+    "obu": 1,
+    "duckusb_zygisk": 1,
+    "Game-Unlocker": 1,
+    "ruby_ultra_tune": 1,
+    "x1v-inf-core": 1,
+    "ainur_lightningdsp": 1,
+    "droidspaces": 1,
+    "omk_control": 1,
+    "busybox-brutal": 1,
+    "MFGA": 1,
+    "s8_gateway": 1,
+    "ssh-ksu": 1,
+    "phdroid": 1,
+    "aroma_next_installer": 1,
+    "stopservices": 1,
+    "noshot_zygisk": 1,
+    "noto_unicode_fallback": 1,
+    "usb_dac_bitperfect": 1,
+    "noogle-microg": 1,
+    "simple_flag_secure_zygisk": 1,
+    "vpnhide_zygisk": 1,
+    "targetedhide": 1,
+    "devicespooflab": 1,
+    "AppleFonts": 1,
+    "yuki_bootanim_installer": 1,
+    "block_ota_update": 1
   },
   "ksu_origins": {
     "https://github.com/krilikd-factory/krintegrity": "catalog",
@@ -4864,6 +5138,7 @@
     "https://github.com/masitankitavim-ux/codex-android": "catalog",
     "https://github.com/ajfiles/call-of-duty-mobile-120fps-magisk": "catalog",
     "https://github.com/k3v1991/comodo-securedns4magisk": "catalog",
+    "https://github.com/vd171/copg-vd": "catalog",
     "https://github.com/c0d3h01/coretaskoptimizer": "catalog",
     "https://github.com/quantom2/realme-gt3-neo5-cpu-limiter": "catalog",
     "https://github.com/zarkentroska/crdroid-a16-skip-lockscreen": "catalog",
@@ -4914,6 +5189,7 @@
     "https://github.com/shivrajtode/extradim-magisk": "catalog",
     "https://github.com/shivrajtode/extradim-nightlight-readingmode-magisk": "catalog",
     "https://github.com/skyghost090/extreme-gms-doze": "catalog",
+    "https://github.com/elonuziel/qin_f22": "catalog",
     "https://github.com/faaramadhann/magisk-python": "catalog",
     "https://github.com/ahmed2111x/falcon_integrity_fix": "catalog",
     "https://github.com/philpav/fallback-battery-gauge": "catalog",
@@ -4933,6 +5209,7 @@
     "https://github.com/ethanm6/google-sans-flex-magisk": "catalog",
     "https://github.com/ripperhybrid/fontcraft": "catalog",
     "https://github.com/luferos/forcedns_magisk-kernelsu": "catalog",
+    "https://github.com/mrndstvndv/force-internal-mic": "catalog",
     "https://github.com/silvertax/force-skiavk": "catalog",
     "https://github.com/seyud/freepps": "catalog",
     "https://github.com/ayusmannanda/fridamanager": "catalog",
@@ -4988,6 +5265,7 @@
     "https://github.com/mchipta/hyperos-torch-hold": "catalog",
     "https://github.com/ukriu/hyperunlocked": "catalog",
     "https://github.com/leohearts/i-dont-want-to-catch-up": "catalog",
+    "https://github.com/teyzen18/ia_optimizer": "catalog",
     "https://github.com/j-hc/ih8securelock": "catalog",
     "https://github.com/ash-iir/ihateads": "catalog",
     "https://github.com/cookieof/imagecopyhide": "catalog",
@@ -4996,6 +5274,7 @@
     "https://github.com/hiruko-puppetmaster/infinix-loading-bootanimation": "catalog",
     "https://github.com/vigneshvijayk/infinix-xl422-android-audio-fix": "catalog",
     "https://github.com/juanmacasado/instagram-amoled-black": "catalog",
+    "https://github.com/bytejuno/installerx-revived-aosp-module": "catalog",
     "https://github.com/keinta15/magisk-ios-emoji": "catalog",
     "https://github.com/jevcje0-gif/arabic-and-english-ios-fonts-magisk-module": "catalog",
     "https://github.com/nikakvo/ipset-arm64": "catalog",
@@ -5078,6 +5357,7 @@
     "https://github.com/briclyaz/nlsound": "catalog",
     "https://github.com/briclyaz/nlsound_module_qcom": "catalog",
     "https://github.com/chandr1000/nm-compat-scanner": "catalog",
+    "https://github.com/androplus-org/magisk-module-no-direct-share": "catalog",
     "https://github.com/ymuuuu/noemulator": "catalog",
     "https://github.com/bouteillepleine/nomount-suite": "catalog",
     "https://github.com/codertcy/nomount-user-certs": "catalog",
@@ -5141,7 +5421,6 @@
     "https://github.com/xposed-modules-repo/com.wowsoftware.hidemyandroid": "catalog",
     "https://github.com/xposed-modules-repo/net.wowsoftware.hidemyemulator": "catalog",
     "https://github.com/mrakorez/py2droid": "catalog",
-    "https://github.com/elonuziel/qin_f22": "catalog",
     "https://github.com/k3v1991/quad9dns4magisk": "catalog",
     "https://github.com/literallyaxo/quest2-touch-on-quest3": "catalog",
     "https://github.com/zg089/re-malwack": "catalog",
@@ -5152,6 +5431,7 @@
     "https://github.com/cyanide-zh/remove_external_display_confirmation": "catalog",
     "https://github.com/exloud/render-switcher": "catalog",
     "https://github.com/magisk-modules-alt-repo/resampling-for-cheapies": "catalog",
+    "https://github.com/teapot2525/reset-vector-shortcut": "catalog",
     "https://github.com/xeloria/resonancefx": "catalog",
     "https://github.com/ahmed-alnassif/resusfs": "catalog",
     "https://github.com/kduyxqlc/rootguard": "catalog",
@@ -5201,6 +5481,7 @@
     "https://github.com/sidex15/susfs4ksu-module": "catalog",
     "https://github.com/rompelhd/swap-disabler": "catalog",
     "https://github.com/yadavnikhil03/swapboost-pro": "catalog",
+    "https://github.com/psychedelica86/system-android-update": "catalog",
     "https://github.com/magisk-modules-alt-repo/systemless-adblocker": "catalog",
     "https://github.com/symbuzzer/systemless-hosts-kernelsu-module": "catalog",
     "https://github.com/maventra-dev/tailscale-adb": "catalog",
@@ -5215,6 +5496,7 @@
     "https://github.com/rompelhd/termuxrootmods": "catalog",
     "https://github.com/jojobear691/termuxrootmods-ksu-toolkit": "catalog",
     "https://github.com/mariayuno/termuxsu-magisk": "catalog",
+    "https://github.com/1tordroid/tether-stealth": "catalog",
     "https://github.com/yumamax3/tethys-tailscaled": "catalog",
     "https://github.com/tareq612345/thermal-relax": "catalog",
     "https://github.com/yadavnikhil03/thermanull": "catalog",
@@ -5245,6 +5527,7 @@
     "https://github.com/nonebaiano/vanadium-webviewbrowser": "catalog",
     "https://github.com/astoritin/vbmetadisguiser": "catalog",
     "https://github.com/reveny/android-vbmeta-fixer": "catalog",
+    "https://github.com/vd171/vd-installer": "catalog",
     "https://github.com/preparedtobereckless/vegas-perf-swap-gsi": "catalog",
     "https://github.com/1213015988/verity-guard": "catalog",
     "https://github.com/aesophor/linepay-root-vguard-bypass": "catalog",
@@ -5307,6 +5590,7 @@
     "https://github.com/luoyi0914/thermocharge": "catalog",
     "https://github.com/tsangasuna/hoshitele-dns-module": "catalog",
     "https://github.com/mieaiiii/oplus-antidizzy-module": "catalog",
+    "https://github.com/yuanjundi/deepclean": "catalog",
     "https://github.com/petittux1/xiaomiautomation": "catalog",
     "https://github.com/zephyr7030/fakescreen-lite": "catalog",
     "https://github.com/lingmeng0001/android-device-spoof": "catalog",

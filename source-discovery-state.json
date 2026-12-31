@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": 1798622651,
+  "generated": 1798709054,
   "repositories": {
     "cabiamdos/my-mmrl-repository": {
       "kind": "mmrl",
@@ -415,7 +415,7 @@
       "status": "unmatched",
       "repository": "dev-dcs/NetBench",
       "last_error": "HTTPError",
-      "checked": 1796721933
+      "checked": 1798709054
     },
     "aethermagee/android-tailscaled": {
       "kind": "none",
@@ -615,7 +615,7 @@
       "status": "unmatched",
       "repository": "Lavax88/SweetClocker",
       "last_error": "HTTPError",
-      "checked": 1796290337
+      "checked": 1798709054
     },
     "kurnia44/cpufakex": {
       "kind": "none",
@@ -901,7 +901,7 @@
       "status": "unmatched",
       "repository": "Victorious93/victorlaunch",
       "last_error": "HTTPError",
-      "checked": 1797326994
+      "checked": 1798709054
     },
     "xiaohaoqvq/quickcharge": {
       "kind": "none",
@@ -964,7 +964,7 @@
       "status": "unmatched",
       "repository": "Buwrt/FolkPatch",
       "last_error": "HTTPError",
-      "checked": 1795252998
+      "checked": 1798709054
     },
     "mikeyphw/mmrl-shared": {
       "kind": "none",
@@ -1027,7 +1027,7 @@
       "status": "unmatched",
       "repository": "uzbforce/treble-rro-creator",
       "last_error": "HTTPError",
-      "checked": 1795252998
+      "checked": 1798709054
     },
     "pramod83/triguard-core": {
       "kind": "none",
@@ -1205,7 +1205,7 @@
       "status": "unmatched",
       "repository": "uhub/awesome-kotlin",
       "last_error": "HTTPError",
-      "checked": 1795598707
+      "checked": 1798709054
     },
     "sandtomatowich-hubexe/hypertouch": {
       "kind": "none",
@@ -1409,7 +1409,7 @@
       "status": "unmatched",
       "repository": "ash-iir/ihateads",
       "last_error": "HTTPError",
-      "checked": 1797326994
+      "checked": 1798709054
     },
     "maoyuna0w0/redreply-kernelsu-module": {
       "kind": "none",
@@ -1787,7 +1787,7 @@
       "status": "unmatched",
       "repository": "AsteraNone/LeaferKP-Standalone",
       "last_error": "HTTPError",
-      "checked": 1797326994
+      "checked": 1798709054
     },
     "noirholm/universal-hotspot-netd-fix": {
       "kind": "none",
@@ -1822,7 +1822,7 @@
       "status": "unmatched",
       "repository": "1orz/tailmask",
       "last_error": "HTTPError",
-      "checked": 1797326994
+      "checked": 1798709054
     },
     "wuhua0871/hotspot_auto_hosts": {
       "kind": "none",
@@ -1892,7 +1892,7 @@
       "status": "unmatched",
       "repository": "d2-Project/teleweb",
       "last_error": "HTTPError",
-      "checked": 1797413052
+      "checked": 1798709054
     },
     "ttwyce/nyazygisk-andvm": {
       "kind": "none",
@@ -2188,6 +2188,111 @@
       "status": "found",
       "repository": "Cyclotron92/Magisk-modules-repo",
       "checked": 1798536274
+    },
+    "2554191057/scene-a8-unlock": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "2554191057/scene-a8-unlock",
+      "last_error": "HTTPError",
+      "checked": 1798709054
+    },
+    "cyberhellx/minati-simnumbersetter-3.0": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "CyberHellX/Minati-SimNumberSetter-3.0",
+      "last_error": "HTTPError",
+      "checked": 1798709054
+    },
+    "martinezalexis8898/integritykit-aio": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "martinezalexis8898/integritykit-aio",
+      "last_error": "HTTPError",
+      "checked": 1798709054
+    },
+    "akagiyui/easytier-magisk": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "AkagiYui/easytier-magisk",
+      "last_error": "HTTPError",
+      "checked": 1798709054
+    },
+    "ltsnameio/finasu": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "ltsnameio/FinaSU",
+      "last_error": "HTTPError",
+      "checked": 1798709054
+    },
+    "faqqaq/kill-mi": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "FAQQAQ/Kill-Mi",
+      "last_error": "HTTPError",
+      "checked": 1798709054
+    },
+    "fraer-techet/bakazygisk": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "fraer-techet/BakaZygisk",
+      "last_error": "HTTPError",
+      "checked": 1798709054
+    },
+    "bouteillepleine/duckads": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "Bouteillepleine/DuckAds",
+      "last_error": "HTTPError",
+      "checked": 1798709054
+    },
+    "zuikia/tailscale-vpn-guard": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "zuikia/tailscale-vpn-guard",
+      "last_error": "HTTPError",
+      "checked": 1798709054
+    },
+    "xc090813/hhsu": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "xc090813/hhsu",
+      "last_error": "HTTPError",
+      "checked": 1798709054
+    },
+    "zenwav/hyperunlocked": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "zenwav/HyperUnlocked",
+      "last_error": "HTTPError",
+      "checked": 1798709054
+    },
+    "xxxhello4a/nakedsb": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "xxxHello4A/NakedSB",
+      "last_error": "HTTPError",
+      "checked": 1798709054
+    },
+    "yuyuaww/fuckad": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "YuyuAww/FuckAd",
+      "last_error": "HTTPError",
+      "checked": 1798709054
+    },
+    "sparkuru/android-root": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "sparkuru/android-root",
+      "last_error": "HTTPError",
+      "checked": 1798709054
+    },
+    "yunyu614/omnix": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "yunyu614/omnix",
+      "last_error": "HTTPError",
+      "checked": 1798709054
     }
   }
 }
