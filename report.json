@@ -1,19 +1,19 @@
 {
-  "updated": 1798709054,
+  "updated": 1798795466,
   "source": "krishna3163/best-root-apps-for-android",
-  "catalog_entries": 3006,
-  "catalog_readme_entries": 2780,
+  "catalog_entries": 3029,
+  "catalog_readme_entries": 2803,
   "morphe_apks": 45,
   "tracked_extras": 0,
-  "github_repositories": 2758,
-  "checked_repositories": 2758,
+  "github_repositories": 2781,
+  "checked_repositories": 2781,
   "pending_repositories": 0,
-  "checked_this_run": 1326,
+  "checked_this_run": 2000,
   "verified_module_repositories": 632,
   "mmrl_modules": 1151,
-  "kernelsu_next_modules": 582,
+  "kernelsu_next_modules": 581,
   "catalog_mmrl_modules": 601,
-  "catalog_ksu_modules": 558,
+  "catalog_ksu_modules": 557,
   "federation": {
     "fetched": 47,
     "failed": 7,
@@ -66,9 +66,9 @@
     "mmrl_upstream_sources": 52,
     "ksu_upstream_sources": 2,
     "base_mmrl_modules": 601,
-    "base_ksu_modules": 558,
+    "base_ksu_modules": 557,
     "unified_mmrl_modules": 1151,
-    "unified_ksu_modules": 582,
+    "unified_ksu_modules": 581,
     "mmrl_external_selected": 612,
     "ksu_external_selected": 24,
     "duplicate_ids_resolved": 429,
@@ -76,24 +76,25 @@
     "independent_discovery": {
       "github_queries": 8,
       "github_search_errors": [],
-      "github_search_candidates_this_run": 116,
-      "new_candidates_inspected": 25,
+      "github_search_candidates_this_run": 114,
+      "new_candidates_inspected": 6,
       "remaining_unchecked_candidates": 0,
-      "candidates_ever_checked": 323,
+      "candidates_ever_checked": 325,
       "discovered_feeds": 31,
       "discovered_mmrl_feeds": 31,
       "discovered_ksu_feeds": 0
     }
   },
   "magisk_hub": {
-    "status": "loaded",
-    "records": 224,
+    "status": "cached",
+    "records": null,
     "candidates": 181,
+    "error": "URLError",
     "additional_repositories": 43
   },
   "categories": {
     "Audio": 34,
-    "Battery & Power": 45,
+    "Battery & Power": 46,
     "Customization": 190,
     "Development": 66,
     "Frameworks & Metamodules": 124,
@@ -105,13 +106,13 @@
   },
   "fresh": {
     "days": 30,
-    "mmrl_modules": 340,
-    "kernelsu_next_modules": 222,
+    "mmrl_modules": 341,
+    "kernelsu_next_modules": 221,
     "ksu_unknown_dates": 0
   },
   "exclusions_by_reason": {
     "ambiguous_multiple_module_ids": 24,
-    "no_latest_release": 728,
-    "no_valid_module_zip": 1153
+    "no_latest_release": 733,
+    "no_valid_module_zip": 1175
   }
 }

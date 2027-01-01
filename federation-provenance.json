@@ -436,6 +436,10 @@
       "kind": "catalog",
       "url": "https://github.com/k3v1991/comodo-securedns4magisk"
     },
+    "compression_tools": {
+      "kind": "catalog",
+      "url": "https://github.com/bnsmb/magisk-module-with-compression-tools-for-android"
+    },
     "COPG-VD": {
       "kind": "catalog",
       "url": "https://github.com/VD171/COPG-VD"
@@ -712,10 +716,6 @@
       "kind": "catalog",
       "url": "https://github.com/moloo4ni/fod-fix-obsidian"
     },
-    "foldnav_innerbar_110": {
-      "kind": "catalog",
-      "url": "https://github.com/lcmagi/foldnav"
-    },
     "UnFont": {
       "kind": "catalog",
       "url": "https://github.com/ethanm6/google-sans-flex-magisk"
@@ -811,10 +811,6 @@
     "gs_guard": {
       "kind": "catalog",
       "url": "https://github.com/youtiaoll1745055735-afk/gameshield"
-    },
-    "gpm_dex": {
-      "kind": "catalog",
-      "url": "https://github.com/denniswung/gamepaddex"
     },
     "gaming_tweak": {
       "kind": "catalog",
@@ -967,6 +963,10 @@
     "torch_hold": {
       "kind": "catalog",
       "url": "https://github.com/mchipta/HyperOS-Torch-Hold"
+    },
+    "hyper_trim": {
+      "kind": "catalog",
+      "url": "https://github.com/ma6302/hypertrim"
     },
     "HyperUnlocked": {
       "kind": "catalog",
@@ -1647,6 +1647,10 @@
     "py2droid": {
       "kind": "catalog",
       "url": "https://github.com/Mrakorez/py2droid"
+    },
+    "qq_gk_tee": {
+      "kind": "catalog",
+      "url": "https://github.com/onlywos/qq-gatekeeper-tee"
     },
     "Quad9DNS4Magisk": {
       "kind": "catalog",
@@ -2355,10 +2359,6 @@
     "zygiskfrida": {
       "kind": "mmrl",
       "url": "https://shamratrh-web.github.io/mmrl-repo/"
-    },
-    "zygote_heap_scrub": {
-      "kind": "catalog",
-      "url": "https://github.com/hongphong5115/zygote-heap-scrub"
     },
     "COPG": {
       "kind": "catalog",
@@ -3654,7 +3654,7 @@
     },
     "nextboard": {
       "kind": "mmrl",
-      "url": "https://zelect0r.github.io/zamr/"
+      "url": "https://mmrl.dev/repo/ksu/"
     },
     "nextsusfs": {
       "kind": "mmrl",
@@ -5138,6 +5138,7 @@
     "https://github.com/masitankitavim-ux/codex-android": "catalog",
     "https://github.com/ajfiles/call-of-duty-mobile-120fps-magisk": "catalog",
     "https://github.com/k3v1991/comodo-securedns4magisk": "catalog",
+    "https://github.com/bnsmb/magisk-module-with-compression-tools-for-android": "catalog",
     "https://github.com/vd171/copg-vd": "catalog",
     "https://github.com/c0d3h01/coretaskoptimizer": "catalog",
     "https://github.com/quantom2/realme-gt3-neo5-cpu-limiter": "catalog",
@@ -5205,7 +5206,6 @@
     "https://github.com/fouc3-mirror/hyperos-flclash-vpn-fix": "catalog",
     "https://github.com/meetox80/zflip3": "catalog",
     "https://github.com/moloo4ni/fod-fix-obsidian": "catalog",
-    "https://github.com/lcmagi/foldnav": "catalog",
     "https://github.com/ethanm6/google-sans-flex-magisk": "catalog",
     "https://github.com/ripperhybrid/fontcraft": "catalog",
     "https://github.com/luferos/forcedns_magisk-kernelsu": "catalog",
@@ -5227,7 +5227,6 @@
     "https://github.com/cameleonnbss/galaxyhz": "catalog",
     "https://github.com/lan13443/google-photo-on-xringo1": "catalog",
     "https://github.com/youtiaoll1745055735-afk/gameshield": "catalog",
-    "https://github.com/denniswung/gamepaddex": "catalog",
     "https://github.com/hafiezanarman/gaming-tweak-v1.0.0": "catalog",
     "https://github.com/pyshivam/geergit-discussion": "catalog",
     "https://github.com/arimacose/keep_default_assistant_as_gemini": "catalog",
@@ -5263,6 +5262,7 @@
     "https://github.com/xe-ark/sbc-xq-hyperos": "catalog",
     "https://github.com/como-cuando-que/poco-x7-pro-hyperos4-ksu-modules": "catalog",
     "https://github.com/mchipta/hyperos-torch-hold": "catalog",
+    "https://github.com/ma6302/hypertrim": "catalog",
     "https://github.com/ukriu/hyperunlocked": "catalog",
     "https://github.com/leohearts/i-dont-want-to-catch-up": "catalog",
     "https://github.com/teyzen18/ia_optimizer": "catalog",
@@ -5583,7 +5583,6 @@
     "https://github.com/dr-tsng/zygisknext": "catalog",
     "https://github.com/callng/tcqt": "catalog",
     "https://github.com/j-hc/zygisk-detach": "catalog",
-    "https://github.com/hongphong5115/zygote-heap-scrub": "catalog",
     "https://github.com/alirezaparsi/copg": "catalog",
     "https://github.com/earlchen945/secondspacehotspotguard": "catalog",
     "https://github.com/analytical-cn/dualwifi": "catalog",

@@ -3,19 +3,19 @@
   "source": "https://github.com/krishna3163/best-root-apps-for-android",
   "upstream_website": "https://krishna3163.github.io/best-root-apps-for-android/",
   "summary": {
-    "total_entries": 3006,
-    "readme_entries": 2780,
+    "total_entries": 3029,
+    "readme_entries": 2803,
     "morphe_entries": 45,
     "tracker_extras": 0,
-    "unique_github_repositories": 2758,
+    "unique_github_repositories": 2781,
     "by_kind": {
       "android_app": 36,
-      "android_tool": 1019,
+      "android_tool": 1029,
       "lsposed": 194,
-      "lsposed_or_zygisk": 552,
+      "lsposed_or_zygisk": 555,
       "patched_apk": 45,
-      "root_module_candidate": 821,
-      "shizuku": 339
+      "root_module_candidate": 825,
+      "shizuku": 345
     },
     "by_provider": {
       "adguard.com": 1,
@@ -23,7 +23,7 @@
       "blokada.org": 1,
       "codeberg.org": 3,
       "gitea.angry.im": 1,
-      "github.com": 2943,
+      "github.com": 2966,
       "gitlab.com": 6,
       "joycondroid.gitbook.io": 1,
       "lsposed.zip": 1,
@@ -38,14 +38,14 @@
       "xdaforums.com": 2
     },
     "magisk_hub_entries": 181,
-    "repository_candidates": 2758,
-    "checked_repositories": 2758,
+    "repository_candidates": 2781,
+    "checked_repositories": 2781,
     "pending_repositories": 0,
     "valid_module_repositories": 632,
     "mmrl_modules": 1151,
-    "kernelsu_next_modules": 582,
+    "kernelsu_next_modules": 581,
     "catalog_mmrl_modules": 601,
-    "catalog_kernelsu_next_modules": 558,
+    "catalog_kernelsu_next_modules": 557,
     "federated_mmrl_sources": 52,
     "federated_ksu_sources": 2
   },
@@ -41927,6 +41927,443 @@
       "repository": "tsaishyuan/yuketang-ai-helper"
     },
     {
+      "id": "3f7c497997a87b3e27",
+      "name": "Aether-Launcher",
+      "url": "https://github.com/millionandit/aether-launcher",
+      "description": "Fast, ad-free Android launcher with built-in sandboxed microG support—run Google Sign-In apps, Play Games, and XAPK bundles on Huawei / EMUI and de-Googled devices without root.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/millionandit/aether-launcher"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "millionandit/aether-launcher"
+    },
+    {
+      "id": "1ed4127e55c01bd6d2",
+      "name": "AppAudit",
+      "url": "https://github.com/norri15/appaudit",
+      "description": "谁在你的手机后台干了什么？开源、100% 离线的 Android 权限与行为审计应用：权限清单、风险评分、行为时间线、周报卡片；支持 Shizuku / root 只读增强。",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/norri15/appaudit"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "norri15/appaudit"
+    },
+    {
+      "id": "7f1127d07cb008a0eb",
+      "name": "AppSandbox",
+      "url": "https://github.com/ccimon/appsandbox",
+      "description": "Android Work Profile 应用沙箱：强制断网 + 临时放行 + 主空间原地管控（无 root）",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ccimon/appsandbox"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "ccimon/appsandbox"
+    },
+    {
+      "id": "5487cbaad65be4dbc3",
+      "name": "Ehila-Voice-Launcher",
+      "url": "https://github.com/theandreds/ehila-voice-launcher",
+      "description": "Ehilà: a hands-free voice launcher for Android. Say your phrase and the Claude app opens in voice mode. On-device, no internet permission. Unofficial.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/theandreds/ehila-voice-launcher"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "theandreds/ehila-voice-launcher"
+    },
+    {
+      "id": "213cefefb7abdc492e",
+      "name": "Fixed-Mouse-13",
+      "url": "https://github.com/faizgimank/fixed-mouse-13",
+      "description": "Android mouse axis remapping tool with app targeting, customizable rotation, and Shizuku integration.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/faizgimank/fixed-mouse-13"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "faizgimank/fixed-mouse-13"
+    },
+    {
+      "id": "3ef707d6faf6006b28",
+      "name": "freezer-android",
+      "url": "https://github.com/aravind9643/freezer-android",
+      "description": "Freeze Android apps you rarely use so they can't run in the background. Works with Shizuku, root or device owner. Built with Jetpack Compose and Material 3 Expressive.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/aravind9643/freezer-android"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "aravind9643/freezer-android"
+    },
+    {
+      "id": "bd489e56ea62226deb",
+      "name": "Frost-Launcher-Lite-Shizuku",
+      "url": "https://github.com/sys418/frost-launcher-lite-shizuku",
+      "description": "Home launcher with built-in app freezer for non-root Android, powered by Shizuku. Save battery and RAM.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/sys418/frost-launcher-lite-shizuku"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "sys418/frost-launcher-lite-shizuku"
+    },
+    {
+      "id": "707154fbf00117d3a9",
+      "name": "galaxy-diag",
+      "url": "https://github.com/oneui-mods/galaxy-diag",
+      "description": "Root app to prepare Samsung Galaxy modem DIAG connectivity for Network Signal Guru",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/oneui-mods/galaxy-diag"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "oneui-mods/galaxy-diag"
+    },
+    {
+      "id": "c7de0a6f1d501b5afb",
+      "name": "Hide-App-Icon",
+      "url": "https://github.com/h1ddenadm1n/hide-app-icon",
+      "description": "Hide launcher app icons without a launcher icon — an LSPosed module (libxposed API 102)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/h1ddenadm1n/hide-app-icon"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "h1ddenadm1n/hide-app-icon"
+    },
+    {
+      "id": "366ad8f33525162db1",
+      "name": "HyperTrim",
+      "url": "https://github.com/ma6302/hypertrim",
+      "description": "HyperOS/Android zero-polling KernelSU module: Doze whitelist WebUI manager, Dual-SIM 5G follow & Idle 4G, Smart Dual-SIM sync, and Perfetto/MiSight reduction.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ma6302/hypertrim"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "ma6302/hypertrim"
+    },
+    {
+      "id": "78c5d4d438d06b6896",
+      "name": "KeepHz",
+      "url": "https://github.com/iocoii/keephz",
+      "description": "Record an HONOR phone or tablet screen without dropping from 120 Hz to 60. Android app and PC/OBS version, no root. 荣耀录屏保持120Hz",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/iocoii/keephz"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "iocoii/keephz"
+    },
+    {
+      "id": "da81488fcbdca6d93c",
+      "name": "kite-droid",
+      "url": "https://github.com/iwankurnia/kite-droid",
+      "description": "Android 17 apps as ordinary Linux programs: no emulator, no root. Planning stage.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/iwankurnia/kite-droid"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "iwankurnia/kite-droid"
+    },
+    {
+      "id": "cbb048bb114a2c4e10",
+      "name": "lg-magic-pointer-android-tv",
+      "url": "https://github.com/broggini/lg-magic-pointer-android-tv",
+      "description": "Use the LG Magic Remote's pointer on an Android TV box: point, click, wheel and colour buttons, through a webOS app and a no-root receiver on the box",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/broggini/lg-magic-pointer-android-tv"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "broggini/lg-magic-pointer-android-tv"
+    },
+    {
+      "id": "2eb661ea275f43a90b",
+      "name": "Magisk-Module-with-compression-tools-for-Android",
+      "url": "https://github.com/bnsmb/magisk-module-with-compression-tools-for-android",
+      "description": "This repository contains files for a Magisk Module with compression tools for Android",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/bnsmb/magisk-module-with-compression-tools-for-android"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "bnsmb/magisk-module-with-compression-tools-for-android"
+    },
+    {
+      "id": "58f86db72382aa66e7",
+      "name": "Magisk-Module-with-Debug-tools",
+      "url": "https://github.com/bnsmb/magisk-module-with-debug-tools",
+      "description": "Magisk Module with Debug tools compiled for Android on arm64 CPUs",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/bnsmb/magisk-module-with-debug-tools"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "bnsmb/magisk-module-with-debug-tools"
+    },
+    {
+      "id": "0a5f6b5627a810549c",
+      "name": "NetLane",
+      "url": "https://github.com/madkongo/netlane",
+      "description": "Choose a DNS server for each app on your Android phone. Block an app's lookups, use different servers on Wi-Fi and mobile data, fall back to a backup when one stops answering, and see what every app looks up. Encrypted DNS (DoH and DoT), auto-start and a parent lock. No root, ads, tracking or account. Free and open source.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/madkongo/netlane"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "madkongo/netlane"
+    },
+    {
+      "id": "66480fafc018a2a401",
+      "name": "openautolink",
+      "url": "https://github.com/ku-kumber/openautolink",
+      "description": "Open Android Auto-like car interface for stock Baidu CarLife head units — no root. Wired/wireless, six-language windowed desktop, live phone-screen window, experimental mirroring, full-screen app launcher and a one-button CarLife+ compatibility wizard.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ku-kumber/openautolink"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "ku-kumber/openautolink"
+    },
+    {
+      "id": "cea4a75fd2d71324cc",
+      "name": "orpheus",
+      "url": "https://github.com/naveenchander30/orpheus",
+      "description": "Use an Android tablet or phone as a USB speaker for your Linux laptop. Audio over the USB cable with PipeWire and adb, no root, no app to install.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/naveenchander30/orpheus"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "naveenchander30/orpheus"
+    },
+    {
+      "id": "485b1825ff3d6a107f",
+      "name": "qq-gatekeeper-tee",
+      "url": "https://github.com/onlywos/qq-gatekeeper-tee",
+      "description": "Fingerprint fix for Oppo A12 running a generic Android system image (GSI): adds the missing 64-bit gatekeeper links to the Trustonic secure-environment library plus its storage folder. Recovery ZIP (permanent) or Magisk/KernelSU module. Personalized, use at own risk.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/onlywos/qq-gatekeeper-tee"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "onlywos/qq-gatekeeper-tee"
+    },
+    {
+      "id": "6268fe1ba7c50efed8",
+      "name": "shizuku-extra",
+      "url": "https://github.com/qfynawn/shizuku-extra",
+      "description": "Shizuku Extra — an Android Shizuku fork with a clear Liquid Glass UI, appearance customization, a built-in terminal, and support for standard Shizuku apps. \\| Android 上的 Shizuku 分支，提供清透的液态玻璃界面、外观定制、内置终端，并兼容标准 Shizuku 应用。",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/qfynawn/shizuku-extra"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "qfynawn/shizuku-extra"
+    },
+    {
+      "id": "a7ce83adaf05b04ad4",
+      "name": "ShizuShot",
+      "url": "https://github.com/y8765/shizushot",
+      "description": "Bypass FLAG_SECURE on Android to take screenshots and record your screen in apps that block capture, such as WhatsApp, Telegram, and Incognito browsers, powered by Shizuku with no root required.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/y8765/shizushot"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "y8765/shizushot"
+    },
+    {
+      "id": "bdba9f1592139de861",
+      "name": "stand-in",
+      "url": "https://github.com/gaab7564/stand-in",
+      "description": "Puts a photo in front of the camera of a rooted Android phone, with live control from a floating window (LSPosed module). Entirely vibe-coded with Claude Code",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/gaab7564/stand-in"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "gaab7564/stand-in"
+    },
+    {
+      "id": "63c9e07cbbb68c4b53",
+      "name": "UnlockAnim",
+      "url": "https://github.com/tuxdashksu/unlockanim",
+      "description": "LSPosed-module: unlock animation (Signature / Google Pixel / iOS) for LineageOS",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/tuxdashksu/unlockanim"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "tuxdashksu/unlockanim"
+    },
+    {
       "id": "cc52f8fa35dcda6edd",
       "name": "⭐ KernelSU",
       "url": "https://github.com/tiann/KernelSU",
@@ -58087,5 +58524,5 @@
       "origin": "magisk_hub"
     }
   ],
-  "updated": 1798709054
+  "updated": 1798795466
 }

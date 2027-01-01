@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": 1798709054,
+  "generated": 1798795466,
   "repositories": {
     "cabiamdos/my-mmrl-repository": {
       "kind": "mmrl",
@@ -344,7 +344,7 @@
       "status": "unmatched",
       "repository": "MMRLApp/MMRL",
       "last_error": "HTTPError",
-      "checked": 1797413052
+      "checked": 1798795466
     },
     "vaginessa/magisk-modules-repo": {
       "kind": "none",
@@ -471,7 +471,7 @@
       "status": "unmatched",
       "repository": "enhansome/enhansome-game-security",
       "last_error": "HTTPError",
-      "checked": 1796290337
+      "checked": 1798795466
     },
     "drewbitt/starred": {
       "kind": "none",
@@ -485,7 +485,7 @@
       "status": "unmatched",
       "repository": "enhansome/enhansome-android-root",
       "last_error": "HTTPError",
-      "checked": 1796290337
+      "checked": 1798795466
     },
     "enhansome/enhansome-shizuku": {
       "kind": "none",
@@ -871,7 +871,7 @@
       "status": "unmatched",
       "repository": "spoilsme/SideKey",
       "last_error": "HTTPError",
-      "checked": 1794907477
+      "checked": 1798795466
     },
     "vaz15k/cubic-adblock": {
       "kind": "none",
@@ -2293,6 +2293,20 @@
       "repository": "yunyu614/omnix",
       "last_error": "HTTPError",
       "checked": 1798709054
+    },
+    "lxndigvdnxihvs-maker/apm-manager": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "lxndigvdnxihvs-maker/apm-manager",
+      "last_error": "HTTPError",
+      "checked": 1798795466
+    },
+    "itstedxd/gameunlocker-144fps": {
+      "kind": "none",
+      "status": "unmatched",
+      "repository": "itstedxd/GameUnlocker-144FPS",
+      "last_error": "HTTPError",
+      "checked": 1798795466
     }
   }
 }
