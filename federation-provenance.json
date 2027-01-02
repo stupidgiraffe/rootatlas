@@ -160,6 +160,10 @@
       "kind": "catalog",
       "url": "https://github.com/Astoritin/AntiSafetyCore"
     },
+    "antigem_smooth_huyzxr": {
+      "kind": "catalog",
+      "url": "https://github.com/huyzxr/antigem-smooth"
+    },
     "antiwipe_ksu": {
       "kind": "catalog",
       "url": "https://github.com/x0wlx/antiwipe-ksu"
@@ -306,7 +310,7 @@
     },
     "SH_Blocker": {
       "kind": "catalog",
-      "url": "https://github.com/pantsufan/BlockAds"
+      "url": "https://github.com/pantsufan/Magisk-Ad-Blocking-Module"
     },
     "blurclosed": {
       "kind": "catalog",
@@ -760,6 +764,10 @@
       "kind": "catalog",
       "url": "https://github.com/Drsexo/Frosty"
     },
+    "fuseveil": {
+      "kind": "catalog",
+      "url": "https://github.com/afefegeb/fuseveil"
+    },
     "privacyguard": {
       "kind": "catalog",
       "url": "https://github.com/vip-svip/sy"
@@ -923,6 +931,10 @@
     "hma_oss_zygisk": {
       "kind": "catalog",
       "url": "https://github.com/frknkrc44/HMA-OSS"
+    },
+    "hma_web": {
+      "kind": "catalog",
+      "url": "https://github.com/wangxin3531/hma-web"
     },
     "honor_lsp_fix": {
       "kind": "catalog",
@@ -1349,8 +1361,8 @@
       "url": "https://shamratrh-web.github.io/mmrl-repo/"
     },
     "netproxy": {
-      "kind": "mmrl",
-      "url": "https://mmrl.dev/repo/ksu/"
+      "kind": "catalog",
+      "url": "https://github.com/Fanju6/NetProxy-Magisk"
     },
     "netproxy_xray": {
       "kind": "catalog",
@@ -1767,10 +1779,6 @@
     "SideKeyPlus": {
       "kind": "catalog",
       "url": "https://github.com/liyw0205/sidekeyplus"
-    },
-    "sideveil_proxy": {
-      "kind": "catalog",
-      "url": "https://github.com/5jona/sideveil-proxy"
     },
     "skia-motion-blur": {
       "kind": "catalog",
@@ -2383,6 +2391,10 @@
     "motion_cues_port": {
       "kind": "catalog",
       "url": "https://github.com/mieaiiii/oplus-antidizzy-module"
+    },
+    "menghua_tempo": {
+      "kind": "catalog",
+      "url": "https://github.com/menghua-ovo/menghua-tempo"
     },
     "deepclean": {
       "kind": "catalog",
@@ -4332,10 +4344,6 @@
       "kind": "mmrl",
       "url": "https://zelect0r.github.io/zamr/"
     },
-    "omk_control": {
-      "kind": "mmrl",
-      "url": "https://zelect0r.github.io/zamr/"
-    },
     "busybox-brutal": {
       "kind": "mmrl",
       "url": "https://zelect0r.github.io/zamr/"
@@ -4459,6 +4467,18 @@
     "docker": {
       "kind": "mmrl",
       "url": "https://fortmea.github.io/docker-rosemary/"
+    },
+    "teeka": {
+      "kind": "mmrl",
+      "url": "https://najip.github.io/najip.app/"
+    },
+    "akar-zygisk": {
+      "kind": "mmrl",
+      "url": "https://najip.github.io/najip.app/"
+    },
+    "akar_a11y": {
+      "kind": "mmrl",
+      "url": "https://najip.github.io/najip.app/"
     },
     "audio_fix": {
       "kind": "mmrl",
@@ -4707,7 +4727,7 @@
     "ttf-twemoji": 2,
     "wadbd": 2,
     "xhhttp": 4,
-    "AZenith": 3,
+    "AZenith": 5,
     "COPG": 6,
     "encore": 8,
     "ferret": 2,
@@ -4715,8 +4735,8 @@
     "altdb": 3,
     "auriya": 3,
     "Clear_Rubbish": 1,
-    "COPG-VD": 2,
-    "CRecordEvolution": 1,
+    "COPG-VD": 4,
+    "CRecordEvolution": 3,
     "device_faker": 1,
     "duck-toolbox": 4,
     "FreePPS": 1,
@@ -4734,8 +4754,8 @@
     "oh_my_keymint": 3,
     "ReSuSFS": 1,
     "unityfix": 4,
-    "vdbackup": 2,
-    "vdinstaller": 2,
+    "vdbackup": 4,
+    "vdinstaller": 4,
     "wipe_cache": 1,
     "zygisk_shamiko": 9,
     "Yurikey": 2,
@@ -4806,12 +4826,18 @@
     "HyperOptimize_Tatsh": 2,
     "iOS_Emoji_KSU": 2,
     "tcp_optimiser": 4,
+    "vddropbear": 3,
+    "vdgoogle": 3,
+    "deadhand": 2,
+    "magic_v2ray": 2,
+    "galaxy_watch_nfc_provide": 2,
     "Malwack": 2,
     "MiXplorer": 2,
     "Xtreme-Battery-Saver": 2,
     "adb-ndk": 2,
     "gcc_on_android": 2,
     "magisk_overlayfs": 2,
+    "rkp_mfr_auto": 1,
     "amtsmagisk": 1,
     "ccbins": 1,
     "mmrl": 1,
@@ -4901,8 +4927,6 @@
     "ytrevancedinject": 1,
     "bypasser": 1,
     "aa4mg": 1,
-    "vddropbear": 1,
-    "vdgoogle": 1,
     "hostsredirect": 1,
     "magisk_custompinyindictionary_fcitx": 1,
     "meta-hybrid": 1,
@@ -5016,7 +5040,6 @@
     "x1v-inf-core": 1,
     "ainur_lightningdsp": 1,
     "droidspaces": 1,
-    "omk_control": 1,
     "busybox-brutal": 1,
     "MFGA": 1,
     "s8_gateway": 1,
@@ -5074,6 +5097,7 @@
     "https://github.com/aethermagee/android-sshd": "catalog",
     "https://github.com/magisk-modules-alt-repo/abootloop": "catalog",
     "https://github.com/astoritin/antisafetycore": "catalog",
+    "https://github.com/huyzxr/antigem-smooth": "catalog",
     "https://github.com/x0wlx/antiwipe-ksu": "catalog",
     "https://github.com/rgws-liulai/any_ca": "catalog",
     "https://github.com/rgws-liulai/anykeybox_module": "catalog",
@@ -5214,6 +5238,7 @@
     "https://github.com/seyud/freepps": "catalog",
     "https://github.com/ayusmannanda/fridamanager": "catalog",
     "https://github.com/drsexo/frosty": "catalog",
+    "https://github.com/afefegeb/fuseveil": "catalog",
     "https://github.com/vip-svip/sy": "catalog",
     "https://github.com/mango0oo/g-news-control": "catalog",
     "https://github.com/jun430/g750-boost": "catalog",
@@ -5254,6 +5279,7 @@
     "https://github.com/yzyhk904/hifi-maximizer-mod": "catalog",
     "https://github.com/ahkehra/high_perf_dac": "catalog",
     "https://github.com/atrejokm301/hilightlink": "catalog",
+    "https://github.com/wangxin3531/hma-web": "catalog",
     "https://github.com/mengwuzhuanshou/honorlsposedfix": "catalog",
     "https://github.com/isac12345/hsin": "catalog",
     "https://github.com/aestasbritannia/hydro-br-leur": "catalog",
@@ -5449,7 +5475,6 @@
     "https://github.com/zzyyyds88/sextant": "catalog",
     "https://github.com/fyhbauyg/apatch-shell-root-off": "catalog",
     "https://github.com/liyw0205/sidekeyplus": "catalog",
-    "https://github.com/5jona/sideveil-proxy": "catalog",
     "https://github.com/yassernull/skia-motion-blur": "catalog",
     "https://github.com/v0idspace/ksu-skip-exfat-fsck": "catalog",
     "https://github.com/weirdmidas/skysceneaddon": "catalog",
@@ -5589,6 +5614,7 @@
     "https://github.com/luoyi0914/thermocharge": "catalog",
     "https://github.com/tsangasuna/hoshitele-dns-module": "catalog",
     "https://github.com/mieaiiii/oplus-antidizzy-module": "catalog",
+    "https://github.com/menghua-ovo/menghua-tempo": "catalog",
     "https://github.com/yuanjundi/deepclean": "catalog",
     "https://github.com/petittux1/xiaomiautomation": "catalog",
     "https://github.com/zephyr7030/fakescreen-lite": "catalog",

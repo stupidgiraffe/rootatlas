@@ -1,21 +1,21 @@
 # RootAtlas — all tracked source repositories
 
 Automatically generated from the actual source configuration and discovery state.
-Last successful feed update: **2027-01-01 09:24 UTC**.
+Last successful feed update: **2027-01-02 09:22 UTC**.
 
 ## Live coverage
 
-- Combined discovery catalog: **3029** entries, 2781 GitHub project candidates.
-- MMRL modules after deduplication: **1151**.
-- KernelSU Next entries after deduplication: **581**.
-- External feeds fetched: **47 / 54** (some failed sources may retain cached entries).
+- Combined discovery catalog: **3052** entries, 2805 GitHub project candidates.
+- MMRL modules after deduplication: **1156**.
+- KernelSU Next entries after deduplication: **584**.
+- External feeds fetched: **48 / 55** (some failed sources may retain cached entries).
 
 ## Discovery catalogs
 
 - [Best Root Apps for Android](https://github.com/krishna3163/best-root-apps-for-android) — full project catalog, including qualifying root-module ZIPs, apps, and utilities.
-- [Magisk Hub](https://magisk.yssn.tech/) ([source](https://github.com/Yass5002/magisk-hub)) — 181 root ZIP candidates; cached. Each candidate uses the same ZIP inspection pipeline.
+- [Magisk Hub](https://magisk.yssn.tech/) ([source](https://github.com/Yass5002/magisk-hub)) — 180 root ZIP candidates; loaded. Each candidate uses the same ZIP inspection pipeline.
 - [Browse each individual catalog entry](discovery.json). Not all catalog items are installable modules.
-- [RootAtlas Fresh MMRL](fresh/json/modules.json) and [Fresh KernelSU Next](fresh/ksu/modules.json): 341 / 221 recent entries (30 days).
+- [RootAtlas Fresh MMRL](fresh/json/modules.json) and [Fresh KernelSU Next](fresh/ksu/modules.json): 338 / 222 recent entries (30 days).
 
 ## Curated MMRL feeds (22)
 
@@ -54,7 +54,7 @@ The [MMRL official discovery directory](https://github.com/MMRLApp/Discovery/blo
 | [KernelSU Next official metamodules](https://raw.githubusercontent.com/KernelSU-Next/KernelSU-Next-Modules-Repo/main/meta_modules.json) | [Open JSON](https://raw.githubusercontent.com/KernelSU-Next/KernelSU-Next-Modules-Repo/main/meta_modules.json) | Enabled |
 | [KernelSU Next non-free (opt-in)](https://raw.githubusercontent.com/KernelSU-Next/KernelSU-Next-Modules-Repo/main/non_free_modules.json) | [Open JSON](https://raw.githubusercontent.com/KernelSU-Next/KernelSU-Next-Modules-Repo/main/non_free_modules.json) | Not included (opt-in) |
 
-## Independently discovered GitHub feeds (31)
+## Independently discovered GitHub feeds (32)
 
 Repository names below come directly from the GitHub discovery state. Some are alternate URLs or mirrors of curated sources; do not add these counts to the curated total as if they were all unique.
 
@@ -77,6 +77,7 @@ Repository names below come directly from the GitHub discovery state. Some are a
 | [Magisk-Modules-Alt-Repo/json-v2](https://github.com/Magisk-Modules-Alt-Repo/json-v2) | MMRL | [Open JSON](https://raw.githubusercontent.com/Magisk-Modules-Alt-Repo/json-v2/main/json/modules.json) |
 | [MMRLApp/repo](https://github.com/MMRLApp/repo) | MMRL | [Open JSON](https://raw.githubusercontent.com/MMRLApp/repo/master/json/modules.json) |
 | [mystster/module-repo](https://github.com/mystster/module-repo) | MMRL | [Open JSON](https://raw.githubusercontent.com/mystster/module-repo/master/json/modules.json) |
+| [Najip/najip.app](https://github.com/Najip/najip.app) | MMRL | [Open JSON](https://najip.github.io/najip.app/json/modules.json) |
 | [natsumerinchan/celica-magisk-modules-repo](https://github.com/natsumerinchan/celica-magisk-modules-repo) | MMRL | [Open JSON](https://raw.githubusercontent.com/natsumerinchan/celica-magisk-modules-repo/main/json/modules.json) |
 | [privshell/privshell-repo](https://github.com/privshell/privshell-repo) | MMRL | [Open JSON](https://raw.githubusercontent.com/privshell/privshell-repo/master/json/modules.json) |
 | [RavenWolf1998/MMRL-Magisk-Module-Repo](https://github.com/RavenWolf1998/MMRL-Magisk-Module-Repo) | MMRL | [Open JSON](https://raw.githubusercontent.com/RavenWolf1998/MMRL-Magisk-Module-Repo/main/json/modules.json) |

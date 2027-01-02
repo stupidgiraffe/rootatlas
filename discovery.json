@@ -3,19 +3,19 @@
   "source": "https://github.com/krishna3163/best-root-apps-for-android",
   "upstream_website": "https://krishna3163.github.io/best-root-apps-for-android/",
   "summary": {
-    "total_entries": 3029,
-    "readme_entries": 2803,
+    "total_entries": 3052,
+    "readme_entries": 2827,
     "morphe_entries": 45,
     "tracker_extras": 0,
-    "unique_github_repositories": 2781,
+    "unique_github_repositories": 2805,
     "by_kind": {
       "android_app": 36,
-      "android_tool": 1029,
+      "android_tool": 1041,
       "lsposed": 194,
-      "lsposed_or_zygisk": 555,
+      "lsposed_or_zygisk": 560,
       "patched_apk": 45,
       "root_module_candidate": 825,
-      "shizuku": 345
+      "shizuku": 351
     },
     "by_provider": {
       "adguard.com": 1,
@@ -23,7 +23,7 @@
       "blokada.org": 1,
       "codeberg.org": 3,
       "gitea.angry.im": 1,
-      "github.com": 2966,
+      "github.com": 2989,
       "gitlab.com": 6,
       "joycondroid.gitbook.io": 1,
       "lsposed.zip": 1,
@@ -37,16 +37,16 @@
       "revanced.app": 1,
       "xdaforums.com": 2
     },
-    "magisk_hub_entries": 181,
-    "repository_candidates": 2781,
-    "checked_repositories": 2781,
+    "magisk_hub_entries": 180,
+    "repository_candidates": 2805,
+    "checked_repositories": 2805,
     "pending_repositories": 0,
-    "valid_module_repositories": 632,
-    "mmrl_modules": 1151,
-    "kernelsu_next_modules": 581,
-    "catalog_mmrl_modules": 601,
-    "catalog_kernelsu_next_modules": 557,
-    "federated_mmrl_sources": 52,
+    "valid_module_repositories": 635,
+    "mmrl_modules": 1156,
+    "kernelsu_next_modules": 584,
+    "catalog_mmrl_modules": 604,
+    "catalog_kernelsu_next_modules": 560,
+    "federated_mmrl_sources": 53,
     "federated_ksu_sources": 2
   },
   "entries": [
@@ -42364,6 +42364,462 @@
       "repository": "tuxdashksu/unlockanim"
     },
     {
+      "id": "2efdc55f808e553154",
+      "name": "android-task-monitor",
+      "url": "https://github.com/misterjerkins/android-task-monitor",
+      "description": "Task manager for Android, like the one in Windows: processes, CPU, memory and disk, live charts, app history and startup apps. Needs root or Shizuku to see and stop other apps. Kotlin, Jetpack Compose, Material 3.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/misterjerkins/android-task-monitor"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "misterjerkins/android-task-monitor"
+    },
+    {
+      "id": "c54f745768a03a1635",
+      "name": "AntiGem-Smooth",
+      "url": "https://github.com/huyzxr/antigem-smooth",
+      "description": "Module SukiSU Nova / KernelSU / APatch / Magisk giữ AntiGem mượt khi chạy lệnh, build và khi AI trả lời.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/huyzxr/antigem-smooth"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "huyzxr/antigem-smooth"
+    },
+    {
+      "id": "fc66b9407be72bbcbe",
+      "name": "apple-dongle-android-volume-fix",
+      "url": "https://github.com/mcftc/apple-dongle-android-volume-fix",
+      "description": "Apple USB-C to 3.5 mm headphone adapter (dongle) too quiet on Android? This tiny no-root app raises the adapter's own hardware volume from -20 dB to its 0 dB maximum. Guide in English, Türkçe, Deutsch.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/mcftc/apple-dongle-android-volume-fix"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "mcftc/apple-dongle-android-volume-fix"
+    },
+    {
+      "id": "96eb8ba777e1e520f5",
+      "name": "backchatter",
+      "url": "https://github.com/morpheuslord/backchatter",
+      "description": "Backchatter is an Android app that records which servers every app on your phone contacts, when, and how much it sends. No root, no ADB, no account.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/morpheuslord/backchatter"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "morpheuslord/backchatter"
+    },
+    {
+      "id": "2c22000c1a62cdf957",
+      "name": "BatteryInfoWidget",
+      "url": "https://github.com/bruuuuuuce/batteryinfowidget",
+      "description": "MIUI 14 3-in-1 battery telemetry suite: LSPosed status bar module, desktop widgets, monotonic hybrid EKF estimator & online capacity self-learning",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/bruuuuuuce/batteryinfowidget"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "bruuuuuuce/batteryinfowidget"
+    },
+    {
+      "id": "776514d1303e6369fb",
+      "name": "DataBind",
+      "url": "https://github.com/pokemc32ryan/databind",
+      "description": "Standalone Root / Temp-Root Android app to bind-mount /Android/data and /Android/obb onto external SD card (Android 8-15)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/pokemc32ryan/databind"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "pokemc32ryan/databind"
+    },
+    {
+      "id": "e9b6989c0b34b9e050",
+      "name": "dsh-yscreen",
+      "url": "https://github.com/xhlq-x/dsh-yscreen",
+      "description": "Android 12+ background virtual display plugin for DeepSeek Harness (DSH): control apps off-screen via Shizuku without occupying the main screen. Tree-first a11y output saves tokens.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/xhlq-x/dsh-yscreen"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "xhlq-x/dsh-yscreen"
+    },
+    {
+      "id": "7cab3290733ad7ee66",
+      "name": "Elsewhere",
+      "url": "https://github.com/grumb13/elsewhere",
+      "description": "Live floating apps & games running behind your screen on Android (Shizuku)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/grumb13/elsewhere"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "grumb13/elsewhere"
+    },
+    {
+      "id": "5905b2a2c5a67988b1",
+      "name": "Fake-5G-module-Android-16-2027",
+      "url": "https://github.com/waterermine5046/fake-5g-module-android-16-2027",
+      "description": "Fake 5G Android module for Android 16+ (2027): LSPosed/Xposed 4G/LTE-to-5G status bar indicator. APK only.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/waterermine5046/fake-5g-module-android-16-2027"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "waterermine5046/fake-5g-module-android-16-2027"
+    },
+    {
+      "id": "411dc1d3f60355d8f9",
+      "name": "frostnap",
+      "url": "https://github.com/apollodaniel/frostnap",
+      "description": "Freeze Android apps by profile and force Doze when the screen turns off. No root, no internet permission, Material You.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/apollodaniel/frostnap"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "apollodaniel/frostnap"
+    },
+    {
+      "id": "e0c59b6f4cd9bb5370",
+      "name": "Furasco-Recents",
+      "url": "https://github.com/furasco/furasco-recents",
+      "description": "Alternative Android Recent Apps manager that bypasses the default launcher's Recents interface. Compatible with virtually any launcher. Uses Shizuku to view and close recent apps without root or Accessibility Services.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/furasco/furasco-recents"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "furasco/furasco-recents"
+    },
+    {
+      "id": "e1a0e8774885edfa4e",
+      "name": "FuseVeil",
+      "url": "https://github.com/afefegeb/fuseveil",
+      "description": "Kernel-level VFS/FUSE storage visibility module for Android 12+ ARM64 GKI (5.10–6.18) \\| 面向 Android 12+ GKI 的内核级共享存储可见性LKM模块",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/afefegeb/fuseveil"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "afefegeb/fuseveil"
+    },
+    {
+      "id": "40a2913a1e08d20b02",
+      "name": "GmsDoctor",
+      "url": "https://github.com/miroslavradzivill/gmsdoctor",
+      "description": "Lightweight (~93 KB) Root/Shizuku diagnostic & surgical repair app for GMS, GSF, FCM (mtalk:5228), Auth .pb token caches, Play Store & HyperOS Doze/Millet/Greezer — never runs pm clear on GMS.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/miroslavradzivill/gmsdoctor"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "miroslavradzivill/gmsdoctor"
+    },
+    {
+      "id": "cf0db3da83a40723f6",
+      "name": "HMA-WEB",
+      "url": "https://github.com/wangxin3531/hma-web",
+      "description": "HMA-WEB Zygisk — Independent single-module Android app-hiding suite (Headless HMA-OSS + FuseHide + Kernel HUD + Rust daemon + Offline WebUI) for KernelSU / SukiSU.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/wangxin3531/hma-web"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "wangxin3531/hma-web"
+    },
+    {
+      "id": "17ba7694be1f1e107f",
+      "name": "LiquidShade-LSPosed",
+      "url": "https://github.com/anomali1304/liquidshade-lsposed",
+      "description": "Headless LSPosed module bringing an iOS 27 Liquid Glass 3-panel Control Center and Notification Panel with live dynamic blur to AOSP Android 16",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/anomali1304/liquidshade-lsposed"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "anomali1304/liquidshade-lsposed"
+    },
+    {
+      "id": "f14ecd2cde878ec285",
+      "name": "menghua-tempo",
+      "url": "https://github.com/menghua-ovo/menghua-tempo",
+      "description": "Menghua Tempo: Charging & system tuning module for OPLUS/OnePlus (tailored for Ace 5 Pro) — 5-KMI cvchg.ko, Rust daemon, 55W PPS & WebUI \\| 梦华萤律：欧加系充电管理与系统调校模块",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/menghua-ovo/menghua-tempo"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "menghua-ovo/menghua-tempo"
+    },
+    {
+      "id": "f10ab8d24624030a2a",
+      "name": "NVPN",
+      "url": "https://github.com/bananamanoficcialchild-sys/nvpn",
+      "description": "NVPN — Standalone zero-root Android anti-DPI VPN with per-app split tunneling and Russian cellular-tuned ciadpi engine",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/bananamanoficcialchild-sys/nvpn"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "bananamanoficcialchild-sys/nvpn"
+    },
+    {
+      "id": "5b678ca82c94fcdc4b",
+      "name": "OrkRec",
+      "url": "https://github.com/orkxrate/orkrec",
+      "description": "Call recorder for Android: both sides of phone calls without root (ADB pairing), Shizuku/root fallback, chosen apps experimental. Beta.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/orkxrate/orkrec"
+        }
+      ],
+      "kind": "shizuku",
+      "origin": "upstream_readme",
+      "repository": "orkxrate/orkrec"
+    },
+    {
+      "id": "b1f990f8ece565a793",
+      "name": "quran-tadabbur-android",
+      "url": "https://github.com/mswaslysql/quran-tadabbur-android",
+      "description": "Native Android Quran Memorization, Morphological Root Search & Rule-Bound Understanding App (Kotlin, Jetpack Compose, Room + FTS4, Media3)",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/mswaslysql/quran-tadabbur-android"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "mswaslysql/quran-tadabbur-android"
+    },
+    {
+      "id": "6f5489ff2eacb609cb",
+      "name": "rootbox",
+      "url": "https://github.com/sylvie727/rootbox",
+      "description": "RootBox — Universal FOSS rooted Android toolbox (any root method, hidden settings with danger sorting, battery/thermal spoof, monitor, script runner, app freezer, modules & hosts).",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/sylvie727/rootbox"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "sylvie727/rootbox"
+    },
+    {
+      "id": "7aa7f2064f5117ca6b",
+      "name": "Ryuketh-Redmi-K60-Pro-Mods",
+      "url": "https://github.com/yasin-yildirim-statistics/ryuketh-redmi-k60-pro-mods",
+      "description": "Central hub for Ryuketh's unofficial Redmi K60 Pro (socrates) Android 17 AOSP mods, HyperOS Camera/Gallery ports, LSPosed modules, GCam configs, custom recoveries, and OneOS multi-OS container port.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/yasin-yildirim-statistics/ryuketh-redmi-k60-pro-mods"
+        }
+      ],
+      "kind": "lsposed_or_zygisk",
+      "origin": "upstream_readme",
+      "repository": "yasin-yildirim-statistics/ryuketh-redmi-k60-pro-mods"
+    },
+    {
+      "id": "b9d0a74defe0c0a18d",
+      "name": "tortix",
+      "url": "https://github.com/aios-pub/tortix",
+      "description": "Debian 13 that runs on your phone or tablet as a regular app — no root required. Xfce on-device (Termux:X11) or in any browser (noVNC); SSH + VS Code Remote-SSH ready.",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/aios-pub/tortix"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "aios-pub/tortix"
+    },
+    {
+      "id": "3a63e0912190f99831",
+      "name": "UpReInst",
+      "url": "https://github.com/evil-raider/upreinst",
+      "description": "Root-first Android app & KernelSU module manager: reinstall queue with floating pause, auto-updates, 4PDA/GitHub/RuStore/Play/TG sources, LLM fork upstream tracker, and Lawndesk + Google Drive backups",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/evil-raider/upreinst"
+        }
+      ],
+      "kind": "root_module_candidate",
+      "origin": "upstream_readme",
+      "repository": "evil-raider/upreinst"
+    },
+    {
+      "id": "44a7b1a7a271bd17be",
+      "name": "weback",
+      "url": "https://github.com/bots/weback",
+      "description": "Dual-use Android root framework (research/testing): multi-CVE engine, unified orchestration, verified profile catalog, leaner Android app",
+      "category": "Auto-Discovered Root Projects",
+      "provider": "github.com",
+      "frameworks": [],
+      "license": "See project",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/bots/weback"
+        }
+      ],
+      "kind": "android_tool",
+      "origin": "upstream_readme",
+      "repository": "bots/weback"
+    },
+    {
       "id": "cc52f8fa35dcda6edd",
       "name": "⭐ KernelSU",
       "url": "https://github.com/tiann/KernelSU",
@@ -57789,23 +58245,6 @@
       "origin": "magisk_hub"
     },
     {
-      "id": "d8ac3e8c2533b5be59",
-      "name": "Sui",
-      "url": "https://github.com/XiaoTong6666/Sui",
-      "repository": "XiaoTong6666/Sui",
-      "description": "Modern super user interface implementation on Android.",
-      "category": "System Utilities",
-      "provider": "github.com",
-      "frameworks": [
-        "Magisk",
-        "KernelSU"
-      ],
-      "license": "GPL-3.0",
-      "links": [],
-      "kind": "root_module_candidate",
-      "origin": "magisk_hub"
-    },
-    {
       "id": "cb7fa8f526d438c6f0",
       "name": "supl-replacer",
       "url": "https://github.com/Magisk-Modules-Alt-Repo/supl-replacer",
@@ -58524,5 +58963,5 @@
       "origin": "magisk_hub"
     }
   ],
-  "updated": 1798795466
+  "updated": 1798881765
 }
